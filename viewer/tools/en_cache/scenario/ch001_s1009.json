@@ -1,0 +1,565 @@
+{
+  "1": {
+    "text": "The Appa stand owner told Subaru that Felt stole the insignia. With that lead, the group headed for the slums..."
+  },
+  "2": {
+    "text": "—Slums, Evening"
+  },
+  "3": {
+    "text": "Here we are, just like the guy said. Is this where the slums start?",
+    "speaker_en": "Subaru"
+  },
+  "4": {
+    "text": "I'm sure it does. Just stepping off the main street, the atmosphere is completely different from out there.",
+    "speaker_en": "Satella"
+  },
+  "5": {
+    "text": "The air stinks, the place feels shady, and the people probably aren't much better. Is she really here?",
+    "speaker_en": "Subaru"
+  },
+  "6": {
+    "text": "Whether we push forward or turn back, you need to decide soon. My time is almost up.",
+    "speaker_en": "Puck"
+  },
+  "7": {
+    "text": "What's that supposed to mean? Time's up?",
+    "speaker_en": "Subaru"
+  },
+  "8": {
+    "text": "I might look this cute, but I'm a spirit, you see. Just staying manifested takes a fair amount of mana.",
+    "speaker_en": "Puck"
+  },
+  "9": {
+    "text": "I spend the night in my crystal to save mana for daylight. Nine to five's about right for me.",
+    "speaker_en": "Puck",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Grumble",
+        "quote": "You'd think you could do anything, but spirits have it pretty rough too."
+      },
+      {
+        "i": 1,
+        "subject": "Crack a joke",
+        "quote": "Nine to five? What are you, a civil servant?"
+      }
+    ]
+  },
+  "10": {
+    "text": "Touché. But you'll have to forgive me. Spirits aren't omnipotent, after all.",
+    "speaker_en": "Puck"
+  },
+  "11": {
+    "text": "I'm sorry for pushing you so hard, Puck. But I can't give up on the insignia... so I think we have to keep going.",
+    "speaker_en": "Satella"
+  },
+  "12": {
+    "text": "Fair enough. But I'm sorry. I've reached my limit...",
+    "speaker_en": "Puck",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Worry",
+        "quote": "You make it look like you're dying when you fade out."
+      },
+      {
+        "i": 1,
+        "subject": "Speak frankly",
+        "quote": "It's a little unsettling when you disappear like that, Puck..."
+      }
+    ]
+  },
+  "13": {
+    "text": "I pushed my body to the absolute limit to protect my only daughter from a sketchy-looking guy, you see.",
+    "speaker_en": "Puck"
+  },
+  "14": {
+    "text": "Alright, leave the rest to me after you're gone. I won't let any shady characters get close.",
+    "speaker_en": "Subaru"
+  },
+  "15": {
+    "text": "Are you saying I should erase you before I vanish?",
+    "speaker_en": "Puck"
+  },
+  "16": {
+    "text": "Don't do that?!",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "text": "We'll take it from here, so Puck, get some good rest.",
+    "speaker_en": "Satella"
+  },
+  "18": {
+    "text": "Don't do anything reckless. If it comes down to it, use your Od to summon me, okay?",
+    "speaker_en": "Puck"
+  },
+  "19": {
+    "text": "I know. I'm not a child, I can handle myself just fine.",
+    "speaker_en": "Satella"
+  },
+  "20": {
+    "text": "We'll see. My little girl has a habit of pushing herself.",
+    "speaker_en": "Puck"
+  },
+  "21": {
+    "text": "...Well, that's that. She's in your hands, Subaru.",
+    "speaker_en": "Puck",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Promise rashly",
+        "quote": "All right! Trust my sixth sense. The second my danger alarm screams 'Danger!' we turn back."
+      },
+      {
+        "i": 1,
+        "subject": "Show resolve",
+        "quote": "Heh, time for me to finally step up and show you I've got what it takes."
+      }
+    ]
+  },
+  "22": {
+    "text": "I didn't understand about half of what you just said, but I'm counting on you.",
+    "speaker_en": "Puck"
+  },
+  "23": {
+    "text": "Well then, good night. Be careful.",
+    "speaker_en": "Puck"
+  },
+  "24": {
+    "text": "With Puck asleep, Subaru and Satella keep looking for Felt. Then Satella stops by the river..."
+  },
+  "25": {
+    "text": "—Slums, Evening"
+  },
+  "26": {
+    "text": "Now, the real question is how we're supposed to find Felt... Huh? Are your feet tired from walking?",
+    "speaker_en": "Subaru"
+  },
+  "27": {
+    "text": "No... I just thought I'd ask the lesser spirits around here about that girl Felt.",
+    "speaker_en": "Satella",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Play along",
+        "quote": "Wow, a real spirit user! You've got spirit friends everywhere!"
+      },
+      {
+        "i": 1,
+        "subject": "Ask about it",
+        "quote": "Lesser spirits? So they're different from regular spirits?"
+      }
+    ]
+  },
+  "28": {
+    "text": "They're a little different from friends. I can talk to them a bit, but we haven't made a contract.",
+    "speaker_en": "Satella"
+  },
+  "29": {
+    "text": "...Lesser spirits are beings that haven't quite become full spirits yet.",
+    "speaker_en": "Satella"
+  },
+  "30": {
+    "text": "Once they spend enough time growing and develop power and self-awareness, they become proper spirits like Puck.",
+    "speaker_en": "Satella"
+  },
+  "31": {
+    "text": "Now then... I'm going to ask them, so please, be very quiet.",
+    "speaker_en": "Satella",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Wait quietly",
+        "quote": "O-Okay."
+      },
+      {
+        "i": 1,
+        "subject": "Be playful",
+        "quote": "Can I talk to those guys too?"
+      }
+    ]
+  },
+  "32": {
+    "text": "You want to befriend them? I'm glad, but now's tricky. Please wait here and let me talk to them.",
+    "speaker_en": "Satella"
+  },
+  "34": {
+    "text": "...I see. Thank you.",
+    "speaker_en": "Satella"
+  },
+  "35": {
+    "text": "Subaru, they told me something.",
+    "speaker_en": "Satella",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask for news",
+        "quote": "...What did they say?"
+      },
+      {
+        "i": 1,
+        "subject": "Be impressed",
+        "quote": "That was amazing! Were those floating lights all lesser spirits? I'm blown away!"
+      }
+    ]
+  },
+  "36": {
+    "text": "Y-You think so? But I'm glad you waited quietly. It would've been bad if you made a fuss while we were talking.",
+    "speaker_en": "Satella"
+  },
+  "37": {
+    "text": "Huh? Things as sparkly as that can be dangerous? Is that a thing?",
+    "speaker_en": "Subaru"
+  },
+  "38": {
+    "text": "A spirit arts user can keep them under control. Worst case, one goes berserk and... boom.",
+    "speaker_en": "Satella"
+  },
+  "39": {
+    "text": "Spirits are terrifying! Ah, sorry, I got sidetracked. So, what did the lesser spirits have to say?",
+    "speaker_en": "Subaru"
+  },
+  "40": {
+    "text": "Hee-hee. It's good news.",
+    "speaker_en": "Satella"
+  },
+  "41": {
+    "text": "A girl matching Felt's description headed down the alley past here... We'll definitely be able to catch up.",
+    "speaker_en": "Satella"
+  },
+  "42": {
+    "text": "—Deep in the slums, Night"
+  },
+  "43": {
+    "text": "It keeps getting more and more desolate...",
+    "speaker_en": "Satella"
+  },
+  "44": {
+    "text": "Does someone actually live out here?",
+    "speaker_en": "Subaru"
+  },
+  "45": {
+    "text": "The lesser spirits said she headed this way, though...",
+    "speaker_en": "Satella"
+  },
+  "46": {
+    "speaker_en": "Plainly Dressed Man"
+  },
+  "47": {
+    "text": "Hey there, buddy! Does the path ahead lead to a girl named Felt's house?",
+    "speaker_en": "Subaru"
+  },
+  "48": {
+    "text": "Hah? Felt? The only thing further down this way is Old Man Rom's loot house.",
+    "speaker_en": "Plainly Dressed Man"
+  },
+  "49": {
+    "text": "Loot house...?",
+    "speaker_en": "Subaru"
+  },
+  "50": {
+    "text": "A shop that deals in stolen goods... Ah, let me guess. Felt stole something from you two?",
+    "speaker_en": "Plainly Dressed Man"
+  },
+  "51": {
+    "text": "Well, you'd better negotiate well and buy it back. Hang in there!",
+    "speaker_en": "Plainly Dressed Man"
+  },
+  "52": {
+    "speaker_en": "Subaru & Satella"
+  },
+  "53": {
+    "text": "The loot house may be their chance to get the insignia back. Subaru and Satella head straight there..."
+  },
+  "54": {
+    "text": "—In front of the loot house, Night"
+  },
+  "55": {
+    "text": "...Is this it? There are no lights on, but there aren't any other buildings that look the part.",
+    "speaker_en": "Subaru"
+  },
+  "56": {
+    "text": "Why do we have to pay money just to get back something that was stolen from us?",
+    "speaker_en": "Satella"
+  },
+  "57": {
+    "text": "Well, anyway, leave this to me. I'll try negotiating with them.",
+    "speaker_en": "Subaru"
+  },
+  "58": {
+    "text": "Okay, Subaru. I'll let you handle it.",
+    "speaker_en": "Satella",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Be surprised",
+        "quote": "I know how you feel, but let me... Wait, what?! Isn't this the part where we argue first?!"
+      },
+      {
+        "i": 1,
+        "subject": "Ask for a favor",
+        "quote": "I'd be way more fired up if you looked up at me and said, 'Do your best for me.'"
+      }
+    ]
+  },
+  "59": {
+    "text": "I can't just make myself say that. But... do your best.",
+    "speaker_en": "Satella"
+  },
+  "60": {
+    "text": "I'll do my best. I'll go in first. Keep watch out here, okay? I won't be late, but feel free to start dinner.",
+    "speaker_en": "Subaru"
+  },
+  "61": {
+    "text": "Don't say silly things. Be careful.",
+    "speaker_en": "Satella"
+  },
+  "62": {
+    "text": "Will do. Satella, don't you go inside until I call out to you, okay?",
+    "speaker_en": "Subaru"
+  },
+  "63": {
+    "speaker_en": "Satella"
+  },
+  "64": {
+    "text": "...What's wrong?",
+    "speaker_en": "Subaru"
+  },
+  "65": {
+    "text": "No... It's nothing. I'll explain and apologize once we get the insignia back.",
+    "speaker_en": "Satella"
+  },
+  "66": {
+    "text": "I have no idea what you're planning to apologize for, but I'd much rather hear a 'thank you' than an 'I'm sorry'.",
+    "speaker_en": "Subaru"
+  },
+  "67": {
+    "text": "Even better if you throw in a smile.",
+    "speaker_en": "Subaru"
+  },
+  "68": {
+    "text": "Idiot.",
+    "speaker_en": "Satella"
+  },
+  "69": {
+    "text": "—Inside the loot house, Night"
+  },
+  "70": {
+    "text": "Pardon the intrusion...",
+    "speaker_en": "Subaru"
+  },
+  "71": {
+    "text": "Here goes. Ogres or snakes? In a fantasy world, I'd really rather it was neither...",
+    "speaker_en": "Subaru"
+  },
+  "72": {
+    "text": "Is all this stuff stolen? And there's nobody here? That's pretty careless for a place full of stolen goods.",
+    "speaker_en": "Subaru"
+  },
+  "73": {
+    "text": "It's dark in here, just like you'd expect from a shady place... Hm? Did I just step on something?",
+    "speaker_en": "Subaru"
+  },
+  "74": {
+    "text": "What is this? A liquid? It's weirdly sticky, and it smells... wait, is that just the room's stench...?",
+    "speaker_en": "Subaru"
+  },
+  "75": {
+    "text": "Gah!",
+    "speaker_en": "Subaru"
+  },
+  "77": {
+    "text": "(An arm, is that...? No, I must be seeing things...)",
+    "speaker_en": "Subaru"
+  },
+  "78": {
+    "speaker_en": "Subaru"
+  },
+  "79": {
+    "text": "(No, it's an arm. Just an arm... why? Is this not a prop?)",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "(If this is real, where is the person this arm belongs to?)",
+    "speaker_en": "Subaru"
+  },
+  "81": {
+    "text": "Ah... someone's in the back...",
+    "speaker_en": "Subaru"
+  },
+  "82": {
+    "text": "Th-They're dead?!",
+    "speaker_en": "Subaru"
+  },
+  "83": {
+    "text": "Ah, you found it. Well, that can't be helped. No, it really can't..."
+  },
+  "84": {
+    "text": "Ngh... ah, it's hot!",
+    "speaker_en": "Subaru"
+  },
+  "85": {
+    "text": "(Crap... Is all of this my blood...?)",
+    "speaker_en": "Subaru"
+  },
+  "86": {
+    "text": "*Cough*!",
+    "speaker_en": "Subaru"
+  },
+  "87": {
+    "text": "(This is bad. This is seriously bad.)",
+    "speaker_en": "Subaru"
+  },
+  "88": {
+    "text": "...Subaru, what's wrong? Subaru?",
+    "speaker_en": "Satella"
+  },
+  "89": {
+    "text": "Don't... Get out of here... Quick...",
+    "speaker_en": "Subaru"
+  },
+  "90": {
+    "text": "...?!",
+    "speaker_en": "Satella"
+  },
+  "91": {
+    "speaker_en": "Subaru"
+  },
+  "92": {
+    "text": "(Too slow, I won't make it, I don't have the strength. I have to, I have to do this right—)",
+    "speaker_en": "Subaru"
+  },
+  "93": {
+    "text": "(It's all my fault. All of it. So I have to—)",
+    "speaker_en": "Subaru"
+  },
+  "95": {
+    "text": "—In front of the appa stand, Day"
+  },
+  "96": {
+    "text": "What's wrong, kid? You suddenly look a million miles away.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "97": {
+    "text": "Huh—?",
+    "speaker_en": "Subaru"
+  },
+  "98": {
+    "text": "I'm talking about appas, appas! You got any coin, kid?",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "99": {
+    "text": "Huh—?",
+    "speaker_en": "Subaru"
+  },
+  "100": {
+    "text": "This ain't no time for \"huh\"s! Appas! Are you buying 'em or not?!",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "101": {
+    "text": "No... Like I said, I'm broke. Immortally, eternally broke.",
+    "speaker_en": "Subaru"
+  },
+  "102": {
+    "text": "Then get lost! I'm running a business here. I don't have time for tire-kickers.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "103": {
+    "text": "...Huh? Huh? What's going on?",
+    "speaker_en": "Subaru"
+  },
+  "104": {
+    "text": "...Huh? Huh? What's going on?",
+    "speaker_en": "Subaru"
+  },
+  "105": {
+    "speaker_en": "Subaru"
+  },
+  "106": {
+    "speaker_en": "Subaru"
+  },
+  "108": {
+    "text": "Ngh... ah, it's hot!",
+    "speaker_en": "Subaru"
+  },
+  "109": {
+    "text": "W-Why are you looking so surprised?",
+    "speaker_en": "Satella"
+  },
+  "110": {
+    "text": "Aren't you supposed to say, \"As if I'd trust a good-for-nothing like you!\" Then I get all hurt and renew my resolve!",
+    "speaker_en": "Subaru"
+  },
+  "111": {
+    "text": "I wouldn't say anything that mean. I'd be lying if I said you hadn't slowed me down at all, though...",
+    "speaker_en": "Satella"
+  },
+  "112": {
+    "text": "So it is a lie!",
+    "speaker_en": "Subaru"
+  },
+  "113": {
+    "text": "You kept that lost girl from crying, though. You think things through, and I don't think you're a liar.",
+    "speaker_en": "Satella"
+  },
+  "114": {
+    "text": "That means...",
+    "speaker_en": "Subaru"
+  },
+  "115": {
+    "text": "That's why... I'm giving you a chance. If it works out, that's a bonus.",
+    "speaker_en": "Satella"
+  },
+  "116": {
+    "text": "Heh, courage meter at a hundred! Okay, I'll go take a look. You keep watch out here.",
+    "speaker_en": "Subaru"
+  },
+  "117": {
+    "text": "Okay, leave it to me. ...Be careful, Subaru.",
+    "speaker_en": "Satella"
+  },
+  "118": {
+    "text": "A bit of time has passed so I was worried, but our destination seems close. That's good news.",
+    "speaker_en": "Satella"
+  },
+  "119": {
+    "text": "Thank you. I have to concentrate...",
+    "speaker_en": "Satella"
+  },
+  "120": {
+    "text": "You know so little, it's easy to miss how smart you are. That's right. Spirits and lesser spirits are different.",
+    "speaker_en": "Satella"
+  },
+  "121": {
+    "text": "If you're that eager, I might have to rethink leaving you alone with my little girl.",
+    "speaker_en": "Puck"
+  },
+  "122": {
+    "text": "...? I don't really get it, but don't go thinking weird things, Subaru.",
+    "speaker_en": "Satella"
+  },
+  "123": {
+    "text": "Come on. I haven't been alone with a girl since grade school. I wouldn't know what to do anyway.",
+    "speaker_en": "Subaru"
+  },
+  "124": {
+    "text": "That's super lame, but it's super convincing.",
+    "speaker_en": "Satella"
+  },
+  "125": {
+    "text": "That's true, looks like we'll be fine then.",
+    "speaker_en": "Puck"
+  },
+  "126": {
+    "text": "I'd be in trouble if you were that faint-hearted.",
+    "speaker_en": "Puck"
+  },
+  "127": {
+    "text": "Subaru, we'll be fine without Puck. You saw me use magic, remember?",
+    "speaker_en": "Satella"
+  },
+  "128": {
+    "text": "Heh. Worrying about a spirit. You really are a strange one, Subaru.",
+    "speaker_en": "Puck"
+  }
+}

@@ -1,0 +1,723 @@
+{
+  "1": {
+    "text": "Subaru was getting anxious. He was making no headway with the owner of the loot house. Then someone arrived..."
+  },
+  "2": {
+    "text": "—At the entrance of the loot house, dusk."
+  },
+  "3": {
+    "text": "With her gone, all I'm here for is the thing she lost. Gramps, can I ask you something...?",
+    "speaker_en": "Subaru"
+  },
+  "4": {
+    "text": "...What's all the yelling out here, Old Man Rom?",
+    "speaker_en": "Felt"
+  },
+  "5": {
+    "text": "Ah, it's you, Felt. I was waiting for you.",
+    "speaker_en": "Old Man Rom"
+  },
+  "6": {
+    "text": "I asked you to keep people away, remember? And here you are chatting with someone...",
+    "speaker_en": "Felt"
+  },
+  "7": {
+    "text": "...Gah! What's <i>that</i> scary old guy doing here?!",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Get to It",
+        "quote": "Perfect timing! There's something I need to talk to you about."
+      },
+      {
+        "i": 1,
+        "subject": "Take Issue",
+        "quote": "Wilhelm, a scary old guy...? Forget it. There's something important I need to tell you."
+      }
+    ]
+  },
+  "8": {
+    "text": "You wanna talk to me? ...You've got a suspicious look about you.",
+    "speaker_en": "Felt"
+  },
+  "9": {
+    "text": "You brought that scary old guy with you, so it can't be anything good.",
+    "speaker_en": "Felt"
+  },
+  "10": {
+    "text": "Well, listen up. Did you steal something from a silver-haired beauty?",
+    "speaker_en": "Subaru"
+  },
+  "11": {
+    "text": "Theft, you say...",
+    "speaker_en": "Wilhelm"
+  },
+  "12": {
+    "text": "Y-you idiot, shh! ...How'd you find out? Are you trying to threaten me?",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Keep It Civil",
+        "quote": "No. I just want to talk this through without any trouble."
+      },
+      {
+        "i": 1,
+        "subject": "Maybe",
+        "quote": "Could come to that, depending how this goes."
+      }
+    ]
+  },
+  "13": {
+    "text": "Smoothly, huh... I can't imagine such a calm discussion happening with someone like you.",
+    "speaker_en": "Felt"
+  },
+  "14": {
+    "text": "What, then, it's Felt you were after?",
+    "speaker_en": "Old Man Rom"
+  },
+  "15": {
+    "text": "In the end, it seems things turned out that way.",
+    "speaker_en": "Subaru"
+  },
+  "16": {
+    "text": "I'm really after what's in her pocket. Best-case scenario, she'll let me have it.",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "text": "I'll hear you out. If you want this thing, though, you'd better make it worth my while.",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Your Wallet",
+        "quote": "...Damn, I forgot I'm flat broke."
+      },
+      {
+        "i": 1,
+        "subject": "Ask Wilhelm",
+        "quote": "Oh, right, I don't have a dime. Wilhelm... got any money?"
+      }
+    ]
+  },
+  "18": {
+    "text": "What! This isn't going to work!",
+    "speaker_en": "Felt"
+  },
+  "19": {
+    "text": "Well, this talk is over. Go home.",
+    "speaker_en": "Felt"
+  },
+  "20": {
+    "text": "Wait a minute! Sure, I don't have money, but—",
+    "speaker_en": "Subaru"
+  },
+  "21": {
+    "text": "—Subaru moved the negotiations inside the loot house. What would he offer in place of money?"
+  },
+  "22": {
+    "text": "—Inside the loot house, dusk."
+  },
+  "23": {
+    "text": "So what about the money? Like I said before, if you're broke, we've got nothing to talk about.",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "No Cash",
+        "quote": "I don't have any cash, but I have something you can sell for cash."
+      },
+      {
+        "i": 1,
+        "subject": "Offer Trade",
+        "quote": "How about a trade? I swear you'll come out ahead!"
+      }
+    ]
+  },
+  "24": {
+    "text": "Ah? What do you mean by that?",
+    "speaker_en": "Felt"
+  },
+  "25": {
+    "text": "Barter? I won't accept anything but money.",
+    "speaker_en": "Felt"
+  },
+  "26": {
+    "text": "Well, hold on a moment.",
+    "speaker_en": "Subaru"
+  },
+  "27": {
+    "text": "Do you have some plan?",
+    "speaker_en": "Wilhelm"
+  },
+  "28": {
+    "text": "Yes! Behold the world's only device that can freeze time itself! I give you the cell phone!",
+    "speaker_en": "Subaru"
+  },
+  "29": {
+    "text": "Wh-what is that thing...?",
+    "speaker_en": "Felt"
+  },
+  "30": {
+    "text": "Hm...",
+    "speaker_en": "Wilhelm"
+  },
+  "31": {
+    "text": "I've never seen such a thing...",
+    "speaker_en": "Old Man Rom",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Surprise",
+        "quote": "Take this! Nine pictures a second!"
+      },
+      {
+        "i": 1,
+        "subject": "Explain",
+        "quote": "Hang on. I'll show you what one little piece of your time looks like."
+      }
+    ]
+  },
+  "32": {
+    "text": "W-what are you doing?! What're you trying to pull?",
+    "speaker_en": "Felt"
+  },
+  "33": {
+    "text": "What in blazes are you doing?!",
+    "speaker_en": "Old Man Rom"
+  },
+  "34": {
+    "text": "Easy, easy. Take a deep breath. Now, have a look at this.",
+    "speaker_en": "Subaru"
+  },
+  "35": {
+    "text": "That's... me and Felt, isn't it? How'd you do that?",
+    "speaker_en": "Old Man Rom"
+  },
+  "36": {
+    "text": "I'm surprised.",
+    "speaker_en": "Wilhelm"
+  },
+  "37": {
+    "text": "Like I said, it snips out a moment of your time and traps it inside.",
+    "speaker_en": "Subaru"
+  },
+  "38": {
+    "text": "Never seen one in person... Is this one of those Metia I've heard about?",
+    "speaker_en": "Old Man Rom",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask About It",
+        "quote": "...A Metia? Is that what you call this?"
+      },
+      {
+        "i": 1,
+        "subject": "Play Along",
+        "quote": "The rumors! Yeah, that's it! So, worth a good price, right?"
+      }
+    ]
+  },
+  "39": {
+    "text": "I don't know much about them myself, but it's a rare thing to lay eyes on.",
+    "speaker_en": "Old Man Rom"
+  },
+  "40": {
+    "text": "Old Man Rom, is it really one of those Metia?",
+    "speaker_en": "Felt"
+  },
+  "41": {
+    "text": "Aye. It can work like magic, even in the hands of someone who can't cast spells.",
+    "speaker_en": "Old Man Rom"
+  },
+  "42": {
+    "text": "So it's something you want badly enough to part with a Metia, Subaru?",
+    "speaker_en": "Wilhelm"
+  },
+  "43": {
+    "text": "Of course! The girl's looking for it because it means a lot to her.",
+    "speaker_en": "Subaru"
+  },
+  "44": {
+    "text": "—Subaru explained how his phone worked. Old Man Rom put a high value on it, and the trade was going well..."
+  },
+  "45": {
+    "text": "—Inside the loot house, dusk."
+  },
+  "46": {
+    "text": "...Oh? That time already? That's probably my client. I'll go check.",
+    "speaker_en": "Felt"
+  },
+  "47": {
+    "text": "What, did you expect someone to come?",
+    "speaker_en": "Subaru"
+  },
+  "48": {
+    "text": "I don't know the details, but I think it's Felt's client.",
+    "speaker_en": "Old Man Rom"
+  },
+  "49": {
+    "text": "Uh... Felt's client... The one who hired her to steal it, then?",
+    "speaker_en": "Subaru"
+  },
+  "50": {
+    "text": "Yep, it's my client.",
+    "speaker_en": "Felt"
+  },
+  "51": {
+    "text": "I can't help but feel there are too many outsiders here.",
+    "speaker_en": "Woman in Black",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Admire Her",
+        "quote": "Whoa, she's gorgeous! A woman like that walks into a dump like this?"
+      },
+      {
+        "i": 1,
+        "subject": "Speak Up",
+        "quote": "You weren't expecting me, but I'll be joining you."
+      }
+    ]
+  },
+  "52": {
+    "text": "Oh, are you praising me? But we're about to have an important business discussion.",
+    "speaker_en": "Woman in Black"
+  },
+  "53": {
+    "text": "The lad's already bargaining with Felt. That makes him your competition.",
+    "speaker_en": "Old Man Rom",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Be Fair",
+        "quote": "Old Man Rom, be fair, all right?"
+      },
+      {
+        "i": 1,
+        "subject": "Back Me Up",
+        "quote": "Old Man Rom, you'll back me up, right?"
+      }
+    ]
+  },
+  "54": {
+    "text": "Of course. This business is all about trust.",
+    "speaker_en": "Old Man Rom"
+  },
+  "55": {
+    "text": "Well, here's the item we agreed on. Is that good enough?",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Admire It",
+        "quote": "Whoa... So this is the insignia I've been looking for."
+      },
+      {
+        "i": 1,
+        "subject": "Ask Who",
+        "quote": "Just to be sure, what's your connection to her?"
+      }
+    ]
+  },
+  "56": {
+    "text": "Huh? You've never even seen it? Why would you want it, then?",
+    "speaker_en": "Felt"
+  },
+  "57": {
+    "text": "—! This insignia... Subaru, what is the meaning of this?",
+    "speaker_en": "Wilhelm"
+  },
+  "58": {
+    "text": "Oh, right. The girl I've been looking for lost it. It's put her in a bind...",
+    "speaker_en": "Subaru"
+  },
+  "59": {
+    "text": "...Was the girl you were looking for silver-haired, Subaru?",
+    "speaker_en": "Wilhelm"
+  },
+  "60": {
+    "text": "Huh? Yeah. A <i>beautiful</i> silver-haired girl, to be precise...",
+    "speaker_en": "Subaru"
+  },
+  "61": {
+    "speaker_en": "Wilhelm"
+  },
+  "62": {
+    "text": "Forgive me, but I can no longer allow this sale. The insignia must go back where it belongs.",
+    "speaker_en": "Wilhelm"
+  },
+  "64": {
+    "text": "Proper place? Sir Wilhelm, does that mean...",
+    "speaker_en": "Subaru"
+  },
+  "65": {
+    "text": "Ah, I see. So you're involved, then.",
+    "speaker_en": "Woman in Black"
+  },
+  "66": {
+    "text": "—!! Sir Subaru, be careful!",
+    "speaker_en": "Wilhelm"
+  },
+  "67": {
+    "text": "Eh, whoa! Ugh!",
+    "speaker_en": "Subaru"
+  },
+  "68": {
+    "text": "You're every bit as skilled as I thought. This should be fun.",
+    "speaker_en": "Woman in Black"
+  },
+  "69": {
+    "text": "—Wilhelm reacted quickly enough to save Subaru from a sudden attack. They braced for what came next..."
+  },
+  "70": {
+    "text": "—Inside the loot house, dusk."
+  },
+  "71": {
+    "text": "Wh-what the hell was that?! What do you think you're doing?!",
+    "speaker_en": "Subaru"
+  },
+  "72": {
+    "text": "I'm terribly sorry, but the situation has changed. Would you be so kind as to die?",
+    "speaker_en": "Woman in Black"
+  },
+  "73": {
+    "text": "\"Would you be so kind\"? You can't just <i>ask</i> that! You've gotta be kidding me!",
+    "speaker_en": "Subaru"
+  },
+  "74": {
+    "text": "I'm the one who should be saying that! What the hell is going on?!",
+    "speaker_en": "Felt"
+  },
+  "75": {
+    "text": "This situation...",
+    "speaker_en": "Old Man Rom"
+  },
+  "76": {
+    "text": "Felt, run!",
+    "speaker_en": "Old Man Rom"
+  },
+  "77": {
+    "text": "But, Old Man Rom...!",
+    "speaker_en": "Felt"
+  },
+  "78": {
+    "text": "We can't do much if we're dead. That man's got her covered. We'd only get in his way!",
+    "speaker_en": "Old Man Rom"
+  },
+  "79": {
+    "text": "Damn it! You, in black! I'll remember this! You've got it coming!",
+    "speaker_en": "Felt"
+  },
+  "80": {
+    "text": "Ha. Guess they made it out safe, the heartless jerks.",
+    "speaker_en": "Subaru"
+  },
+  "81": {
+    "text": "But, it doesn't look like you'll be letting us go!",
+    "speaker_en": "Subaru"
+  },
+  "82": {
+    "text": "Would you please stand back, Subaru?",
+    "speaker_en": "Wilhelm"
+  },
+  "83": {
+    "text": "Huh? We've got her two against one. What are you talking about, Wilhelm?",
+    "speaker_en": "Subaru"
+  },
+  "84": {
+    "text": "She's a highly skilled opponent. If you come forward, I may be unable to keep you safe.",
+    "speaker_en": "Wilhelm"
+  },
+  "85": {
+    "text": "S-so that's a tough opponent...?",
+    "speaker_en": "Subaru"
+  },
+  "86": {
+    "text": "Let's say this old man can't afford to let his guard down for a moment.",
+    "speaker_en": "Wilhelm"
+  },
+  "87": {
+    "text": "I'm looking forward to this. Do try to keep me entertained.",
+    "speaker_en": "Woman in Black"
+  },
+  "88": {
+    "text": "She's incredible...! And Wilhelm can keep up with her?!",
+    "speaker_en": "Subaru"
+  },
+  "89": {
+    "text": "Black hair, black garb, and that blade. If you're the Bowel Hunter, your skill comes as no surprise.",
+    "speaker_en": "Wilhelm"
+  },
+  "90": {
+    "text": "You know of me? It's quite a compliment, coming from someone like you.",
+    "speaker_en": "Elsa"
+  },
+  "91": {
+    "text": "What kind of terrifying nickname is that?!",
+    "speaker_en": "Subaru"
+  },
+  "92": {
+    "text": "I'm still having fun. You'll keep me entertained a little longer, won't you?",
+    "speaker_en": "Elsa"
+  },
+  "93": {
+    "text": "I can't promise I'll live up to your expectations.",
+    "speaker_en": "Wilhelm"
+  },
+  "94": {
+    "text": "!",
+    "speaker_en": "Elsa"
+  },
+  "95": {
+    "text": "...Hm. —Haah!",
+    "speaker_en": "Wilhelm"
+  },
+  "96": {
+    "text": "Wonderful, simply wonderful! —Now, how about this?",
+    "speaker_en": "Elsa"
+  },
+  "97": {
+    "text": "—Hah!",
+    "speaker_en": "Wilhelm"
+  },
+  "98": {
+    "text": "Gk...!",
+    "speaker_en": "Elsa"
+  },
+  "99": {
+    "text": "Without a weapon, you have no hope of victory. Will you do the honorable thing and surrender?",
+    "speaker_en": "Wilhelm"
+  },
+  "100": {
+    "text": "...That is impossible. It is not to my taste.",
+    "speaker_en": "Elsa"
+  },
+  "101": {
+    "text": "Then it cannot be helped. —Prepare yourself.",
+    "speaker_en": "Wilhelm"
+  },
+  "102": {
+    "text": "Kuh!",
+    "speaker_en": "Elsa"
+  },
+  "103": {
+    "text": "...Fufu.",
+    "speaker_en": "Elsa"
+  },
+  "104": {
+    "text": "That smile...! You were hiding one more!",
+    "speaker_en": "Wilhelm"
+  },
+  "105": {
+    "text": "Did you think I would let you escape, especially after we got so close?",
+    "speaker_en": "Elsa"
+  },
+  "106": {
+    "text": "She closed that distance in a breath... My mistake. I should have dodged completely.",
+    "speaker_en": "Wilhelm"
+  },
+  "107": {
+    "text": "We're even now... Or perhaps I still have the edge. Either way, let's finish this.",
+    "speaker_en": "Elsa"
+  },
+  "108": {
+    "text": "Wilhelm! You bastard...!",
+    "speaker_en": "Subaru"
+  },
+  "109": {
+    "text": "Subaru... You mustn't come any closer...!",
+    "speaker_en": "Wilhelm"
+  },
+  "110": {
+    "text": "We were having such a nice time. Don't spoil it.",
+    "speaker_en": "Elsa"
+  },
+  "111": {
+    "text": "G-gaaah!",
+    "speaker_en": "Subaru"
+  },
+  "112": {
+    "text": "!!",
+    "speaker_en": "Wilhelm"
+  },
+  "113": {
+    "text": "Ugh, gaaah! Hot, it burns... Hot? My belly... so much blood...",
+    "speaker_en": "Subaru"
+  },
+  "114": {
+    "text": "Subaru!",
+    "speaker_en": "Wilhelm"
+  },
+  "115": {
+    "text": "Ah... ngh...",
+    "speaker_en": "Subaru"
+  },
+  "116": {
+    "text": "You brought this on yourself, you know. You interrupted such a lovely moment.",
+    "speaker_en": "Elsa"
+  },
+  "117": {
+    "text": "Curse you, Bowel Hunter...",
+    "speaker_en": "Wilhelm"
+  },
+  "118": {
+    "text": "(It hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts!)",
+    "speaker_en": "Subaru"
+  },
+  "119": {
+    "text": "Such a lovely shade of red. Now, shall we resume? I want to see what color you are, too.",
+    "speaker_en": "Elsa"
+  },
+  "120": {
+    "text": "(My belly... all this blood... Am I dying? Right now? When? How soon? I'm dying, I'm dying...)",
+    "speaker_en": "Subaru"
+  },
+  "121": {
+    "text": "The clash of Elsa and Wilhelm's blades rang through the loot house."
+  },
+  "122": {
+    "text": "He could hear that sound slowly receding, farther and farther away..."
+  },
+  "123": {
+    "text": "(When will I die? I'm scared. Death is coming. Now? Is it happening now? If I'm going to die, just let me...)",
+    "speaker_en": "Subaru"
+  },
+  "124": {
+    "text": "Ngh... Subaru, stay with me! You're going to bring the insignia back to the girl you love!",
+    "speaker_en": "Wilhelm"
+  },
+  "125": {
+    "text": "(The girl I love... the insignia...? No, I'm scared. I don't want to die. I... I can't... not like this...)",
+    "speaker_en": "Subaru"
+  },
+  "126": {
+    "text": "Slowly... slowly, slowly... the warmth leaves your body...",
+    "speaker_en": "Elsa"
+  },
+  "127": {
+    "text": "Subaru!",
+    "speaker_en": "Wilhelm"
+  },
+  "128": {
+    "text": "It flickers out, and that's the end.",
+    "speaker_en": "Elsa"
+  },
+  "129": {
+    "text": "(...Oh. I'm dead.)",
+    "speaker_en": "Subaru"
+  },
+  "130": {
+    "text": "—Outside the fruit stand, midday."
+  },
+  "131": {
+    "text": "What's wrong, kid? You just went all vacant on me.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "132": {
+    "speaker_en": "Subaru"
+  },
+  "133": {
+    "text": "Hey, kid. You okay?",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "134": {
+    "text": "I don't know what the hell's going on anymore...",
+    "speaker_en": "Subaru"
+  },
+  "135": {
+    "text": "Hh...!",
+    "speaker_en": "Subaru"
+  },
+  "136": {
+    "text": "You all right, kid? Keep your money. Here, have some water and an Appa.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "137": {
+    "text": "Ah... Thank you...",
+    "speaker_en": "Subaru"
+  },
+  "139": {
+    "text": "Wai—",
+    "speaker_en": "Subaru"
+  },
+  "140": {
+    "text": "Wait... Wait up... Please, wait...",
+    "speaker_en": "Subaru"
+  },
+  "141": {
+    "speaker_en": "Satella"
+  },
+  "142": {
+    "text": "Wait, Satella!",
+    "speaker_en": "Subaru"
+  },
+  "143": {
+    "speaker_en": "Satella"
+  },
+  "144": {
+    "text": "Don't... ignore me. Walking off and not listening to you, that was my fault.",
+    "speaker_en": "Subaru"
+  },
+  "145": {
+    "text": "But I was desperate too. I went to the loot house after that. But I couldn't find you...",
+    "speaker_en": "Subaru"
+  },
+  "146": {
+    "text": "Sorry, I've been thinking about myself this whole time. ...But I'm glad you're safe, Satella.",
+    "speaker_en": "Subaru"
+  },
+  "147": {
+    "text": "You... What do you think you're doing?",
+    "speaker_en": "Satella"
+  },
+  "148": {
+    "text": "...What?",
+    "speaker_en": "Subaru"
+  },
+  "149": {
+    "text": "I don't even know you. What do you mean by calling me by the Witch of Envy's name?!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "150": {
+    "text": "... ...What in the world is going on?",
+    "speaker_en": "Subaru"
+  },
+  "151": {
+    "text": "Old Man Rom told you. My client. The one who asked me to go out and steal this thing.",
+    "speaker_en": "Felt"
+  },
+  "152": {
+    "text": "Don't be so naive. Trust my appraisal and bargain with confidence.",
+    "speaker_en": "Old Man Rom"
+  },
+  "153": {
+    "text": "Sorry, but anyone who isn't involved... well, you understand.",
+    "speaker_en": "Woman in Black"
+  },
+  "154": {
+    "text": "Hmm, this is rare indeed. It'll fetch a high price, no doubt about it.",
+    "speaker_en": "Old Man Rom"
+  },
+  "155": {
+    "text": "W-whoa...?!",
+    "speaker_en": "Old Man Rom"
+  },
+  "156": {
+    "text": "Aaah! What's that sound? That flash is blinding!",
+    "speaker_en": "Felt"
+  },
+  "157": {
+    "text": "I have some money on me, but I did not come prepared to buy something costly.",
+    "speaker_en": "Wilhelm"
+  },
+  "158": {
+    "text": "I agreed to accompany you to the slums. I have no intention of helping you start a fight.",
+    "speaker_en": "Wilhelm"
+  },
+  "159": {
+    "text": "\"Scary old guy,\" you say? I find that a rather unflattering description.",
+    "speaker_en": "Wilhelm"
+  }
+}

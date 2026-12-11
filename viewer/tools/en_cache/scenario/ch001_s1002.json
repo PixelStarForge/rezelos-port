@@ -1,0 +1,2707 @@
+{
+  "1": {
+    "text": "Subaru meant to be at the loot house. Back at the Appa stand from that afternoon, he looks around..."
+  },
+  "2": {
+    "text": "—Capital Commercial District - Day"
+  },
+  "3": {
+    "text": "It was night just a moment ago, wasn't it?",
+    "speaker_en": "Subaru"
+  },
+  "4": {
+    "text": "My stomach wound... it's gone.",
+    "speaker_en": "Subaru"
+  },
+  "5": {
+    "text": "Doesn't hurt either. Everything's normal. It was night, now it's day, and here I am...",
+    "speaker_en": "Subaru"
+  },
+  "6": {
+    "text": "I'm going to lose my mind...",
+    "speaker_en": "Subaru"
+  },
+  "7": {
+    "text": "Until just a minute ago, I was at the loot house... I found a corpse there, and then I was attacked...?",
+    "speaker_en": "Subaru"
+  },
+  "8": {
+    "text": "Someone cut my belly open... but there's no wound. A woman did it, right? There was a woman... her voice...",
+    "speaker_en": "Subaru"
+  },
+  "9": {
+    "text": "...That's right, Satella! That girl came into the loot house, too...!",
+    "speaker_en": "Subaru"
+  },
+  "10": {
+    "text": "And so... that girl, too... Damn it!",
+    "speaker_en": "Subaru"
+  },
+  "11": {
+    "text": "Puck asked me to look after Satella, for crying out loud.",
+    "speaker_en": "Subaru"
+  },
+  "12": {
+    "text": "Idiot... Yeah, I'm an idiot. I don't have time to sit here feeling sorry for myself.",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Find Satella",
+        "quote": "Anyway, I have to find Satella and Puck—"
+      },
+      {
+        "i": 1,
+        "subject": "Loot house",
+        "quote": "Anyway, I've got to get back to that shop—"
+      }
+    ]
+  },
+  "13": {
+    "text": "Haven't seen many girls with silver hair here... If I search the city, I'll find her!",
+    "speaker_en": "Subaru"
+  },
+  "14": {
+    "text": "—Subaru starts searching the city for Satella, the silver-haired girl."
+  },
+  "15": {
+    "text": "—Capital Main Street, Day"
+  },
+  "16": {
+    "text": "I'm okay. Satella and the others have to be okay too...!",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "text": "At least silver hair's rare around here. I've got a shot at finding her...!",
+    "speaker_en": "Subaru"
+  },
+  "18": {
+    "text": "—Capital Back Alley, Day"
+  },
+  "19": {
+    "text": "Damn it, I can't find them...! Where on earth did those two go...",
+    "speaker_en": "Subaru"
+  },
+  "20": {
+    "text": "The hell are you mumbling about?",
+    "speaker_en": "Short Thug"
+  },
+  "21": {
+    "text": "If you don't wanna get hurt, hand over your valuables.",
+    "speaker_en": "Scrawny Thug"
+  },
+  "22": {
+    "text": "Wh-What, you guys again?! Haven't you had enough of getting in my way?",
+    "speaker_en": "Subaru"
+  },
+  "23": {
+    "text": "Again? What the hell are you talking about?",
+    "speaker_en": "Scrawny Thug"
+  },
+  "24": {
+    "text": "Looks like you don't know the score. How about we spell it out for you?",
+    "speaker_en": "Burly Thug"
+  },
+  "25": {
+    "text": "I don't have time to mess around with you guys! I've got things I need to do!",
+    "speaker_en": "Subaru"
+  },
+  "26": {
+    "text": "As if some pathetic excuse is gonna fly!",
+    "speaker_en": "Burly Thug"
+  },
+  "27": {
+    "text": "Talk is cheap. Let's take him for everything he's got!",
+    "speaker_en": "Short Thug"
+  },
+  "28": {
+    "text": "Damn it! I don't have time for this...",
+    "speaker_en": "Subaru"
+  },
+  "29": {
+    "text": "Step aside, you morons! I need to go find Satella and Puck!",
+    "speaker_en": "Subaru"
+  },
+  "30": {
+    "text": "—! Satella? What the hell are you saying...?",
+    "speaker_en": "Scrawny Thug"
+  },
+  "31": {
+    "text": "—That's far enough.",
+    "speaker_en": "Ram"
+  },
+  "32": {
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "Hah? What's your problem?",
+    "speaker_en": "Scrawny Thug"
+  },
+  "34": {
+    "text": "Move aside.",
+    "speaker_en": "Ram"
+  },
+  "35": {
+    "text": "Gwah!?",
+    "speaker_en": "Scrawny Thug"
+  },
+  "36": {
+    "text": "...You're the maid from earlier?",
+    "speaker_en": "Subaru"
+  },
+  "37": {
+    "text": "Earlier? What are you talking about? Ram would remember someone dressed that ridiculously.",
+    "speaker_en": "Ram"
+  },
+  "38": {
+    "text": "More importantly, answer my question.",
+    "speaker_en": "Ram"
+  },
+  "39": {
+    "text": "You said Satella and Puck. A silver-haired woman and a spirit? How do you know them?",
+    "speaker_en": "Ram",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Explain",
+        "quote": "We just ran into each other. But I'm looking for them, and I can't save them unless I hurry!"
+      },
+      {
+        "i": 1,
+        "subject": "Hard to explain",
+        "quote": "There's no time for that. Do <i>you</i> know anything? Those two are in danger!"
+      }
+    ]
+  },
+  "40": {
+    "text": "Save them...? You make very little sense, but you seem to mean it. Honestly, what is she doing...?",
+    "speaker_en": "Ram"
+  },
+  "41": {
+    "text": "Hey, you bastards! How long are you gonna ignore us!? Do you not see what's going on here!?",
+    "speaker_en": "Burly Thug"
+  },
+  "42": {
+    "text": "I see it perfectly. A pack of strays picking on an abandoned pup. Enter the goddess Ram.",
+    "speaker_en": "Ram"
+  },
+  "43": {
+    "text": "You're calling yourself a goddess...?",
+    "speaker_en": "Subaru"
+  },
+  "44": {
+    "text": "Quiet, pup.",
+    "speaker_en": "Ram"
+  },
+  "45": {
+    "text": "—The thugs stop Subaru as he looks for the silver-haired girl. Then he runs into Ram, the pink-haired maid..."
+  },
+  "46": {
+    "text": "So you're making fun of us. Woman or no, you're getting it!",
+    "speaker_en": "Burly Thug"
+  },
+  "47": {
+    "text": "You certainly bark loud at a woman and a pup. Run along. Ram has no business with you.",
+    "speaker_en": "Ram"
+  },
+  "48": {
+    "text": "Hah!? You might not, but we sure as hell do!",
+    "speaker_en": "Short Thug"
+  },
+  "49": {
+    "text": "I've had it! Cough up the goods and apologize!",
+    "speaker_en": "Scrawny Thug"
+  },
+  "50": {
+    "text": "Otherwise, you're gonna regret it!",
+    "speaker_en": "Burly Thug",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Fight",
+        "quote": "Three of them, and just me and a girl. Guess it's up to me to take 'em on...!"
+      },
+      {
+        "i": 1,
+        "subject": "Run",
+        "quote": "Three of them, and just me and a girl. We're outnumbered. Ram, let's run!"
+      }
+    ]
+  },
+  "51": {
+    "text": "Running would be a bother too. Ram told you she's in a hurry.",
+    "speaker_en": "Ram"
+  },
+  "52": {
+    "text": "So am I, but don't you think we're outnumbered?",
+    "speaker_en": "Subaru"
+  },
+  "53": {
+    "text": "Ram can handle this alone, actually.",
+    "speaker_en": "Ram"
+  },
+  "54": {
+    "text": "What the...!? Is that wind... swirling around Ram? Could this be magic!?",
+    "speaker_en": "Subaru"
+  },
+  "55": {
+    "text": "You think you're tough, huh? Don't get cocky!",
+    "speaker_en": "Burly Thug"
+  },
+  "56": {
+    "text": "Surround her! We'll beat her to a pulp!",
+    "speaker_en": "Burly Thug"
+  },
+  "57": {
+    "text": "Haah!",
+    "speaker_en": "Ram"
+  },
+  "58": {
+    "text": "Gyaaaaaah!",
+    "speaker_en": "Burly Thug"
+  },
+  "59": {
+    "text": "Guaaaaaah!",
+    "speaker_en": "Scrawny Thug"
+  },
+  "60": {
+    "text": "Gyuaaaaaah!",
+    "speaker_en": "Short Thug"
+  },
+  "61": {
+    "text": "S-So strong...",
+    "speaker_en": "Subaru"
+  },
+  "62": {
+    "text": "...What a waste of effort. Well?",
+    "speaker_en": "Ram"
+  },
+  "63": {
+    "text": "What do you mean, \"well\"...?",
+    "speaker_en": "Subaru"
+  },
+  "64": {
+    "text": "You're slow. Our conversation from before. You said Satella and Puck. Do you know them?",
+    "speaker_en": "Ram"
+  },
+  "65": {
+    "text": "—! Yeah, I know them! I've gotta hurry! If you know them too, come with me!",
+    "speaker_en": "Subaru"
+  },
+  "66": {
+    "text": "Well, you certainly make it sound serious. ...What a nuisance.",
+    "speaker_en": "Ram"
+  },
+  "67": {
+    "text": "—With the thugs gone, Subaru teams up with Ram, who seems to be looking for the same people..."
+  },
+  "68": {
+    "text": "—Outskirts of the Slums, Day"
+  },
+  "69": {
+    "text": "Wait, you animal. What are you planning to do after leading Ram all the way out here?",
+    "speaker_en": "Ram"
+  },
+  "70": {
+    "text": "Nothing! After what you just did back there, I'd have to be some kind of hero to try anything funny!",
+    "speaker_en": "Subaru"
+  },
+  "71": {
+    "text": "And stop calling me an animal! My name is Natsuki Subaru. Repeat after me!",
+    "speaker_en": "Subaru"
+  },
+  "72": {
+    "text": "Good grief, you're demanding. Very well, Barusu.",
+    "speaker_en": "Ram"
+  },
+  "73": {
+    "text": "You totally didn't get it!",
+    "speaker_en": "Subaru"
+  },
+  "74": {
+    "text": "That's enough chatter. Are you sure this is the right way?",
+    "speaker_en": "Ram"
+  },
+  "75": {
+    "text": "I sure hope so. The road's starting to look familiar. If it is, the place should be up ahead.",
+    "speaker_en": "Subaru"
+  },
+  "76": {
+    "text": "What is up ahead?",
+    "speaker_en": "Ram"
+  },
+  "77": {
+    "text": "...The loot house.",
+    "speaker_en": "Subaru"
+  },
+  "78": {
+    "text": "—Outside the Loot House, Day"
+  },
+  "79": {
+    "text": "This is the loot house? What a filthy place. Could they really be here?",
+    "speaker_en": "Ram"
+  },
+  "80": {
+    "speaker_en": "Subaru"
+  },
+  "81": {
+    "text": "Barusu, are you listening?",
+    "speaker_en": "Ram"
+  },
+  "82": {
+    "text": "...Y-Yeah, I'm listening. Of course I am. I'm listening, but...",
+    "speaker_en": "Subaru"
+  },
+  "83": {
+    "text": "<i>I made it. I'm back. And behind this door, Satella—</i>",
+    "speaker_en": "Subaru"
+  },
+  "84": {
+    "text": "N-Ngh...",
+    "speaker_en": "Subaru"
+  },
+  "85": {
+    "text": "Barusu? What are you so afraid of?",
+    "speaker_en": "Ram"
+  },
+  "86": {
+    "text": "Afraid? No, I'm not... I'm not! I don't have time to be scared!",
+    "speaker_en": "Subaru"
+  },
+  "87": {
+    "text": "Hello? Is anyone there?",
+    "speaker_en": "Subaru"
+  },
+  "88": {
+    "text": "<i>No answer... What if they're already...?</i>",
+    "speaker_en": "Subaru"
+  },
+  "89": {
+    "text": "Is anyone in there? Please, say something! Someone has to be in there!",
+    "speaker_en": "Subaru"
+  },
+  "90": {
+    "text": "H-Hold on, Barusu, calm down. What's gotten into you all of a sudden—",
+    "speaker_en": "Ram"
+  },
+  "91": {
+    "text": "Please, just answer m—",
+    "speaker_en": "Subaru"
+  },
+  "92": {
+    "text": "Keep it down, damn it! You fixing to smash the door in without even knowing the password?!",
+    "speaker_en": "Huge Old Man"
+  },
+  "93": {
+    "text": "Whoa?!",
+    "speaker_en": "Subaru"
+  },
+  "94": {
+    "text": "What are you brats doing here?! Where'd you come from? What's your game?!",
+    "speaker_en": "Huge Old Man"
+  },
+  "95": {
+    "text": "Y-You're...",
+    "speaker_en": "Subaru"
+  },
+  "96": {
+    "text": "...Y-You're alive, right?",
+    "speaker_en": "Subaru"
+  },
+  "97": {
+    "text": "What kind of foolish things are you saying? You can see him, can't you?",
+    "speaker_en": "Ram"
+  },
+  "98": {
+    "speaker_en": "Subaru"
+  },
+  "99": {
+    "text": "...You're useless, Barusu.",
+    "speaker_en": "Ram"
+  },
+  "100": {
+    "text": "Pardon our sudden intrusion. Might we ask you a few questions?",
+    "speaker_en": "Ram"
+  },
+  "101": {
+    "text": "—Loot House, Day"
+  },
+  "102": {
+    "text": "To suddenly show up and force your way in—this better not be a waste of my time.",
+    "speaker_en": "Huge Old Man"
+  },
+  "103": {
+    "text": "Y-Yeah... My bad. Well, I'm still a little out of it.",
+    "speaker_en": "Subaru"
+  },
+  "104": {
+    "text": "Good grief, you're no help at all. What about the young lady there?",
+    "speaker_en": "Huge Old Man"
+  },
+  "105": {
+    "speaker_en": "Ram"
+  },
+  "106": {
+    "text": "And you, girl? Is there something on my face?",
+    "speaker_en": "Huge Old Man"
+  },
+  "107": {
+    "text": "...No. Never mind. It's nothing. More importantly...",
+    "speaker_en": "Ram"
+  },
+  "108": {
+    "text": "Go on, Barusu. Tell him why you came all this way.",
+    "speaker_en": "Ram",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask about Rom",
+        "quote": "...First, this is going to sound crazy, but, old man... you haven't died recently, have you?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask about her",
+        "quote": "Right. Uh... Old man, have you seen a girl with silver hair here?"
+      }
+    ]
+  },
+  "109": {
+    "text": "Bwahahaha! Well, now! I'll grant you I'm one old geezer with a foot in the grave, but I haven't died yet.",
+    "speaker_en": "Huge Old Man"
+  },
+  "110": {
+    "text": "<i>...What's going on? Was all of it a dream? Was everything I saw wrong...?</i>",
+    "speaker_en": "Subaru"
+  },
+  "111": {
+    "text": "Then how and why the hell am I standing in a place like this...",
+    "speaker_en": "Subaru"
+  },
+  "112": {
+    "text": "Barusu, your hunch was wrong. So where does that leave the people we're looking for?",
+    "speaker_en": "Ram"
+  },
+  "113": {
+    "text": "Are they coming here? Or are they not?",
+    "speaker_en": "Ram"
+  },
+  "114": {
+    "text": "W-Wait a second. Right, let me calm down and think...",
+    "speaker_en": "Subaru"
+  },
+  "115": {
+    "text": "Old man, what about the insignia? Have you seen one with a jewel set into it?",
+    "speaker_en": "Subaru"
+  },
+  "116": {
+    "text": "—An insignia.",
+    "speaker_en": "Ram"
+  },
+  "117": {
+    "text": "You sure ask a lot of questions. An insignia with a jewel, eh? I don't keep anything that fancy around here.",
+    "speaker_en": "Huge Old Man"
+  },
+  "118": {
+    "text": "No way...",
+    "speaker_en": "Subaru"
+  },
+  "119": {
+    "text": "...Wipe that sorry look off your face. Can't say I've seen an insignia.",
+    "speaker_en": "Huge Old Man"
+  },
+  "120": {
+    "text": "But someone's due to bring me something valuable later. Could be what you're after.",
+    "speaker_en": "Huge Old Man"
+  },
+  "122": {
+    "text": "—! Is the one bringing it a girl named Felt?",
+    "speaker_en": "Subaru"
+  },
+  "123": {
+    "text": "Ah. So it's what Felt's bringing in that you're after.",
+    "speaker_en": "Huge Old Man"
+  },
+  "124": {
+    "text": "The insignia does exist. She's bringing it here...!",
+    "speaker_en": "Subaru"
+  },
+  "125": {
+    "text": "Hate to interrupt your excitement, but it's another matter whether you can buy it.",
+    "speaker_en": "Huge Old Man"
+  },
+  "126": {
+    "text": "Yeah, I know. I just want a chance to bargain. Can't hurt to try, right?",
+    "speaker_en": "Subaru"
+  },
+  "127": {
+    "text": "Hmm...",
+    "speaker_en": "Huge Old Man"
+  },
+  "128": {
+    "text": "Wait a minute, Barusu.",
+    "speaker_en": "Ram"
+  },
+  "129": {
+    "text": "Ram?",
+    "speaker_en": "Subaru"
+  },
+  "130": {
+    "text": "You've been doing a great deal of talking without telling Ram what's going on.",
+    "speaker_en": "Ram"
+  },
+  "131": {
+    "text": "If this is the insignia Ram thinks it is, why are you so eager to get your hands on it, Barusu?",
+    "speaker_en": "Ram"
+  },
+  "132": {
+    "text": "Depending on your answer, Ram may have something to say about it.",
+    "speaker_en": "Ram"
+  },
+  "133": {
+    "text": "Ram... I understand why you'd suspect me.",
+    "speaker_en": "Subaru"
+  },
+  "134": {
+    "text": "But please, trust me. I just want to get the insignia back to its rightful owner.",
+    "speaker_en": "Subaru"
+  },
+  "135": {
+    "text": "I don't know where she is right now. But I know for sure she's in trouble. That's why...",
+    "speaker_en": "Subaru"
+  },
+  "136": {
+    "speaker_en": "Ram"
+  },
+  "137": {
+    "text": "Ram, please.",
+    "speaker_en": "Subaru"
+  },
+  "138": {
+    "text": "...Fine. Whatever you're plotting, Barusu, you can hardly expect to fool Ram.",
+    "speaker_en": "Ram"
+  },
+  "139": {
+    "text": "If you meant to fool Ram, you wouldn't have brought her here. ...Let's leave it at that.",
+    "speaker_en": "Ram"
+  },
+  "140": {
+    "text": "Ram...! Thanks.",
+    "speaker_en": "Subaru"
+  },
+  "141": {
+    "text": "Don't be gross.",
+    "speaker_en": "Ram"
+  },
+  "142": {
+    "text": "Why the hell would you say that!?",
+    "speaker_en": "Subaru"
+  },
+  "143": {
+    "text": "I've gotta get to the loot house... Wait, can I just charge in there? Satella's life is on the line...!",
+    "speaker_en": "Subaru"
+  },
+  "144": {
+    "text": "Dammit, I don't know anyone around here. If only there were a cop or someone I could rely on...!",
+    "speaker_en": "Subaru"
+  },
+  "145": {
+    "text": "—Baffled that he's unhurt and worried about Satella, Subaru takes the back alleys to the loot house, but..."
+  },
+  "146": {
+    "text": "—Capital Back Alley, Day"
+  },
+  "147": {
+    "text": "I can think about this later! Right now, I've got to get to...!",
+    "speaker_en": "Subaru"
+  },
+  "148": {
+    "text": "Careful. It's a narrow street. Watch where you're going when you're in a rush.",
+    "speaker_en": "Julius"
+  },
+  "149": {
+    "text": "—! Wait, you're that knight...",
+    "speaker_en": "Subaru"
+  },
+  "150": {
+    "text": "Indeed, I am a knight... Have we met somewhere before?",
+    "speaker_en": "Julius"
+  },
+  "151": {
+    "text": "Talk about perfect timing! I need your help right now!",
+    "speaker_en": "Subaru"
+  },
+  "152": {
+    "text": "Take a breath, please. It sounds urgent. What happened?",
+    "speaker_en": "Julius",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "He's a knight",
+        "quote": "You're a knight, so you can handle yourself, right? I'm headed to the slums. Could you come with me?"
+      },
+      {
+        "i": 1,
+        "subject": "He looks strong",
+        "quote": "I've got to get to the slums right now. Someone dangerous is there, and I need a guy who can fight!"
+      }
+    ]
+  },
+  "153": {
+    "text": "That hardly sounds like part of my official duties...",
+    "speaker_en": "Julius"
+  },
+  "154": {
+    "text": "I'm begging you. This isn't a joke or a prank.",
+    "speaker_en": "Subaru"
+  },
+  "155": {
+    "text": "You make it sound quite serious. Why do you need to go to the slums?",
+    "speaker_en": "Julius",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Warn of peril",
+        "quote": "There's no time to explain! Please! Lives are on the line!"
+      },
+      {
+        "i": 1,
+        "subject": "I need backup",
+        "quote": "I've gotta rescue someone, but I can't do it on my own. Will you come with me?"
+      }
+    ]
+  },
+  "156": {
+    "text": "...That look on your face. It doesn't seem like you're lying.",
+    "speaker_en": "Julius"
+  },
+  "157": {
+    "text": "Very well. If I can be of service, I'll help you.",
+    "speaker_en": "Julius"
+  },
+  "158": {
+    "text": "You're a lifesaver! You're... right, Julius. I'll explain on the way...",
+    "speaker_en": "Subaru"
+  },
+  "159": {
+    "text": "Wait. How do you know my name? I don't recall introducing myself.",
+    "speaker_en": "Julius",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "We've met",
+        "quote": "Huh? We met at the guard post earlier. You seriously don't remember me at all?"
+      },
+      {
+        "i": 1,
+        "subject": "You told me",
+        "quote": "Didn't you introduce yourself? Or did I hear it from another guard? Whatever, now's not the time for this!"
+      }
+    ]
+  },
+  "160": {
+    "text": "It seems the guards need to be taught to keep their chatter to themselves...",
+    "speaker_en": "Julius"
+  },
+  "161": {
+    "text": "What is going on...?",
+    "speaker_en": "Subaru"
+  },
+  "162": {
+    "text": "No, we need to hurry anyway! I'm Natsuki Subaru, I'm counting on you!",
+    "speaker_en": "Subaru"
+  },
+  "163": {
+    "text": "—With Julius beside him, Subaru recalls the horror at the loot house. He hesitates to knock..."
+  },
+  "164": {
+    "text": "—Outside the Loot House, Day"
+  },
+  "165": {
+    "text": "So this is the loot house. Quite the shady establishment, to say the least.",
+    "speaker_en": "Julius"
+  },
+  "166": {
+    "text": "Yeah. And there's someone nasty inside. I'm counting on you, Juli.",
+    "speaker_en": "Subaru"
+  },
+  "167": {
+    "text": "Understood. Though I sense no one of the sort.",
+    "speaker_en": "Julius"
+  },
+  "168": {
+    "text": "They might just be hiding... Or else...",
+    "speaker_en": "Subaru"
+  },
+  "169": {
+    "text": "Dammit, don't chicken out...! There's no wound on my stomach. Satella should be safe...!",
+    "speaker_en": "Subaru"
+  },
+  "170": {
+    "text": "You look rather pale. I shall go on ahead.",
+    "speaker_en": "Julius"
+  },
+  "171": {
+    "text": "What!? H-Hey...!",
+    "speaker_en": "Subaru"
+  },
+  "172": {
+    "text": "Pardon the intrusion! Is anyone in?",
+    "speaker_en": "Julius"
+  },
+  "173": {
+    "text": "You've gotta be kidding me! Crap, what do we do!? What if she comes out!?",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ready yourself",
+        "quote": "Th-Then I've gotta fight! If I catch her by surprise...!"
+      },
+      {
+        "i": 1,
+        "subject": "Think of a plan",
+        "quote": "Wait... I need something. Anything... Of course I've got nothing!"
+      }
+    ]
+  },
+  "174": {
+    "text": "There's no need to tense up. Please, leave this to me.",
+    "speaker_en": "Julius"
+  },
+  "175": {
+    "text": "What's all this racket?! Making a fuss at my door! You lot want me to throw you out on your ears?!",
+    "speaker_en": "Huge Old Man"
+  },
+  "176": {
+    "text": "Y-You're...!? No way...?",
+    "speaker_en": "Subaru"
+  },
+  "177": {
+    "text": "Huh? What is it, you punks?",
+    "speaker_en": "Huge Old Man"
+  },
+  "178": {
+    "text": "You have my apologies, sir. My companion here has some business at this loot house.",
+    "speaker_en": "Julius"
+  },
+  "179": {
+    "text": "Hmph, and you are?",
+    "speaker_en": "Huge Old Man"
+  },
+  "180": {
+    "text": "His escort, of sorts.",
+    "speaker_en": "Julius"
+  },
+  "181": {
+    "text": "An escort, eh? You're dressed pretty funny for one. That young punk with you, too.",
+    "speaker_en": "Huge Old Man"
+  },
+  "182": {
+    "text": "I was unaware there was a dress code. If so, I must apologize for my rudeness.",
+    "speaker_en": "Julius"
+  },
+  "183": {
+    "text": "Well, aren't you a smug one. What do you two want?",
+    "speaker_en": "Huge Old Man"
+  },
+  "184": {
+    "text": "Hey now, we're not looking for a fight! Just hear us out first!",
+    "speaker_en": "Subaru"
+  },
+  "185": {
+    "text": "—Inside the Loot House, Day"
+  },
+  "186": {
+    "text": "Interrupting a man's lunch. If this turns out to be a waste of time, you're gonna regret it.",
+    "speaker_en": "Huge Old Man"
+  },
+  "187": {
+    "text": "Yeah, I know. I know, but...",
+    "speaker_en": "Subaru"
+  },
+  "188": {
+    "text": "What's with the hesitation. If you've got something to say, spit it out.",
+    "speaker_en": "Huge Old Man"
+  },
+  "189": {
+    "text": "Well, if you insist... Old man, you haven't died recently, have you?",
+    "speaker_en": "Subaru"
+  },
+  "190": {
+    "text": "Bwahahaha! What a thing to ask! I'll grant you I'm one old geezer with a foot in the grave, but I haven't died yet.",
+    "speaker_en": "Huge Old Man"
+  },
+  "191": {
+    "text": "Then you're saying everything up until just now was a dream? That can't be right...",
+    "speaker_en": "Subaru"
+  },
+  "192": {
+    "text": "You might pass, but this fellow doesn't look like he belongs anywhere near here. He sticks out like a sore thumb.",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Blame his looks",
+        "quote": "Y-Yeah. I'm sick of that knightly face of his. A commoner who looks like that gives people the wrong idea."
+      },
+      {
+        "i": 1,
+        "subject": "Blame his outfit",
+        "quote": "Y-You think? A gentleman wouldn't be caught in such... such shabby clothes. Right?"
+      }
+    ]
+  },
+  "193": {
+    "text": "My face is something I was born with. There's really nothing I can say to that.",
+    "speaker_en": "Julius"
+  },
+  "194": {
+    "text": "You two are suspicious as hell... I can't tell what's in that bag either, but... hm? Is this food?",
+    "speaker_en": "Huge Old Man"
+  },
+  "195": {
+    "text": "Pretty good.",
+    "speaker_en": "Huge Old Man"
+  },
+  "196": {
+    "text": "Hey, old man! Quit eating my corn soup snacks! Those are all the rations I've got...",
+    "speaker_en": "Subaru"
+  },
+  "197": {
+    "text": "They're all right, I suppose. Well? What did you two come here for anyway?",
+    "speaker_en": "Huge Old Man"
+  },
+  "198": {
+    "text": "We came looking for something. It ought to be in here.",
+    "speaker_en": "Subaru"
+  },
+  "199": {
+    "text": "Oh? What are you looking for?",
+    "speaker_en": "Huge Old Man"
+  },
+  "200": {
+    "text": "An insignia. It belongs to the silver-haired beauty who saved me. It seems important to her.",
+    "speaker_en": "Subaru"
+  },
+  "201": {
+    "text": "A silver-haired woman's insignia...? Could that possibly be...",
+    "speaker_en": "Julius"
+  },
+  "202": {
+    "text": "Hmph, sorry, but nothing like that has been brought into this storehouse.",
+    "speaker_en": "Huge Old Man"
+  },
+  "203": {
+    "text": "But I've got someone lined up to bring me something valuable later today. Could be what you're after.",
+    "speaker_en": "Huge Old Man"
+  },
+  "204": {
+    "text": "...Does that mean the insignia is going to be brought here?",
+    "speaker_en": "Subaru"
+  },
+  "205": {
+    "text": "Like I said, there's that possibility. I can't guarantee it's the item you're after, though.",
+    "speaker_en": "Huge Old Man"
+  },
+  "206": {
+    "text": "By any chance, is the one bringing it in a girl named Felt?",
+    "speaker_en": "Subaru"
+  },
+  "207": {
+    "text": "Well now, you know her.",
+    "speaker_en": "Huge Old Man"
+  },
+  "208": {
+    "text": "Whether you can buy it off her once she brings it in is another story.",
+    "speaker_en": "Huge Old Man"
+  },
+  "209": {
+    "text": "I've gotta pay to get something back after it was stolen...?",
+    "speaker_en": "Subaru"
+  },
+  "210": {
+    "text": "Well of course. The world ain't that soft.",
+    "speaker_en": "Huge Old Man"
+  },
+  "211": {
+    "text": "Ha! Squeeze me all you like. When it comes to being broke, I'm second to none!",
+    "speaker_en": "Subaru"
+  },
+  "212": {
+    "text": "Then this conversation is a waste of time!",
+    "speaker_en": "Huge Old Man"
+  },
+  "213": {
+    "text": "Oh, but there's always barter!",
+    "speaker_en": "Subaru"
+  },
+  "214": {
+    "text": "Oh? A trade, is it? What've you got that's worth that much?",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Flatter him",
+        "quote": "You run this place, so you've got a good eye, right? Notice anything about the clothes I'm wearing?"
+      },
+      {
+        "i": 1,
+        "subject": "Play it coy",
+        "quote": "Tsk, tsk. I can't show my hand just yet. Unless you put in a good word with Felt for me, of course."
+      }
+    ]
+  },
+  "215": {
+    "text": "I noticed that getup. You might have something worth trading. Depends what you brought.",
+    "speaker_en": "Huge Old Man"
+  },
+  "216": {
+    "text": "That's a shopkeeper for you! You've got a good eye.",
+    "speaker_en": "Subaru"
+  },
+  "217": {
+    "text": "Well, I don't know what you plan to trade, but you'd better come back after Felt gets here.",
+    "speaker_en": "Huge Old Man"
+  },
+  "218": {
+    "text": "If that's how it is, mind if we wait here?",
+    "speaker_en": "Subaru"
+  },
+  "219": {
+    "text": "No. I won't have you poking around my place. If you want to wait, do it outdoors.",
+    "speaker_en": "Huge Old Man"
+  },
+  "220": {
+    "text": "Then how are you gonna make up for eating my corn soup snacks?",
+    "speaker_en": "Subaru"
+  },
+  "221": {
+    "text": "Hmph... Got me there. Fine, then. Keep your hands off the goods.",
+    "speaker_en": "Huge Old Man"
+  },
+  "222": {
+    "text": "All right, that helps a ton. You're fine with this too, Juli?",
+    "speaker_en": "Subaru"
+  },
+  "223": {
+    "text": "...There seems to be more to this. I'd like to see the insignia for myself as well.",
+    "speaker_en": "Julius"
+  },
+  "224": {
+    "text": "Then we'll make ourselves at home!",
+    "speaker_en": "Subaru"
+  },
+  "225": {
+    "text": "Tugging at an old man's heartstrings... Just you know, I'll give both sides a fair deal.",
+    "speaker_en": "Huge Old Man"
+  },
+  "226": {
+    "text": "Ugh, he's every bit as stubborn as he looks.",
+    "speaker_en": "Subaru"
+  },
+  "227": {
+    "text": "Of course. I happen to rather like this attire, but do you suppose it doesn't suit me?",
+    "speaker_en": "Julius"
+  },
+  "228": {
+    "text": "Calm down. I'll handle things here.",
+    "speaker_en": "Julius"
+  },
+  "229": {
+    "text": "—Subaru wants to help the silver-haired girl, but tells Julius he's wary of going to the loot house alone..."
+  },
+  "230": {
+    "text": "I more or less understand the situation. I never imagined you would risk so much for a woman you just met.",
+    "speaker_en": "Julius"
+  },
+  "231": {
+    "text": "I see what you're trying to do. I can't turn a blind eye to a citizen in danger. Please, let me come along.",
+    "speaker_en": "Julius"
+  },
+  "232": {
+    "text": "You're a lifesaver, Julius. That's what I'm talking about!",
+    "speaker_en": "Subaru"
+  },
+  "233": {
+    "text": "I was thinking of making a move the moment he ended up by himself, but...",
+    "speaker_en": "Burly Thug"
+  },
+  "234": {
+    "text": "Who would've expected him to have company?",
+    "speaker_en": "Scrawny Thug"
+  },
+  "235": {
+    "text": "Talk about bad timing. Let's get out of here.",
+    "speaker_en": "Short Thug"
+  },
+  "236": {
+    "text": "Incidentally, going to the slums dressed like this could cause a stir. My uniform is rather conspicuous...",
+    "speaker_en": "Julius",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Suggest a cover",
+        "quote": "Shall we try a disguise?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask his opinion",
+        "quote": "Don't you have a change of clothes?"
+      }
+    ]
+  },
+  "237": {
+    "text": "A disguise... A good idea, but doesn't this situation call for utmost haste?",
+    "speaker_en": "Julius"
+  },
+  "238": {
+    "text": "You do stick out... How about my tracksuit top? Throw it on and you'll look a lot less like a knight.",
+    "speaker_en": "Subaru"
+  },
+  "239": {
+    "text": "Hmm. An unusual garment. Fascinating.",
+    "speaker_en": "Julius"
+  },
+  "240": {
+    "text": "I feared the difference in our heights would be a problem... Seems I needn't have worried. A perfect fit.",
+    "speaker_en": "Julius"
+  },
+  "241": {
+    "text": "Sure! Long torso, stubby legs, perfect fit! Damn it, a pretty boy's still a pretty boy in a tracksuit!",
+    "speaker_en": "Subaru"
+  },
+  "242": {
+    "text": "I should conceal my name, too. Call me Juli from now on.",
+    "speaker_en": "Julius"
+  },
+  "243": {
+    "text": "Sorry to interrupt when you're getting so into it, but let's get moving, Juli!",
+    "speaker_en": "Subaru"
+  },
+  "244": {
+    "text": "Regrettably, I do not make a habit of carrying spare clothes with me.",
+    "speaker_en": "Julius"
+  },
+  "245": {
+    "text": "At the guard post... though I have no recollection of it.",
+    "speaker_en": "Julius"
+  },
+  "246": {
+    "text": "What is going on...?",
+    "speaker_en": "Subaru"
+  },
+  "247": {
+    "text": "To ask this earnestly of someone you've only just met... This must be a grave matter indeed.",
+    "speaker_en": "Julius"
+  },
+  "248": {
+    "text": "So you place your trust in me, is that it?",
+    "speaker_en": "Julius"
+  },
+  "249": {
+    "text": "Silver hair, you say...? I haven't seen anyone sticking out like that.",
+    "speaker_en": "Huge Old Man"
+  },
+  "250": {
+    "text": "Ready, set... eat this!",
+    "speaker_en": "Subaru"
+  },
+  "251": {
+    "text": "Gwah!",
+    "speaker_en": "Scrawny Thug"
+  },
+  "252": {
+    "text": "You were way too distracted by Ram! If I catch you by surprise, even someone like me can—",
+    "speaker_en": "Subaru"
+  },
+  "253": {
+    "text": "Ugyaa!",
+    "speaker_en": "Short Thug"
+  },
+  "254": {
+    "text": "Huh, what just happened!? Someone else just went flying out of nowhere!?",
+    "speaker_en": "Subaru"
+  },
+  "255": {
+    "text": "Did you just do something, Ram?",
+    "speaker_en": "Subaru"
+  },
+  "256": {
+    "text": "Ram would tell you to answer her question, but you're clearly in a panic. Honestly, what a nuisance.",
+    "speaker_en": "Ram"
+  },
+  "257": {
+    "text": "Something happened at the loot house. There's no doubt about it!",
+    "speaker_en": "Subaru"
+  },
+  "258": {
+    "text": "I've gotta get to the loot house... Wait, can I just charge in there? Satella's life is on the line...!",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask for help",
+        "quote": "Should I try asking someone for help?"
+      },
+      {
+        "i": 1,
+        "subject": "Rush over",
+        "quote": "Heading to the loot house is top priority!"
+      }
+    ]
+  },
+  "259": {
+    "text": "I don't know anyone around here, though. If only there were a cop or someone...!",
+    "speaker_en": "Subaru"
+  },
+  "260": {
+    "text": "Sitting around thinking won't solve anything. I've gotta hurry regardless.",
+    "speaker_en": "Subaru"
+  },
+  "261": {
+    "text": "The way to the loot house is...",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Go from memory",
+        "quote": "It's fine, I remember...!"
+      },
+      {
+        "i": 1,
+        "subject": "Ask the way",
+        "quote": "I know the way to the slums. It's where to go after that. Better play it safe and ask someone!"
+      }
+    ]
+  },
+  "262": {
+    "text": "Down this alley, through the slums, then toward the river... Got it!",
+    "speaker_en": "Subaru"
+  },
+  "263": {
+    "text": "—Strangely unharmed and worried for Satella, Subaru rushes through the back alleys to the loot house..."
+  },
+  "264": {
+    "text": "—Capital Back Alley, Day"
+  },
+  "265": {
+    "text": "Hah, hah...! Make it in time! Please, make it in time!",
+    "speaker_en": "Subaru"
+  },
+  "266": {
+    "text": "The hell are you muttering about?",
+    "speaker_en": "Short Thug"
+  },
+  "267": {
+    "text": "If you don't wanna get hurt, hand over what you've got.",
+    "speaker_en": "Scrawny Thug",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Lose patience",
+        "quote": "What...!? You guys again!? And I'm in a rush here!"
+      },
+      {
+        "i": 1,
+        "subject": "Talk back",
+        "quote": "You saw me alone and came looking for payback?!"
+      }
+    ]
+  },
+  "268": {
+    "text": "Huh? What kind of nonsense are you spewing? Are you making a fool of me?",
+    "speaker_en": "Short Thug"
+  },
+  "269": {
+    "text": "Cut the chatter and cough up your stuff! Or do you need to taste some pain to get the picture?",
+    "speaker_en": "Scrawny Thug",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Plead",
+        "quote": "Unlike before, I'm in a real hurry right now! Please just let me pass!"
+      },
+      {
+        "i": 1,
+        "subject": "Snap",
+        "quote": "Knock it off! I haven't got time to deal with you guys!"
+      }
+    ]
+  },
+  "270": {
+    "text": "...What's with this guy? Doesn't he know what kind of trouble he's in?",
+    "speaker_en": "Scrawny Thug"
+  },
+  "271": {
+    "text": "For now, leave all your belongings behind. We'll let you off with that.",
+    "speaker_en": "Burly Thug",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Avoid trouble",
+        "quote": "Agh, whatever! Fine by me! I just gotta leave everything here, right?"
+      },
+      {
+        "i": 1,
+        "subject": "Act polite",
+        "quote": "That'd be a big help! Everything except my clothes, right?"
+      }
+    ]
+  },
+  "272": {
+    "text": "You catch on quick, makes things easy. And listen, that includes what you're wearing too.",
+    "speaker_en": "Burly Thug"
+  },
+  "273": {
+    "text": "Give me a break! I told you I was in a rush!!",
+    "speaker_en": "Subaru"
+  },
+  "274": {
+    "text": "Take this!!",
+    "speaker_en": "Subaru"
+  },
+  "275": {
+    "text": "Gwah!!",
+    "speaker_en": "Three Thugs"
+  },
+  "276": {
+    "text": "I don't have time for this nonsense! Don't ever get in my way again!",
+    "speaker_en": "Subaru"
+  },
+  "277": {
+    "text": "Damn it, that cost me time... Satella didn't want the guards involved, though...",
+    "speaker_en": "Subaru"
+  },
+  "278": {
+    "text": "Before I get dragged into any more pointless trouble, I've got to get out of here fast.",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I know the way",
+        "quote": "The slums were past this alley, right?"
+      },
+      {
+        "i": 1,
+        "subject": "I'm not sure",
+        "quote": "The slums are... wait, which way? Getting cornered by those weirdos made me lose track!"
+      }
+    ]
+  },
+  "279": {
+    "text": "Alright! Time to make up for lost time!",
+    "speaker_en": "Subaru"
+  },
+  "280": {
+    "text": "Back at the Appa Stand?"
+  },
+  "281": {
+    "text": "—Subaru uses his memories to fend off the same thugs on his own. He rushes toward the loot house, but..."
+  },
+  "282": {
+    "text": "—Outside the Loot House, Day"
+  },
+  "283": {
+    "text": "F-Finally made it... That took way longer than I thought, damn it...",
+    "speaker_en": "Subaru"
+  },
+  "284": {
+    "text": "—Satella's in there...",
+    "speaker_en": "Subaru"
+  },
+  "285": {
+    "text": "Don't chicken out! Come on! Every second I stand here, Satella could be—!",
+    "speaker_en": "Subaru"
+  },
+  "286": {
+    "text": "Is anyone here?",
+    "speaker_en": "Subaru"
+  },
+  "288": {
+    "text": "Hey! Someone's in there, right?",
+    "speaker_en": "Subaru"
+  },
+  "289": {
+    "text": "Please! Answer me! I'm begging you!!",
+    "speaker_en": "Subaru"
+  },
+  "290": {
+    "text": "—Quit that racket! You plan to break down my door without even knowing the knock or the password?!",
+    "speaker_en": "Huge Old Man"
+  },
+  "291": {
+    "text": "—! You're...",
+    "speaker_en": "Subaru"
+  },
+  "292": {
+    "text": "Who are you?! I've never seen your face. What do you want? How'd you find this place? Who sent you?!",
+    "speaker_en": "Huge Old Man"
+  },
+  "293": {
+    "text": "...I'm Natsuki Subaru, a wanderer with no time to spare... Uh, you're way too close.",
+    "speaker_en": "Subaru"
+  },
+  "294": {
+    "text": "—Loot House, Day"
+  },
+  "295": {
+    "text": "...Interrupting an old man's evening drink. This had better be important.",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask about Rom",
+        "quote": "Drink before sundown and you'll die young. This sounds crazy, old man, but have you died recently?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask about her",
+        "quote": "Uh, old man... have you seen a girl with silver hair here recently? Today, I mean?"
+      }
+    ]
+  },
+  "296": {
+    "text": "Gahahaha! What a thing to ask! I'll grant you I'm one old geezer with a foot in the grave, but I haven't died yet.",
+    "speaker_en": "Huge Old Man"
+  },
+  "297": {
+    "text": "Then was all of that just a dream? If so, where does the dream end, and why the hell am I in a world like this...",
+    "speaker_en": "Subaru"
+  },
+  "298": {
+    "text": "...So... what brings you here?",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Seek answers",
+        "quote": "Why am I here...? I guess I wanted to know what happened."
+      },
+      {
+        "i": 1,
+        "subject": "Seek the item",
+        "quote": "What brings me here...? Right! I'm looking for something I think is here!"
+      }
+    ]
+  },
+  "299": {
+    "text": "Hrm... What is it you're looking for?",
+    "speaker_en": "Huge Old Man"
+  },
+  "300": {
+    "text": "An insignia. It belongs to the silver-haired beauty who saved me. It seems important to her.",
+    "speaker_en": "Subaru"
+  },
+  "301": {
+    "text": "She said there was a jewel set in the middle, if I remember right. I want you to sell it to me.",
+    "speaker_en": "Subaru"
+  },
+  "302": {
+    "text": "...An insignia with a jewel? Sorry, but an item like that hasn't been brought in here. But...",
+    "speaker_en": "Huge Old Man"
+  },
+  "303": {
+    "text": "Someone's supposed to bring me something later. I'm told it's worth a fair bit. Good chance it's what you're after.",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Get excited",
+        "quote": "Really, old man?! Yes... I finally found it!"
+      },
+      {
+        "i": 1,
+        "subject": "Think it through",
+        "quote": "Then the insignia exists. That means it wasn't a dream. But if it wasn't, then how is this old man...?"
+      }
+    ]
+  },
+  "304": {
+    "text": "Wait, wait. I know you're eager, but until we see the actual item, we can't say for sure.",
+    "speaker_en": "Huge Old Man"
+  },
+  "305": {
+    "text": "Y-Yeah. You're right.",
+    "speaker_en": "Subaru"
+  },
+  "306": {
+    "text": "A Small Victory"
+  },
+  "307": {
+    "text": "—The loot house keeper is alive. Subaru is still reeling when he gets a lead on the insignia..."
+  },
+  "308": {
+    "text": "—Inside the Loot House, Day"
+  },
+  "309": {
+    "text": "Anyway, old man. Could the person you're expecting be a girl named Felt?",
+    "speaker_en": "Subaru"
+  },
+  "310": {
+    "text": "Well, would you look at that. You even know the name of the one who stole it. You've certainly done your homework.",
+    "speaker_en": "Huge Old Man"
+  },
+  "311": {
+    "text": "Whether you can buy it off her once she brings it in is another story.",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Complain",
+        "quote": "Come on, you really have to pay to get back something that was stolen...?"
+      },
+      {
+        "i": 1,
+        "subject": "Vow to get it",
+        "quote": "No. I'm getting it back, no matter what it costs me!"
+      }
+    ]
+  },
+  "312": {
+    "text": "Oh? You're pretty sure you've got the coin for it.",
+    "speaker_en": "Huge Old Man"
+  },
+  "313": {
+    "text": "Ha! Squeeze me all you like. When it comes to being broke, I'm second to none!",
+    "speaker_en": "Subaru"
+  },
+  "314": {
+    "text": "Then we've got nothing to talk about!",
+    "speaker_en": "Huge Old Man"
+  },
+  "315": {
+    "text": "Oh, but there's always barter!",
+    "speaker_en": "Subaru"
+  },
+  "316": {
+    "text": "Oh? A trade, is it? What did you bring that's worth that much?",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Flatter him",
+        "quote": "You run this place, so you've got a good eye, right? Notice anything about the clothes I'm wearing?"
+      },
+      {
+        "i": 1,
+        "subject": "Play it coy",
+        "quote": "Tsk, tsk. I can't show my hand just yet. Unless you put in a good word with Felt for me, of course."
+      }
+    ]
+  },
+  "317": {
+    "text": "Tugging at an old man's heartstrings... Just you know, I'll give both sides a fair deal.",
+    "speaker_en": "Huge Old Man"
+  },
+  "318": {
+    "text": "Ugh, he's every bit as stubborn as he looks.",
+    "speaker_en": "Subaru"
+  },
+  "319": {
+    "text": "I've been wondering. What's that funny thing you've got there?",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "The phone?",
+        "quote": "Hm? My phone? I haven't even taken it out. You've got a sharp eye, old man!"
+      },
+      {
+        "i": 1,
+        "subject": "The snacks?",
+        "quote": "Oh, the corn soup snacks! My absolute favorite food!"
+      }
+    ]
+  },
+  "320": {
+    "text": "Your \"fav\"...? No idea what you're on about, but that's what I want a look at. Here, hand it over.",
+    "speaker_en": "Huge Old Man"
+  },
+  "321": {
+    "text": "Oh, it's food? (Munch, munch.) Strange taste. Goes well with a drink, though. Mighty good.",
+    "speaker_en": "Huge Old Man"
+  },
+  "322": {
+    "text": "Right? Right? Wait, who said you could eat it?!",
+    "speaker_en": "Subaru"
+  },
+  "323": {
+    "text": "Well, I don't know what you plan to trade it for, but you can come back after Felt gets here.",
+    "speaker_en": "Huge Old Man"
+  },
+  "324": {
+    "text": "Crap, he ate more than half... Fine, okay, you win. I'll be good and wait outside.",
+    "speaker_en": "Subaru"
+  },
+  "325": {
+    "text": "Idiot... Yeah, I'm an idiot. I don't have time to sit here feeling sorry for myself.",
+    "speaker_en": "Subaru"
+  },
+  "326": {
+    "text": "Haven't seen many girls with silver hair here... If I search the city, I'll find her!",
+    "speaker_en": "Subaru"
+  },
+  "327": {
+    "text": "No idea what you're on about. I mean what's inside the bag in your hand. Here, let me see it.",
+    "speaker_en": "Huge Old Man"
+  },
+  "328": {
+    "text": "I noticed that getup. You might have something worth trading. Depends what you brought.",
+    "speaker_en": "Huge Old Man"
+  },
+  "329": {
+    "text": "That's a shopkeeper for you! You've got a good eye.",
+    "speaker_en": "Subaru"
+  },
+  "330": {
+    "text": "Well, obviously. The world isn't that forgiving, you know.",
+    "speaker_en": "Huge Old Man"
+  },
+  "331": {
+    "text": "What are you muttering about over there? What a strange kid.",
+    "speaker_en": "Huge Old Man"
+  },
+  "332": {
+    "text": "Eh? Ah, it's nothing, just talking to myself, so don't worry about it.",
+    "speaker_en": "Subaru"
+  },
+  "333": {
+    "text": "What happened where? What are you talking about?",
+    "speaker_en": "Huge Old Man"
+  },
+  "334": {
+    "text": "That's what I'd like to know, too... Anyway, just listen to me.",
+    "speaker_en": "Subaru"
+  },
+  "335": {
+    "text": "Silver hair...? Nah, I haven't seen anything that stands out that much.",
+    "speaker_en": "Huge Old Man"
+  },
+  "336": {
+    "text": "—Loot House, Day"
+  },
+  "337": {
+    "text": "What'd you expect? That includes everything you're wearing!",
+    "speaker_en": "Burly Thug"
+  },
+  "338": {
+    "text": "Like I give a damn about your problems. You asking for a beating?",
+    "speaker_en": "Scrawny Thug"
+  },
+  "339": {
+    "text": "Payback? What are you even talking about? Are you out of your mind?",
+    "speaker_en": "Short Thug"
+  },
+  "341": {
+    "text": "I don't have time to get lost. Come on, pick it up! I've gotta get to the slums!",
+    "speaker_en": "Subaru"
+  },
+  "342": {
+    "text": "Unsure of the way to the loot house, Subaru asks for directions as he hurries down a crowded street..."
+  },
+  "343": {
+    "text": "—Capital Main Street, Day"
+  },
+  "344": {
+    "text": "Alright! I pretty much know the way, now I just gotta hurry!",
+    "speaker_en": "Subaru"
+  },
+  "345": {
+    "text": "Hang in there, Satella!",
+    "speaker_en": "Subaru"
+  },
+  "346": {
+    "text": "Kyaa?!"
+  },
+  "347": {
+    "text": "Ouch... Hey! Watch where you're running, will you?",
+    "speaker_en": "Ferris"
+  },
+  "348": {
+    "text": "My bad! I was in a rush... Ow. Ah, crap, did I scrape myself just now...?",
+    "speaker_en": "Subaru"
+  },
+  "349": {
+    "text": "That was quite a fall. Are you all right?",
+    "speaker_en": "Old Gentleman"
+  },
+  "350": {
+    "text": "Ooh, Old Man Wil's right. You really scraped yourself up.",
+    "speaker_en": "Ferris"
+  },
+  "351": {
+    "text": "...Ferris, would you mind healing him?",
+    "speaker_en": "Old Man Wil"
+  },
+  "352": {
+    "text": "He's the one who ran into me... Oh, fine. Let me see, and Ferris will fix you right up.",
+    "speaker_en": "Ferris",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "It's fine",
+        "quote": "It's nothing. It's not a big deal anyway."
+      },
+      {
+        "i": 1,
+        "subject": "No time",
+        "quote": "I'm fine. Besides, I really need to hurry."
+      }
+    ]
+  },
+  "353": {
+    "text": "Even little scrapes can be nasty, y'know! Come on, let me see.",
+    "speaker_en": "Ferris"
+  },
+  "354": {
+    "text": "Whoa... Healing magic! That's incredible. It healed up in an instant.",
+    "speaker_en": "Subaru"
+  },
+  "355": {
+    "text": "Hehe, pretty good, huh?",
+    "speaker_en": "Ferris"
+  },
+  "356": {
+    "text": "Wait, huh? Hey, aren't you that kid from earlier? Perfect timing! Is this the right way to the slums?",
+    "speaker_en": "Subaru"
+  },
+  "357": {
+    "text": "Oh, do you know each other?",
+    "speaker_en": "Old Man Wil"
+  },
+  "358": {
+    "text": "Hmm? Have we met? I think I'd remember a guy with that scary glare and those weird clothes...",
+    "speaker_en": "Ferris"
+  },
+  "359": {
+    "text": "You don't remember me? Wrong person? No way. I'd remember someone who stands out like you.",
+    "speaker_en": "Subaru"
+  },
+  "360": {
+    "text": "Ah, dammit! This is no time to be messing around!",
+    "speaker_en": "Subaru"
+  },
+  "361": {
+    "text": "Yes, this is the way to the slums. Although...",
+    "speaker_en": "Old Man Wil"
+  },
+  "362": {
+    "text": "However...",
+    "speaker_en": "Old Man Wil"
+  },
+  "363": {
+    "text": "Looking like that and off somewhere shady... Seems pretty suspicious to me, nya.",
+    "speaker_en": "Ferris"
+  },
+  "364": {
+    "text": "And you're in such a rush. Got some really important business in the slums?",
+    "speaker_en": "Ferris",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Insist it's urgent",
+        "quote": "Ah, that's right! We need to hurry or something bad will happen!"
+      },
+      {
+        "i": 1,
+        "subject": "Worry for her",
+        "quote": "If we don't hurry, she'll be in danger..."
+      }
+    ]
+  },
+  "365": {
+    "text": "Eh, wait? What is going on with you, seriously?",
+    "speaker_en": "Ferris"
+  },
+  "366": {
+    "text": "Hmm. There seems to be more to this. May we ask what happened?",
+    "speaker_en": "Old Man Wil"
+  },
+  "367": {
+    "text": "There's no time to talk. I've gotta get to the loot house. There's a girl in danger!",
+    "speaker_en": "Subaru"
+  },
+  "368": {
+    "text": "A girl in danger...? Wait, <i>you're</i> going to rescue her?",
+    "speaker_en": "Ferris"
+  },
+  "369": {
+    "text": "I get why you'd be suspicious, but it's the truth, so what can I do? Anyway, that's why I'm in such a rush!",
+    "speaker_en": "Subaru"
+  },
+  "370": {
+    "text": "Sounds serious, nya?",
+    "speaker_en": "Ferris"
+  },
+  "371": {
+    "text": "You seem lost, and in a hurry. Do you know where in the slums this loot house is?",
+    "speaker_en": "Old Man Wil"
+  },
+  "372": {
+    "text": "Urgh... That's, relying on my memory... If I go deep into the slums, the place I'm looking for should be there!",
+    "speaker_en": "Subaru"
+  },
+  "373": {
+    "text": "...Hmm.",
+    "speaker_en": "Old Man Wil"
+  },
+  "374": {
+    "text": "No time and no idea where you're going? You're a real mess, nya.",
+    "speaker_en": "Ferris"
+  },
+  "375": {
+    "text": "You get it now, right? That's exactly why I've gotta hurry!",
+    "speaker_en": "Subaru"
+  },
+  "376": {
+    "text": "From what you've told us, I fear it's too dangerous for you to go alone.",
+    "speaker_en": "Old Man Wil"
+  },
+  "377": {
+    "text": "No matter how you look at it, yeah. What should we do, Old Man Wil?",
+    "speaker_en": "Ferris"
+  },
+  "378": {
+    "text": "In that case, would you permit me to accompany you to the slums?",
+    "speaker_en": "Old Man Wil"
+  },
+  "379": {
+    "text": "—! I mean, that'd be a big help, but why offer?",
+    "speaker_en": "Subaru"
+  },
+  "380": {
+    "text": "If what you say is true, a woman is in danger. If we were to ignore that, we couldn't face our master.",
+    "speaker_en": "Old Man Wil"
+  },
+  "381": {
+    "text": "Ferris agrees. Old Man Wil, would you take care of this?",
+    "speaker_en": "Ferris"
+  },
+  "382": {
+    "text": "Yes, of course. Now then, what will you do?",
+    "speaker_en": "Old Man Wil"
+  },
+  "383": {
+    "text": "...I know how bad this looks. I can't turn down your help. Honestly, I had no idea what I'd do on my own.",
+    "speaker_en": "Subaru"
+  },
+  "384": {
+    "text": "Please! Lend me your strength!",
+    "speaker_en": "Subaru"
+  },
+  "385": {
+    "text": "Very well. Please call me Wilhelm.",
+    "speaker_en": "Wilhelm"
+  },
+  "386": {
+    "text": "I'm Natsuki Subaru. Right, to the loot house in the slums!",
+    "speaker_en": "Subaru"
+  },
+  "387": {
+    "text": "The back alleys are said to be the quickest way to the loot house. Subaru and Wilhelm follow that route, but..."
+  },
+  "388": {
+    "text": "—Capital Back Alley, Day"
+  },
+  "389": {
+    "text": "Uh, Mr. Wilhelm? Do you have a second?",
+    "speaker_en": "Subaru"
+  },
+  "390": {
+    "text": "Is something the matter, Subaru?",
+    "speaker_en": "Wilhelm"
+  },
+  "391": {
+    "text": "Does getting to the slums mean going straight through this alley?",
+    "speaker_en": "Subaru"
+  },
+  "392": {
+    "text": "Yes, this is a shortcut. You seemed to be in quite a hurry, so... Is there some issue?",
+    "speaker_en": "Wilhelm"
+  },
+  "393": {
+    "text": "Well, issue is one word for it, I got hassled by some punks right here earlier...",
+    "speaker_en": "Subaru"
+  },
+  "394": {
+    "text": "The girl I mentioned earlier came and saved the day, so it all worked out, but...",
+    "speaker_en": "Subaru"
+  },
+  "395": {
+    "text": "If you were to get hassled again, it might waste precious time. How many of them were there?",
+    "speaker_en": "Wilhelm"
+  },
+  "396": {
+    "text": "There were three of them, but...",
+    "speaker_en": "Subaru"
+  },
+  "397": {
+    "text": "Then I see no cause for concern. Men like that only attack if they vastly outnumber you.",
+    "speaker_en": "Wilhelm"
+  },
+  "398": {
+    "text": "By the way, how do you know this young woman?",
+    "speaker_en": "Wilhelm",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "She helped me",
+        "quote": "She's the one who saved me."
+      },
+      {
+        "i": 1,
+        "subject": "It's fate",
+        "quote": "Hmm... Maybe we're meant to be together?"
+      }
+    ]
+  },
+  "399": {
+    "text": "You wish to repay her kindness. That's admirable.",
+    "speaker_en": "Wilhelm"
+  },
+  "400": {
+    "text": "She drops everything to help a stranger, even when she's busy. How can I leave her on her own?",
+    "speaker_en": "Subaru"
+  },
+  "401": {
+    "text": "I understand, Subaru. I shall do everything in my power to keep her safe.",
+    "speaker_en": "Wilhelm"
+  },
+  "402": {
+    "text": "Thank you, Mr. Wilhelm!",
+    "speaker_en": "Subaru"
+  },
+  "403": {
+    "text": "Tch. I was waiting to jump him when he was alone, but...",
+    "speaker_en": "Burly Thug"
+  },
+  "404": {
+    "text": "Didn't expect him to have company.",
+    "speaker_en": "Scrawny Thug"
+  },
+  "405": {
+    "text": "Bad timing, it seems. Let's get going.",
+    "speaker_en": "Short Thug"
+  },
+  "406": {
+    "text": "—At the loot house, Subaru recalls the last loop's horror. He steels himself to open the door, but..."
+  },
+  "407": {
+    "text": "—Outside the Loot House, Evening"
+  },
+  "408": {
+    "text": "...This is it. No doubt about it.",
+    "speaker_en": "Subaru"
+  },
+  "409": {
+    "text": "I see. You could scarcely get farther into the slums.",
+    "speaker_en": "Wilhelm"
+  },
+  "410": {
+    "text": "Guess that's why it attracts a rough crowd... Please be careful. She might still be in there.",
+    "speaker_en": "Subaru"
+  },
+  "411": {
+    "text": "Understood. I'll open the door. Please stand back, Subaru.",
+    "speaker_en": "Wilhelm"
+  },
+  "412": {
+    "text": "...It appears to be locked.",
+    "speaker_en": "Wilhelm"
+  },
+  "413": {
+    "text": "...? It wasn't like this before, but...",
+    "speaker_en": "Subaru"
+  },
+  "414": {
+    "text": "Pardon me. Is anyone in there?",
+    "speaker_en": "Wilhelm"
+  },
+  "415": {
+    "text": "It's an emergency! If anyone's home, let us in!",
+    "speaker_en": "Subaru"
+  },
+  "416": {
+    "text": "I sense someone inside, but no one seems to be coming to the door.",
+    "speaker_en": "Wilhelm"
+  },
+  "417": {
+    "text": "Are they out, or is she still in there...?",
+    "speaker_en": "Subaru"
+  },
+  "418": {
+    "text": "In that case, I suggest we go in, even if I have to kick down the door.",
+    "speaker_en": "Wilhelm"
+  },
+  "419": {
+    "text": "Right. Every second counts! Give it a good kick!",
+    "speaker_en": "Subaru"
+  },
+  "420": {
+    "text": "Kick it, my foot! You don't even know the password and I've been listening to you plot to break my door down?!",
+    "speaker_en": "Huge Old Man"
+  },
+  "421": {
+    "text": "...?! You... huh...?",
+    "speaker_en": "Subaru"
+  },
+  "422": {
+    "text": "What are you, customers? You've interrupted my evening drink. This had better be important.",
+    "speaker_en": "Huge Old Man"
+  },
+  "423": {
+    "text": "Business... wait, you were just...",
+    "speaker_en": "Subaru"
+  },
+  "424": {
+    "text": "What are you muttering about? What's all the staring? Something on my face?",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask about Rom",
+        "quote": "...This might sound crazy, old man, but you haven't died recently, have you?"
+      },
+      {
+        "i": 1,
+        "subject": "Find Satella",
+        "quote": "Seen a silver-haired girl?"
+      }
+    ]
+  },
+  "425": {
+    "text": "I'll grant you I'm an old geezer with a foot in the grave, but I haven't died yet.",
+    "speaker_en": "Huge Old Man"
+  },
+  "426": {
+    "text": "What is this supposed to mean...? Then was everything up until just now all a dream...?",
+    "speaker_en": "Subaru"
+  },
+  "427": {
+    "text": "It seems the situation is quite different from what I was told.",
+    "speaker_en": "Wilhelm"
+  },
+  "428": {
+    "text": "Man, even I don't know what's going on here.",
+    "speaker_en": "Subaru"
+  },
+  "429": {
+    "text": "Sir, if I may try again...?!",
+    "speaker_en": "Wilhelm"
+  },
+  "430": {
+    "text": "—You.",
+    "speaker_en": "Huge Old Man"
+  },
+  "431": {
+    "text": "Huh, what's with this atmosphere? Do they know each other?",
+    "speaker_en": "Subaru"
+  },
+  "432": {
+    "text": "...No, surely not. ...I do not know such a person.",
+    "speaker_en": "Wilhelm"
+  },
+  "433": {
+    "text": "...I don't know a geezer like this either.",
+    "speaker_en": "Huge Old Man"
+  },
+  "434": {
+    "speaker_en": "Wilhelm"
+  },
+  "435": {
+    "speaker_en": "Huge Old Man"
+  },
+  "436": {
+    "text": "You don't know each other... Then what's with this hostile vibe?",
+    "speaker_en": "Subaru"
+  },
+  "437": {
+    "text": "...There goes my nice evening drink. Can't even taste it now.",
+    "speaker_en": "Huge Old Man"
+  },
+  "438": {
+    "text": "Could use something to wash it down. Eh? What've you got there, kid?",
+    "speaker_en": "Huge Old Man"
+  },
+  "439": {
+    "text": "Huh? Oh, my corn soup snacks. They're from back home. My favorite.",
+    "speaker_en": "Subaru"
+  },
+  "440": {
+    "text": "Let's see here... Oh, this is actually pretty good.",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Protest",
+        "quote": "Right? Right... Hey, don't just eat it without asking!"
+      },
+      {
+        "i": 1,
+        "subject": "Lament",
+        "quote": "Gyaaaagh! My precious taste of home!"
+      }
+    ]
+  },
+  "441": {
+    "text": "Don't be stingy. I'll at least hear you out as thanks for the bite.",
+    "speaker_en": "Huge Old Man"
+  },
+  "442": {
+    "text": "What's with the long face? Fine, fine. I'll hear you out, by way of an apology.",
+    "speaker_en": "Huge Old Man"
+  },
+  "444": {
+    "text": "This is bad, this won't work! I need to ask someone for directions to the loot house...!",
+    "speaker_en": "Subaru"
+  },
+  "445": {
+    "text": "Subaru tries asking for directions to the loot house, but has trouble getting anyone to help..."
+  },
+  "446": {
+    "text": "—Capital Main Street, Day"
+  },
+  "447": {
+    "text": "Damn it, I don't have time to be wasting here! Either way, I've got to hurry to the loot house...!",
+    "speaker_en": "Subaru"
+  },
+  "448": {
+    "text": "First, I'll head back to the slums... Dammit! Which way is it!?",
+    "speaker_en": "Subaru"
+  },
+  "449": {
+    "text": "Each wrong turn leaves him more anxious and in more of a hurry."
+  },
+  "450": {
+    "text": "He takes wrong turns and bumps into people. With each wrong turn, he grows more desperate."
+  },
+  "451": {
+    "text": "Damn it. Nobody wants anything to do with the slums. What the hell am I supposed to do?!",
+    "speaker_en": "Subaru"
+  },
+  "452": {
+    "text": "Frustrated, he hurls his plastic bag at the wall, though he knows it won't do any good."
+  },
+  "453": {
+    "text": "Tch, taking it out on a bag is pathetic. And the bag... Dammit, the contents are wrecked too.",
+    "speaker_en": "Subaru"
+  },
+  "454": {
+    "text": "Sniff sniff, sniff sniff sniff..."
+  },
+  "455": {
+    "text": "Mister! What's that? It smells sooo good!",
+    "speaker_en": "Mimi"
+  },
+  "456": {
+    "text": "Huh? Oh, it's you. Still hanging out here? Your name's Mimi, right?",
+    "speaker_en": "Subaru"
+  },
+  "457": {
+    "text": "Hmm? Have we met, mister? You know Mimi?",
+    "speaker_en": "Mimi"
+  },
+  "458": {
+    "text": "Huh? Know you? We literally just met a moment ago, didn't we?!",
+    "speaker_en": "Subaru"
+  },
+  "459": {
+    "text": "Just now? How long ago's that? Hmm... I have no recollection, sir!",
+    "speaker_en": "Mimi"
+  },
+  "460": {
+    "text": "You were gobbling up my corn soup snacks, remember? Look, I don't have time to go along with your—",
+    "speaker_en": "Subaru"
+  },
+  "461": {
+    "text": "Sorn... coup?",
+    "speaker_en": "Mimi"
+  },
+  "462": {
+    "text": "...That's the second time today. Look, it's what's inside this bag.",
+    "speaker_en": "Subaru"
+  },
+  "463": {
+    "text": "Oh! So it is food? Smells yummy!",
+    "speaker_en": "Mimi"
+  },
+  "464": {
+    "text": "...Here, take it. Hope you don't mind that it's all crushed up.",
+    "speaker_en": "Subaru"
+  },
+  "465": {
+    "text": "Yaaay! Nom nom... So good! Super yummy! Yummy!",
+    "speaker_en": "Mimi"
+  },
+  "466": {
+    "text": "You can keep eating while you listen. Actually, I want to head to the slums—",
+    "speaker_en": "Subaru"
+  },
+  "467": {
+    "text": "Hey, kid. What're you doing there? Need somethin' from our Mimi?",
+    "speaker_en": "Ricardo",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Guardian",
+        "quote": "...Here comes her guardian. Aren't you supposed to keep an eye on her?"
+      },
+      {
+        "i": 1,
+        "subject": "Lost child",
+        "quote": "Forget business. She got lost again! Keep an eye on her, will you?"
+      }
+    ]
+  },
+  "468": {
+    "text": "Ah, real sorry about that... Wait a minute! Why the heck am I apologizin'?",
+    "speaker_en": "Ricardo"
+  },
+  "469": {
+    "text": "Ah, Cap'n!",
+    "speaker_en": "Mimi"
+  },
+  "470": {
+    "text": "Again? Ah, so you know her. Sorry for the trouble, kid. That's Mimi for ya. Let it slide, will you?",
+    "speaker_en": "Ricardo"
+  },
+  "471": {
+    "text": "Ah, Cap'n!",
+    "speaker_en": "Mimi"
+  },
+  "472": {
+    "text": "Yeah, Mimi! You can't just wander off on your own! And who's this scowling kid...",
+    "speaker_en": "Ricardo"
+  },
+  "473": {
+    "text": "Nope, never met him! But he's super nice! He gave me something yummy! He's a good guy!",
+    "speaker_en": "Mimi"
+  },
+  "474": {
+    "text": "Oh, is that right? If you took care of Mimi, I oughta do somethin' for you in return.",
+    "speaker_en": "Ricardo"
+  },
+  "475": {
+    "text": "If you want to thank me, then show me the way. I need to get to the slums, to a place called the loot house.",
+    "speaker_en": "Subaru"
+  },
+  "476": {
+    "text": "The loot house in the slums, of all places? ...What's your business there, kid?",
+    "speaker_en": "Ricardo"
+  },
+  "477": {
+    "text": "Someone who helped me is in danger! I can't just stand around, so—",
+    "speaker_en": "Subaru"
+  },
+  "478": {
+    "text": "I see... I can tell you're serious. Well, that settles it.",
+    "speaker_en": "Ricardo"
+  },
+  "479": {
+    "text": "Right. We must've crossed paths for a reason. I'll go with ya to that loot house!",
+    "speaker_en": "Ricardo"
+  },
+  "480": {
+    "text": "—! For real? That's a huge help! Things could've easily turned violent.",
+    "speaker_en": "Subaru"
+  },
+  "481": {
+    "text": "All the more reason you shouldn't be goin' alone!",
+    "speaker_en": "Ricardo"
+  },
+  "482": {
+    "text": "Well, with me and Mimi along, nothing too crazy is gonna happen. Right, Mimi?",
+    "speaker_en": "Ricardo"
+  },
+  "483": {
+    "text": "Hmm? Did you work it out? What are Mimi and the Cap'n doing now?",
+    "speaker_en": "Mimi"
+  },
+  "484": {
+    "text": "We're headed to the loot house with this kid. Mimi, you better step up and repay the favor!",
+    "speaker_en": "Ricardo"
+  },
+  "485": {
+    "text": "Ooh, leave it to Mimi! Mister, it's your lucky day!",
+    "speaker_en": "Mimi"
+  },
+  "486": {
+    "text": "How much can I really count on them...? No, there's no time for that.",
+    "speaker_en": "Subaru"
+  },
+  "487": {
+    "text": "Anyway, every single second counts! Hurry up to the loot house!",
+    "speaker_en": "Subaru"
+  },
+  "488": {
+    "text": "—Mimi and Ricardo get him to the loot house. But Subaru can't bring himself to open the door..."
+  },
+  "489": {
+    "text": "—Outside the Loot House, Day"
+  },
+  "490": {
+    "text": "<i>Thanks to Ricardo and Mimi, I made it to the loot house...</i>",
+    "speaker_en": "Subaru"
+  },
+  "491": {
+    "text": "<i>All I have to do is open the door and look inside... So why can't I do it?</i>",
+    "speaker_en": "Subaru"
+  },
+  "492": {
+    "text": "Ngh...",
+    "speaker_en": "Subaru"
+  },
+  "493": {
+    "text": "His heart races. His hands and feet break out in a sweat. His mouth goes dry, and he struggles for breath."
+  },
+  "494": {
+    "text": "Kid? This is where we're headed, right? You look like absolute death, you okay?",
+    "speaker_en": "Ricardo"
+  },
+  "495": {
+    "text": "Y-Yeah, I know. I know, but...",
+    "speaker_en": "Subaru"
+  },
+  "496": {
+    "text": "<i>Damn it, you coward! But... what if I open the door and Satella's in there—?</i>",
+    "speaker_en": "Subaru"
+  },
+  "497": {
+    "text": "Hellooo! Anybody home?! Bang bang bang bang bang!",
+    "speaker_en": "Mimi"
+  },
+  "498": {
+    "text": "—!? Hey, Mimi, what are you...",
+    "speaker_en": "Subaru"
+  },
+  "499": {
+    "text": "Huh? You looked like you were having a rough time, mister. So Mimi did the bang-bang for you!",
+    "speaker_en": "Mimi"
+  },
+  "500": {
+    "text": "No, even so—",
+    "speaker_en": "Subaru"
+  },
+  "501": {
+    "text": "Quiet down! Banging on the door without a password! You trying to bust it down?!",
+    "speaker_en": "Huge Old Man"
+  },
+  "502": {
+    "text": "Whoa?!",
+    "speaker_en": "Subaru"
+  },
+  "503": {
+    "text": "Uhyaha—!?",
+    "speaker_en": "Mimi"
+  },
+  "504": {
+    "text": "Who are you lot? I don't know your faces. Where'd you hear about this place?",
+    "speaker_en": "Huge Old Man"
+  },
+  "505": {
+    "text": "Wh... Uh... No way... But you were...",
+    "speaker_en": "Subaru"
+  },
+  "506": {
+    "text": "Huh? What's with you? You look like you've seen a ghost.",
+    "speaker_en": "Huge Old Man"
+  },
+  "507": {
+    "text": "Because you... You should've been dead...!",
+    "speaker_en": "Subaru"
+  },
+  "508": {
+    "text": "Don't take one look at a man and start spouting things like that!",
+    "speaker_en": "Huge Old Man"
+  },
+  "509": {
+    "text": "—Loot House, Day"
+  },
+  "510": {
+    "text": "Treating a guy like a ghost all of a sudden is mighty rude, kid. As you can see, I'm fit as a fiddle.",
+    "speaker_en": "Huge Old Man"
+  },
+  "511": {
+    "text": "Looks like one mean geezer who's gonna live to a hundred, if ya ask me. You sure you've got the right guy?",
+    "speaker_en": "Ricardo"
+  },
+  "512": {
+    "text": "I don't need some ridiculously big dog demi-human telling me I'm mean!",
+    "speaker_en": "Huge Old Man"
+  },
+  "513": {
+    "text": "Gahahahaha! My bad, my bad! No hard feelings!",
+    "speaker_en": "Ricardo"
+  },
+  "514": {
+    "text": "Gahahahaha! Mimi didn't mean anything by it, either!",
+    "speaker_en": "Mimi"
+  },
+  "515": {
+    "text": "You lot sure throw me off... Anyway, how long you plan on staying quiet?",
+    "speaker_en": "Huge Old Man"
+  },
+  "516": {
+    "text": "Uh, ah, no, my bad...",
+    "speaker_en": "Subaru"
+  },
+  "517": {
+    "text": "<i>Rom is alive. So what did I see? What about what happened, and the time I spent with her?</i>",
+    "speaker_en": "Subaru"
+  },
+  "518": {
+    "text": "<i>If that was all wrong, if it was all a lie... Why the hell am I in this world?</i>",
+    "speaker_en": "Subaru"
+  },
+  "519": {
+    "text": "Good grief, still tongue-tied? If you can't talk, there's no point here. You might as well turn around and go home.",
+    "speaker_en": "Huge Old Man"
+  },
+  "520": {
+    "text": "Man, you're really cold. Were you that pissed off about being treated like a ghost?",
+    "speaker_en": "Ricardo"
+  },
+  "521": {
+    "text": "Oh! He won't give us a chance-a-lance! This is bad!",
+    "speaker_en": "Mimi"
+  },
+  "522": {
+    "text": "It's \"he won't give us a chance\"... Damn it, what am I doing?!",
+    "speaker_en": "Subaru"
+  },
+  "523": {
+    "text": "<i>Enough getting confused and standing around, idiot! If she's not here, then at least—</i>",
+    "speaker_en": "Subaru"
+  },
+  "524": {
+    "text": "Sorry about the weird questions and then going quiet on you. Old man, I came here looking for something.",
+    "speaker_en": "Subaru"
+  },
+  "525": {
+    "text": "Looking for something, eh? This is the loot house. In the market for stolen goods, are you?",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Play along",
+        "quote": "More or less. The thing I'm looking for was just stolen, so I thought it might be here."
+      },
+      {
+        "i": 1,
+        "subject": "Keep it vague",
+        "quote": "I guess you could say that. Sure, let's go with that."
+      }
+    ]
+  },
+  "526": {
+    "text": "Don't tell me you expect me to return stolen property? If so, you've come to the wrong place.",
+    "speaker_en": "Huge Old Man"
+  },
+  "527": {
+    "text": "I ain't here to mess with your business. Just let me explain in detail.",
+    "speaker_en": "Subaru"
+  },
+  "528": {
+    "text": "Hmph, I've got a business to run. I can at least hear you out, I suppose.",
+    "speaker_en": "Huge Old Man"
+  },
+  "529": {
+    "text": "Wasn't sure how this'd go at first. Looks like you've got it sorted now.",
+    "speaker_en": "Ricardo"
+  },
+  "530": {
+    "text": "Is that so? Good, good. And thus, case closed!",
+    "speaker_en": "Mimi"
+  },
+  "531": {
+    "text": "That's jumping the gun a bit... Still, I owe you two.",
+    "speaker_en": "Subaru"
+  },
+  "532": {
+    "text": "As long as you're all right, kid. Guess it's time for us to head out, if that's all right with you.",
+    "speaker_en": "Ricardo",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I'm all right",
+        "quote": "Yeah, I'll be all right now. You were a big help. Thanks."
+      },
+      {
+        "i": 1,
+        "subject": "I should be fine",
+        "quote": "I think I'll be fine now. Thanks for coming with me."
+      }
+    ]
+  },
+  "533": {
+    "text": "Yeah! And thanks again for taking care of Mimi, kid!",
+    "speaker_en": "Ricardo"
+  },
+  "534": {
+    "text": "See ya around, kid. Next time I'll introduce you to the young miss.",
+    "speaker_en": "Ricardo"
+  },
+  "535": {
+    "text": "Thanks, mister!",
+    "speaker_en": "Mimi"
+  },
+  "536": {
+    "text": "—After seeing Mimi and Ricardo off, Subaru turns to the loot house keeper and tells him why he's there..."
+  },
+  "537": {
+    "text": "—Loot House, Day"
+  },
+  "538": {
+    "text": "Let's hear it, then. You interrupted my evening drink, so this had better be worth my time.",
+    "speaker_en": "Huge Old Man"
+  },
+  "539": {
+    "text": "I'll start at the beginning. I'm looking for an insignia. It belongs to the silver-haired beauty who saved me.",
+    "speaker_en": "Subaru"
+  },
+  "540": {
+    "text": "Silver hair? Sounds like she'll be trouble.",
+    "speaker_en": "Huge Old Man"
+  },
+  "541": {
+    "text": "Troublesome? How so?",
+    "speaker_en": "Subaru"
+  },
+  "542": {
+    "text": "How so? Because trouble is trouble... Well, never mind. Go on.",
+    "speaker_en": "Huge Old Man"
+  },
+  "543": {
+    "text": "Anyway, I want to find it for her. The insignia apparently has a jewel embedded in it.",
+    "speaker_en": "Subaru"
+  },
+  "544": {
+    "text": "An insignia with a jewel? Sorry, but an item like that hasn't come in. However...",
+    "speaker_en": "Huge Old Man"
+  },
+  "545": {
+    "text": "However?",
+    "speaker_en": "Subaru"
+  },
+  "546": {
+    "text": "I'm expecting something valuable later today. Could be what you're after.",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Get excited",
+        "quote": "Really?! All right! I finally found it!"
+      },
+      {
+        "i": 1,
+        "subject": "Think it through",
+        "quote": "...So she hasn't brought the insignia in yet."
+      }
+    ]
+  },
+  "547": {
+    "text": "You're an impatient kid. I didn't say for sure yet.",
+    "speaker_en": "Huge Old Man"
+  },
+  "548": {
+    "text": "Just that there's a possibility. Well, you'd better sit tight and wait.",
+    "speaker_en": "Huge Old Man"
+  },
+  "549": {
+    "text": "C'mon, kid, put some spirit into it. You've gotta sell it! No one'll deal with you if you let 'em walk all over you!",
+    "speaker_en": "Ricardo"
+  },
+  "550": {
+    "text": "That tone... I hope you're not bringing me any trouble? You should know better than that.",
+    "speaker_en": "Huge Old Man"
+  },
+  "551": {
+    "text": "Silver hair...? Haven't seen anyone who stands out like that.",
+    "speaker_en": "Huge Old Man"
+  },
+  "552": {
+    "text": "That kind of earnestness is a fine thing in a young man. We must do what we can to help.",
+    "speaker_en": "Wilhelm"
+  },
+  "553": {
+    "text": "Eh? Are you sure about this...?",
+    "speaker_en": "Ferris"
+  },
+  "554": {
+    "text": "This'll only take a second. Just sit still and let me fix you up, okay?",
+    "speaker_en": "Ferris"
+  },
+  "555": {
+    "text": "Subaru perks up when he hears something that might be the insignia is due to arrive at the loot house. But..."
+  },
+  "556": {
+    "text": "Anyway, old man. Could the person you're expecting be a girl named Felt?",
+    "speaker_en": "Subaru"
+  },
+  "557": {
+    "text": "What's this? You even know the name of the thief? Sounds like you did your research.",
+    "speaker_en": "Huge Old Man"
+  },
+  "558": {
+    "text": "Whether you can buy it off her once she brings it in is another story.",
+    "speaker_en": "Huge Old Man"
+  },
+  "559": {
+    "text": "Squeeze me all you like. When it comes to being broke, I'm second to none!",
+    "speaker_en": "Subaru"
+  },
+  "560": {
+    "text": "Then we've got nothing to talk about!",
+    "speaker_en": "Huge Old Man"
+  },
+  "561": {
+    "text": "Oh, but there's always barter!",
+    "speaker_en": "Subaru"
+  },
+  "562": {
+    "text": "Oh? A trade, is it? What have you got that's worth that much?",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Flatter him",
+        "quote": "You run this place, so you've got a good eye, right? Notice anything about the clothes I'm wearing?"
+      },
+      {
+        "i": 1,
+        "subject": "Play it coy",
+        "quote": "Tsk, tsk. I can't show my hand just yet. Unless you put in a good word with Felt for me, of course."
+      }
+    ]
+  },
+  "563": {
+    "text": "I noticed that getup. You might have something worth trading. Depends what you brought.",
+    "speaker_en": "Huge Old Man"
+  },
+  "564": {
+    "text": "Heh, as expected! You've got an eye for this stuff.",
+    "speaker_en": "Subaru"
+  },
+  "565": {
+    "text": "I've been wondering. What's that funny thing you've got there?",
+    "speaker_en": "Huge Old Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "The snacks?",
+        "quote": "Oh, the corn soup snacks! My absolute favorite food!"
+      },
+      {
+        "i": 1,
+        "subject": "The phone?",
+        "quote": "Hm? My phone? I haven't even taken it out. You've got a sharp eye, old man!"
+      }
+    ]
+  },
+  "566": {
+    "text": "Your \"fav\"...? No idea what you're on about, but that's what I want a look at. Here, hand it over.",
+    "speaker_en": "Huge Old Man"
+  },
+  "567": {
+    "text": "Hey, careful! I might never get to eat these again. Mimi already ate most of them, anyway...",
+    "speaker_en": "Subaru"
+  },
+  "568": {
+    "text": "Oh, it's food? (Munch, munch.) Strange taste. Goes well with a drink, though. Mighty good.",
+    "speaker_en": "Huge Old Man"
+  },
+  "569": {
+    "text": "Right? Right? Wait, who said you could eat it?! You're as bad as Mimi!",
+    "speaker_en": "Subaru"
+  },
+  "570": {
+    "text": "Well, I don't know what you plan to trade it for, but you'll have to come back after Felt gets here.",
+    "speaker_en": "Huge Old Man"
+  },
+  "571": {
+    "text": "Aw, damn it, he took it... Fine, okay, you win. I'll be good and wait outside.",
+    "speaker_en": "Subaru"
+  },
+  "572": {
+    "text": "—After seeing Subaru safely to the loot house, Ricardo and Mimi walk through the slums."
+  },
+  "573": {
+    "text": "—Slums, Evening"
+  },
+  "574": {
+    "text": "Sorn coup♪ Sorn couuup♪ That was so, so yummy!",
+    "speaker_en": "Mimi"
+  },
+  "575": {
+    "text": "I wanted the young miss and the Cap'n to try some too!",
+    "speaker_en": "Mimi"
+  },
+  "576": {
+    "text": "Gahaha, don't sweat it. Personally, I prefer things that go better with drinks!",
+    "speaker_en": "Ricardo"
+  },
+  "577": {
+    "text": "Oh, well! Mimi's happy, anyway!",
+    "speaker_en": "Mimi"
+  },
+  "578": {
+    "text": "Oh, pardon me...",
+    "speaker_en": "Woman in Black"
+  },
+  "579": {
+    "text": "Whoa, my bad—whoa! What an absolute beauty!",
+    "speaker_en": "Ricardo"
+  },
+  "580": {
+    "text": "Hehe. Even if you're only flattering me, it's still nice to hear.",
+    "speaker_en": "Woman in Black"
+  },
+  "581": {
+    "text": "Excuse me, then. I'm in a hurry.",
+    "speaker_en": "Woman in Black"
+  },
+  "582": {
+    "text": "Pretty lady for the slums. But the way she moves... She never let her guard down. Gave me a fright.",
+    "speaker_en": "Ricardo"
+  },
+  "583": {
+    "text": "I caught myself tensing up for a second there... Ah well, it's none of our business. Come on, Mimi, let's go—",
+    "speaker_en": "Ricardo"
+  },
+  "584": {
+    "text": "Nnn... Nnnnngh!",
+    "speaker_en": "Mimi"
+  },
+  "585": {
+    "text": "What is it, Mimi? What's with that ugly mug?",
+    "speaker_en": "Ricardo"
+  },
+  "586": {
+    "text": "Bad news! She's definitely bad news!",
+    "speaker_en": "Mimi"
+  },
+  "587": {
+    "text": "Hey, wait! Mimi!",
+    "speaker_en": "Ricardo"
+  },
+  "588": {
+    "text": "Jeez. When Mimi's got a feeling about somethin', I gotta listen!",
+    "speaker_en": "Ricardo"
+  },
+  "589": {
+    "text": "Don't you run off, Mimi! Don't go charging in by yourself!!",
+    "speaker_en": "Ricardo"
+  },
+  "590": {
+    "text": "No idea what you're on about. I mean what's inside the bag in your hand. Here, let me see it.",
+    "speaker_en": "Huge Old Man"
+  },
+  "591": {
+    "text": "Tugging at an old man's heartstrings... Just you know, I'll give both sides a fair deal.",
+    "speaker_en": "Huge Old Man"
+  },
+  "592": {
+    "text": "...Guess he really is as stubborn as he looks.",
+    "speaker_en": "Subaru"
+  }
+}

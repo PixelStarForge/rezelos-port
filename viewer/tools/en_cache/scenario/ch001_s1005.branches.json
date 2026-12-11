@@ -1,0 +1,18 @@
+{
+  "40:b0:subject": "Question him",
+  "40:b0:quote": "Old Man Rom, did you do something insensitive or what?",
+  "40:b1:subject": "Sympathize",
+  "40:b1:quote": "Well, living with a huge old man like you could feel pretty cramped for a girl her age...",
+  "77:b0:subject": "Ask",
+  "77:b0:quote": "I heard you still haven't cashed it in. Is that true?",
+  "77:b1:subject": "Tell her",
+  "77:b1:quote": "You still have it on you, don't you?",
+  "85:b0:subject": "Get emotional",
+  "85:b0:quote": "No way... You mean you're doing all this for me?!",
+  "85:b1:subject": "Accept it",
+  "85:b1:quote": "Ah, I see. That definitely makes sense.",
+  "129:b0:subject": "Scoff",
+  "129:b0:quote": "You think someone's gonna steal it? Come on! My anti-pickpocket skills are—",
+  "129:b1:subject": "Take the advice",
+  "129:b1:quote": "You're one to talk, but fine. I'll keep it somewhere safer—"
+}

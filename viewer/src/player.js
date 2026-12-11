@@ -5,6 +5,7 @@ import { after, sleep, everyTick, skipping, setSkipping } from './clock.js';
 import { instantiate, TMPText, animate, loadClip } from './unityui.js';
 import { W, H, REC, family } from './stage.js';
 import { CommandRunner, hasCommand, parseCommand, profileOf } from './commands.js';
+import { routeLabel } from './lang.js';
 
 // a dialogue choice, measured from the line going out (02 10:02.0): press 1.8 s before,
 // select (handle past the collider) 1.5 s, decide 1.2 s; the screen then stays blurred
@@ -127,7 +128,7 @@ export class Player extends EventTarget {
   // Memory points bar (知識 / 勇気 / ノリ / 魅力): four adv_point_ui, each a MemoryPoint
   // whose SpriteSelect picks the icon by index; shown in chapter scenes.
   setupPoints() {
-    const icons = ['knowledge', 'courage', 'vibes', 'charm'], titles = ['知識', '勇気', 'ノリ', '魅力'];
+    const icons = ['knowledge', 'courage', 'vibes', 'charm'], titles = ['Knowledge', 'Courage', 'Vibes', 'Charm'];
     this.pointRoot = this.gui.find('root_point');
     this.pointNodes = [1, 2, 3, 4].map(i => this.pointRoot.find(`root_0${i}`));
     this.pointNodes.forEach((n, i) => {
@@ -434,7 +435,7 @@ export class Player extends EventTarget {
     const kind = panel === this.panels.system ? 'adv_tell_system' : 'adv_tell_chara';
     animate(panel.find('anim_root'), `${kind}_entry`);           // fade in, sliding down 20px
     const name = panel.find('txt_name');
-    if (name) name.text.set(line.msg_character === '???' ? '？？？' : line.msg_character);
+    if (name) name.text.set(line.msg_character);
     const body = panel.find('txt_tell');
     body.text.set(line.msg_text);
     const arrow = panel.find('root_page_arrow');
@@ -717,7 +718,7 @@ export class Player extends EventTarget {
       const lp = l?.find(`root_tell_locked_${side}`);
       lp?.show(!!lk);
       if (lk && lp) {
-        lp.find('txt_title')?.text?.set('開放条件が未達成です');            // adv_lock_condition_title_txt
+        lp.find('txt_title')?.text?.set('Unlock Conditions Not Met');            // adv_lock_condition_title_txt
         // a key: its name and 入手方法 (root_exist_condition_one); a stat condition: its one line, with no way to obtain it
         // (root_none_condition_one, mNOneCondTxt: 「ノリ 75以上で選択可能」, as the recording shows it, 2031:106 金！)
         const which = lk.stat ? 'root_none_condition_one' : 'root_exist_condition_one';
@@ -726,8 +727,8 @@ export class Player extends EventTarget {
         const one = lp.find(which);
         if (lk.stat) one?.find('txt_ex_01')?.text?.set(lk.how.replace(/\s+/g, ' '));
         else {
-          one?.find('txt_ex_01')?.text?.set(`${lk.name}を入手する`);
-          one?.find('txt_obtain_title')?.text?.set('入手方法');              // adv_how_to_get_txt
+          one?.find('txt_ex_01')?.text?.set(`Obtain ${lk.name}`);
+          one?.find('txt_obtain_title')?.text?.set('How to Obtain');              // adv_how_to_get_txt
           one?.find('txt_obtain_ex')?.text?.set(lk.how.replace(/\s+/g, ' '));
         }
       }
@@ -880,7 +881,7 @@ export class Player extends EventTarget {
       const node = this.byId.get(id);
       if (!node) continue;
       const r = scRoute.get(node._src?.scene);
-      if (r && r !== curRoute) return `${r}に移行`;
+      if (r && r !== curRoute) return `Entering ${routeLabel(r)}`;
       if (node.branch_list?.length > 1 && (node.command || []).some(c => /setjunction/i.test(c))) continue;
       for (let i = 0; i < (node.branch_list?.length || 0); i++) {
         const nxt = this.nextOf(node, i);
@@ -1121,7 +1122,7 @@ export class Player extends EventTarget {
     const light = cell.find('eff_light_01');
     const eff = cell.find('txt_eff');
     const title = cell.find('txt_title');
-    eff?.text?.set('ルートが変化した');
+    eff?.text?.set('Route Changed');
     title?.text?.set(destLabel);
     if (title?.text) title.text.view.alpha = 0;
     if (eff?.text) eff.text.view.alpha = 0;
@@ -1184,8 +1185,8 @@ export class Player extends EventTarget {
     card.find('root_txt_scene')?.show(false);
     // first character in pink (sampled from the recordings, 05 16:35)
     const title = meta.name.replace(/\[♪\]/g, '');
-    card.find('txt_title')?.text?.set(`<color=#F098F8>${title[0]}</color>${title.slice(1)}`);
-    card.find('txt_sub')?.text?.set(section.route || '本編');
+    card.find('txt_title')?.text?.set(title ? `<color=#F098F8>${title[0]}</color>${title.slice(1)}` : '');
+    card.find('txt_sub')?.text?.set(routeLabel(section.route || '本編'));
     // the prefab's texture is the IF one; the main route uses adv_start_bg_normal_01
     const bg = card.find('img_bg');
     if (bg?.image) bg.image.texture = bgTex || PIXI.Texture.from(bgUrl);
@@ -1281,7 +1282,7 @@ export class Player extends EventTarget {
         const ms = video.currentTime * 1000;
         while (i < subs.length && subs[i].timeline_ms <= ms) {
           const c = subs[i++];
-          subText.set((c.speaker ? `（${c.speaker}）\n` : '') + c.serif);
+          subText.set((c.speaker ? `(${c.speaker})\n` : '') + c.serif);
         }
       });
     });

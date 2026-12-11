@@ -1,0 +1,786 @@
+{
+  "1": {
+    "text": "They moved into the loot house, but Felt still wouldn't listen. To Subaru's frustration, time kept slipping by..."
+  },
+  "2": {
+    "text": "—Inside the Loot House, Night"
+  },
+  "3": {
+    "text": "I get the general idea of what you're trying to say, mister.",
+    "speaker_en": "Felt"
+  },
+  "4": {
+    "text": "If I swallowed every story like that, I'd be out of business.",
+    "speaker_en": "Felt"
+  },
+  "5": {
+    "text": "If you want to persuade me, you'd better bring some proper evidence.",
+    "speaker_en": "Felt"
+  },
+  "6": {
+    "text": "Alright. Then let's change tack.",
+    "speaker_en": "Subaru"
+  },
+  "7": {
+    "text": "Let's talk business, Felt. I'll pay you good money for that insignia you've got. What do you say?",
+    "speaker_en": "Subaru"
+  },
+  "8": {
+    "text": "Oh, is that it? You wanted to close the deal before my client showed up.",
+    "speaker_en": "Felt"
+  },
+  "9": {
+    "text": "If you can do that for me, it'd be a huge help.",
+    "speaker_en": "Subaru"
+  },
+  "10": {
+    "text": "That's simple, then. Here's the insignia. Whoa, you can look, but don't touch it.",
+    "speaker_en": "Felt"
+  },
+  "11": {
+    "text": "Hmm, I get it meow. That settles it...",
+    "speaker_en": "Ferris"
+  },
+  "12": {
+    "text": "My client's offering ten holy gold coins. So, how much are you willing to...",
+    "speaker_en": "Felt"
+  },
+  "13": {
+    "text": "Master Subaru, it appears we're out of time—",
+    "speaker_en": "Wilhelm"
+  },
+  "14": {
+    "text": "...I'm surprised. I thought I'd kept myself well hidden.",
+    "speaker_en": "Elsa"
+  },
+  "15": {
+    "text": "Even if you thought you melted into the darkness, there is no hiding that bloodlust.",
+    "speaker_en": "Wilhelm"
+  },
+  "16": {
+    "text": "Presence? And bloodlust? What on earth are you talking about?",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Explain",
+        "quote": "It means this woman came ready to do more than just haggle."
+      },
+      {
+        "i": 1,
+        "subject": "Choose Clients",
+        "quote": "It means you should be choosier about who you do business with."
+      }
+    ]
+  },
+  "17": {
+    "text": "My, that's unkind. I did come here intending to pay for the item I'd asked you to steal.",
+    "speaker_en": "Elsa"
+  },
+  "18": {
+    "text": "So, how exactly do you plan to handle this situation?",
+    "speaker_en": "Subaru"
+  },
+  "19": {
+    "text": "Well... seeing as you're all here, this doesn't look like it's going to be a normal negotiation. So...",
+    "speaker_en": "Elsa"
+  },
+  "20": {
+    "text": "So...?",
+    "speaker_en": "Subaru"
+  },
+  "21": {
+    "text": "I'm afraid I'll have to make you disappear.",
+    "speaker_en": "Elsa"
+  },
+  "22": {
+    "text": "You asked us to tag along because you expected this to happen...?",
+    "speaker_en": "Ferris",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Admit It",
+        "quote": "That's right. I'm counting on you two."
+      },
+      {
+        "i": 1,
+        "subject": "Admit Regret",
+        "quote": "It's embarrassing, but yes. I'd have liked to look cool and handle it all myself."
+      }
+    ]
+  },
+  "23": {
+    "text": "Wow, letting us do all the work! Well, Old Man Wil gets the fight, and I like that you know your limits.",
+    "speaker_en": "Ferris"
+  },
+  "24": {
+    "text": "Hey! You guys don't get to decide all this on your own!",
+    "speaker_en": "Felt"
+  },
+  "25": {
+    "text": "Stop this, Felt! You'll be dragged into this too!",
+    "speaker_en": "Old Man Rom"
+  },
+  "26": {
+    "text": "But, Old Man Rom...",
+    "speaker_en": "Felt"
+  },
+  "27": {
+    "text": "Enough, you two. This is exactly why I brought backup.",
+    "speaker_en": "Subaru"
+  },
+  "28": {
+    "text": "You... you act as if you knew I was going to do this. Have we met somewhere before?",
+    "speaker_en": "Elsa"
+  },
+  "29": {
+    "text": "We've met a few times in my nightmares. But from here on out, I'm in uncharted territory.",
+    "speaker_en": "Subaru"
+  },
+  "30": {
+    "text": "What a strange thing to say. How did that dream end, I wonder?",
+    "speaker_en": "Elsa"
+  },
+  "31": {
+    "text": "Elsa and Wilhelm met blade to blade. Neither gave an inch, and Subaru..."
+  },
+  "32": {
+    "text": "—Inside the Loot House, Night"
+  },
+  "33": {
+    "text": "Doesn't look like we're going to talk our way out of this meow...",
+    "speaker_en": "Ferris"
+  },
+  "34": {
+    "text": "I told you she's dangerous! I leave her to you, Wilhelm!",
+    "speaker_en": "Subaru"
+  },
+  "35": {
+    "text": "I would ideally advise you to retreat quietly, but...",
+    "speaker_en": "Wilhelm"
+  },
+  "36": {
+    "text": "My, how unexpected. You didn't strike me as the type of gentleman to make jokes.",
+    "speaker_en": "Elsa"
+  },
+  "37": {
+    "text": "Felt, fall back! Things have gone way beyond negotiating now!",
+    "speaker_en": "Old Man Rom"
+  },
+  "38": {
+    "text": "But the insignia...!",
+    "speaker_en": "Felt"
+  },
+  "39": {
+    "text": "It's worth nothing if you're dead. Let those old-timers handle it. Come on, follow me!",
+    "speaker_en": "Old Man Rom"
+  },
+  "40": {
+    "text": "Damn it! You'll pay for this, you woman in black! I'll never let it go!",
+    "speaker_en": "Felt"
+  },
+  "41": {
+    "text": "Wow. She sure made a spirited exit.",
+    "speaker_en": "Subaru"
+  },
+  "42": {
+    "text": "They sure know how to run. Smart move, though.",
+    "speaker_en": "Ferris"
+  },
+  "43": {
+    "text": "I do like it when someone stays to fight. What about you, I wonder?",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask Her Intent",
+        "quote": "You weren't going to let us get away anyway, were you?"
+      },
+      {
+        "i": 1,
+        "subject": "Stand Firm",
+        "quote": "I've already made up my mind!"
+      }
+    ]
+  },
+  "44": {
+    "text": "Hehe. That's right. It would complicate my work if I let you leave alive.",
+    "speaker_en": "Elsa"
+  },
+  "45": {
+    "text": "You two! I can patch you up, but I can't heal dead people!",
+    "speaker_en": "Ferris"
+  },
+  "46": {
+    "text": "Thanks for the vote of confidence! I'll do my best!",
+    "speaker_en": "Subaru"
+  },
+  "47": {
+    "text": "Master Subaru, whatever happens, stay on your guard.",
+    "speaker_en": "Wilhelm"
+  },
+  "48": {
+    "text": "Here I come!",
+    "speaker_en": "Wilhelm"
+  },
+  "49": {
+    "text": "Shall I have some fun with you then?",
+    "speaker_en": "Elsa"
+  },
+  "50": {
+    "text": "Damn, that’s unbelievable strength…!",
+    "speaker_en": "Subaru"
+  },
+  "51": {
+    "text": "Don't push your luck, you two. If you get hurt, come right back to me!",
+    "speaker_en": "Ferris"
+  },
+  "52": {
+    "text": "Hehe... Wonderful! I simply must find out what your belly looks like inside.",
+    "speaker_en": "Elsa"
+  },
+  "53": {
+    "text": "You'll have to forgive me for declining. These old bones of mine still have unfinished business.",
+    "speaker_en": "Wilhelm"
+  },
+  "54": {
+    "text": "Good, very good... Ah, what a keen blade.",
+    "speaker_en": "Elsa"
+  },
+  "55": {
+    "text": "Haah!",
+    "speaker_en": "Wilhelm"
+  },
+  "56": {
+    "text": "...Ghk!",
+    "speaker_en": "Elsa"
+  },
+  "57": {
+    "text": "I've taken your blade. You stand little chance without it. Will you surrender peacefully?",
+    "speaker_en": "Wilhelm"
+  },
+  "58": {
+    "speaker_en": "Elsa"
+  },
+  "59": {
+    "text": "Wilhelm, watch out! She's hiding a second blade!",
+    "speaker_en": "Subaru"
+  },
+  "60": {
+    "text": "Ghk?! Nngh!",
+    "speaker_en": "Elsa"
+  },
+  "61": {
+    "text": "Hah! You're persistent...!",
+    "speaker_en": "Wilhelm"
+  },
+  "62": {
+    "text": "I'm impressed. I didn't expect you to fend off that strike too...",
+    "speaker_en": "Elsa"
+  },
+  "63": {
+    "text": "You have my thanks, Master Subaru. She nearly had me.",
+    "speaker_en": "Wilhelm"
+  },
+  "64": {
+    "text": "Eh!? \nAmazing, how did you know that!?",
+    "speaker_en": "Ferris"
+  },
+  "65": {
+    "text": "Heh, leave it to me. I know all about her, whether I like it or not.",
+    "speaker_en": "Subaru"
+  },
+  "66": {
+    "text": "...It's rare for me, but I find myself a little irritated.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Tell Her to Quit",
+        "quote": "Give it up. You haven't got a shot now."
+      },
+      {
+        "i": 1,
+        "subject": "Taunt Her",
+        "quote": "Want me to annoy you even more?"
+      }
+    ]
+  },
+  "67": {
+    "text": "Oh, I wonder.",
+    "speaker_en": "Elsa"
+  },
+  "68": {
+    "text": "The great Bowel Hunter's running out of options, isn't she?",
+    "speaker_en": "Subaru"
+  },
+  "69": {
+    "text": "Hehe... Yes. This is even more delightful than I imagined.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Push Hard",
+        "quote": "She's out of tricks. Let's finish her in one go!"
+      },
+      {
+        "i": 1,
+        "subject": "Play It Safe",
+        "quote": "We're ahead if we watch for sneak attacks. Now let's close in and put her in check."
+      }
+    ]
+  },
+  "70": {
+    "text": "Alright, let’s go.",
+    "speaker_en": "Wilhelm"
+  },
+  "71": {
+    "text": "I suppose the odds have turned against me.",
+    "speaker_en": "Elsa"
+  },
+  "72": {
+    "speaker_en": "Subaru"
+  },
+  "73": {
+    "text": "Let's call it a day for now. Eventually, I'll carve open your bellies, too.",
+    "speaker_en": "Elsa"
+  },
+  "74": {
+    "text": "Take good care of your guts until we meet again.",
+    "speaker_en": "Elsa"
+  },
+  "75": {
+    "text": "I'll pass on that, don't you ever come back!",
+    "speaker_en": "Subaru"
+  },
+  "76": {
+    "text": "...She got away.",
+    "speaker_en": "Wilhelm"
+  },
+  "77": {
+    "text": "Elsa was gone, and the owners had fled. Subaru and the others stayed. Then a stranger came in..."
+  },
+  "78": {
+    "text": "—Inside the Loot House, Moonlight"
+  },
+  "79": {
+    "text": "Phew, I can finally treat you in peace. You both doing okay?",
+    "speaker_en": "Ferris"
+  },
+  "80": {
+    "text": "Barely, thanks to Master Subaru's timely advice. You have my thanks once again.",
+    "speaker_en": "Wilhelm"
+  },
+  "81": {
+    "text": "No, no, no! I'm the one who dragged you into this even though you had nothing to do with it.",
+    "speaker_en": "Subaru"
+  },
+  "82": {
+    "text": "I couldn't have done a single thing on my own. You really saved me. Thank you so much!",
+    "speaker_en": "Subaru"
+  },
+  "83": {
+    "text": "Hmm. I don't think this whole business was any of our concern by accident, you know.",
+    "speaker_en": "Ferris"
+  },
+  "84": {
+    "text": "They're on the other side, but even we couldn't turn a blind eye to that, now could we?",
+    "speaker_en": "Ferris"
+  },
+  "85": {
+    "text": "Indeed. Thanks to your information, we managed to avoid a serious situation.",
+    "speaker_en": "Wilhelm"
+  },
+  "86": {
+    "text": "...I don't really get it, but you two were mixed up in this insignia business after all.",
+    "speaker_en": "Subaru"
+  },
+  "87": {
+    "text": "Now, about that insignia...",
+    "speaker_en": "Wilhelm"
+  },
+  "88": {
+    "text": "That old man and the girl ran off and left it behind.",
+    "speaker_en": "Ferris"
+  },
+  "89": {
+    "text": "No sign they're coming back. I think we can take it as payment for saving their lives. Yeah!",
+    "speaker_en": "Subaru"
+  },
+  "90": {
+    "text": "By the way, Master Subaru. Who is the owner of this insignia...?",
+    "speaker_en": "Wilhelm"
+  },
+  "91": {
+    "text": "Oh, are those two back?",
+    "speaker_en": "Ferris"
+  },
+  "92": {
+    "text": "Wait, be careful! It might be Elsa coming back to kill us!",
+    "speaker_en": "Subaru"
+  },
+  "93": {
+    "speaker_en": "Subaru"
+  },
+  "94": {
+    "text": "Kill you? I wouldn't do anything that awful out of the blue.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "95": {
+    "text": "…",
+    "speaker_en": "Subaru"
+  },
+  "96": {
+    "text": "...Wh-What is it...?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "97": {
+    "speaker_en": "Subaru"
+  },
+  "98": {
+    "text": "...You're... all right...?",
+    "speaker_en": "Subaru"
+  },
+  "99": {
+    "text": "...Huh? You mean me?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "100": {
+    "text": "That's great! I'm so glad to see you!",
+    "speaker_en": "Subaru"
+  },
+  "101": {
+    "text": "Wh-Who are you? Have we met before...?",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Let It Go",
+        "quote": "That hardly matters! You're safe, and here we are, talking to each other!"
+      },
+      {
+        "i": 1,
+        "subject": "Feel Dejected",
+        "quote": "You really don't remember... I knew you wouldn't, but hearing you say it hurts."
+      }
+    ]
+  },
+  "102": {
+    "text": "...What are you talking about?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "103": {
+    "text": "Hey there, Lady Emilia! I'm glad you're safe.",
+    "speaker_en": "Ferris"
+  },
+  "104": {
+    "text": "Oh, Ferris! What are you doing here?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "105": {
+    "text": "Just as I thought. I'm glad we came to help.",
+    "speaker_en": "Wilhelm"
+  },
+  "106": {
+    "text": "Um, I don't understand any of this. What's going on?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "107": {
+    "text": "Subaru and the others had recovered the insignia when its owner, the silver-haired girl, appeared..."
+  },
+  "108": {
+    "text": "—Inside the Loot House, Moonlight"
+  },
+  "109": {
+    "text": "Okay, we got the insignia back. There's one thing I need to clear up, though.",
+    "speaker_en": "Subaru"
+  },
+  "110": {
+    "text": "Um, can I ask you something?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "111": {
+    "text": "Yes, yes! What can I do for you, Princess?",
+    "speaker_en": "Subaru"
+  },
+  "112": {
+    "text": "Ferris told me you were trying to get my insignia back from that girl...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "113": {
+    "text": "Look at you. You're all battered up... Why? Why would you go that far for me...?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "114": {
+    "text": "That's because I wanted to repay the favor.",
+    "speaker_en": "Subaru"
+  },
+  "115": {
+    "text": "Repay the favor... to me?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "116": {
+    "text": "Okay, okay, don't worry about it. You helped me out without ever knowing it.",
+    "speaker_en": "Subaru"
+  },
+  "117": {
+    "text": "Okay...? You can't just say something like that and expect me to understand...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "118": {
+    "text": "What did you wish to clarify, Master Subaru?",
+    "speaker_en": "Wilhelm"
+  },
+  "119": {
+    "text": "It might be a bit late to ask, but it's important to both me and her.",
+    "speaker_en": "Subaru"
+  },
+  "120": {
+    "text": "Oh? What is it meow?",
+    "speaker_en": "Ferris"
+  },
+  "121": {
+    "text": "I was looking for this insignia. But it seems like it's important to you and Ferris too, Wilhelm.",
+    "speaker_en": "Subaru"
+  },
+  "122": {
+    "text": "Hmm.",
+    "speaker_en": "Wilhelm"
+  },
+  "123": {
+    "text": "Just to check... Neither of you is going to take the insignia away from her, right?",
+    "speaker_en": "Subaru"
+  },
+  "124": {
+    "text": "...Meow.",
+    "speaker_en": "Ferris"
+  },
+  "125": {
+    "text": "Meow?",
+    "speaker_en": "Subaru"
+  },
+  "126": {
+    "text": "Hahaha!",
+    "speaker_en": "Ferris"
+  },
+  "127": {
+    "text": "...Huh? What? Did I say something that ridiculous?",
+    "speaker_en": "Subaru"
+  },
+  "128": {
+    "text": "I see. To you, Master Subaru, we're allies you drew in by using the insignia as bait.",
+    "speaker_en": "Wilhelm"
+  },
+  "129": {
+    "text": "Er... It's not like I doubt you two or anything...",
+    "speaker_en": "Subaru"
+  },
+  "130": {
+    "text": "Rest assured. We want the insignia to end up where you do, Master Subaru.",
+    "speaker_en": "Wilhelm"
+  },
+  "131": {
+    "text": "R-Really...?",
+    "speaker_en": "Subaru"
+  },
+  "132": {
+    "text": "I see... Right, that's that, then!",
+    "speaker_en": "Subaru"
+  },
+  "133": {
+    "text": "Huh?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "134": {
+    "text": "It took a while, but here's what you were looking for. It means a lot to you, right? Don't lose it again!",
+    "speaker_en": "Subaru"
+  },
+  "135": {
+    "text": "Ah, thank you...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "136": {
+    "text": "All right, that settles everything!",
+    "speaker_en": "Subaru"
+  },
+  "137": {
+    "text": "Hmm... I still have no idea why you went out of your way to help me, though...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "138": {
+    "text": "He's right, though. Please be careful, all right? It'd be a real disaster if that insignia went missing.",
+    "speaker_en": "Ferris",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask About Rank",
+        "quote": "Wait... Why are you being so formal with her?"
+      },
+      {
+        "i": 1,
+        "subject": "Probe Further",
+        "quote": "Oh? It sounds like you know what's going on."
+      }
+    ]
+  },
+  "139": {
+    "text": "Huh? Subaru, you really don't know who she is?",
+    "speaker_en": "Ferris"
+  },
+  "140": {
+    "text": "Who cares? It all worked out. And everyone lived happily ever after!",
+    "speaker_en": "Subaru"
+  },
+  "141": {
+    "text": "Hey, you're dodging the question, aren't you? Ferris isn't buying it!",
+    "speaker_en": "Ferris"
+  },
+  "142": {
+    "text": "Let's give them a moment. Master Subaru seems to have someone he wishes to speak to.",
+    "speaker_en": "Wilhelm"
+  },
+  "143": {
+    "text": "Hmm. Well, all right.",
+    "speaker_en": "Ferris"
+  },
+  "144": {
+    "speaker_en": "Subaru"
+  },
+  "145": {
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "146": {
+    "text": "Phew...\nI took quite a detour.\nBut I finally made it here.",
+    "speaker_en": "Subaru"
+  },
+  "147": {
+    "text": "My name is Natsuki Subaru!\nI finally achieved my goal!",
+    "speaker_en": "Subaru"
+  },
+  "148": {
+    "text": "...Subaru. I see. This insignia means so much to me. Thank you for getting it back.",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Get Flustered",
+        "quote": "H-Hearing you say my name... I'm more flustered than I expected."
+      },
+      {
+        "i": 1,
+        "subject": "Admire Her",
+        "quote": "That smile is blinding... Risking my life was worth it."
+      }
+    ]
+  },
+  "149": {
+    "text": "Really? Does it? You're so strange, you know.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "150": {
+    "text": "Anyway, listen. I, for one, made a huge contribution!",
+    "speaker_en": "Subaru"
+  },
+  "151": {
+    "text": "And you, the heroine, are the one I helped!",
+    "speaker_en": "Subaru"
+  },
+  "152": {
+    "text": "So I deserve a little reward, don't you think? Don't you?!",
+    "speaker_en": "Subaru"
+  },
+  "153": {
+    "text": "...Of course. As long as it's something I can do.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "154": {
+    "speaker_en": "Wilhelm"
+  },
+  "155": {
+    "text": "Oh my...?",
+    "speaker_en": "Ferris"
+  },
+  "156": {
+    "text": "Well then, I have one wish. One and only one. And my wish is—",
+    "speaker_en": "Subaru"
+  },
+  "157": {
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "158": {
+    "text": "Hehe.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "159": {
+    "text": "—Emilia",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "160": {
+    "text": "Huh...?",
+    "speaker_en": "Subaru"
+  },
+  "161": {
+    "text": "My name is Emilia.\nJust Emilia.",
+    "speaker_en": "Emilia"
+  },
+  "162": {
+    "text": "Thank you, Subaru. Thank you for helping me.",
+    "speaker_en": "Emilia"
+  },
+  "163": {
+    "text": "Heh. How refreshing. Now I can say it really was worth risking our necks.",
+    "speaker_en": "Wilhelm"
+  },
+  "164": {
+    "text": "Selfless, or whatever you call it... Even Ferris is surprised.",
+    "speaker_en": "Ferris"
+  },
+  "165": {
+    "text": "(After all the pain, the despair, the hurt, and fighting for my life...)",
+    "speaker_en": "Subaru"
+  },
+  "166": {
+    "text": "(And all I get is her name and one smile—)",
+    "speaker_en": "Subaru"
+  },
+  "167": {
+    "text": "Man... what a bad deal.",
+    "speaker_en": "Subaru"
+  },
+  "168": {
+    "text": "Was it really that dangerous?! ...Why would you go that far for me?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "169": {
+    "text": "Subaru, did you really try to get the insignia back without knowing a thing about it?",
+    "speaker_en": "Ferris"
+  },
+  "170": {
+    "text": "I... still don't think I've ever met you before...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "171": {
+    "text": "Indeed. It's essential to keep our guard up here.",
+    "speaker_en": "Wilhelm"
+  },
+  "172": {
+    "text": "You certainly have the leeway to chatter so lightly.",
+    "speaker_en": "Elsa"
+  },
+  "173": {
+    "text": "Lovely. You've got guts, don't you? Let me have a look at them. That's what I do best.",
+    "speaker_en": "Elsa"
+  },
+  "174": {
+    "text": "That's just because you understand your own limits, right? So there's nothing to be ashamed of.",
+    "speaker_en": "Ferris"
+  },
+  "175": {
+    "text": "You're awfully confident in your own judgment. Hearing you say that actually hurts a little.",
+    "speaker_en": "Elsa"
+  },
+  "45173": {
+    "text": "—Urgh!?",
+    "speaker_en": "Subaru"
+  }
+}

@@ -175,7 +175,7 @@ export class TMPText {
     this.full = '';
   }
 
-  // a line is a container of BitmapText runs (one per <color> span)
+  // a line is a container of BitmapText runs (one per style/<color> span)
   row(i) {
     while (this.rows.length <= i) {
       const r = new PIXI.Container();
@@ -195,27 +195,85 @@ export class TMPText {
     if (this.lay) this.reveal(this.shown ?? Infinity);
   }
 
-  data() { return PIXI.BitmapFont.available[this.font]; }
-
-  wrap(text, size) {
-    const f = this.data();
-    const scale = size / f.size;
-    const lines = [];
-    for (const para of text.split('\n')) {
-      let line = '', w = 0;
-      for (const ch of para) {
-        const adv = (f.chars[ch.codePointAt(0)]?.xAdvance ?? f.size) * scale;
-        if (this.c.m_enableWordWrapping && w + adv > this.w && line) {
-          // kinsoku: don't start a line with closing punctuation
-          if ('、。」』）！？…ー'.includes(ch)) { line += ch; w += adv; continue; }
-          lines.push(line); line = ''; w = 0;
-        }
-        line += ch; w += adv;
-      }
-      lines.push(line);
-    }
-    return lines;
+  fontFor(bold) {
+    return bold && this.font === 'FOT-NewRodinProN-DB' ? 'FOT-NewRodinProN-B' : this.font;
   }
+
+  data(bold = false) { return PIXI.BitmapFont.available[this.fontFor(bold)]; }
+
+  _wrap(text, size) {
+    const base = this.data();
+    const ls = this.c.m_characterSpacing || 0;
+    const advOf = (ch, idx = -1) => {
+      const f = (idx >= 0 && (this.styles?.[idx] & 1)) ? this.data(true) : base;
+      return (f.chars[ch.codePointAt(0)]?.xAdvance ?? f.size) * (size / f.size);
+    };
+    const lines = [], maps = [];
+    let ci = 0;
+    for (const para of text.split('\n')) {
+      if (!this.c.m_enableWordWrapping) {
+        const chars = [...para];
+        lines.push(para);
+        maps.push(chars.map((_, k) => ci + k));
+        ci += chars.length;
+        continue;
+      }
+      let line = [], map = [], w = 0, justWrapped = false;
+      const pushLine = () => {
+        while (line.length && /^[ \t　]$/.test(line.at(-1))) { line.pop(); map.pop(); }
+        lines.push(line.join(''));
+        maps.push(map);
+        line = []; map = []; w = 0;
+      };
+      const appendChar = (ch, idx) => {
+        const adv = advOf(ch, idx) + (line.length ? ls : 0);
+        line.push(ch); map.push(idx); w += adv;
+      };
+      const tokens = para.match(/[A-Za-z0-9\u00C0-\u024F'’"“”.,!?;:()\-]+|[ \t　]+|./gu) || [];
+      for (const tok of tokens) {
+        const chars = [...tok];
+        const isSpace = /^[ \t　]+$/.test(tok);
+        if (isSpace) {
+          if (justWrapped) { ci += chars.length; continue; }
+          const tokW = chars.reduce((s, ch, k) => s + advOf(ch, ci + k), 0) + ls * Math.max(0, chars.length - (line.length ? 0 : 1));
+          if (this.w > 0 && line.length && w + tokW > this.w) {
+            pushLine(); justWrapped = true; ci += chars.length; continue;
+          }
+          for (const ch of chars) appendChar(ch, ci++);
+          continue;
+        }
+        if (chars.length === 1) {
+          const ch = chars[0];
+          const adv = advOf(ch, ci) + (line.length ? ls : 0);
+          if (this.w > 0 && line.length && w + adv > this.w) {
+            if ('、。」』）！？…ー'.includes(ch)) { appendChar(ch, ci++); continue; }
+            pushLine(); justWrapped = false;
+          }
+          justWrapped = false;
+          appendChar(ch, ci++);
+          continue;
+        }
+        const tokW = chars.reduce((s, ch, k) => s + advOf(ch, ci + k), 0) + ls * Math.max(0, chars.length - (line.length ? 0 : 1));
+        if (this.w > 0 && line.length && w + tokW > this.w) {
+          pushLine(); justWrapped = false;
+        }
+        justWrapped = false;
+        if (this.w > 0 && !line.length && tokW > this.w) {
+          for (const ch of chars) {
+            const adv = advOf(ch, ci) + (line.length ? ls : 0);
+            if (line.length && w + adv > this.w) pushLine();
+            appendChar(ch, ci++);
+          }
+        } else {
+          for (const ch of chars) appendChar(ch, ci++);
+        }
+      }
+      pushLine();
+    }
+    return { lines, maps };
+  }
+
+  wrap(text, size) { return this._wrap(text, size).lines; }
 
   // TMP metrics, checked against the recordings (1009 line 4: 3 lines at size ~36, pitch
   // 27.5px of 814): the line advance is (face lineHeight + m_lineSpacing) in font units,
@@ -224,41 +282,53 @@ export class TMPText {
   layout(text) {
     const auto = this.c.m_enableAutoSizing;
     let size = (auto ? this.c.m_fontSizeMax : this.c.m_fontSize) || this.c.m_fontSizeBase || 36;
-    const min = auto ? this.c.m_fontSizeMin : size;
+    const min = (auto || (this.c.m_enableWordWrapping && this.h > 0 && this.c.m_fontSizeMin))
+      ? Math.min(size, this.c.m_fontSizeMin || 20)
+      : size;
     const f = this.data();
     const ls = this.c.m_characterSpacing || 0;
-    const lineW = (l, sz) => this.measure(l, sz) + ls * Math.max(0, [...l].length - 1);
+    const lineW = (l, sz, map) => this.measure(l, sz, map) + ls * Math.max(0, [...l].length - 1);
     const fitW = (this.c.m_ellipsis || auto) && this.w > 0;
-    let lines;
     for (;;) {
-      lines = this.wrap(text, size);
+      let { lines, maps } = this._wrap(text, size);
       const lh = (f.lineHeight + (this.c.m_lineSpacing || 0)) * (size / f.size);
       const hOk = (lines.length - 1) * lh + size <= this.h + 0.5;
-      const wOk = !fitW || lines.every(l => lineW(l, size) <= this.w + 0.5);
+      const wOk = !fitW || lines.every((l, idx) => lineW(l, size, maps[idx]) <= this.w + 0.5);
       if ((hOk && wOk) || size <= min) {
         if (this.c.m_ellipsis && !wOk) {
-          lines = lines.map(l => {
-            if (lineW(l, size) <= this.w + 0.5) return l;
+          lines = lines.map((l, idx) => {
+            if (lineW(l, size, maps[idx]) <= this.w + 0.5) return l;
             const chars = [...l];
-            while (chars.length > 1 && lineW(chars.join('') + '…', size) > this.w + 0.5) chars.pop();
+            while (chars.length > 1 && lineW(chars.join('') + '…', size, maps[idx].slice(0, chars.length)) > this.w + 0.5) chars.pop();
+            maps[idx] = [...maps[idx].slice(0, chars.length), -1];
             return chars.join('') + '…';
           });
         }
-        return { size, lines, lh };
+        return { size, lines, maps, lh };
       }
       size -= 0.25;
     }
   }
 
   // set the whole text (layout is computed from the full line so typing doesn't reflow)
-  // supports TMP's <color=#rrggbb>...</color>; layout runs on the plain text
+  // supports TMP <color=#rrggbb>, <i>/<em>, <b>/<strong>; layout runs on plain text
   set(text) {
     this.colors = [];
-    let plain = '', stack = [];
-    for (const m of text.matchAll(/<color=#?([0-9a-fA-F]{6})[0-9a-fA-F]{0,2}>|<\/color>|([^<]+|<)/g)) {
+    this.styles = [];
+    let plain = '', stack = [], bold = 0, italic = 0;
+    const tagRe = /<color=#?([0-9a-fA-F]{6})[0-9a-fA-F]{0,2}>|<\/color>|<(b|strong|i|em)>|<\/(b|strong|i|em)>|([^<]+|<)/gi;
+    for (const m of text.matchAll(tagRe)) {
       if (m[1]) stack.push(parseInt(m[1], 16));
-      else if (m[0] === '</color>') stack.pop();
-      else for (const ch of m[2]) { plain += ch; if (ch !== '\n') this.colors.push(stack.at(-1) ?? null); }
+      else if (m[0].toLowerCase() === '</color>') stack.pop();
+      else if (m[2]) { const tag = m[2].toLowerCase(); if (tag === 'b' || tag === 'strong') bold++; else italic++; }
+      else if (m[3]) { const tag = m[3].toLowerCase(); if (tag === 'b' || tag === 'strong') bold = Math.max(0, bold - 1); else italic = Math.max(0, italic - 1); }
+      else for (const ch of m[4]) {
+        plain += ch;
+        if (ch !== '\n') {
+          this.colors.push(stack.at(-1) ?? null);
+          this.styles.push((bold ? 1 : 0) | (italic ? 2 : 0));
+        }
+      }
     }
     text = plain;
     this.full = text;
@@ -268,7 +338,7 @@ export class TMPText {
 
   // show the first n characters (typewriter); returns how many are visible
   reveal(n) {
-    const { size, lines, lh } = this.lay;
+    const { size, lines, maps, lh } = this.lay;
     const al = this.c.m_textAlignment || 257;
     const v = al & 0xff00, hz = al & 0xff;
     const totalH = (lines.length - 1) * lh + size;
@@ -279,25 +349,32 @@ export class TMPText {
       const row = this.row(i);
       const vis = left > 0 ? [...l].slice(0, left) : [];
       left -= [...l].length;
-      // split the visible part into runs of one colour
+      // split the visible part into runs of one colour + style
       const runs = [];
       vis.forEach((ch, j) => {
-        const c = this.colors[ci + j] ?? this.tint;
-        if (runs.length && runs.at(-1).c === c) runs.at(-1).t += ch; else runs.push({ c, t: ch });
+        const idx = maps?.[i]?.[j] ?? (ci + j);
+        const c = (idx >= 0 ? this.colors[idx] : null) ?? this.tint;
+        const st = idx >= 0 ? (this.styles?.[idx] || 0) : 0;
+        const b = Boolean(st & 1), it = Boolean(st & 2);
+        const last = runs.at(-1);
+        if (last && last.c === c && last.b === b && last.it === it) last.t += ch;
+        else runs.push({ c, b, it, t: ch });
       });
-      ci += [...l].length;
       const ls = this.c.m_characterSpacing || 0;
-      const w = this.measure(l, size) + ls * Math.max(0, [...l].length - 1);   // align by the full line so typing doesn't slide
+      const w = this.measure(l, size, maps?.[i]) + ls * Math.max(0, [...l].length - 1);   // align by the full line so typing doesn't slide
+      ci += [...l].length;
       let x = hz === 2 ? (this.w - w) / 2 : hz === 4 ? this.w - w : 0;
       runs.forEach((r, k) => {
         const bt = this.run(row, k);
+        bt.fontName = this.fontFor(r.b);
         bt.fontSize = size;
-        bt.letterSpacing = this.c.m_characterSpacing || 0;
+        bt.letterSpacing = ls;
         bt.text = r.t;
         bt.tint = r.c;
+        bt.skew.x = r.it ? -0.19 : 0;
         bt.x = x;
         bt.visible = true;
-        x += this.measure(r.t, size) + bt.letterSpacing * [...r.t].length;
+        x += this.measure(r.t, size, r.b) + ls * [...r.t].length;
       });
       for (let k = runs.length; k < row.children.length; k++) row.children[k].visible = false;
       row.y = top + i * lh;
@@ -307,14 +384,28 @@ export class TMPText {
     return Math.min(n, this.length);
   }
 
-  measure(s, size) {
-    const f = this.data();
+  measure(s, size, styleRef = false) {
+    const base = this.data();
+    if (Array.isArray(styleRef)) {
+      let w = 0, k = 0;
+      for (const ch of s) {
+        const idx = styleRef[k++];
+        const f = (idx >= 0 && (this.styles?.[idx] & 1)) ? this.data(true) : base;
+        w += (f.chars[ch.codePointAt(0)]?.xAdvance ?? f.size) * (size / f.size);
+      }
+      return w;
+    }
+    const f = this.data(Boolean(styleRef));
     let w = 0;
     for (const ch of s) w += f.chars[ch.codePointAt(0)]?.xAdvance ?? f.size;
     return w * (size / f.size);
   }
 
-  get length() { return this.full.replace(/\n/g, '').length; }
+  get length() {
+    return this.lay
+      ? this.lay.lines.reduce((s, l) => s + [...l].length, 0)
+      : [...this.full.replace(/\n/g, '')].length;
+  }
 }
 
 // ---- UI animation clips (tools/extract_ui_anims.py) --------------------------

@@ -86,7 +86,7 @@ export class Backlog {
     ic.width = ic.height = 60;
     ic.position.set(1.6, 5.5 - 29.2);
     const title = new TMPText(this.style.close, 170, 46);
-    title.set('閉じる');
+    title.set('Close');
     title.view.position.set(1.6 - 85, 5.5 + 24 - 23);
     btn.addChild(base, ic, title.view);
     this.frame.addChild(btn);

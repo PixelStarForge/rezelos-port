@@ -1,0 +1,408 @@
+{
+  "1": {
+    "text": "Subaru leaves the Appa stand to look around town for answers. Nobody has time for a clueless kid with no money..."
+  },
+  "2": {
+    "text": "—Backstreets of the capital, Day"
+  },
+  "3": {
+    "text": "This isn't how it's supposed to go! Wasn't I summoned to another world?! And if that's what this is...",
+    "speaker_en": "Subaru"
+  },
+  "4": {
+    "text": "Where's the beautiful girl who summoned me?! Did she just dump me here? That's dereliction of duty!",
+    "speaker_en": "Subaru"
+  },
+  "5": {
+    "text": "Oh, is she finally here?! The beautiful girl who summoned me—",
+    "speaker_en": "Subaru"
+  },
+  "6": {
+    "text": "The hell are you mumbling about?",
+    "speaker_en": "Short Thug"
+  },
+  "7": {
+    "text": "If you don't wanna get hurt, hand over whatever you got.",
+    "speaker_en": "Scrawny Thug"
+  },
+  "8": {
+    "text": "Crap, an unskippable event.",
+    "speaker_en": "Subaru"
+  },
+  "9": {
+    "text": "Out of the way, out of the wayyy!",
+    "speaker_en": "Blonde-Haired Girl"
+  },
+  "10": {
+    "text": "Huh?",
+    "speaker_en": "Everyone"
+  },
+  "12": {
+    "text": "Someone's coming! I don't know who it is, but—",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Call out",
+        "quote": "H-Hold on a second! Please!"
+      },
+      {
+        "i": 1,
+        "subject": "Hope for help",
+        "quote": "What if that's the beautiful girl who summoned me, for real this time?!"
+      }
+    ]
+  },
+  "13": {
+    "text": "Huh? Summoned? I dunno what you're talking about, but I'm busy!",
+    "speaker_en": "Blonde-Haired Girl"
+  },
+  "14": {
+    "text": "Sorry! Hang in there!",
+    "speaker_en": "Blonde-Haired Girl"
+  },
+  "16": {
+    "text": "—Wait, what?! Seriously?!",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "speaker_en": "Everyone"
+  },
+  "18": {
+    "text": "...Any chance that took the wind out of your sails and you've changed your minds?",
+    "speaker_en": "Subaru"
+  },
+  "19": {
+    "text": "If anything, that just ruined our mood.",
+    "speaker_en": "Burly Thug"
+  },
+  "20": {
+    "text": "Figures.",
+    "speaker_en": "Subaru"
+  },
+  "21": {
+    "text": "(Easy, Natsuki Subaru. Since time immemorial, people summoned to other worlds have had superpowers...)",
+    "speaker_en": "Subaru"
+  },
+  "22": {
+    "text": "I'll mow you down! Your XP'll pave the way to my glorious future!",
+    "speaker_en": "Subaru"
+  },
+  "23": {
+    "text": "I don't know what you're babbling about, but I know you're making fun of us. I'm gonna beat you to death!",
+    "speaker_en": "Burly Thug",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Act tough",
+        "quote": "That's my line... I'll make you regret this!"
+      },
+      {
+        "i": 1,
+        "subject": "Get cocky",
+        "quote": "I feel like gravity here is a tenth of what it is back home, or something!"
+      }
+    ]
+  },
+  "24": {
+    "text": "Gwah!",
+    "speaker_en": "Burly Thug"
+  },
+  "25": {
+    "text": "First time I've punched somebody! Ow, that hurt more than I thought. Go again!",
+    "speaker_en": "Subaru"
+  },
+  "26": {
+    "text": "Gueh!!",
+    "speaker_en": "Short Thug"
+  },
+  "27": {
+    "text": "Guess I am overpowered in this world after all! With adrenaline pumping like crazy, this is in the baaaag—",
+    "speaker_en": "Subaru"
+  },
+  "28": {
+    "text": "You've got a lot of nerve!",
+    "speaker_en": "Scrawny Thug"
+  },
+  "30": {
+    "text": "I'm sorry this is all my fault please forgive me and please please spare my life—!",
+    "speaker_en": "Subaru"
+  },
+  "31": {
+    "text": "You think we're gonna forgive you just because you bow your head?!",
+    "speaker_en": "Scrawny Thug"
+  },
+  "32": {
+    "text": "Gwah! Gyaaaah!",
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "Hmph. Now you've done it.",
+    "speaker_en": "Burly Thug"
+  },
+  "34": {
+    "text": "You think this is a game? I'll kill you!",
+    "speaker_en": "Short Thug"
+  },
+  "35": {
+    "text": "Don't expect it to be a quick death!",
+    "speaker_en": "Scrawny Thug"
+  },
+  "36": {
+    "text": "Giah! Guh! Gaaaaah!",
+    "speaker_en": "Subaru"
+  },
+  "37": {
+    "text": "(This is bad, bad, bad...! This seriously hurts, this is bad...)",
+    "speaker_en": "Subaru"
+  },
+  "38": {
+    "text": "(No way, am I done for here? In a place like this, before I've even done anything...)",
+    "speaker_en": "Subaru"
+  },
+  "39": {
+    "text": "(Anything—)",
+    "speaker_en": "Subaru"
+  },
+  "40": {
+    "text": "That's far enough, you crooks."
+  },
+  "41": {
+    "speaker_en": "Subaru"
+  },
+  "43": {
+    "text": "What we stole...?",
+    "speaker_en": "Burly Thug"
+  },
+  "44": {
+    "text": "Please, that thing's precious to me. I'd let anything else go, but I have to get that back!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "45": {
+    "text": "Be good and hand it over.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "46": {
+    "text": "You didn't come here to save this guy?",
+    "speaker_en": "Burly Thug"
+  },
+  "47": {
+    "text": "...What strange clothes. If you're asking whether I know him, the answer is no.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "48": {
+    "text": "Th-Then you've got the wrong guys! If someone stole from you, try the blonde brat from earlier!",
+    "speaker_en": "Burly Thug"
+  },
+  "49": {
+    "text": "Yeah. That way! She ran off that way!",
+    "speaker_en": "Short Thug"
+  },
+  "50": {
+    "text": "...You seem to be telling the truth. I'd better hurry after her.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "51": {
+    "text": "The silver-haired girl learns the thugs had no part in the theft. She starts to leave, then turns back..."
+  },
+  "52": {
+    "text": "—Backstreets of the capital, Day"
+  },
+  "53": {
+    "text": "...Still, I can't just walk away from this.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "54": {
+    "text": "Gwaaaaaah!",
+    "speaker_en": "Short Thug"
+  },
+  "55": {
+    "text": "Magic...!",
+    "speaker_en": "Subaru"
+  },
+  "56": {
+    "text": "Now you've... gone and done it.",
+    "speaker_en": "Scrawny Thug",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Count foes",
+        "quote": "She took down one! But there are still—"
+      },
+      {
+        "i": 1,
+        "subject": "Watch magic",
+        "quote": "That's less flashy than I expected for real magic..."
+      }
+    ]
+  },
+  "57": {
+    "text": "This is no time to space out! You'll be in danger if you stay there.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "58": {
+    "text": "Damn you...! Don't think you're getting away with this!",
+    "speaker_en": "Scrawny Thug"
+  },
+  "59": {
+    "text": "Mage, noble, who cares?! You're dead! You think you can take the two of us?!",
+    "speaker_en": "Scrawny Thug"
+  },
+  "60": {
+    "text": "—Well, would two-on-two make it a fair fight?"
+  },
+  "62": {
+    "text": "You don't mean... You're a spirit arts user!",
+    "speaker_en": "Scrawny Thug",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Watch the cat",
+        "quote": "Huh? Where'd that cat come from? Wait, did it just talk?!"
+      },
+      {
+        "i": 1,
+        "subject": "Eye the thugs",
+        "quote": "Why are those guys scared stiff? Is that cat actually dangerous?!"
+      }
+    ]
+  },
+  "63": {
+    "text": "He's a very, very powerful spirit. You shouldn't underestimate him, either.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "64": {
+    "text": "...You guys, if you back off right now, I won't chase you. Decide quickly. I'm in a hurry.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "65": {
+    "text": "Damn bitch! You won't get off so easy next time!",
+    "speaker_en": "Scrawny Thug"
+  },
+  "66": {
+    "text": "Touch her and I'll curse your line for generations. Though I suppose it'll end with you.",
+    "speaker_en": "Talking Kitten"
+  },
+  "67": {
+    "text": "Eep...! Y-You'll pay for this—!!",
+    "speaker_en": "The Three Thugs"
+  },
+  "68": {
+    "text": "You saved me. Tha—",
+    "speaker_en": "Subaru"
+  },
+  "69": {
+    "text": "Stay there. Are you with those men?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "70": {
+    "text": "Wh—",
+    "speaker_en": "Subaru"
+  },
+  "71": {
+    "text": "See? You looked away. You've got something to hide. Looks like I was right about you.",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Stammer",
+        "quote": "What?! You got it all wrong, I just...!"
+      },
+      {
+        "i": 1,
+        "subject": "Try an excuse",
+        "quote": "What?! I mean, what do you expect a guy to do when a pretty girl looks right at him...?"
+      }
+    ]
+  },
+  "72": {
+    "text": "Well, you can tell how cute my daughter is. You've got a good eye, too.",
+    "speaker_en": "Talking Kitten"
+  },
+  "73": {
+    "text": "Puck, be quiet.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "74": {
+    "text": "You know the kid who stole my insignia, don't you?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "75": {
+    "text": "No, sorry, I don't know a single thing about that, not even a tiny bit.",
+    "speaker_en": "Subaru"
+  },
+  "76": {
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "77": {
+    "speaker_en": "Subaru"
+  },
+  "78": {
+    "text": "Wait, really? Don't tell me I came all the way back here for nothing...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "79": {
+    "text": "Thanks for saving me. I should do something to repay you, but... you're in a hurry, right?",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "You ought to go after the thief while you still can...",
+    "speaker_en": "Subaru"
+  },
+  "81": {
+    "text": "Ah, that's what happens when you try to get up too soon...",
+    "speaker_en": "Talking Kitten"
+  },
+  "82": {
+    "text": "So... what should we do?",
+    "speaker_en": "Talking Kitten"
+  },
+  "83": {
+    "text": "It's none of our business. He's not dying or anything. We'll just leave him be.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "84": {
+    "text": "Really?",
+    "speaker_en": "Talking Kitten"
+  },
+  "85": {
+    "text": "Really!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "86": {
+    "text": "You say that, but you're going to help, aren't you?",
+    "speaker_en": "Talking Kitten"
+  },
+  "87": {
+    "text": "I am not! I'm definitely, absolutely not going to help him at all!!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "88": {
+    "text": "(...She's crazy cute when she's mad, too. Fantasy worlds really deliver...)",
+    "speaker_en": "Subaru"
+  },
+  "89": {
+    "text": "Yep, just a boy being a boy. Not a hint of malice.",
+    "speaker_en": "Talking Kitten"
+  },
+  "90": {
+    "text": "If you look at me like that, you'll make me blush.",
+    "speaker_en": "Talking Kitten"
+  },
+  "91": {
+    "text": "Still want to fight? Take your friend and get out of here!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "92": {
+    "text": "Gwah!!",
+    "speaker_en": "Short Thug"
+  },
+  "93": {
+    "text": "Good thing I practiced all those fights in my head. Next!",
+    "speaker_en": "Subaru"
+  },
+  "94": {
+    "text": "I ain't waitin' around just 'cause you asked! I'm busy too, can't ya tell by lookin'!",
+    "speaker_en": "Blonde-Haired Girl"
+  }
+}

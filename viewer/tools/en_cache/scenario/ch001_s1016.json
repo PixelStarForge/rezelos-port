@@ -1,0 +1,1019 @@
+{
+  "1": {
+    "text": "The flowers are growing well. With the bed in order, Subaru agrees to go into town for groceries."
+  },
+  "2": {
+    "text": "—Main hall at Crusch's manor, Day"
+  },
+  "3": {
+    "text": "And that's the whole list. Think you can handle all that?",
+    "speaker_en": "Ferris"
+  },
+  "4": {
+    "text": "Hmm... That's a fair bit, but I'll manage.",
+    "speaker_en": "Subaru"
+  },
+  "5": {
+    "text": "Ferris. Mr. Subaru. Is something the matter?",
+    "speaker_en": "Wilhelm"
+  },
+  "6": {
+    "text": "Oh, Old Man Wil! I asked Subaru to do the shopping, but it might be a lot to carry.",
+    "speaker_en": "Ferris"
+  },
+  "7": {
+    "text": "No, no, this much is fine. I'll just need to think of a way to carry it.",
+    "speaker_en": "Subaru"
+  },
+  "8": {
+    "text": "I see. May I see the list, Mr. Subaru?",
+    "speaker_en": "Wilhelm"
+  },
+  "9": {
+    "text": "Quite right. It would be a lot to carry on your own.",
+    "speaker_en": "Wilhelm"
+  },
+  "10": {
+    "text": "See?",
+    "speaker_en": "Ferris"
+  },
+  "11": {
+    "text": "Very well. If you are amenable, Mr. Subaru, I shall accompany you.",
+    "speaker_en": "Wilhelm"
+  },
+  "12": {
+    "text": "Really? That's great! I'd be really grateful...",
+    "speaker_en": "Subaru"
+  },
+  "13": {
+    "text": "Certainly. I owe you one for all your help with the flower beds, after all.",
+    "speaker_en": "Wilhelm",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Accept help",
+        "quote": "You're making it sound like more than it was. But I'd be grateful for the help!"
+      },
+      {
+        "i": 1,
+        "subject": "Praise his help",
+        "quote": "I hate to admit it, but I was a little stuck. With you along, Wilhelm, it'll be a breeze!"
+      }
+    ]
+  },
+  "14": {
+    "text": "Well then, Old Man Wil, I'll leave it to you and Subaru.",
+    "speaker_en": "Ferris"
+  },
+  "15": {
+    "text": "Of course. Shall we be off, Mr. Subaru?",
+    "speaker_en": "Wilhelm"
+  },
+  "16": {
+    "text": "Got it. I'll be back, Ferris.",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "text": "All right! Take care, you two!",
+    "speaker_en": "Ferris"
+  },
+  "18": {
+    "text": "Old Man Wil volunteered, though. Never thought I'd see that. Maybe he's taken a liking to you, Subaru?",
+    "speaker_en": "Ferris"
+  },
+  "19": {
+    "text": "Wilhelm van Astrea, the Sword Demon.",
+    "speaker_en": "Ferris"
+  },
+  "20": {
+    "text": "If you've caught his eye, Subaru, maybe you're a handful in more ways than one.",
+    "speaker_en": "Ferris"
+  },
+  "21": {
+    "text": "—Commercial district, Day"
+  },
+  "22": {
+    "text": "Buy this, this, and this... Right, that's the last of it.",
+    "speaker_en": "Subaru"
+  },
+  "23": {
+    "text": "Indeed. We finished sooner than I expected.",
+    "speaker_en": "Wilhelm"
+  },
+  "24": {
+    "text": "Thanks to you, Wilhelm. On my own, I'd still be walking in circles.",
+    "speaker_en": "Subaru"
+  },
+  "25": {
+    "text": "I'm glad I could help. Shall we go back?",
+    "speaker_en": "Wilhelm"
+  },
+  "26": {
+    "text": "—Outskirts of the capital, Day"
+  },
+  "27": {
+    "text": "Huh? Something feels different around here...",
+    "speaker_en": "Subaru"
+  },
+  "28": {
+    "text": "Indeed. The slums begin just across this street. It's almost another town altogether.",
+    "speaker_en": "Wilhelm"
+  },
+  "29": {
+    "text": "The slums...",
+    "speaker_en": "Subaru"
+  },
+  "30": {
+    "speaker_en": "Subaru"
+  },
+  "31": {
+    "text": "Mr. Subaru? Is something the matter?",
+    "speaker_en": "Wilhelm"
+  },
+  "32": {
+    "text": "Ah, no, nothing...",
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "(The slums. That's where the loot house is. Or where it was. After all, the time I spent there—)",
+    "speaker_en": "Subaru"
+  },
+  "34": {
+    "text": "(I remember it so clearly. It just doesn't add up. How can I remember time that hasn't happened?)",
+    "speaker_en": "Subaru"
+  },
+  "35": {
+    "text": "(Because if it had really happened, I'd be... I'd be dead—)",
+    "speaker_en": "Subaru"
+  },
+  "36": {
+    "text": "Mr. Subaru?",
+    "speaker_en": "Wilhelm"
+  },
+  "37": {
+    "text": "...Wilhelm, do you mind if I go into the slums? There's somewhere I need to stop.",
+    "speaker_en": "Subaru"
+  },
+  "38": {
+    "text": "The slums? I am rather reluctant to agree to that...",
+    "speaker_en": "Wilhelm"
+  },
+  "39": {
+    "text": "...Please.",
+    "speaker_en": "Subaru"
+  },
+  "40": {
+    "text": "...Very well. Shall I go with you?",
+    "speaker_en": "Wilhelm"
+  },
+  "41": {
+    "text": "Well, that's... I'm sorry.",
+    "speaker_en": "Subaru"
+  },
+  "42": {
+    "text": "Then we'll meet here in half an hour. It's still light, but do be careful.",
+    "speaker_en": "Wilhelm"
+  },
+  "43": {
+    "text": "O-Okay. I'll be right back.",
+    "speaker_en": "Subaru"
+  },
+  "44": {
+    "text": "Thinking of the silver-haired girl, Subaru heads to the loot house. He finds the place ransacked."
+  },
+  "45": {
+    "text": "—Loot house, Day"
+  },
+  "46": {
+    "text": "I finally made it... What the hell happened here...?",
+    "speaker_en": "Subaru"
+  },
+  "47": {
+    "text": "The whole place is trashed. What happened in here—",
+    "speaker_en": "Subaru"
+  },
+  "48": {
+    "text": "——C-could it be...",
+    "speaker_en": "Subaru"
+  },
+  "49": {
+    "speaker_en": "Subaru"
+  },
+  "50": {
+    "text": "Did it really happen? If it wasn't a dream, their bodies might still be...",
+    "speaker_en": "Subaru"
+  },
+  "51": {
+    "text": "—!?",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Startle",
+        "quote": "Whoa?!"
+      },
+      {
+        "i": 1,
+        "subject": "Stay on guard",
+        "quote": "Is someone there?!"
+      }
+    ]
+  },
+  "52": {
+    "text": "Wh-What was that...? Something fell over, that's all...",
+    "speaker_en": "Subaru"
+  },
+  "53": {
+    "text": "Of course. Think how much time's gone by. It was a dream, that's all.",
+    "speaker_en": "Subaru"
+  },
+  "54": {
+    "text": "Maybe some thief trashed the place. Ha. A thief breaking into a loot house. How's that for irony?",
+    "speaker_en": "Subaru"
+  },
+  "55": {
+    "text": "Ha, ha, ha...",
+    "speaker_en": "Subaru"
+  },
+  "56": {
+    "speaker_en": "Subaru"
+  },
+  "57": {
+    "text": "Nothing here. No one here. That ought to make me feel better, right? So why am I still so worked up?",
+    "speaker_en": "Subaru"
+  },
+  "58": {
+    "text": "Damn it! What is this!",
+    "speaker_en": "Subaru"
+  },
+  "59": {
+    "text": "Wait, what? That floorboard made a weird noise... Does it come loose?",
+    "speaker_en": "Subaru"
+  },
+  "60": {
+    "text": "...Stop. Don't do anything, Subaru. If you walk away now, it'll all be over.",
+    "speaker_en": "Subaru"
+  },
+  "61": {
+    "text": "I could just leave it at that, but...!",
+    "speaker_en": "Subaru"
+  },
+  "62": {
+    "text": "Damn it! Am I an idiot? Yeah, I am. Fine, fine!",
+    "speaker_en": "Subaru"
+  },
+  "63": {
+    "text": "All right, I'll do it already!",
+    "speaker_en": "Subaru"
+  },
+  "64": {
+    "text": "This...",
+    "speaker_en": "Subaru"
+  },
+  "65": {
+    "text": "It's Felt's insignia... What's it doing here?",
+    "speaker_en": "Subaru"
+  },
+  "66": {
+    "text": "Under the floorboards... Someone hid it. Who? Why?",
+    "speaker_en": "Subaru"
+  },
+  "67": {
+    "text": "...Did Felt hide it so no one could take it? So <i>who</i> couldn't take it?",
+    "speaker_en": "Subaru"
+  },
+  "68": {
+    "text": "——!",
+    "speaker_en": "Subaru"
+  },
+  "69": {
+    "text": "It wasn't a dream, was it? If that's true, how am I still here...?",
+    "speaker_en": "Subaru"
+  },
+  "70": {
+    "text": "...Why's this thing in my hands now, of all times?",
+    "speaker_en": "Subaru"
+  },
+  "71": {
+    "text": "You idiot, Felt. I told you not to get greedy...",
+    "speaker_en": "Subaru"
+  },
+  "72": {
+    "text": "Subaru stumbles across the insignia. Full of questions, he heads to his meeting with Wilhelm..."
+  },
+  "73": {
+    "text": "—Slums, Day"
+  },
+  "74": {
+    "text": "I shouldn't stay too long or it'll get dark. Anyway, I need to meet Wilhelm.",
+    "speaker_en": "Subaru"
+  },
+  "75": {
+    "text": "There's too much I don't understand. If I keep going like this, my head will explode...",
+    "speaker_en": "Subaru"
+  },
+  "76": {
+    "text": "Why, hello there."
+  },
+  "77": {
+    "text": "——Ah!?",
+    "speaker_en": "Subaru"
+  },
+  "78": {
+    "text": "I saw you coming out of that building. Do you know the people who live there?",
+    "speaker_en": "Elsa"
+  },
+  "79": {
+    "text": "N-no...!?",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "——? What's wrong?",
+    "speaker_en": "Elsa"
+  },
+  "81": {
+    "text": "(What's the matter? What's the matter?! What is she even saying?)",
+    "speaker_en": "Subaru"
+  },
+  "82": {
+    "text": "(That face, that voice, and those eyes. I could never forget those eyes...)",
+    "speaker_en": "Subaru"
+  },
+  "83": {
+    "text": "(It wasn't a dream. This woman's already cut me open once!)",
+    "speaker_en": "Subaru"
+  },
+  "84": {
+    "text": "(Bad, bad, bad, bad. Gotta do something... Gotta get out of here. Run. Run! Now, now, now!)",
+    "speaker_en": "Subaru"
+  },
+  "85": {
+    "text": "Oh, my. What's the matter? You don't have to be afraid. I'm not going to eat you.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Act brave",
+        "quote": "S-Scared? No... What makes you say that?"
+      },
+      {
+        "i": 1,
+        "subject": "Play it off",
+        "quote": "I-I just got a little flustered. I wasn't expecting to catch a beauty looking at me."
+      }
+    ]
+  },
+  "86": {
+    "text": "The scent.",
+    "speaker_en": "Elsa"
+  },
+  "87": {
+    "text": "Fear leaves a scent. You can smell it on people.",
+    "speaker_en": "Elsa"
+  },
+  "88": {
+    "text": "And right now, I can smell it on you.",
+    "speaker_en": "Elsa"
+  },
+  "89": {
+    "text": "Oh, nicely done. But you're lying.",
+    "speaker_en": "Elsa"
+  },
+  "90": {
+    "text": "No special nose needed. It's written all over your face.",
+    "speaker_en": "Elsa"
+  },
+  "91": {
+    "text": "It's odd, though. We've only just met. Why would you be this afraid of me?",
+    "speaker_en": "Elsa"
+  },
+  "92": {
+    "speaker_en": "Subaru"
+  },
+  "93": {
+    "text": "Oh, well. Will you answer my question, then? Do you know the people who live here?",
+    "speaker_en": "Elsa"
+  },
+  "94": {
+    "text": "N-No, not at all! I just looked in an empty house! I don't know the old man or the girl!",
+    "speaker_en": "Subaru"
+  },
+  "95": {
+    "text": "Sorry, I'm in a hurry. I-I'll be going now...!",
+    "speaker_en": "Subaru"
+  },
+  "96": {
+    "text": "Oh, how cold. Though I do wonder...",
+    "speaker_en": "Elsa"
+  },
+  "97": {
+    "text": "If you don't know them, how did you know there was an old man and a girl?",
+    "speaker_en": "Elsa"
+  },
+  "98": {
+    "text": "Terrified at the sight of Elsa, Subaru runs blindly. He comes to a field of wildflowers."
+  },
+  "99": {
+    "text": "—Flower field by the ruins, Day"
+  },
+  "100": {
+    "text": "Hah... hah... Am I out of sight yet? Did I get away from her...?",
+    "speaker_en": "Subaru"
+  },
+  "101": {
+    "text": "Damn it...! Why was she there? What the hell is going on?",
+    "speaker_en": "Subaru"
+  },
+  "102": {
+    "text": "The insignia's real. She's real. The loot house is trashed, and Felt and Old Man Rom are gone...!",
+    "speaker_en": "Subaru"
+  },
+  "103": {
+    "text": "So what actually happened?! Was it even a dream? Somebody... somebody tell me!",
+    "speaker_en": "Subaru"
+  },
+  "104": {
+    "speaker_en": "Subaru"
+  },
+  "105": {
+    "text": "...Please, someone... tell me...",
+    "speaker_en": "Subaru"
+  },
+  "106": {
+    "text": "Brooding about it won't make answers spring out of the ground...",
+    "speaker_en": "Subaru"
+  },
+  "107": {
+    "text": "Anyway, right now I should... Huh?",
+    "speaker_en": "Subaru"
+  },
+  "108": {
+    "text": "A flower? Wait, a whole field of them. I never thought I'd see this in the slums...",
+    "speaker_en": "Subaru"
+  },
+  "109": {
+    "text": "Is that you, Mr. Subaru?",
+    "speaker_en": "Wilhelm"
+  },
+  "110": {
+    "text": "Huh? Wilhelm? Wh-What are you doing here...?",
+    "speaker_en": "Subaru"
+  },
+  "111": {
+    "text": "What a coincidence. This field holds special memories for my wife and me.",
+    "speaker_en": "Wilhelm"
+  },
+  "112": {
+    "text": "You and your wife... I see...",
+    "speaker_en": "Subaru"
+  },
+  "113": {
+    "text": "Mr. Subaru, what is the matter? You've gone quite pale.",
+    "speaker_en": "Wilhelm"
+  },
+  "114": {
+    "text": "Oh, um... There are a few things I can't quite make sense of.",
+    "speaker_en": "Subaru"
+  },
+  "115": {
+    "text": "I need a little time to settle down. Sorry. I don't even know how I'd explain it...",
+    "speaker_en": "Subaru"
+  },
+  "116": {
+    "text": "...I see. Believe me, I know the feeling.",
+    "speaker_en": "Wilhelm"
+  },
+  "117": {
+    "text": "You do, Wilhelm? You've felt like this...?",
+    "speaker_en": "Subaru"
+  },
+  "118": {
+    "text": "A long life brings such moments. When you're ready to speak, Mr. Subaru, come to me or Ferris.",
+    "speaker_en": "Wilhelm"
+  },
+  "119": {
+    "text": "Now, shall we go? Ferris will scold us if we're back too late.",
+    "speaker_en": "Wilhelm"
+  },
+  "120": {
+    "text": "...Of course. Thank you, Wilhelm.",
+    "speaker_en": "Subaru"
+  },
+  "121": {
+    "text": "It's nothing at all.",
+    "speaker_en": "Wilhelm"
+  },
+  "122": {
+    "text": "—Guest room at Crusch's manor, Night"
+  },
+  "123": {
+    "text": "Back at the manor and I can't even get dinner down...",
+    "speaker_en": "Subaru"
+  },
+  "124": {
+    "text": "I know what Wilhelm said, but my head won't stop spinning...",
+    "speaker_en": "Subaru"
+  },
+  "125": {
+    "text": "What even is this thing?",
+    "speaker_en": "Subaru"
+  },
+  "126": {
+    "text": "If the insignia, the loot house, and Elsa were all real... how am I still alive?",
+    "speaker_en": "Subaru"
+  },
+  "127": {
+    "text": "—I can't figure it out.",
+    "speaker_en": "Subaru"
+  },
+  "128": {
+    "text": "One thing I do know... I know who this insignia belongs to.",
+    "speaker_en": "Subaru"
+  },
+  "129": {
+    "text": "I don't understand most of it, but there's one thing I can do right...",
+    "speaker_en": "Subaru"
+  },
+  "130": {
+    "text": "Get this insignia back to the girl it belongs to.",
+    "speaker_en": "Subaru"
+  },
+  "131": {
+    "text": "—Main hall at Crusch's manor, Night"
+  },
+  "132": {
+    "text": "I'm told you wish to speak with me. Does it have to do with your mood when you returned?",
+    "speaker_en": "Crusch"
+  },
+  "133": {
+    "text": "Can't get much past you, huh? There's something I want you to look at...",
+    "speaker_en": "Subaru"
+  },
+  "134": {
+    "text": "It's this...",
+    "speaker_en": "Subaru"
+  },
+  "135": {
+    "text": "——! This...",
+    "speaker_en": "Crusch"
+  },
+  "136": {
+    "text": "I think it's an insignia. There's a girl I want to return it to. Can you help me?",
+    "speaker_en": "Subaru"
+  },
+  "137": {
+    "speaker_en": "Crusch"
+  },
+  "138": {
+    "text": "I know it's a lot to ask. You saved me and gave me a place to stay, and here I am asking for more...",
+    "speaker_en": "Subaru"
+  },
+  "139": {
+    "text": "Natsuki Subaru. Let me correct an impression.",
+    "speaker_en": "Crusch"
+  },
+  "140": {
+    "text": "Your request didn't offend me. I was quiet for another reason.",
+    "speaker_en": "Crusch"
+  },
+  "141": {
+    "text": "Another reason...?",
+    "speaker_en": "Subaru"
+  },
+  "142": {
+    "text": "That insignia means a great deal to me as well. I was surprised to see it in your possession.",
+    "speaker_en": "Crusch"
+  },
+  "143": {
+    "text": "It's important to you? Does that mean you know who it belongs to?!",
+    "speaker_en": "Subaru"
+  },
+  "144": {
+    "text": "Before I answer that, I have a question for you.",
+    "speaker_en": "Crusch"
+  },
+  "145": {
+    "text": "Do you know the value of that insignia? What it signifies to have one?",
+    "speaker_en": "Crusch"
+  },
+  "146": {
+    "text": "I only know it means a lot to the girl it belongs to. Beyond that...",
+    "speaker_en": "Subaru"
+  },
+  "147": {
+    "text": "What does its owner look like?",
+    "speaker_en": "Crusch",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Silver hair",
+        "quote": "She's got silver hair, and she's really, really beautiful..."
+      },
+      {
+        "i": 1,
+        "subject": "Puck",
+        "quote": "She's incredibly beautiful, and she has a cat spirit named Puck with her..."
+      }
+    ]
+  },
+  "148": {
+    "speaker_en": "Crusch"
+  },
+  "149": {
+    "text": "You do know her! Please, tell me!",
+    "speaker_en": "Subaru"
+  },
+  "150": {
+    "text": "...Lady Crusch, it's a long shot, but do you think Subaru could be a spy for their camp?",
+    "speaker_en": "Ferris"
+  },
+  "151": {
+    "text": "Judging by what he's done since he arrived, I find that very unlikely.",
+    "speaker_en": "Wilhelm"
+  },
+  "152": {
+    "text": "I agree with Wilhelm. Moreover, Natsuki Subaru is not lying. That is certain.",
+    "speaker_en": "Crusch"
+  },
+  "153": {
+    "text": "Well, if Lady Crusch says so, that settles it.",
+    "speaker_en": "Ferris"
+  },
+  "154": {
+    "text": "What was that about? Have you guys been suspicious of me?",
+    "speaker_en": "Subaru"
+  },
+  "155": {
+    "text": "Suspicion is too strong a word. In any case, your conduct and words soon set our minds at ease.",
+    "speaker_en": "Crusch"
+  },
+  "156": {
+    "text": "You said you wish to return this insignia. What is your connection to its owner?",
+    "speaker_en": "Crusch"
+  },
+  "157": {
+    "text": "...She helped me once. Or I think she did. I owe her as much as I owe you, Lady Crusch.",
+    "speaker_en": "Subaru"
+  },
+  "158": {
+    "text": "So even if I'm late, I want to give it back to her. No matter what.",
+    "speaker_en": "Subaru"
+  },
+  "159": {
+    "text": "...I see.",
+    "speaker_en": "Crusch"
+  },
+  "160": {
+    "text": "I don't know what changed so quickly, but I see a man who's found his purpose.",
+    "speaker_en": "Crusch"
+  },
+  "161": {
+    "text": "I'll answer your first question, Natsuki Subaru. I know who owns that insignia.",
+    "speaker_en": "Crusch"
+  },
+  "162": {
+    "text": "Really!?",
+    "speaker_en": "Subaru"
+  },
+  "163": {
+    "text": "Yes. The insignia belongs to Emilia. She's staying at Margrave Mathers's manor.",
+    "speaker_en": "Crusch"
+  },
+  "164": {
+    "text": "Emilia. So that's it... That's her name.",
+    "speaker_en": "Subaru"
+  },
+  "165": {
+    "text": "I know the margrave. If you wish to give it to Emilia, I can arrange a dragon carriage to his manor.",
+    "speaker_en": "Crusch"
+  },
+  "166": {
+    "text": "A ride all the way to the manor? You'd really do that for me?",
+    "speaker_en": "Subaru"
+  },
+  "167": {
+    "text": "I can see how much it matters to you. And it suits me to have the insignia back in Emilia's hands.",
+    "speaker_en": "Crusch"
+  },
+  "168": {
+    "text": "I'll arrange a dragon carriage at once. Ferris, see that Natsuki Subaru arrives safely.",
+    "speaker_en": "Crusch"
+  },
+  "169": {
+    "text": "Understood, Lady Crusch.",
+    "speaker_en": "Ferris"
+  },
+  "170": {
+    "text": "This is all happening so fast, it barely feels real... Thanks for coming with me, Ferris.",
+    "speaker_en": "Subaru"
+  },
+  "171": {
+    "text": "It's fine. Lady Crusch ordered it. Who knows what trouble you'd get into if I let you go alone?",
+    "speaker_en": "Ferris"
+  },
+  "172": {
+    "text": "You don't have to worry about that... Well, maybe you do.",
+    "speaker_en": "Subaru"
+  },
+  "173": {
+    "text": "With Ferris as his escort, Subaru leaves Crusch's manor to return Emilia's insignia..."
+  },
+  "174": {
+    "text": "—Inside the dragon carriage, Day"
+  },
+  "175": {
+    "text": "I can't sit still...",
+    "speaker_en": "Subaru"
+  },
+  "176": {
+    "text": "Oh, settle down. I know you're eager to see your sweetheart, but try to sit still.",
+    "speaker_en": "Ferris"
+  },
+  "177": {
+    "text": "I-It's not like that. She helped me, and she's just unbelievably gorgeous. That's all.",
+    "speaker_en": "Subaru"
+  },
+  "178": {
+    "text": "It sure doesn't sound like that's all. But I'll be nice and stop teasing you now.",
+    "speaker_en": "Ferris"
+  },
+  "179": {
+    "text": "Oh, shut up... So, how much longer?",
+    "speaker_en": "Subaru"
+  },
+  "180": {
+    "text": "Let's see... It's less than half a day to the Roswaal Domain. We should be there by evening.",
+    "speaker_en": "Ferris"
+  },
+  "181": {
+    "text": "Right... Just a few more hours, then.",
+    "speaker_en": "Subaru"
+  },
+  "182": {
+    "text": "...Are you nervous?",
+    "speaker_en": "Ferris"
+  },
+  "183": {
+    "text": "Shut up! How many times do I have to say it? She helped me out. She's beautiful and I owe her a lot. That's it!",
+    "speaker_en": "Subaru"
+  },
+  "184": {
+    "text": "All right, all right. That's plenty of lovey-dovey stuff for me.",
+    "speaker_en": "Ferris"
+  },
+  "185": {
+    "text": "Damn it... Seriously, though, thanks. You and Lady Crusch are helping me out all over again.",
+    "speaker_en": "Subaru"
+  },
+  "186": {
+    "text": "Remember you said that. One of these days I'm going to call in the favor.",
+    "speaker_en": "Ferris"
+  },
+  "187": {
+    "text": "Yeah. I'll pay you back, my own way. You can count on it.",
+    "speaker_en": "Subaru"
+  },
+  "188": {
+    "text": "Good. I can't wait to see who you pick, Subaru. Lady Crusch or Lady Emilia?",
+    "speaker_en": "Ferris"
+  },
+  "189": {
+    "text": "You said something like that yesterday. What's the connection between her and Lady Crusch?",
+    "speaker_en": "Subaru"
+  },
+  "190": {
+    "text": "What do you think, Subaru?",
+    "speaker_en": "Ferris"
+  },
+  "191": {
+    "text": "Don't answer my question with a question... Well, they didn't seem to be on bad terms.",
+    "speaker_en": "Subaru"
+  },
+  "192": {
+    "text": "Lady Crusch didn't seem to dislike Emilia or anything.",
+    "speaker_en": "Subaru"
+  },
+  "193": {
+    "text": "Ding, ding, ding! Lady Crusch has nothing against Lady Emilia. It probably goes both ways.",
+    "speaker_en": "Ferris"
+  },
+  "194": {
+    "text": "It's complicated, huh?",
+    "speaker_en": "Subaru"
+  },
+  "195": {
+    "text": "These things are. But you don't have to worry so much—",
+    "speaker_en": "Ferris"
+  },
+  "196": {
+    "text": "—Huh!? What's going on!? This shaking... whoa—",
+    "speaker_en": "Subaru"
+  },
+  "197": {
+    "text": "—Kyaaah—",
+    "speaker_en": "Ferris"
+  },
+  "198": {
+    "text": "—Forest road, Day"
+  },
+  "199": {
+    "text": "...Ow, that hurts. Wh-What happened...?",
+    "speaker_en": "Subaru"
+  },
+  "200": {
+    "text": "The dragon carriage tipped over...? H-Hey, Ferris! Ferris! Can you hear me?!",
+    "speaker_en": "Subaru"
+  },
+  "201": {
+    "text": "Driver! I need help! Hello?! Can anyone hear me?!",
+    "speaker_en": "Subaru"
+  },
+  "202": {
+    "text": "Damn it, what the hell is... huh?",
+    "speaker_en": "Subaru"
+  },
+  "203": {
+    "text": "The ground dragon's head... It's gone? A crash couldn't do that...!",
+    "speaker_en": "Subaru"
+  },
+  "204": {
+    "text": "Ferris! Say something! S-Someone attacked us! Ferris!",
+    "speaker_en": "Subaru"
+  },
+  "205": {
+    "text": "Hey! Ferriiii—",
+    "speaker_en": "Subaru"
+  },
+  "206": {
+    "speaker_en": "Ferris"
+  },
+  "207": {
+    "text": "...Ferris? Hey! Stop messing around! It's not funny! Come on, be yourself...!",
+    "speaker_en": "Subaru"
+  },
+  "208": {
+    "text": "If you're going to mess with me, pick something I can laugh at!!",
+    "speaker_en": "Subaru"
+  },
+  "209": {
+    "speaker_en": "Ferris"
+  },
+  "210": {
+    "text": "No... Ferris, you can't be...",
+    "speaker_en": "Subaru"
+  },
+  "211": {
+    "text": "Might I have a moment now?"
+  },
+  "212": {
+    "text": "N-no!?",
+    "speaker_en": "Subaru"
+  },
+  "213": {
+    "text": "I'd like to hear what you have to say. And I'd like to hear you scream.",
+    "speaker_en": "Elsa"
+  },
+  "214": {
+    "text": "G-gaahh! A-ahh!",
+    "speaker_en": "Subaru"
+  },
+  "215": {
+    "text": "Ah, what a lovely voice you have when you cry out. I had a feeling you would.",
+    "speaker_en": "Elsa"
+  },
+  "216": {
+    "text": "O-oh you...! Why are you here...!",
+    "speaker_en": "Subaru"
+  },
+  "217": {
+    "text": "Oh, yes. Surprised? You were acting awfully suspicious when I ran into you in the slums, remember?",
+    "speaker_en": "Elsa"
+  },
+  "218": {
+    "text": "I thought you knew something about me... or, more to the point, about what I've been looking for.",
+    "speaker_en": "Elsa"
+  },
+  "219": {
+    "text": "A shame about the boy with the cat ears and the driver, though.",
+    "speaker_en": "Elsa"
+  },
+  "220": {
+    "text": "What you're... looking for... <i>Cough</i>. You can't mean...",
+    "speaker_en": "Subaru"
+  },
+  "221": {
+    "text": "The insignia. I think you know the one.",
+    "speaker_en": "Elsa"
+  },
+  "222": {
+    "text": "...Huff, huff",
+    "speaker_en": "Subaru"
+  },
+  "223": {
+    "text": "I thought you had it. Following you was the right decision after all.",
+    "speaker_en": "Elsa"
+  },
+  "224": {
+    "text": "I-I'm not giving it to you...!",
+    "speaker_en": "Subaru"
+  },
+  "225": {
+    "text": "It's sweet of you to try so hard, but your voice is shaking.",
+    "speaker_en": "Elsa"
+  },
+  "226": {
+    "text": "Heh... W-Watch closely. I take this insignia here and squeeze it in my fist...",
+    "speaker_en": "Subaru"
+  },
+  "227": {
+    "text": "Then I open my hand. And just like that... l-look...",
+    "speaker_en": "Subaru"
+  },
+  "228": {
+    "text": "It's gone.",
+    "speaker_en": "Subaru"
+  },
+  "229": {
+    "text": "Subaru closes his fist around the insignia. When he opens his hand, it's gone."
+  },
+  "230": {
+    "text": "...Where did it go?",
+    "speaker_en": "Elsa"
+  },
+  "231": {
+    "text": "W-Who knows? No tricks up my sleeves, as they say...",
+    "speaker_en": "Subaru"
+  },
+  "232": {
+    "text": "Very well. I'll play your little game.",
+    "speaker_en": "Elsa"
+  },
+  "233": {
+    "text": "Gaaah!",
+    "speaker_en": "Subaru"
+  },
+  "234": {
+    "text": "If you've hidden it, I'll find it. I'll cut open every hiding place until I do.",
+    "speaker_en": "Elsa"
+  },
+  "235": {
+    "text": "(Gah! My stomach... hot...? Hot, hot, hot... The blood won't stop...)",
+    "speaker_en": "Subaru"
+  },
+  "236": {
+    "text": "I'll cut you open from head to toe if that's what it takes to find it. Hee-hee...",
+    "speaker_en": "Elsa"
+  },
+  "237": {
+    "text": "(I-It hurts, it hurts, it hurts... It hurts, it hurts, it hurts!)",
+    "speaker_en": "Subaru"
+  },
+  "238": {
+    "text": "Try to stay conscious until I see what I've found, won't you?",
+    "speaker_en": "Elsa"
+  },
+  "239": {
+    "text": "(Am I... dying? Again? Like this? I'm dying again...? F-Ferris is... d-dead...)",
+    "speaker_en": "Subaru"
+  },
+  "240": {
+    "text": "(Damn it... No, no... W-Wilhelm... I don't want to... Lady Crusch... Please, no...)",
+    "speaker_en": "Subaru"
+  },
+  "241": {
+    "text": "(Somebody, help me...! Anybody! Somebody, please!)",
+    "speaker_en": "Subaru"
+  },
+  "242": {
+    "text": "How about here?",
+    "speaker_en": "Elsa"
+  },
+  "243": {
+    "text": "Aaaah...!",
+    "speaker_en": "Subaru"
+  },
+  "244": {
+    "text": "Hee-hee. What a lovely, vivid color your bowels are.",
+    "speaker_en": "Elsa"
+  },
+  "245": {
+    "text": "(N-No... I don't want to die... Emilia... the insignia... I can't die here—)",
+    "speaker_en": "Subaru"
+  },
+  "246": {
+    "text": "(Ah... It hurts. I'm dying. No, no, no, no! I don't want to die! I'm dying, I'm dying...)",
+    "speaker_en": "Subaru"
+  },
+  "247": {
+    "text": "Fughup...",
+    "speaker_en": "Subaru"
+  },
+  "248": {
+    "text": "Found it.",
+    "speaker_en": "Elsa"
+  },
+  "249": {
+    "text": "...No one's here? Did something just fall over...?",
+    "speaker_en": "Subaru"
+  }
+}

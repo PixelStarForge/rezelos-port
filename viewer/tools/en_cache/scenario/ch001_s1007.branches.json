@@ -1,0 +1,22 @@
+{
+  "10:b0:subject": "Act brave",
+  "10:b0:quote": "Look on the bright side, Felt. Bonus round in the dragon carriage!",
+  "10:b1:subject": "Be disheartened",
+  "10:b1:quote": "Lucky us. More dragon carriage, more musty cloak.",
+  "38:b0:subject": "Show surprise",
+  "38:b0:quote": "Oh, it's you...",
+  "38:b1:subject": "Act startled",
+  "38:b1:quote": "Huh...? Th-Why are you here...?",
+  "54:b0:subject": "Take the offer",
+  "54:b0:quote": "A-A bodyguard?! Seriously?! If you can do that, it'd be a huge help!",
+  "54:b1:subject": "Hesitate",
+  "54:b1:quote": "I appreciate it, but we can't ask you to get mixed up in all this trouble...",
+  "82:b0:subject": "Make an excuse",
+  "82:b0:quote": "Ah, sorry. She can't take the hood off. She's got this nasty condition, you see.",
+  "82:b1:subject": "Dodge it",
+  "82:b1:quote": "We're in a bit of a rush here. Sorry, but we don't have time right now.",
+  "101:b0:subject": "Ask",
+  "101:b0:quote": "Fight right here...?",
+  "101:b1:subject": "Suggest moving",
+  "101:b1:quote": "I-If you're going to fight, wouldn't it be better to do it somewhere else...?"
+}

@@ -1,0 +1,324 @@
+{
+  "1": {
+    "text": "Subaru woke in a dense forest. Where in the world was he?"
+  },
+  "2": {
+    "text": "—In the Forest"
+  },
+  "5": {
+    "text": "...Ngh? Huh? Ah, ah, ah..."
+  },
+  "6": {
+    "text": "Ah... Huh? Where am I? What am I doing out here—?"
+  },
+  "7": {
+    "text": "...I can't remember."
+  },
+  "8": {
+    "text": "Wait, why can't I remember? What was I doing before I got here? Heck, who even am I...?"
+  },
+  "10": {
+    "text": "...I'm Natsuki Subaru, flat broke and proud of it!"
+  },
+  "11": {
+    "text": "What kind of introduction is that?! Am I making fun of myself?",
+    "speaker_en": "Subaru"
+  },
+  "12": {
+    "text": "Okay, calm down... I've got my name. If I can remember where I came from, maybe the rest will come back.",
+    "speaker_en": "Subaru"
+  },
+  "13": {
+    "text": "That could take forever, though. I'd gladly take a shortcut—",
+    "speaker_en": "Subaru"
+  },
+  "14": {
+    "text": "That sound! Could it be a beautiful girl come to rescue me from my plight...?",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "text": "...Guess not. Wait, it's coming right at me?!",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Run away",
+        "quote": "W-Wait, wait, wait! No way in hell! Stay back!"
+      },
+      {
+        "i": 1,
+        "subject": "Call for help",
+        "quote": "Whoa, whoa, what the heck?! S-Somebody! Anybody there? Help me!"
+      }
+    ]
+  },
+  "19": {
+    "text": "—Get down, Subaru-san!"
+  },
+  "20": {
+    "text": "Eh, ah, whoa—!?",
+    "speaker_en": "Subaru"
+  },
+  "22": {
+    "text": "Are you all right, Subaru? Oh no! Your face is a mess!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "23": {
+    "text": "Nothing happened to it! This is just how I look! Wait, who are you...?",
+    "speaker_en": "Subaru"
+  },
+  "26": {
+    "text": "We can talk later! Let's take that thing down with a <i>bang!</i>",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "27": {
+    "text": "Take it down?! How are the two of us supposed to do that?! With love and courage?!",
+    "speaker_en": "Subaru"
+  },
+  "28": {
+    "text": "I've got a more practical idea! I need your help, Subaru!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "29": {
+    "text": "That's Subaru for you! Even without your memories, you're quick on your feet!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "30": {
+    "text": "Now let's hit it with a <i>wham!</i>",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "32": {
+    "text": "Hah... hah... Nngh. D-Did we beat it...?",
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "Yep, see for yourself! Poof! We turned it to dust!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "34": {
+    "text": "It's dangerous to stick around, though. Let's hurry somewhere safe!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "35": {
+    "text": "H-Hey, wait...! You can quit pulling! I'm coming!",
+    "speaker_en": "Subaru"
+  },
+  "36": {
+    "text": "What's with this girl...? Heck, what's with this place...?!",
+    "speaker_en": "Subaru"
+  },
+  "37": {
+    "text": "—Remembrance Village"
+  },
+  "38": {
+    "text": "...Does it feel different here? Hey, where are we...?",
+    "speaker_en": "Subaru"
+  },
+  "39": {
+    "text": "We're safe here! I finally get to meet the real Subaru!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "40": {
+    "text": "The real me? You finally get to meet me...? Hold on. I'm confused enough already.",
+    "speaker_en": "Subaru"
+  },
+  "41": {
+    "text": "One thing at a time. The first thing I want to know—",
+    "speaker_en": "Subaru"
+  },
+  "42": {
+    "text": "Oh! I'm Shion. I still have a lot to learn, but I'm glad to meet you!",
+    "speaker_en": "Shion"
+  },
+  "43": {
+    "text": "That wasn't what I meant! Though I did want to know that too!",
+    "speaker_en": "Subaru"
+  },
+  "44": {
+    "text": "Ouch...! You didn't care about that at all...?",
+    "speaker_en": "Shion"
+  },
+  "47": {
+    "text": "No, no, no! Sorry! Shion's a great name! I'll remember it!",
+    "speaker_en": "Subaru"
+  },
+  "48": {
+    "text": "...Thank you. I'm glad you like my name.",
+    "speaker_en": "Shion"
+  },
+  "49": {
+    "text": "Uh... Glad we cleared that up. Sorry I cut you off. What were you saying?",
+    "speaker_en": "Subaru"
+  },
+  "50": {
+    "text": "Leave it to me! First things first. Do you remember your name, Subaru?",
+    "speaker_en": "Shion"
+  },
+  "51": {
+    "text": "Weird question... Then again, my head's been foggy since I woke up.",
+    "speaker_en": "Subaru"
+  },
+  "52": {
+    "text": "Well? Don't tell me your name went <i>poof</i> too...",
+    "speaker_en": "Shion"
+  },
+  "53": {
+    "text": "Phew! If you'd forgotten that too, I'd have no idea where to start!",
+    "speaker_en": "Shion"
+  },
+  "54": {
+    "text": "...That's all I remember, though. Nothing else comes to mind...",
+    "speaker_en": "Subaru"
+  },
+  "55": {
+    "text": "...I guess that's to be expected.",
+    "speaker_en": "Shion"
+  },
+  "56": {
+    "text": "To be expected? How does that make sense? Shion, what do you know? Where are we?",
+    "speaker_en": "Subaru"
+  },
+  "57": {
+    "text": "I'll explain one thing at a time. Just try not to be too surprised.",
+    "speaker_en": "Shion"
+  },
+  "58": {
+    "text": "<i>Gulp...</i>",
+    "speaker_en": "Subaru"
+  },
+  "59": {
+    "text": "Well, this place... is a world inside your memories, Subaru.",
+    "speaker_en": "Shion"
+  },
+  "60": {
+    "speaker_en": "Subaru"
+  },
+  "62": {
+    "text": "...Huh. No reaction. Do you have nerves of steel or something?",
+    "speaker_en": "Shion"
+  },
+  "63": {
+    "text": "I was too shocked to speak! And I'm a lot more freaked out than I look!",
+    "speaker_en": "Subaru"
+  },
+  "64": {
+    "text": "Sorry, sorry! Um, shall I keep going, then?",
+    "speaker_en": "Shion"
+  },
+  "65": {
+    "text": "You might've noticed already. Look around. There are mirror shards floating everywhere.",
+    "speaker_en": "Shion"
+  },
+  "66": {
+    "text": "Those are your memories, Subaru. The mirrors let you see them.",
+    "speaker_en": "Shion"
+  },
+  "67": {
+    "text": "I get the idea, but why are they all smashed to bits?",
+    "speaker_en": "Subaru"
+  },
+  "68": {
+    "text": "Oh, they aren't usually smashed to bits. This place should be full of memories in one piece.",
+    "speaker_en": "Shion"
+  },
+  "69": {
+    "text": "But now only a tiny bit of what you remember is left, and it's all smashed to bits...",
+    "speaker_en": "Shion"
+  },
+  "70": {
+    "text": "Could you stop saying \"smashed to bits\"? It's killing the mood...",
+    "speaker_en": "Subaru"
+  },
+  "71": {
+    "text": "Anyway! The mirrors are broken. Your memories are broken!",
+    "speaker_en": "Shion"
+  },
+  "72": {
+    "text": "This world belongs to you, Subaru. The broken mirrors mean you've lost your memories.",
+    "speaker_en": "Shion"
+  },
+  "73": {
+    "text": "All this empty space... That's my memory?",
+    "speaker_en": "Subaru"
+  },
+  "74": {
+    "text": "Yes. Someone used their power to erase your memories.",
+    "speaker_en": "Shion"
+  },
+  "75": {
+    "text": "And they're still disappearing right now, faster and faster!",
+    "speaker_en": "Shion"
+  },
+  "76": {
+    "text": "Faster and faster, even now?!",
+    "speaker_en": "Subaru"
+  },
+  "77": {
+    "text": "Yep! ...Surprised? Yep!",
+    "speaker_en": "Shion"
+  },
+  "79": {
+    "text": "Of course I'm surprised! I'm freaking out! Am I gonna be okay?!",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "Nope, you're in trouble! At this rate, you could die!",
+    "speaker_en": "Shion"
+  },
+  "81": {
+    "text": "Right?!",
+    "speaker_en": "Subaru"
+  },
+  "82": {
+    "text": "That's why we have to get your memories back as soon as we can!",
+    "speaker_en": "Shion"
+  },
+  "83": {
+    "text": "Okay! Let's get them back! ...How do we do that?",
+    "speaker_en": "Subaru"
+  },
+  "84": {
+    "text": "That's where \"Memory Re-enactment\" comes in. I can use my power to reach your lost memories and get them back!",
+    "speaker_en": "Shion"
+  },
+  "85": {
+    "text": "Don't worry. I may not look it, but I'm a pretty good phantasmist, you know?",
+    "speaker_en": "Shion"
+  },
+  "86": {
+    "text": "O-Oh, is that so...",
+    "speaker_en": "Subaru"
+  },
+  "87": {
+    "text": "I'm pretty good, you know?",
+    "speaker_en": "Shion"
+  },
+  "88": {
+    "text": "All right, all right! Sorry! I've never heard of one, so I didn't know what to say!",
+    "speaker_en": "Subaru"
+  },
+  "89": {
+    "text": "Oh, right. Phantasmists aren't exactly common...",
+    "speaker_en": "Shion"
+  },
+  "90": {
+    "text": "A-Anyway, we use your power to get my smashed-up memories back before the rest get wiped, right?",
+    "speaker_en": "Subaru"
+  },
+  "91": {
+    "text": "Yes! That's right!",
+    "speaker_en": "Shion"
+  },
+  "92": {
+    "text": "A lot of this still doesn't add up, but... please, Shion. You're the only one I've got.",
+    "speaker_en": "Subaru"
+  },
+  "93": {
+    "text": "Let's try this \"Memory Re-enactment\" thing!",
+    "speaker_en": "Subaru"
+  },
+  "94": {
+    "text": "...Yes!",
+    "speaker_en": "Shion"
+  }
+}

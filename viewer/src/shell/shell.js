@@ -17,6 +17,11 @@ import { CHARACTERS, DEFAULT_CHARACTER, getCharacter } from './characters.js';
 import { Progression } from './progress.js';
 import { W, H, family, talkTime, releaseMedia } from '../stage.js';
 import { nextState } from '../live2d_motion.js';
+import { routeLabel } from '../lang.js';
+import {
+  isNativePacks, getPackBaseUrl, getInstalledSet, getPatchVersion,
+  isChapterInstalled, fetchManifest, downloadPackNative, importZipNative,
+} from '../packs.js';
 import {
   FW, FH, K, VIS_X0, VIS_W, initUI, t, img, imgAt, fill, label, labelAt, button, commonButton, roundButton, tween, ease,
   clip, ScrollList, settings, saveSettings, click,
@@ -695,7 +700,7 @@ export class Shell {
     f.addChild(main);
     const story = this.mainButton({ base: 'btn_home_main_01', title: t('home_btn_title_adv'), deco: 'story' }, () => this.show('story'));
     story.position.set(-246, 0);
-    const load = this.mainButton({ base: 'btn_home_main_02', title: 'ロード', deco: 'load' }, () => this.openSaves('load'));
+    const load = this.mainButton({ base: 'btn_home_main_02', title: 'Load', deco: 'load' }, () => this.openSaves('load'));
     load.position.set(246, 0);
     const charaBtn = this.mainButton({ base: 'btn_home_main_02', title: t('menu_home_character_set_title'), deco: 'character', small: true }, () => this.show('chara'));
     charaBtn.position.set(0, 215);
@@ -832,8 +837,8 @@ export class Shell {
       labelAt(v, s ? this.sectionLabel(s) : `#${auto.section}`, -76, -35, { size: 40, color: '#ffffff', w: 456, align: 'left', min: 22, ellipsis: true });
       labelAt(v, `${stamp(auto.time)}　${clean(auto.text).slice(0, 40)}`, -69, 40, { size: 28, color: '#efdfff', w: 467, h: 76, align: 'left', valign: 'top', font: 'DB', wrap: true });
     } else {
-      labelAt(v, 'つづきはありません', -76, -35, { size: 40, color: '#ffffff', w: 456, align: 'left' });
-      labelAt(v, 'ストーリーの続きから遊べます', -69, 30, { size: 28, color: '#efdfff', w: 467, align: 'left', font: 'DB' });
+      labelAt(v, 'No Resume Data', -76, -35, { size: 40, color: '#ffffff', w: 456, align: 'left' });
+      labelAt(v, 'Continue from where you left off', -69, 30, { size: 28, color: '#efdfff', w: 467, align: 'left', font: 'DB' });
     }
     const btn = commonButton(t('adv_resume_decide_btn'), () => auto && this.loadSave(auto), { kind: 'purple', w: 260, h: 93, size: 44, disabled: () => !auto });
     btn.position.set(1039 / 2 - 173, 10);
@@ -845,18 +850,18 @@ export class Shell {
   // ======================================================================================================================
   // STORY: chapter select (adv_select_ui, adv_select_cell)
   chapterLabel(ch) {
-    if (ch.id === 0) return '序章';
+    if (ch.id === 0) return 'Prologue';
     if (this.isEvent(ch)) return ch.name.replace(/\s*\([^)]*\)$/, '');
     return t('adv_select_cell_title', ch.id) || ch.title;
   }
-  // the chapter's full title: 第N章 and its name, or the name as it is for chapters that are not numbered (新章4 名探偵スバル)
+  // the chapter's full title: Chapter N and its name, or the name as it is for unnumbered chapters
   chapterTitle(ch) {
-    if (ch.id === 0) return 'プロローグ';
-    return /^第\d+章/.test(ch.name) ? `${this.chapterLabel(ch)}　${ch.name.replace(/^第\d+章\s*/, '')}` : ch.name;
+    if (ch.id === 0) return 'Prologue';
+    return /^第\d+章/.test(ch.name) ? `${this.chapterLabel(ch)}  ${ch.name.replace(/^第\d+章\s*/, '')}` : ch.name;
   }
   sectionLabel(s) {
-    const route = s.route && s.route !== '本編' ? `　${s.route.replace(/^本編：/, '')}` : '';
-    return `${s.chapter.id === 0 ? 'プロローグ' : `${this.chapterLabel(s.chapter)} ${clean(s.name)}`}${route}`;
+    const route = routeLabel(s.route, { stripMainPrefix: true });
+    return `${s.chapter.id === 0 ? 'Prologue' : `${this.chapterLabel(s.chapter)} ${clean(s.name)}`}${route ? ' — ' + route : ''}`;
   }
   playable(ch) { return this.story.some(s => s.chapter.id === ch.id); }
 
@@ -907,6 +912,7 @@ export class Shell {
       const c = this.chapterCell(ch, () => {
         if (i !== focus) { setFocus(i); return; }
         if (!this.playable(ch)) { this.toast(t('adv_select_root_locked')); return; }
+        if (!isChapterInstalled(ch.id)) { this.promptDownloadChapter(ch, () => this.show('story', ch.id)); return; }
         if (!this.prog.chapterOpen(ch)) { this.openCondition(null, { chapter: ch }); return; }
         if (this.progress.last?.chapter !== ch.id) this.remember(null, ch.id);
         this.show('sections', ch);
@@ -934,14 +940,15 @@ export class Shell {
       capTitle.set(this.chapterTitle(ch));
       const secs = this.story.filter(s => s.chapter.id === ch.id);
       const locked = this.playable(ch) && !this.prog.chapterOpen(ch);
-      capEx.set(!this.playable(ch) ? '未収録：このチャプターのストーリーデータはまだ復元されていません。'
-        : locked ? `${t('adv_select_cell_lock_condition')}：${this.prog.chapterLockTexts(ch).join(' ')}`
-        : clean(ch.sections?.[0]?.summary || '').replace(/\n/g, ''));
+      capEx.set(!this.playable(ch) ? 'Unavailable: story data for this chapter has not been restored yet.'
+        : !isChapterInstalled(ch.id) ? 'Not downloaded yet. Tap this chapter to download its pack.'
+        : locked ? `${t('adv_select_cell_lock_condition')}: ${this.prog.chapterLockTexts(ch).join(' ')}`
+        : clean(ch.sections?.[0]?.summary || '').replace(/\n/g, ' '));
       const ends = secs.filter(s => s.end), reached = ends.filter(s => this.progress.cleared[s.id]).length;
       const event = this.isEvent(ch);
       const shown = this.playable(ch) && ends.length && !event;
       const cleared = secs.filter(s => this.progress.cleared[s.id]).length;
-      capClear.set(shown ? '章END到達ルート数' : event && this.playable(ch) ? `クリア済みセクション　${cleared}/${secs.length}` : '');
+      capClear.set(shown ? 'Chapter ENDs Reached' : event && this.playable(ch) ? `Cleared Sections  ${cleared}/${secs.length}` : '');
       capCount.set(shown ? `${reached}/${ends.length}` : '');
       capCrown.visible = !!shown;
       capCrown.alpha = shown && reached === ends.length ? 1 : 0.35;
@@ -1024,7 +1031,7 @@ export class Shell {
       // 未収録, or locked by its condition (adv_select_cell: the lock and 開放条件)
       face.addChild(imgAt('img_adv_quest_base_02', 0, -6, 431, 431, { alpha: 0.92 }));
       face.addChild(imgAt('ic_lock_01', 0, -43, 54, 63));
-      labelAt(face, this.playable(ch) ? t('adv_select_cell_lock_condition') : '未収録', 0, 24, { size: 36, color: '#eaeaea', w: 250, font: 'DB' });
+      labelAt(face, this.playable(ch) ? t('adv_select_cell_lock_condition') : 'Unavailable', 0, 24, { size: 36, color: '#eaeaea', w: 250, font: 'DB' });
     } else {
       const secs = this.story.filter(s => s.chapter.id === ch.id);
       const n = secs.filter(s => this.progress.cleared[s.id]).length;
@@ -1217,7 +1224,7 @@ export class Shell {
     }
     const lastId = this.progress.last?.section;
     const openDetail = s => {
-      if (!playable.has(s.id)) { this.toast('未収録：このセクションはまだ復元されていません'); return; }
+      if (!playable.has(s.id)) { this.toast('Unavailable: this section has not been restored yet'); return; }
       if (!P.sectionOpen(s)) { this.openCondition(s); return; }
       this.remember(s);
       this.openSectionView(s);
@@ -1290,16 +1297,16 @@ export class Shell {
       const tag = new PIXI.Container();
       tag.position.set(196, -97);
       tag.addChild(imgAt('menu_home_chara_selecting', 0, 0, 120, 40));
-      labelAt(tag, '前回', 0, -1, { size: 24, color: '#ffffff', w: 110 });
+      labelAt(tag, 'Last', 0, -1, { size: 24, color: '#ffffff', w: 110 });
       face.addChild(tag);
     }
     if (this.isEvent(s.chapter)) {
       // event chapters have no IF routes: use the full dark header bar so long titles wrap and stay readable on the card
       labelAt(face, clean(s.name), 0, -91, { size: 30, color: '#ffffff', w: last ? 340 : 480, h: 74, min: 18, wrap: true });
     } else {
-      const route = s.route === '本編' ? '本編ルート' : s.route;
+      const route = routeLabel(s.route || '本編');
       labelAt(face, route, 0, -114, { size: 24, color: s.if ? '#beae86' : '#b8afbe', w: 370 });
-      labelAt(face, s.chapter.id === 0 ? 'プロローグ' : clean(s.name), 0, -79, { size: 32, color: '#ffffff', w: last ? 340 : 460, min: 22, ellipsis: true });
+      labelAt(face, s.chapter.id === 0 ? 'Prologue' : clean(s.name), 0, -79, { size: 32, color: '#ffffff', w: last ? 340 : 460, min: 22, ellipsis: true });
     }
     // img_thumbnail_mask (324 x 136 at -74, 30) and its cover
     const th = new PIXI.Container();
@@ -1323,7 +1330,7 @@ export class Shell {
       const c = fill(324, 136, 0x3a383f);
       c.position.set(-162, -68);
       th.addChild(c);
-      if (!playable) labelAt(th, '未収録', 0, 0, { size: 32, color: '#bebebe', w: 270 });
+      if (!playable) labelAt(th, 'Unavailable', 0, 0, { size: 32, color: '#bebebe', w: 270 });
       else if (lock?.unknown) labelAt(th, t('adv_section_chart_txt_unknown_section'), 0, 0, { size: 32, color: '#bebebe', w: 270 });
       else {
         th.addChild(imgAt('ic_lock_01', 0, -20, 54, 63));
@@ -1342,7 +1349,7 @@ export class Shell {
       const tri = new PIXI.Graphics().beginFill(0xa89dbf).drawPolygon([-14, -22, 22, 0, -14, 22]).endFill();
       tri.position.set(0, -23);
       bf.addChild(tri);
-      labelAt(bf, '開始', 0, 22, { size: 31.2, color: '#4a4953', w: 156 });
+      labelAt(bf, 'Start', 0, 22, { size: 31.2, color: '#4a4953', w: 156 });
     } else {
       bf.addChild(imgAt('ic_chart', 0, -25, 74, 36, { tint: 0xa89dbf }));
       labelAt(bf, t('adv_section_detail_btn_root_txt_title'), 0, 20, { size: 31.2, color: '#4a4953', w: 156 });
@@ -1375,7 +1382,7 @@ export class Shell {
       ? P.chapterConditions(chapter).map(c => ({ text: c.text, met: P.chapterReached(c.after) }))
       : P.conditions(s).map(c => ({ text: c.text, met: P.condMet(c) }));
     const sc = chapter && P.data.chapters[chapter.id]?.shortcut;
-    if (sc) conds.push({ text: `「${sc.name}」を入手する`, met: false, or: true });
+    if (sc) conds.push({ text: `Obtain "${sc.name}"`, met: false, or: true });
     const rowH = 150;
     const h = 190 + 150 + conds.length * rowH + 200;
     const d = this.dialog(t('adv_condition__title'), { height: Math.min(1700, h) });
@@ -1385,14 +1392,14 @@ export class Shell {
     conds.forEach((c, i) => {
       const y = 150 + i * rowH;
       d.body.addChild(imgAt('menu_home_chara_base', 0, y + rowH / 2 - 6, 800, rowH - 16));
-      labelAt(d.body, `${c.or ? 'または　' : ''}${c.text}`, -60, y + rowH / 2 - 6, { size: 30, color: '#51505a', w: 620, h: rowH - 30, align: 'left', font: 'DB', wrap: true });
+      labelAt(d.body, `${c.or ? 'or ' : ''}${c.text}`, -60, y + rowH / 2 - 6, { size: 30, color: '#51505a', w: 620, h: rowH - 30, align: 'left', font: 'DB', wrap: true });
       const tag = new PIXI.Container();
       tag.position.set(320, y + rowH / 2 - 6);
       tag.addChild(imgAt(c.met ? 'btn_common_m_01' : 'btn_common_m_02', 0, 0, 130, 56));
       labelAt(tag, t(c.met ? 'adv_condition__achieved' : 'adv_condition__not_achieved'), 0, -2, { size: 28, color: c.met ? '#ffffff' : '#8a84a0', w: 120 });
       d.body.addChild(tag);
     });
-    const close = commonButton('閉じる', () => this.closeDialog(d), { w: 400 });
+    const close = commonButton('Close', () => this.closeDialog(d), { w: 400 });
     close.position.set(0, 150 + conds.length * rowH + 80);
     d.body.addChild(close);
     d.primary = () => this.closeDialog(d);
@@ -1413,12 +1420,12 @@ export class Shell {
       const tag = new PIXI.Container();
       tag.position.set(196, -97);
       tag.addChild(imgAt('menu_home_chara_selecting', 0, 0, 120, 40));
-      labelAt(tag, '前回', 0, -1, { size: 24, color: '#ffffff', w: 110 });
+      labelAt(tag, 'Last', 0, -1, { size: 24, color: '#ffffff', w: 110 });
       face.addChild(tag);
     }
-    const route = s.route === '本編' ? '本編ルート' : s.route.replace(/^本編：/, '');
+    const route = routeLabel(s.route || '本編', { stripMainPrefix: true }) || 'Main Route';
     labelAt(face, route, 0, -114, { size: 24, color: /IF/.test(route) ? '#ffb3d1' : '#b8afbe', w: 470 });
-    labelAt(face, s.chapter.id === 0 ? 'プロローグ' : clean(s.name), 0, -79, { size: 32, color: '#ffffff', w: last ? 340 : 470, min: 22, ellipsis: true });
+    labelAt(face, s.chapter.id === 0 ? 'Prologue' : clean(s.name), 0, -79, { size: 32, color: '#ffffff', w: last ? 340 : 470, min: 22, ellipsis: true });
     // the thumbnail (324 x 136 at -74, 30) and its frame
     const th = new PIXI.Container();
     th.position.set(-74, 30);
@@ -1437,7 +1444,7 @@ export class Shell {
     face.addChild(imgAt('img_section_frame', -74, 30, 324, 136));
     // scenes and clear state where the reward button sits (root_btn_reward: 175, 56 down)
     labelAt(face, `${s.scenes.length}`, 175, 10, { size: 64, color: '#ffffff', w: 150, font: 'B' });
-    labelAt(face, 'シーン', 175, 62, { size: 26, color: '#d8d0e0', w: 150, font: 'DB' });
+    labelAt(face, 'Scenes', 175, 62, { size: 26, color: '#d8d0e0', w: 150, font: 'DB' });
     if (this.progress.cleared[s.id]) {
       const b = new PIXI.Container();
       b.position.set(-226 + 30, -28 - 12);
@@ -1459,9 +1466,9 @@ export class Shell {
     const d = this.dialog(this.isEvent(s.chapter) ? clean(s.name) : this.sectionLabel(s), { width: 907, height: 1180 });
     labelAt(d.body, t('adv_section_detail_synopsis'), 0, 30, { size: 36, color: '#51505a', w: 760 });
     d.body.addChild(imgAt('img_line_01', 0, 62, 790, 4));
-    const syn = clean(s.summary).replace(/\n/g, '') || (this.isEvent(s.chapter) ? clean(s.name) : '');
+    const syn = clean(s.summary).replace(/\n/g, ' ') || (this.isEvent(s.chapter) ? clean(s.name) : '');
     labelAt(d.body, syn, 0, 160, { size: 34, color: '#51505a', w: 760, h: 170, font: 'DB', wrap: true, valign: 'top', align: 'left' });
-    labelAt(d.body, 'シーンから始める', 0, 290, { size: 36, color: '#51505a', w: 760 });
+    labelAt(d.body, 'Start from Scene', 0, 290, { size: 36, color: '#51505a', w: 760 });
     d.body.addChild(imgAt('img_line_01', 0, 322, 790, 4));
     const list = new ScrollList({
       x: -400, y: 340, w: 780, h: 520, rowH: 96, count: scenes.length,
@@ -1480,9 +1487,9 @@ export class Shell {
     });
     d.body.addChild(list.view);
     d.list = list;
-    const startBtn = commonButton('はじめから', () => { this.closeDialogs(); this.startStory(s, null, { titleCard: true }); }, { kind: 'purple', w: 380 });
+    const startBtn = commonButton('From Start', () => { this.closeDialogs(); this.startStory(s, null, { titleCard: true }); }, { kind: 'purple', w: 380 });
     startBtn.position.set(-200, 960);
-    const close = commonButton('閉じる', () => this.closeDialog(d), { w: 340 });
+    const close = commonButton('Close', () => this.closeDialog(d), { w: 340 });
     close.position.set(200, 960);
     d.body.addChild(startBtn, close);
     d.onClose = () => list.destroy();
@@ -1618,7 +1625,7 @@ export class Shell {
         e.position.set(n.x, n.y + END_Y);
         e.addChild(imgAt('img_end_line', 0, -2, 362, 22));
         labelAt(e, t('adv_section_chart_txt_scene_end'), 0, -27, { size: 28, color: '#51505a', w: 330, font: 'B' });
-        labelAt(e, n.sc.route || '本編', 0, 27, { size: 28, color: '#51505a', w: 450, font: 'DB' });
+        labelAt(e, routeLabel(n.sc.route || '本編'), 0, 27, { size: 28, color: '#51505a', w: 450, font: 'DB' });
         cells.addChild(e);
       }
     }
@@ -1906,7 +1913,7 @@ export class Shell {
     }
     v.addChild(ic);
     labelAt(v, c.title, 520 + 105, 112 - 66 + 4, { size: 42, color: '#51505a', w: 710, align: 'left', spacing: 1 });
-    labelAt(v, c.quote || 'タップでプレビュー', 520 - 59 + 40, 112 + 0, { size: 28, color: '#8a8794', w: 460, align: 'left', font: 'DB' });
+    labelAt(v, c.quote || 'Tap to preview', 520 - 59 + 40, 112 + 0, { size: 28, color: '#8a8794', w: 460, align: 'left', font: 'DB' });
     // the row (outside the button) previews the look
     base.interactive = true;
     base.on('pointertap', () => onPreview(c.id));
@@ -1998,7 +2005,7 @@ export class Shell {
         icon: `/gallery/thumb/m${data.memory[0].id}.jpg?icon` }] : []),
     ];
     if (!groups.length) {
-      labelAt(f, 'ギャラリーのデータがありません（viewer/tools/extract_gallery.py）', FW / 2, FH / 2, { size: 36, color: '#51505a', w: 1100, font: 'DB' });
+      labelAt(f, 'No gallery data (viewer/tools/extract_gallery.py)', FW / 2, FH / 2, { size: 36, color: '#51505a', w: 1100, font: 'DB' });
       this.backButtons(f, () => this.show('home'), false);
       return screen;
     }
@@ -2158,7 +2165,7 @@ export class Shell {
       const head = text => { const h = document.createElement('div'); h.className = 'pv-vh'; h.textContent = text; box.appendChild(h); };
       head(t('menu_option_sound_voice'));
       for (const x of cv.list) add(x.n, b => playVoice(b, x.v));
-      head('バトル');
+      head('Battle');
       for (const x of cv.battle) {
         let take = 0;
         add(t(`card_grow_battle_voice_label_${x.c}`), b => { playVoice(b, [x.v[take % x.v.length]]); take++; },
@@ -2181,7 +2188,7 @@ export class Shell {
       $('.pv-title').textContent = `${it.kind === 'memory' ? t('gallery_tab_support') : it.name}　${stars}`;
       $('.pv-count').textContent = `${k + 1} / ${items.length}`;
       $('.pv-awake').hidden = it.variants.length < 2;
-      $('.pv-awake').textContent = variant ? '通常' : '覚醒';
+      $('.pv-awake').textContent = variant ? 'Normal' : 'Awakened';
       imgEl.classList.remove('in');
       imgEl.onload = () => imgEl.classList.add('in');
       imgEl.src = it.kind === 'memory' ? `/gallery/memory/${it.id}.jpg` : `/gallery/card/${it.id}${v}.jpg`;
@@ -2308,7 +2315,7 @@ export class Shell {
     // two tabs (btn_common_tab_left / _right: _02 the selected one, violet; _01 the other): 基本 (play, sound, home) and
     // ストーリー (the locks)
     const pages = [new PIXI.Container(), new PIXI.Container()];
-    const tabs = ['基本', 'ストーリー'].map((name, i) => {
+    const tabs = ['General', 'Story'].map((name, i) => {
       const v = new PIXI.Container();
       v.position.set(i ? 200 : -200, 20);
       const on = imgAt(`btn_common_tab_${i ? 'right' : 'left'}_02`, 0, 0, 400, 86), off = imgAt(`btn_common_tab_${i ? 'right' : 'left'}_01`, 0, 0, 400, 86);
@@ -2337,27 +2344,27 @@ export class Shell {
       settings.textSpeed, v => { settings.textSpeed = v; this.player.textOption = v; saveSettings(); }, y));
     y += 170;
     // play: auto and x5 at the start
-    section('プレイ');
-    body.addChild(this.check('オートモードで始める', settings.auto, v => { settings.auto = v; saveSettings(); }, y + 40));
-    body.addChild(this.check('×5 速度モードで始める', settings.speed, v => { settings.speed = v; saveSettings(); }, y + 120));
+    section('Play');
+    body.addChild(this.check('Start in Auto Mode', settings.auto, v => { settings.auto = v; saveSettings(); }, y + 40));
+    body.addChild(this.check('Start in ×5 Speed Mode', settings.speed, v => { settings.speed = v; saveSettings(); }, y + 120));
     // full screen (a page state, not a setting: the check follows the browser, Esc or F11 included)
-    const full = this.check('全画面表示', !!document.fullscreenElement, () => this.toggleFullscreen(), y + 200);
+    const full = this.check('Fullscreen', !!document.fullscreenElement, () => this.toggleFullscreen(), y + 200);
     body.addChild(full);
     const syncFull = () => full.set(!!document.fullscreenElement);
     document.addEventListener('fullscreenchange', syncFull);
     y += 260;
     // sound
     // (the client's sound labels are not in the text table: setting_dialog_sound_* are keys of the title screen's dialog)
-    section('サウンド');
-    for (const [key, name] of [['bgm', 'BGM'], ['se', 'SE'], ['voice', 'ボイス']]) {
+    section('Sound');
+    for (const [key, name] of [['bgm', 'BGM'], ['se', 'SE'], ['voice', 'Voice']]) {
       body.addChild(this.slider(name, settings[key], v => { settings[key] = v; this.applyAudioSettings(); saveSettings(); }, y + 50));
       y += 110;
     }
     y += 10;
     // home music
-    section('ホームBGM');
+    section('Home BGM');
     const pick = this.dropdown(d, this.bgmList, settings.homeBgm,
-      n => n.replace(/^bgm_/, '') + (n === 'bgm_sim_home' ? '（標準）' : ''),
+      n => n.replace(/^bgm_/, '') + (n === 'bgm_sim_home' ? ' (Default)' : ''),
       n => {
         settings.homeBgm = n;
         saveSettings();
@@ -2367,49 +2374,54 @@ export class Shell {
     body.addChild(pick);
     y += 120;
     // the player's birthday (the client's profile birthday): the home character greets with its home_birthday cue that day
-    labelAt(body, '誕生日', -330, y + 40, { size: 36, color: '#51505a', w: 180, align: 'left', font: 'DB' });
+    labelAt(body, 'Birthday', -330, y + 40, { size: 36, color: '#51505a', w: 180, align: 'left', font: 'DB' });
     const [bm, bd] = settings.birthday ? settings.birthday.split('-').map(Number) : [0, 0];
     let month = bm, day = bd;
     const setBirthday = () => { settings.birthday = month && day ? `${pad2(month)}-${pad2(day)}` : ''; saveSettings(); };
-    const months = this.dropdown(d, Array.from({ length: 13 }, (_, i) => i), month, n => (n ? `${n}月` : '—'),
+    const months = this.dropdown(d, Array.from({ length: 13 }, (_, i) => i), month, n => (n ? `Month ${n}` : '—'),
       n => { month = n; if (!n) { day = 0; days.setValue(0); } setBirthday(); }, { w: 250, rows: 7 });
     months.position.set(-20, y + 40);
-    const days = this.dropdown(d, Array.from({ length: 32 }, (_, i) => i), day, n => (n ? `${n}日` : '—'),
+    const days = this.dropdown(d, Array.from({ length: 32 }, (_, i) => i), day, n => (n ? `Day ${n}` : '—'),
       n => { day = n; setBirthday(); }, { w: 250, rows: 7 });
     days.position.set(250, y + 40);
     body.addChild(months, days);
 
-    // ストーリー: the progression locks (progress.js) and the reset
+    // Story: the progression locks (progress.js) and the reset
     const story = pages[1];
     y = 10;
-    section('開放条件', story);
+    section('Unlock Conditions', story);
     const P = this.prog;
     const lockCheck = (text, key, note) => {
       story.addChild(this.check(text, P[key], v => { settings[key] = v; saveSettings(); }, y + 40));
       labelAt(story, note, 30, y + 120, { size: 28, color: '#8a8794', w: 700, h: 90, align: 'left', font: 'DB', wrap: true });
       y += 200;
     };
-    lockCheck('ストーリーの開放条件', 'storyLocks',
-      'ON：ゲームと同じく、話は開放条件を満たすと、鍵の要る選択肢は鍵を入手すると選べます。');
-    lockCheck('章の開放条件', 'chapterLocks',
-      'ON：前の章でENDに到達すると次の章が開放されます（ゲームではメインクエストのクリアが条件でした）。');
-    section('プレイ状況', story);
+    lockCheck('Story Unlock Conditions', 'storyLocks',
+      'ON: Just like the original game, episodes unlock when conditions are met and locked choices require keys.');
+    lockCheck('Chapter Unlock Conditions', 'chapterLocks',
+      'ON: Reaching an END in the previous chapter unlocks the next chapter (originally cleared main quests).');
+    section('Play Progress', story);
     const p = this.progress;
-    const count = () => `クリア済みセクション ${Object.keys(p.cleared || {}).length}　鍵 ${Object.keys(p.keys || {}).length}`;
+    const count = () => `Cleared Sections: ${Object.keys(p.cleared || {}).length}   Keys: ${Object.keys(p.keys || {}).length}`;
     const status = labelAt(story, count(), 0, y + 30, { size: 32, color: '#51505a', w: 760, font: 'DB' });
-    const reset = commonButton('プレイ状況をリセット', () => this.confirm('プレイ状況のリセット',
-      'クリア状況・入手した鍵・オートセーブを消去します。\nセーブスロットと設定はそのままです。\nこの操作は取り消せません。',
-      [['リセットする', () => {
+    const reset = commonButton('Reset Play Progress', () => this.confirm('Reset Play Progress',
+      'Clears section completions, obtained keys, and autosave.\nSave slots and settings will be kept.\nThis action cannot be undone.',
+      [['Reset', () => {
         P.reset();
         delete this.saves.auto;
         this.persist();
         status.set(count());
-        this.toast('プレイ状況をリセットしました');
-      }], ['キャンセル', null]]), { w: 560 });
+        this.toast('Play progress reset');
+      }], ['Cancel', null]]), { w: 560 });
     reset.position.set(0, y + 130);
     story.addChild(reset);
+    if (isNativePacks()) {
+      const packsBtn = commonButton('Chapter Packs & Updates', () => this.openPacksManager(), { w: 560 });
+      packsBtn.position.set(0, y + 250);
+      story.addChild(packsBtn);
+    }
 
-    const close = commonButton('閉じる', () => this.closeDialog(d), { w: 546 });
+    const close = commonButton('Close', () => this.closeDialog(d), { w: 546 });
     close.position.set(0, 1460);
     d.body.addChild(close);
     select(tab);
@@ -2556,11 +2568,11 @@ export class Shell {
     const wasAuto = this.player.auto;
     if (wasAuto) this.player.setAuto(false);                 // the story waits while the menu is open
     const entries = [
-      ['セーブ', () => this.openSaves('save')],
-      ['ロード', () => this.openSaves('load')],
+      ['Save', () => this.openSaves('save')],
+      ['Load', () => this.openSaves('load')],
       [t('adv_menu_setting'), () => this.openSettings()],
-      ['ログ', () => this.player.openLog?.()],
-      ['セクション選択へ', () => this.goHome({ to: 'sections' })],
+      ['Log', () => this.player.openLog?.()],
+      ['Section Select', () => this.goHome({ to: 'sections' })],
       [t('adv_menu_resume'), () => this.goHome()],
     ];
     const leaves = new Set([3, 4, 5]);                       // these close the menu first
@@ -2572,7 +2584,7 @@ export class Shell {
       b.position.set(0, 60 + i * 125);
       d.body.addChild(b);
     });
-    const close = commonButton('閉じる', () => this.closeDialog(d), { w: 400 });
+    const close = commonButton('Close', () => this.closeDialog(d), { w: 400 });
     close.position.set(0, 60 + entries.length * 125 + 40);
     d.body.addChild(close);
     d.onClose = () => { if (wasAuto && this.screen === 'game') this.player.setAuto(true); };
@@ -2601,7 +2613,7 @@ export class Shell {
     const l = h.line || {};
     return {
       section: h.section.id, line: h.id, points: [...(h.points || this.player.points || [0, 0, 0, 0])],
-      speaker: l.msg_character || '', text: (l.msg_character ? `${l.msg_character}「${l.msg_text}」` : l.msg_text || '').replace(/\n/g, ''),
+      speaker: l.msg_character || '', text: (l.msg_character ? `${l.msg_character}: ${l.msg_text}` : l.msg_text || '').replace(/\n/g, ' '),
       time: Date.now(),
     };
   }
@@ -2628,7 +2640,7 @@ export class Shell {
     const got = this.prog.onClear(section, last, played);
     got.forEach((k, i) => setTimeout(() => {
       this.stage.playSe('key_open01');
-      this.toast(`${k.name}を入手しました`);
+      this.toast(`Obtained ${k.name}`);
     }, 300 + i * 1900));
     return got;
   }
@@ -2645,7 +2657,7 @@ export class Shell {
   }
 
   openSaves(mode) {
-    const d = this.dialog(mode === 'save' ? 'セーブ' : 'ロード', { height: 1700 });
+    const d = this.dialog(mode === 'save' ? 'Save' : 'Load', { height: 1700 });
     const keys = [...(mode === 'load' ? ['auto'] : []), ...Array.from({ length: SLOTS }, (_, i) => `s${i + 1}`)];
     const ROW = 190;
     const list = new ScrollList({
@@ -2654,7 +2666,7 @@ export class Shell {
         const k = keys[i], s = this.saves[k];
         if (mode === 'load') {
           if (!s) return;
-          this.confirm('ロード', `${this.slotName(k)}をロードしますか？`, [['ロードする', () => { this.closeDialogs(); this.loadSave(s); }], ['キャンセル', null]]);
+          this.confirm('Load', `Load ${this.slotName(k)}?`, [['Load', () => { this.closeDialogs(); this.loadSave(s); }], ['Cancel', null]]);
         } else {
           const doSave = () => {
             const p = this.point();
@@ -2663,22 +2675,22 @@ export class Shell {
             this.saves[k] = p;
             this.persist();
             list.refresh();
-            this.toast('セーブしました');
+            this.toast('Saved');
           };
-          if (s) this.confirm('セーブ', `${this.slotName(k)}に上書きしますか？`, [['上書きする', doSave], ['キャンセル', null]]);
+          if (s) this.confirm('Save', `Overwrite ${this.slotName(k)}?`, [['Overwrite', doSave], ['Cancel', null]]);
           else doSave();
         }
       }),
     });
     d.body.addChild(list.view);
     d.list = list;
-    const close = commonButton('閉じる', () => this.closeDialog(d), { w: 546 });
+    const close = commonButton('Close', () => this.closeDialog(d), { w: 546 });
     close.position.set(0, 1360);
     d.body.addChild(close);
     d.onClose = () => list.destroy();
   }
 
-  slotName(k) { return k === 'auto' ? 'オートセーブ' : `No.${pad2(+k.slice(1))}`; }
+  slotName(k) { return k === 'auto' ? 'Autosave' : `No.${pad2(+k.slice(1))}`; }
 
   saveRow(k, mode, onTap) {
     const s = this.saves[k];
@@ -2712,8 +2724,101 @@ export class Shell {
 
   loadSave(s) {
     const sec = this.story.find(x => x.id === s.section);
-    if (!sec) { this.toast('このセーブのセクションは見つかりません'); return; }
+    if (!sec) { this.toast('Section for this save was not found'); return; }
+    if (!isChapterInstalled(sec.chapter.id)) {
+      this.promptDownloadChapter(sec.chapter, () => this.loadSave(s));
+      return;
+    }
     this.startStory(sec, s.line, { points: s.points, resume: true, loaded: true });
+  }
+
+  async promptDownloadChapter(ch, onDone) {
+    try {
+      const m = await fetchManifest();
+      const entry = m.chapters?.find(c => c.id === ch.id);
+      if (!entry) { this.toast('Chapter pack not found in manifest'); return; }
+      const mb = (entry.bytes / (1024 * 1024)).toFixed(1);
+      this.confirm('Download Chapter', `${this.chapterTitle(ch)}\nSize: ${mb} MB\nDownload now?`, [
+        ['Download', async () => {
+          const progD = this.dialog('Downloading...', { height: 420 });
+          const st = labelAt(progD.body, 'Connecting...', 0, 120, { size: 32, color: '#51505a', w: 720, font: 'DB' });
+          try {
+            const url = `${getPackBaseUrl().replace(/\/+$/, '')}/${entry.file}`;
+            await downloadPackNative(`ch${String(ch.id).padStart(3, '0')}`, url, entry.sha256, p => {
+              st.set(`Downloading ${this.chapterLabel(ch)}: ${Math.round(p)}%`);
+            });
+            this.closeDialog(progD);
+            this.toast('Chapter downloaded');
+            onDone?.();
+          } catch (e) {
+            this.closeDialog(progD);
+            this.toast(`Download failed: ${e.message}`);
+          }
+        }],
+        ['Cancel', null],
+      ]);
+    } catch (e) {
+      this.toast(`Could not reach pack server (${e.message})`);
+    }
+  }
+
+  async openPacksManager() {
+    const d = this.dialog('Chapter Packs & Updates', { height: 1700 });
+    const status = labelAt(d.body, `Patch: ${getPatchVersion()}  ·  Loading manifest...`, 0, 40, { size: 28, color: '#51505a', w: 760, font: 'DB' });
+    let manifest = null;
+    try {
+      manifest = await fetchManifest();
+      const inst = getInstalledSet();
+      const cnt = inst ? `${inst.size} chapters installed` : 'All local';
+      status.set(`Patch: ${getPatchVersion()}  ·  Remote: ${manifest.version}  ·  ${cnt}`);
+    } catch (e) {
+      status.set(`Patch: ${getPatchVersion()}  ·  Offline (${e.message})`);
+    }
+    const items = manifest?.chapters || this.chapters.filter(c => c.id !== 99 && this.playable(c)).map(c => ({ id: c.id, name: this.chapterTitle(c), bytes: 0 }));
+    const list = new ScrollList({
+      x: -415, y: 110, w: 820, h: 1020, rowH: 130, count: items.length,
+      build: i => {
+        const it = items[i];
+        const row = new PIXI.Container();
+        const face = new PIXI.Container();
+        face.addChild(imgAt('menu_home_chara_base', 410, 62, 810, 118));
+        const inst = isChapterInstalled(it.id);
+        const mb = it.bytes ? ` (${(it.bytes / (1024 * 1024)).toFixed(0)} MB)` : '';
+        labelAt(face, it.name, 260, 44, { size: 28, color: '#51505a', w: 460, align: 'left', font: 'B', min: 18, ellipsis: true });
+        labelAt(face, inst ? 'Installed' : `Tap to download${mb}`, 260, 86, { size: 24, color: inst ? '#3f8f60' : '#8a8794', w: 460, align: 'left', font: 'DB' });
+        row.addChild(face);
+        button(row, () => {
+          if (inst) { this.toast('Already installed'); return; }
+          const ch = this.chapters.find(c => c.id === it.id);
+          if (ch) this.promptDownloadChapter(ch, () => { this.closeDialog(d); this.openPacksManager(); });
+        }, { hit: new PIXI.Rectangle(5, 3, 810, 118), press: face });
+        return row;
+      },
+    });
+    d.body.addChild(list.view);
+    d.list = list;
+    const upd = commonButton('Update Text Patch', async () => {
+      if (!manifest?.patch) { this.toast('Manifest unavailable'); return; }
+      const url = `${getPackBaseUrl().replace(/\/+$/, '')}/${manifest.patch.file}`;
+      try {
+        await downloadPackNative('patch', url, manifest.patch.sha256, p => status.set(`Updating patch: ${Math.round(p)}%`));
+        this.toast('Updated! Reloading...');
+        setTimeout(() => location.reload(), 600);
+      } catch (e) { this.toast(`Update failed: ${e.message}`); }
+    }, { kind: 'purple', w: 380 });
+    upd.position.set(-200, 1210);
+    const imp = commonButton('Import .zip', async () => {
+      try {
+        await importZipNative(p => status.set(`Importing: ${Math.round(p)}%`));
+        this.toast('Pack imported! Reloading...');
+        setTimeout(() => location.reload(), 600);
+      } catch (e) { this.toast(`Import failed: ${e.message}`); }
+    }, { w: 340 });
+    imp.position.set(200, 1210);
+    const close = commonButton('Close', () => this.closeDialog(d), { w: 546 });
+    close.position.set(0, 1360);
+    d.body.addChild(upd, imp, close);
+    d.onClose = () => list.destroy();
   }
 
   // back (a right click, Esc, Backspace) while the shell has the input: an open dropdown, else the top dialog, else the

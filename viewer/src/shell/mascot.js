@@ -5,19 +5,19 @@
 import * as PIXI from 'pixi.js';
 
 export const OUTFITS = [
-  { id: 'normal', name: 'いつもの', body: [0xbfb4ff, 0x7d6ff0], glow: 0xd9d2ff, cheek: 0xff9ec7, acc: 'ribbon', accColor: 0xff5fa2 },
-  { id: 'sakura', name: 'さくら', body: [0xffd3e6, 0xf08cb8], glow: 0xffe6f1, cheek: 0xff7fae, acc: 'flower', accColor: 0xffffff },
-  { id: 'night', name: 'よぞら', body: [0x8fa0ff, 0x2f2f8f], glow: 0xb8c4ff, cheek: 0xff9ec7, acc: 'star', accColor: 0xffe27a },
-  { id: 'snow', name: 'ゆき', body: [0xeaf8ff, 0x9fd3f0], glow: 0xffffff, cheek: 0xffb3cf, acc: 'scarf', accColor: 0xe0475f },
-  { id: 'ember', name: 'ほのお', body: [0xffd08a, 0xf06a3c], glow: 0xffe2b8, cheek: 0xff7f7f, acc: 'crown', accColor: 0xffd34f },
-  { id: 'forest', name: 'もり', body: [0xc8f5c4, 0x4fae7d], glow: 0xe2ffe0, cheek: 0xffa3b8, acc: 'leaf', accColor: 0x2f8f5f },
-  { id: 'ocean', name: 'うみ', body: [0xb8f0ff, 0x2f8fd0], glow: 0xdff8ff, cheek: 0xff9ec7, acc: 'shell', accColor: 0xfff1e0 },
-  { id: 'midnight', name: 'しんや', body: [0x6a6a7a, 0x1d1b26], glow: 0xa9a3c8, cheek: 0xc06090, acc: 'hat', accColor: 0x3a2f55 },
+  { id: 'normal', name: 'Default', body: [0xbfb4ff, 0x7d6ff0], glow: 0xd9d2ff, cheek: 0xff9ec7, acc: 'ribbon', accColor: 0xff5fa2 },
+  { id: 'sakura', name: 'Sakura', body: [0xffd3e6, 0xf08cb8], glow: 0xffe6f1, cheek: 0xff7fae, acc: 'flower', accColor: 0xffffff },
+  { id: 'night', name: 'Night Sky', body: [0x8fa0ff, 0x2f2f8f], glow: 0xb8c4ff, cheek: 0xff9ec7, acc: 'star', accColor: 0xffe27a },
+  { id: 'snow', name: 'Snow', body: [0xeaf8ff, 0x9fd3f0], glow: 0xffffff, cheek: 0xffb3cf, acc: 'scarf', accColor: 0xe0475f },
+  { id: 'ember', name: 'Ember', body: [0xffd08a, 0xf06a3c], glow: 0xffe2b8, cheek: 0xff7f7f, acc: 'crown', accColor: 0xffd34f },
+  { id: 'forest', name: 'Forest', body: [0xc8f5c4, 0x4fae7d], glow: 0xe2ffe0, cheek: 0xffa3b8, acc: 'leaf', accColor: 0x2f8f5f },
+  { id: 'ocean', name: 'Ocean', body: [0xb8f0ff, 0x2f8fd0], glow: 0xdff8ff, cheek: 0xff9ec7, acc: 'shell', accColor: 0xfff1e0 },
+  { id: 'midnight', name: 'Midnight', body: [0x6a6a7a, 0x1d1b26], glow: 0xa9a3c8, cheek: 0xc06090, acc: 'hat', accColor: 0x3a2f55 },
 ];
 
 export const LINES = {
-  greet: ['おかえりなさい！', 'きょうはどの記憶をたどる？', 'ストーリーのつづき、まってたよ', 'いっしょに見にいこう！'],
-  tap: ['わっ！', 'えへへ', 'くすぐったい〜', 'つんつんしないで〜', 'なになに？', 'ふふっ', 'びっくりした！', 'もっとなでて〜'],
+  greet: ['Welcome back!', 'Which memory shall we revisit today?', 'I was waiting to continue the story!', "Let's go see it together!"],
+  tap: ['Whoa!', 'Ehehe~', 'That tickles~', 'Hey, stop poking me~', 'What is it?', 'Fufu~', 'You startled me!', 'Pat me more~'],
 };
 
 const lerpColor = (a, b, t) => {

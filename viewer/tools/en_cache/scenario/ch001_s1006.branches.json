@@ -1,0 +1,22 @@
+{
+  "5:b0:subject": "Make a point",
+  "5:b0:quote": "Hey, you listening? I was just giving myself a pep talk!",
+  "5:b1:subject": "Deny it",
+  "5:b1:quote": "I've been working!",
+  "37:b0:subject": "Show surprise",
+  "37:b0:quote": "You warned me, but I never thought it'd turn into this...",
+  "37:b1:subject": "Question him",
+  "37:b1:quote": "That was fast.",
+  "112:b0:subject": "Praise the look",
+  "112:b0:quote": "How do you like Operation Cat Ears? Aren't you glad you wore them?",
+  "112:b1:subject": "Complain",
+  "112:b1:quote": "What happened to just talking to the driver? They were conducting a full-blown inspection!",
+  "136:b0:subject": "Show surprise",
+  "136:b0:quote": "—!? What are you saying, Felt?",
+  "136:b1:subject": "Get angry",
+  "136:b1:quote": "...Are you seriously saying that?",
+  "202:b0:subject": "Agree",
+  "202:b0:quote": "Ah, you're right.",
+  "202:b1:subject": "Disagree",
+  "202:b1:quote": "No, the outside world is still full of surprises, you know?"
+}

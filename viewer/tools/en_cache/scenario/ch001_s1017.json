@@ -1,0 +1,419 @@
+{
+  "1": {
+    "text": "Elsa attacks Subaru on his way to Emilia. As her blade closes in, everything goes dark..."
+  },
+  "2": {
+    "text": "—Flower field by the ruins, Day"
+  },
+  "3": {
+    "text": "Mr. Subaru, what is the matter? You've gone quite pale.",
+    "speaker_en": "Wilhelm"
+  },
+  "4": {
+    "text": "...What?",
+    "speaker_en": "Subaru"
+  },
+  "5": {
+    "text": "Mr. Subaru?",
+    "speaker_en": "Wilhelm"
+  },
+  "6": {
+    "text": "W-Wilhelm...? Huh? Where... Where am I...?",
+    "speaker_en": "Subaru"
+  },
+  "7": {
+    "text": "Steady now. Come, have a seat. Take a deep breath.",
+    "speaker_en": "Wilhelm"
+  },
+  "8": {
+    "text": "Ah, eh, ah...",
+    "speaker_en": "Subaru"
+  },
+  "9": {
+    "text": "Breathe, Mr. Subaru. Slowly in, and slowly out.",
+    "speaker_en": "Wilhelm"
+  },
+  "10": {
+    "text": "Breathe in, breathe out...",
+    "speaker_en": "Subaru"
+  },
+  "11": {
+    "text": "Yes, that's right. Take your time. Calm down.",
+    "speaker_en": "Wilhelm"
+  },
+  "12": {
+    "text": "...Th-Thank you.",
+    "speaker_en": "Subaru"
+  },
+  "13": {
+    "text": "Stay seated awhile. Take as much time as you need to settle yourself.",
+    "speaker_en": "Wilhelm"
+  },
+  "14": {
+    "text": "Um, Wilhelm, this might be a strange thing to ask...",
+    "speaker_en": "Subaru"
+  },
+  "15": {
+    "text": "Yes. What is it?",
+    "speaker_en": "Wilhelm"
+  },
+  "16": {
+    "text": "...Ferris?",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "text": "Ferris? He should still be at the manor, helping Lady Crusch with her work.",
+    "speaker_en": "Wilhelm"
+  },
+  "18": {
+    "text": "Isn't that why you offered to do the shopping, Mr. Subaru?",
+    "speaker_en": "Wilhelm"
+  },
+  "19": {
+    "text": "Right... We're still doing the shopping...",
+    "speaker_en": "Subaru"
+  },
+  "20": {
+    "speaker_en": "Subaru"
+  },
+  "21": {
+    "text": "(What's going on? We're out shopping? But that was yesterday, wasn't it?!)",
+    "speaker_en": "Subaru"
+  },
+  "22": {
+    "text": "(The flowers in the slums, Wilhelm acting like this... It's all real. It's just like yesterday...)",
+    "speaker_en": "Subaru"
+  },
+  "23": {
+    "text": "(How can that be? Unless... Is it possible...?)",
+    "speaker_en": "Subaru"
+  },
+  "24": {
+    "text": "It can't be...",
+    "speaker_en": "Subaru"
+  },
+  "25": {
+    "text": "How are you feeling now, Mr. Subaru? A little calmer?",
+    "speaker_en": "Wilhelm",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Reassure him",
+        "quote": "I-I'm feeling a little better. Sorry I worried you..."
+      },
+      {
+        "i": 1,
+        "subject": "Check the day",
+        "quote": "Wilhelm, Ferris asked us to go shopping, and we just met up here in the slums, right?"
+      }
+    ]
+  },
+  "26": {
+    "text": "I am glad to hear it. If you are well, I can rest easy.",
+    "speaker_en": "Wilhelm"
+  },
+  "27": {
+    "text": "Can you stand? Ferris will be cross with us if we take much longer.",
+    "speaker_en": "Wilhelm"
+  },
+  "28": {
+    "text": "Oh, right... Let's go back. To the manor.",
+    "speaker_en": "Subaru"
+  },
+  "29": {
+    "text": "—? Yes, let's.",
+    "speaker_en": "Wilhelm"
+  },
+  "30": {
+    "text": "Subaru comes to a conclusion about what's happening to him. Now he has to decide what to do."
+  },
+  "31": {
+    "text": "—Guest room at Crusch's manor, Evening"
+  },
+  "32": {
+    "text": "...Ferris was fine. He gave me a little grief for getting back late, but that's all.",
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "Ferris didn't know a thing. Neither did Wilhelm or Lady Crusch.",
+    "speaker_en": "Subaru"
+  },
+  "34": {
+    "text": "What I saw won't happen to them until tomorrow.",
+    "speaker_en": "Subaru"
+  },
+  "35": {
+    "text": "Tomorrow, Ferris and I take a dragon carriage to Emilia's manor. And then that woman, Elsa, will...",
+    "speaker_en": "Subaru"
+  },
+  "36": {
+    "text": "So that's what this is. A jump back in time.",
+    "speaker_en": "Subaru"
+  },
+  "37": {
+    "text": "I die, and time turns back to before I died. I'll call it... Return by Death.",
+    "speaker_en": "Subaru"
+  },
+  "38": {
+    "text": "...Am I an idiot? Yeah. I'm an idiot. How did I only just figure this out?",
+    "speaker_en": "Subaru"
+  },
+  "39": {
+    "text": "The other two times my stomach was cut open were real. I died and came back. That's Return by Death.",
+    "speaker_en": "Subaru"
+  },
+  "40": {
+    "text": "That's why our stories didn't line up. Felt's, Old Man Rom's... even Elsa's, and she's the one who killed me.",
+    "speaker_en": "Subaru"
+  },
+  "41": {
+    "speaker_en": "Subaru"
+  },
+  "42": {
+    "text": "I've already found the insignia. I picked it up at the loot house and ran into Elsa.",
+    "speaker_en": "Subaru"
+  },
+  "43": {
+    "text": "She told me in the dragon carriage. She'd had her suspicions about me since our run-in at the loot house.",
+    "speaker_en": "Subaru"
+  },
+  "44": {
+    "text": "So I'm already in her sights. She's coming for this insignia.",
+    "speaker_en": "Subaru"
+  },
+  "45": {
+    "text": "...That must've hurt, Ferris. Believe me, I know exactly how it feels.",
+    "speaker_en": "Subaru"
+  },
+  "46": {
+    "text": "Elsa's bad news. I've got no chance against her in a fair fight. So...",
+    "speaker_en": "Subaru"
+  },
+  "47": {
+    "text": "...I can't drag the people in this house into any more trouble.",
+    "speaker_en": "Subaru"
+  },
+  "48": {
+    "text": "Time to go. They've done more than enough for me already.",
+    "speaker_en": "Subaru"
+  },
+  "49": {
+    "text": "...Thank you for everything, all of you.",
+    "speaker_en": "Subaru"
+  },
+  "50": {
+    "text": "Subaru decides to leave Crusch's manor to take the insignia to the silver-haired girl."
+  },
+  "51": {
+    "text": "—The courtyard of Crusch's mansion, night."
+  },
+  "52": {
+    "text": "I left them a note, but I'm still sneaking out in the middle of the night...",
+    "speaker_en": "Subaru"
+  },
+  "53": {
+    "text": "I just copied the letters the best I could. I hope they'll understand how grateful I am...",
+    "speaker_en": "Subaru"
+  },
+  "54": {
+    "text": "Oh. The flower beds.",
+    "speaker_en": "Subaru"
+  },
+  "55": {
+    "text": "Yeah, they're coming along nicely. A little taller, and the buds will come in. Then they'll bloom...",
+    "speaker_en": "Subaru"
+  },
+  "56": {
+    "text": "...I wish I could've stuck around to see that with Wilhelm.",
+    "speaker_en": "Subaru"
+  },
+  "57": {
+    "text": "Then it may not be too late, even now."
+  },
+  "58": {
+    "text": "Wh-That voice...!",
+    "speaker_en": "Subaru"
+  },
+  "59": {
+    "text": "Good evening, Mr. Subaru. A fine moon for a frank conversation, wouldn't you say?",
+    "speaker_en": "Wilhelm"
+  },
+  "60": {
+    "text": "Wilhelm...! H-How'd you know I'd be here?",
+    "speaker_en": "Subaru"
+  },
+  "61": {
+    "text": "You looked troubled on our way back from shopping. You hardly spoke at dinner, either.",
+    "speaker_en": "Wilhelm"
+  },
+  "62": {
+    "speaker_en": "Subaru"
+  },
+  "63": {
+    "text": "When a man in that state acts, he rarely consults anyone first. I know from experience.",
+    "speaker_en": "Wilhelm"
+  },
+  "64": {
+    "text": "...So, what happened with you, Wilhelm? Did it go well?",
+    "speaker_en": "Subaru"
+  },
+  "65": {
+    "text": "No. Acting on my own nearly cost me my life. I owe my survival to my wife and a friend.",
+    "speaker_en": "Wilhelm"
+  },
+  "66": {
+    "text": "I'm neither of those to you. Still, correcting the young is an old man's privilege. Or perhaps his duty.",
+    "speaker_en": "Wilhelm"
+  },
+  "67": {
+    "text": "Wilhelm! Don't stop me! If I stay here, I'll bring trouble down on you. The kind I can't take back!",
+    "speaker_en": "Subaru"
+  },
+  "68": {
+    "text": "So, you're leaving the house? That's a bit too hasty, don't you think?",
+    "speaker_en": "Crusch"
+  },
+  "69": {
+    "text": "Yeah, that hurts, you know. I went to all the trouble of healing you, and now you'll just throw your life away?",
+    "speaker_en": "Ferris"
+  },
+  "70": {
+    "text": "Lady Crusch... Ferris, too?",
+    "speaker_en": "Subaru"
+  },
+  "71": {
+    "text": "You're free to live as you please. But I need you to hear me, Natsuki Subaru.",
+    "speaker_en": "Crusch"
+  },
+  "72": {
+    "text": "You may live however you choose. I will not let you throw your life away.",
+    "speaker_en": "Crusch"
+  },
+  "73": {
+    "text": "...I'm not choosing to die.",
+    "speaker_en": "Subaru"
+  },
+  "74": {
+    "text": "Truly? You're confident you can leave here and survive on your own?",
+    "speaker_en": "Crusch",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Lie to her",
+        "quote": "...Of course. Come on, you three. You're making way too much of this."
+      },
+      {
+        "i": 1,
+        "subject": "Bluff",
+        "quote": "I can't promise anything, but I do have a lead. That's why..."
+      }
+    ]
+  },
+  "75": {
+    "text": "Natsuki Subaru, I can feel a wind of deceit.",
+    "speaker_en": "Crusch"
+  },
+  "76": {
+    "text": "W-Wind? What do you mean, wind? Where'd that come from?",
+    "speaker_en": "Subaru"
+  },
+  "77": {
+    "text": "My Divine Protection of Wind Reading lets me see the wind. It carries traces of others' feelings, words, and deeds.",
+    "speaker_en": "Crusch"
+  },
+  "78": {
+    "text": "Which means you can't lie to Lady Crusch. She sees right through that brave face of yours, Subaru.",
+    "speaker_en": "Ferris"
+  },
+  "79": {
+    "text": "Ngh...",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "Why not tell us, Mr. Subaru? We are not your enemies.",
+    "speaker_en": "Wilhelm"
+  },
+  "81": {
+    "text": "I know... I know! But I told you, me being here will cause trouble. If I stay, you could...",
+    "speaker_en": "Subaru"
+  },
+  "82": {
+    "text": "Then let's find a way through it together. Forgive the immodesty, but my house has considerable resources.",
+    "speaker_en": "Crusch"
+  },
+  "83": {
+    "text": "Work with us, and we may find a way to solve this problem of yours.",
+    "speaker_en": "Crusch"
+  },
+  "84": {
+    "text": "W-Well, but...",
+    "speaker_en": "Subaru"
+  },
+  "85": {
+    "text": "Oh, enough already! Subaru, what do you actually want?!",
+    "speaker_en": "Ferris"
+  },
+  "86": {
+    "text": "We fix it and everyone lives, or you run off alone and die in a ditch. Which do you want? Answer me!",
+    "speaker_en": "Ferris"
+  },
+  "87": {
+    "text": "That's a low blow! Of course I want everyone safe! Who wouldn't?",
+    "speaker_en": "Subaru"
+  },
+  "88": {
+    "text": "—Then, let's do that.",
+    "speaker_en": "Crusch"
+  },
+  "89": {
+    "text": "...ah",
+    "speaker_en": "Subaru"
+  },
+  "90": {
+    "text": "Tell us what happened. I'll do everything in my power to help you.",
+    "speaker_en": "Crusch"
+  },
+  "91": {
+    "text": "We don't do this for just anybody. You'd better thank us properly!",
+    "speaker_en": "Ferris"
+  },
+  "92": {
+    "text": "...Lady Crusch. Ferris.",
+    "speaker_en": "Subaru"
+  },
+  "93": {
+    "text": "Mr. Subaru.",
+    "speaker_en": "Wilhelm"
+  },
+  "94": {
+    "text": "Wil... Wilhelm...",
+    "speaker_en": "Subaru"
+  },
+  "95": {
+    "text": "Please trust my lady Crusch. I shall lend what strength I have as well.",
+    "speaker_en": "Wilhelm"
+  },
+  "96": {
+    "speaker_en": "Subaru"
+  },
+  "97": {
+    "text": "...The thing is, while I was out shopping, I went to a place called the loot house.",
+    "speaker_en": "Subaru"
+  },
+  "98": {
+    "text": "I ran into somebody dangerous there, and then—",
+    "speaker_en": "Subaru"
+  },
+  "99": {
+    "text": "Natsuki Subaru, there's a lonely wind about you.",
+    "speaker_en": "Crusch"
+  },
+  "100": {
+    "text": "Indeed. Tell me, is there something you've misunderstood?",
+    "speaker_en": "Wilhelm"
+  },
+  "101": {
+    "text": "Uh, I just wanted to double-check. I didn't mean anything by it. Sorry.",
+    "speaker_en": "Subaru"
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "1": {
+    "text": "—After helping retrieve the emblem in the capital, Subaru lost consciousness. The scene that greeted him upon waking..."
+  },
+  "2": {
+    "text": "—Morning in the guest room of Roswaal Manor."
+  },
+  "3": {
+    "text": "...It's a ceiling I don't recognize.",
+    "speaker_en": "Subaru"
+  },
+  "4": {
+    "text": "The wound in my stomach… gone. Considering the situation, it must be Emilia's recovery magic, right?",
+    "speaker_en": "Subaru"
+  },
+  "5": {
+    "text": "—Morning in the hallway of Roswaal Manor."
+  },
+  "6": {
+    "text": "Anyway, I managed to avoid 'Return by Death' this time.",
+    "speaker_en": "Subaru"
+  },
+  "7": {
+    "text": "…Still, usually, when I wake up, a beautiful girl would be by my bedside asking if I'm awake, right?",
+    "speaker_en": "Subaru"
+  },
+  "8": {
+    "text": "As a summoned being, there's a bit of a flaw in that aspect…",
+    "speaker_en": "Subaru"
+  },
+  "9": {
+    "text": "If there's no movement this far…",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Current Situation",
+        "quote": "We should probably figure out where we are…"
+      },
+      {
+        "i": 1,
+        "subject": "Adventure Spirit",
+        "quote": "In a situation like this, I can't just sit in bed…"
+      }
+    ]
+  },
+  "10": {
+    "text": "But it's a big manor, right? Wouldn't there be a dead end after walking for so long?",
+    "speaker_en": "Subaru"
+  },
+  "11": {
+    "text": "Hey, this painting… is it the same one that was in front of the room we first left?",
+    "speaker_en": "Subaru"
+  },
+  "12": {
+    "text": "It's a looped hallway, right? If I don't find the correct room, I can't get out, kind of scenario?",
+    "speaker_en": "Subaru"
+  },
+  "13": {
+    "text": "The most common pattern is that the first room might be the goal—",
+    "speaker_en": "Subaru"
+  },
+  "15": {
+    "text": "—Morning in the Forbidden Library of Roswaal Manor."
+  },
+  "16": {
+    "text": "First villager discovery!",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "text": "If I keep being so stern, my cute face will be ruined, you know?",
+    "speaker_en": "Subaru"
+  },
+  "18": {
+    "text": "Come on, give a smile, smile!",
+    "speaker_en": "Subaru"
+  },
+  "19": {
+    "text": "\"A smile for such a young blonde girl like you would be enough mockery, \" the young blonde girl said.",
+    "t": "A mocking smile is enough for you, isn't it?"
+  },
+  "20": {
+    "text": "Could it be that I got the correct answer on the first try, and you're angry about it? I've always had a strong draw to this kind of thing, you know.",
+    "speaker_en": "Subaru"
+  },
+  "21": {
+    "text": "I can understand how a game master would want to see all events unfold.",
+    "speaker_en": "Subaru"
+  },
+  "22": {
+    "text": "Sorry, sorry. So, where exactly am I?",
+    "speaker_en": "Subaru"
+  },
+  "24": {
+    "text": "A straightforward response. Is this a trendy manual girl?",
+    "speaker_en": "Subaru"
+  },
+  "25": {
+    "text": "\"Betty is reaching her limit, I suppose. I'll give her a little taste, \" the young blonde girl said."
+  },
+  "26": {
+    "text": "Hey, what are you planning to do?",
+    "speaker_en": "Subaru"
+  },
+  "23": {
+    "text": "\"Hmph.\nBetty's library, bedroom, and private room, I suppose, \" the young blonde girl said."
+  },
+  "27": {
+    "speaker_en": "The young blonde girl"
+  },
+  "28": {
+    "speaker_en": "Subaru"
+  },
+  "29": {
+    "speaker_en": "The young blonde girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Apologize",
+        "quote": "I, uh, didn't quite understand, but I'm sorry.\nI, as you can see, am just an ordinary civilian with no combat skills, okay?"
+      },
+      {
+        "i": 1,
+        "subject": "Beg",
+        "quote": "…Please, don't hurt me, okay?"
+      }
+    ]
+  },
+  "30": {
+    "speaker_en": "The young blonde girl"
+  },
+  "31": {
+    "speaker_en": "Subaru"
+  },
+  "32": {
+    "speaker_en": "The young blonde girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Blame",
+        "quote": "I, uh, didn't quite understand, but I'm sorry.\nI, as you can see, am just an ordinary civilian with no combat skills, okay?"
+      },
+      {
+        "i": 1,
+        "subject": "Beg",
+        "quote": "…Please, don't hurt me, okay?"
+      }
+    ]
+  },
+  "33": {
+    "speaker_en": "The young blonde girl"
+  },
+  "34": {
+    "speaker_en": "Subaru"
+  },
+  "35": {
+    "speaker_en": "Subaru"
+  },
+  "36": {
+    "speaker_en": "Subaru"
+  },
+  "37": {
+    "speaker_en": "The young blonde girl"
+  },
+  "38": {
+    "speaker_en": "The young blonde girl"
+  },
+  "39": {
+    "speaker_en": "Subaru"
+  },
+  "40": {
+    "speaker_en": "The young blonde girl"
+  },
+  "41": {
+    "speaker_en": "Subaru"
+  },
+  "42": {
+    "speaker_en": "The young blonde girl"
+  },
+  "43": {
+    "speaker_en": "<id>: <english text>"
+  },
+  "44": {
+    "speaker_en": "<id>: <english text>"
+  },
+  "45": {
+    "speaker_en": "Subaru"
+  },
+  "46": {
+    "speaker_en": "???"
+  },
+  "47": {
+    "speaker_en": "???"
+  },
+  "48": {
+    "speaker_en": "Subaru"
+  },
+  "49": {
+    "speaker_en": "Subaru"
+  },
+  "50": {
+    "speaker_en": "???"
+  },
+  "51": {
+    "speaker_en": "???"
+  },
+  "52": {
+    "text": "…So, who's the one stereotypically blaming me now, Lady Sisters!"
+  },
+  "54": {
+    "text": "B-but that's ridiculous…!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Clothing",
+        "quote": "This world actually has maid suits!"
+      },
+      {
+        "i": 1,
+        "subject": "Appearance",
+        "quote": "This world actually has twin maids!"
+      }
+    ]
+  },
+  "55": {
+    "text": "A maid was the embodiment of mystery for me…!"
+  },
+  "56": {
+    "text": "That's not bad either!"
+  },
+  "57": {
+    "text": "A sudden harem drama here? But my heart is already… but!"
+  },
+  "58": {
+    "text": "That's not bad either!"
+  },
+  "59": {
+    "text": "It's bad. Right now, your head is undergoing some rather crude humiliation. Lady,",
+    "speaker_en": "Blue-Haired Girl"
+  },
+  "60": {
+    "text": "It's bad. Right now, your head is undergoing some rather crude humiliation. Rem says"
+  },
+  "61": {
+    "text": "Don't underestimate my capacity.\nYou two are just fodder for my imagination—"
+  },
+  "62": {
+    "text": "Hm?"
+  },
+  "63": {
+    "text": "Couldn't you have woken up more gracefully, Subaru?",
+    "speaker_en": "Emilia"
+  },
+  "64": {
+    "text": "The one who picked out this outfit knows it all too well!"
+  },
+  "65": {
+    "text": "I don't know what it is, but it's incredibly disappointing to realize how trivial it is"
+  },
+  "66": {
+    "text": "Please listen, Lady Emilia.\nThat person subjected me to a terrible humiliation. Lady,",
+    "speaker_en": "Rem"
+  },
+  "67": {
+    "text": "Please listen, Lady Emilia.\nThat man subjected me to captivity and torture. Rem says"
+  },
+  "68": {
+    "text": "You guys shouldn't have teased me too much"
+  },
+  "69": {
+    "text": "Yes, Lady Emilia.\nLady is also regretting it",
+    "speaker_en": "Rem"
+  },
+  "70": {
+    "text": "Are you okay, Subaru?\nIs anything wrong with your body?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "A Little Drowsy",
+        "quote": "Ah… I probably just overslept a bit and feel a little drowsy.\nBut seeing Emilia's casual outfit made all that go away!"
+      },
+      {
+        "i": 1,
+        "subject": "Feeling Better",
+        "quote": "By the way, I thought I was going to die before I fell asleep because I was burned all over,\nbut I don't feel like that at all now."
+      }
+    ]
+  },
+  "71": {
+    "text": "Stop joking around already"
+  },
+  "72": {
+    "text": "By the way, what's a 'tan'?"
+  },
+  "73": {
+    "text": "Let's just ignore that.\nBut, thanks a lot. It really helped"
+  },
+  "74": {
+    "text": "No, I should be the one saying thank you.\nYou risked your life to save someone you barely know"
+  },
+  "75": {
+    "text": "Treating injuries is just a matter of course"
+  },
+  "76": {
+    "text": "So, let's help each other out and end up at zero.\nWe'll be equals, with no debts to each other!"
+  },
+  "77": {
+    "text": "That's why, let's be brothers and be friends!"
+  },
+  "78": {
+    "text": "Emilia, I don't think I need a weird brother like that."
+  },
+  "79": {
+    "text": "Subaru, That's quite a sharp comment!"
+  },
+  "80": {
+    "text": "Subaru, ...So, let's start a new day, shall we!"
+  },
+  "83": {
+    "text": "Subaru, Still spacious, isn't it? The garden of the manor is more like a vast open space…"
+  },
+  "84": {
+    "text": "Emilia, That's a rare move. What are you doing?"
+  },
+  "85": {
+    "text": "Subaru, It's a traditional warm-up exercise passed down in my hometown! Come on, Emilia-tan, join in!"
+  },
+  "86": {
+    "text": "Subaru, Radio calisthenics, second round! A light full-body stretch with double jumps!"
+  },
+  "87": {
+    "text": "Emilia, E-Excuse me, what…!"
+  },
+  "88": {
+    "text": "Subaru, Try mimicking me. I'll drill the true essence of radio calisthenics into you."
+  },
+  "89": {
+    "text": "Emilia, S-Stop, wait a moment…"
+  },
+  "90": {
+    "text": "Subaru, And finally, raise both hands in victory!"
+  },
+  "91": {
+    "text": "Emilia, B-Blinking victory"
+  },
+  "92": {
+    "text": "Puck, Victory"
+  },
+  "93": {
+    "text": "Puck, Good morning, Subaru. It's a nice morning."
+  },
+  "94": {
+    "text": "Subaru, For me, it was quite an eventful morning, full of twists and turns.\nWith the looping corridors and that nasty girl's wrath, and then…"
+  },
+  "95": {
+    "text": "Subaru, …sweating out our passionate tears together with Emilia-tan."
+  },
+  "96": {
+    "text": "Emilia, Don't say things that sound so…"
+  },
+  "97": {
+    "text": "Emilia, Good morning, Puck. Sorry for all the trouble yesterday."
+  },
+  "98": {
+    "text": "Puck, Good morning, Emilia. I almost lost you yesterday."
+  },
+  "99": {
+    "text": "Puck, I owe you so much that I can't express it. I should do something to show my gratitude."
+  },
+  "100": {
+    "text": "Subaru, Show gratitude…",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Pet",
+        "quote": "So, let me touch your fur whenever I want."
+      },
+      {
+        "i": 1,
+        "subject": "Adore",
+        "quote": "If that's the case, let me admire you whenever I want, as much as I want."
+      }
+    ]
+  },
+  "101": {
+    "text": "Emilia, W-What? Is that okay?"
+  },
+  "102": {
+    "text": "Subaru, For someone like me, a top-notch fur coat enthusiast, to be able to admire a desirable object whenever I want is…"
+  },
+  "81": {
+    "text": "—Following Emilia's lead, Subaru arrived in the courtyard of the manor and found himself wanting to move around due to its size…"
+  },
+  "82": {
+    "text": "—Roswaal Manor's Courtyard in the Morning"
+  },
+  "103": {
+    "text": "Subaru, For something that would be worth a fortune, it's priceless. Believe me."
+  },
+  "104": {
+    "text": "Puck, Hmf~ It tickles~"
+  },
+  "105": {
+    "text": "Subaru, …My ears are in trouble! I'm already a goner for your fluffiness!"
+  },
+  "106": {
+    "text": "Puck, You can tell I'm only half-aware, but it's impressive that you're being serious."
+  },
+  "107": {
+    "text": "Puck, Don't worry, Emilia. There's no malice, hostility, or ill intent towards me."
+  },
+  "108": {
+    "text": "Subaru, That 'Emilia' call is cute."
+  },
+  "109": {
+    "text": "Puck, You'd lose to my Emilia-tan."
+  },
+  "110": {
+    "text": "Emilia, Really, Subaru is mysterious."
+  },
+  "111": {
+    "text": "Subaru, Hm?"
+  },
+  "112": {
+    "text": "Emilia, Huh~"
+  },
+  "113": {
+    "text": "Pink-Haired Girl, Emilia-sama"
+  },
+  "114": {
+    "text": "Emilia, Ram, is something wrong?"
+  },
+  "115": {
+    "text": "Ram, The master, Roswaal, has returned. Please come to the manor."
+  },
+  "116": {
+    "text": "Emilia, Hm? Is it just for petting?"
+  },
+  "117": {
+    "text": "Subaru, You… healed me from my injuries, right?"
+  },
+  "118": {
+    "text": "Emilia, Hm, that's good then."
+  },
+  "40520": {
+    "text": "Subaru, O…"
+  }
+}

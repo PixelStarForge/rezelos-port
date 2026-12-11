@@ -1,0 +1,169 @@
+name: Release Chapters & Android APK
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag name (e.g. v1.0.0-ch1)'
+        required: true
+        default: 'v1.0.0-ch1'
+      chapters:
+        description: 'Comma-separated chapter IDs to pack (leave blank to auto-detect from en_cache)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Determine release tag and translated chapters
+        id: meta
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TAG="${{ github.event.inputs.tag }}"
+          fi
+          CHAPTERS="${{ github.event.inputs.chapters }}"
+          if [ -z "$CHAPTERS" ]; then
+            CHAPTERS=$(python3 - <<'EOF'
+          import glob, os, re
+          chs = sorted({int(m.group(1)) for p in glob.glob('viewer/tools/en_cache/scenario/ch*.json')
+                        if (m := re.match(r'^ch(\d+)_s\d+\.json$', os.path.basename(p)))})
+          # Exclude partially cached future chapters (<10 files unless >=10 or ch000)
+          valid = []
+          for c in chs:
+              cnt = len(glob.glob(f'viewer/tools/en_cache/scenario/ch{c:03d}_s*.json'))
+              if c == 0 or cnt >= 5:
+                  valid.append(str(c))
+          print(','.join(valid) if valid else '0,1')
+          EOF
+            )
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "chapters=$CHAPTERS" >> "$GITHUB_OUTPUT"
+          echo "Release tag=$TAG chapters=$CHAPTERS"
+
+      - name: Setup Node.js, Python & 7-Zip
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: viewer/package-lock.json
+      - run: sudo apt-get update && sudo apt-get install -y p7zip-full
+
+      - name: Build English viewer bundle
+        run: cd viewer && npm ci && npm run build
+
+      - name: Fetch and extract base game media (out-of-git upstream archive)
+        env:
+          ASSETS_PART1_URL: ${{ secrets.ASSETS_PART1_URL }}
+          ASSETS_PART2_URL: ${{ secrets.ASSETS_PART2_URL }}
+        run: |
+          P1="${ASSETS_PART1_URL:-https://github.com/Kumiko7/rezelos-port/releases/download/v1.1/rezelos.7z.001}"
+          P2="${ASSETS_PART2_URL:-https://github.com/Kumiko7/rezelos-port/releases/download/v1.1/rezelos.7z.002}"
+          mkdir -p /tmp/arch /tmp/ext
+          curl -fSL "$P1" -o /tmp/arch/rezelos.7z.001
+          curl -fSL "$P2" -o /tmp/arch/rezelos.7z.002
+          7z x -y -o/tmp/ext /tmp/arch/rezelos.7z.001 "viewer/public/*" >/dev/null
+          rm -rf viewer/public /tmp/arch
+          mv /tmp/ext/viewer/public viewer/public
+          rm -rf /tmp/ext
+
+      - name: Apply English localization cache & run strict QA
+        run: |
+          python3 viewer/tools/apply_en_ci.py --chapters "${{ steps.meta.outputs.chapters }}"
+          python3 viewer/tools/qa_translation.py --chapters "${{ steps.meta.outputs.chapters }}"
+
+      - name: Pack chapter-by-chapter Option B zips & PC patch
+        run: |
+          TAG="${{ steps.meta.outputs.tag }}"
+          CHS="${{ steps.meta.outputs.chapters }}"
+          python3 viewer/tools/pack_chapters.py --chapters "$CHS" --version "$TAG"
+          mkdir -p release_out
+          mv viewer/packs/manifest.json viewer/packs/base.zip viewer/packs/patch_en.zip viewer/packs/ch*.zip release_out/
+
+          # Compact PC English update archive (drop over base viewer/ without re-uploading 3.7 GB)
+          python3 - <<'EOF'
+          import glob, os, zipfile
+          tag = os.environ['TAG']
+          chs = [int(c) for c in os.environ['CHS'].split(',')]
+          out = f'release_out/ReZero-LiM-EN-PC-Patch-{tag}.zip'
+          with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
+              for root_rel in ('run.bat', 'viewer/play.bat', 'viewer/serve.mjs', 'viewer/serve.ps1'):
+                  if os.path.isfile(root_rel):
+                      zf.write(root_rel, root_rel)
+              for r, _, fs in os.walk('viewer/dist'):
+                  for fn in fs:
+                      p = os.path.join(r, fn)
+                      zf.write(p, p)
+              for r, _, fs in os.walk('viewer/public/ui'):
+                  for fn in fs:
+                      p = os.path.join(r, fn)
+                      zf.write(p, p)
+              for p in glob.glob('viewer/public/data/*.json'):
+                  zf.write(p, p)
+              for cid in chs:
+                  for p in sorted(glob.glob(f'viewer/public/data/scenario/ch{cid:03d}_*.json')):
+                      zf.write(p, p)
+          print('Built PC patch:', out)
+          EOF
+        env:
+          TAG: ${{ steps.meta.outputs.tag }}
+          CHS: ${{ steps.meta.outputs.chapters }}
+
+      - name: Setup Java 17, Android SDK & Gradle 8.7
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - name: Stage Prologue APK assets & build signed Release APK
+        env:
+          ANDROID_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          python3 viewer/tools/prepare_android_assets.py --chapters 0
+          sdkmanager "platforms;android-34" "build-tools;34.0.0"
+          wget -q https://services.gradle.org/distributions/gradle-8.7-bin.zip -O /tmp/gradle.zip
+          unzip -q /tmp/gradle.zip -d /tmp/gradle
+          GRADLE=/tmp/gradle/gradle-8.7/bin/gradle
+
+          TAG="${{ steps.meta.outputs.tag }}"
+          if [ -n "$ANDROID_KEYSTORE_B64" ]; then
+            echo "$ANDROID_KEYSTORE_B64" | base64 -d > /tmp/rezelos-release.jks
+            export ANDROID_KEYSTORE_PATH=/tmp/rezelos-release.jks
+            (cd android && "$GRADLE" assembleRelease --no-daemon)
+            cp android/app/build/outputs/apk/release/app-release.apk "release_out/ReZero-LiM-EN-${TAG}.apk"
+            "$ANDROID_HOME/build-tools/34.0.0/apksigner" verify "release_out/ReZero-LiM-EN-${TAG}.apk"
+          else
+            echo "::warning::ANDROID_KEYSTORE_B64 not set — building debug-signed APK fallback"
+            (cd android && "$GRADLE" assembleDebug --no-daemon)
+            cp android/app/build/outputs/apk/debug/app-debug.apk "release_out/ReZero-LiM-EN-${TAG}-debug.apk"
+          fi
+
+      - name: Free space & publish GitHub Release
+        run: |
+          rm -rf viewer/public viewer/packs android/app/src/main/assets/public android/.gradle android/app/build
+      - name: Upload Release Assets
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.meta.outputs.tag }}
+          name: "Re:Zero LiM English ${{ steps.meta.outputs.tag }}"
+          generate_release_notes: true
+          body: |
+            ### Downloads
+            - **Android APK (`ReZero-LiM-EN-${{ steps.meta.outputs.tag }}.apk`)**: Includes the app shell + Prologue bundled. Download **Chapter 1 (`ch001.zip`)** and future chapters directly inside the app via **Settings -> Story -> Chapter Packs & Updates**, or sideload manually from the `.zip` files below.
+            - **Chapter Packs (`ch000.zip`, `ch001.zip`, ...)**: Standalone per-chapter asset bundles (`manifest.json` tracks hashes & incremental updates via `patch_en.zip`).
+            - **PC English Patch (`ReZero-LiM-EN-PC-Patch-${{ steps.meta.outputs.tag }}.zip`)**: Drop over the base `rezelos` viewer folder and run `play.bat` / `node viewer/serve.mjs`.
+          files: release_out/*

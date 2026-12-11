@@ -3,8 +3,11 @@
 # regenerated from them, the recordings, raw caches, tools and build output.
 
 # environments, dependencies, build output, local IDE / agent configs
+.env
+.env.*
 .venv/
 .claude/
+.vscode/
 CLAUDE.md
 node_modules/
 viewer/dist*/
@@ -25,6 +28,18 @@ analysis/stringliteral.json
 # Live2D Cubism Core runtime (proprietary: download it from Live2D)
 viewer/public/
 viewer/extract/
+viewer/tools/ja_orig/
+viewer/packs/
+android/app/src/main/assets/public/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.jks
+*.keystore
+*.b64
+*.pass
+keystore.properties
 
 # archive: source material and caches (large, or regenerated)
 archive/files/

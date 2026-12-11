@@ -1,0 +1,544 @@
+{
+  "1": {
+    "text": "—Elsa killed him, yet Subaru wakes unharmed again. He runs into Satella, whose icy look leaves him stunned..."
+  },
+  "2": {
+    "text": "—Capital Commercial District, Day"
+  },
+  "3": {
+    "text": "I'll ask again. Why are you calling me by the Witch of Envy's name?",
+    "speaker_en": "Satella",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Doubt the name",
+        "quote": "The Witch of Envy...? What's that...?"
+      },
+      {
+        "i": 1,
+        "subject": "Explain",
+        "quote": "No, I mean... You told me to call you that..."
+      }
+    ]
+  },
+  "4": {
+    "text": "Don't play dumb! You know exactly what you said.",
+    "speaker_en": "Satella"
+  },
+  "5": {
+    "text": "L-Look... I'm sorry. I shouldn't have—",
+    "speaker_en": "Subaru"
+  },
+  "6": {
+    "text": "I don't know who told you to do it, but it's in terrible taste. And you're just as bad for going along with it.",
+    "speaker_en": "Satella"
+  },
+  "7": {
+    "text": "The Witch of Envy is the very face of taboo. People are afraid even to say that name, and you call me by it?",
+    "speaker_en": "Satella (?)",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ponder",
+        "quote": "People are afraid just to say it? Then why'd she give me that name...?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask again",
+        "quote": "Wait, hold on. Does that mean... Satella is a fake name? Then, what's your real name...?"
+      }
+    ]
+  },
+  "8": {
+    "text": "How long do you plan on playing dumb? I'm done with you.",
+    "speaker_en": "Satella (?)"
+  },
+  "9": {
+    "text": "...If you don't have any business with me, I'm leaving. I'm busy too.",
+    "speaker_en": "Satella (?)"
+  },
+  "10": {
+    "text": "Ah...!",
+    "speaker_en": "Subaru"
+  },
+  "11": {
+    "text": "Hehe...!"
+  },
+  "12": {
+    "text": "Felt...!",
+    "speaker_en": "Subaru"
+  },
+  "14": {
+    "speaker_en": "Satella (?)"
+  },
+  "15": {
+    "text": "Ah! No way...!",
+    "speaker_en": "Satella (?)"
+  },
+  "16": {
+    "text": "...It's gone!",
+    "speaker_en": "Satella (?)"
+  },
+  "17": {
+    "text": "She stole it? Were you stalling me for her? Are you two working together?!",
+    "speaker_en": "Satella (?)",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Deny it",
+        "quote": "N-No! It's a misunderstanding!"
+      },
+      {
+        "i": 1,
+        "subject": "Ask why",
+        "quote": "...Huh? Was it stolen just now? What on earth is going on?"
+      }
+    ]
+  },
+  "18": {
+    "text": "I heard you call that girl's name just now! If you're not an accomplice, how do you know her!?",
+    "speaker_en": "Satella (?)"
+  },
+  "19": {
+    "text": "No, that can wait. I have to chase her!",
+    "speaker_en": "Satella (?)"
+  },
+  "20": {
+    "text": "Hey, wait a minute! I—",
+    "speaker_en": "Subaru"
+  },
+  "21": {
+    "text": "—Subaru gives chase to clear things up with the silver-haired girl. Still reeling, he rushes into an alley..."
+  },
+  "22": {
+    "text": "—Capital Back Alley, Day"
+  },
+  "23": {
+    "text": "Huff... huff...",
+    "speaker_en": "Subaru"
+  },
+  "24": {
+    "text": "Damn it... Can't anyone cut me some slack?! What the hell did I get summoned here for...?!",
+    "speaker_en": "Subaru"
+  },
+  "25": {
+    "text": "Hey you, what are you mumbling about?",
+    "speaker_en": "Short Thug"
+  },
+  "26": {
+    "text": "If you don't want to get hurt, hand over what you've got.",
+    "speaker_en": "Scrawny Thug",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Lose heart",
+        "quote": "...You've gotta be kidding me."
+      },
+      {
+        "i": 1,
+        "subject": "Snap back",
+        "quote": "Give me a break! How many times are you gonna pull this crap?!"
+      }
+    ]
+  },
+  "27": {
+    "text": "It's no wonder you're scared, but if you just cooperate, you won't have to get hurt.",
+    "speaker_en": "Scrawny Thug"
+  },
+  "28": {
+    "text": "Get out of my way! I have somewhere I need to be!",
+    "speaker_en": "Subaru"
+  },
+  "29": {
+    "text": "—Huh?",
+    "speaker_en": "Subaru"
+  },
+  "30": {
+    "speaker_en": "Subaru"
+  },
+  "31": {
+    "text": "Oh crap. I did it...",
+    "speaker_en": "Scrawny Thug"
+  },
+  "32": {
+    "text": "Gwah... gah...",
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "Hey! You stabbed him!?",
+    "speaker_en": "Burly Thug"
+  },
+  "34": {
+    "text": "<i>You've gotta be kidding me... It hurts... It hurts...</i>",
+    "speaker_en": "Subaru"
+  },
+  "35": {
+    "text": "N-No! He just ran into me on his own—",
+    "speaker_en": "Scrawny Thug",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Groan in pain",
+        "quote": "—Ugh."
+      },
+      {
+        "i": 1,
+        "subject": "Ask for help",
+        "quote": "Someone... help..."
+      }
+    ]
+  },
+  "36": {
+    "text": "Ah, he's done for. You got him in the guts. He's gonna die.",
+    "speaker_en": "Burly Thug"
+  },
+  "37": {
+    "text": "—Whu?",
+    "speaker_en": "Subaru"
+  },
+  "38": {
+    "text": "<i>My... corn soup snacks... Old Man Rom ate those... So how...?</i>",
+    "speaker_en": "Subaru"
+  },
+  "39": {
+    "text": "...See if... he has anything... valuable...",
+    "speaker_en": "Short Thug"
+  },
+  "40": {
+    "text": "...Quit it! The guards'll... find us...!",
+    "speaker_en": "Burly Thug"
+  },
+  "41": {
+    "text": "...Run! This is bad!",
+    "speaker_en": "Scrawny Thug"
+  },
+  "42": {
+    "text": "<i>It's cold... I can barely move...</i>",
+    "speaker_en": "Subaru"
+  },
+  "43": {
+    "text": "<i>Am I dying again? I still haven't done a thing, and I'm dying again...</i>",
+    "speaker_en": "Subaru"
+  },
+  "44": {
+    "text": "<i>Again? What do I mean, \"again\"? When you die, it's over. So why...?</i>",
+    "speaker_en": "Subaru"
+  },
+  "45": {
+    "text": "<i>I can't think... I'm losing so much blood I can't think at all.</i>",
+    "speaker_en": "Subaru"
+  },
+  "46": {
+    "text": "<i>If only I could... somehow...</i>",
+    "speaker_en": "Subaru"
+  },
+  "47": {
+    "text": "<i>If only I could what?</i>",
+    "speaker_en": "Subaru"
+  },
+  "48": {
+    "text": "<i>I don't know. But if I die like this, that girl...</i>",
+    "speaker_en": "Subaru"
+  },
+  "49": {
+    "text": "<i>What girl was that, again—?</i>",
+    "speaker_en": "Subaru"
+  },
+  "50": {
+    "text": "—Outside the Appa Stand, Day"
+  },
+  "51": {
+    "text": "Hey kid, you want an Appa?",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "52": {
+    "speaker_en": "Subaru"
+  },
+  "53": {
+    "text": "...Hey, old man. How many times have you seen my face now?",
+    "speaker_en": "Subaru"
+  },
+  "54": {
+    "text": "How many times? This is the first. So, kid, want an Appa?",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "55": {
+    "text": "Sorry, but I'm eternally and infinitely broke!",
+    "speaker_en": "Subaru"
+  },
+  "56": {
+    "text": "Then get lost already!",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "57": {
+    "text": "Geez, you're a short-tempered old guy no matter when I see you...",
+    "speaker_en": "Subaru"
+  },
+  "58": {
+    "text": "...Yeah, no matter when I see you.",
+    "speaker_en": "Subaru"
+  },
+  "59": {
+    "text": "It'll be a pain if someone finds us. Hey, let's get out of here!",
+    "speaker_en": "Burly Thug"
+  },
+  "60": {
+    "text": "—Three thugs corner Subaru in a back alley and stab him. When he wakes up, he's in a bed in an unfamiliar mansion..."
+  },
+  "61": {
+    "text": "—Guest Room, Crusch's Manor, Day"
+  },
+  "62": {
+    "text": "...An unfamiliar ceiling.",
+    "speaker_en": "Subaru"
+  },
+  "63": {
+    "text": "Ah, fiiiinally awake?"
+  },
+  "64": {
+    "text": "You are... Wait, whoa!?",
+    "speaker_en": "Subaru"
+  },
+  "65": {
+    "text": "Whoa! The ears, the whole look... A real-life cat-eared beauty! Now <i>this</i> is what another world is all about!",
+    "speaker_en": "Subaru"
+  },
+  "66": {
+    "text": "Oh my, you're a smooth talker. Such a strange kid. Not that I mind, nya.",
+    "speaker_en": "Cat-Eared Girl"
+  },
+  "67": {
+    "text": "So, how are you feeling? Anything feel off?",
+    "speaker_en": "Cat-Eared Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Where is this?",
+        "quote": "I feel great, but... wait, where am I? This isn't the alley..."
+      },
+      {
+        "i": 1,
+        "subject": "Cat ears!",
+        "quote": "Whoa... No matter how many times I look, they're real. And this is coming from an expert in fluff. Top-tier ears...!"
+      }
+    ]
+  },
+  "68": {
+    "text": "Mm-hmm. Looks like you know what's going on. Not bad, nya. Good sign.",
+    "speaker_en": "Cat-Eared Girl"
+  },
+  "69": {
+    "text": "That's right! I got stabbed in the back alley... But there's no wound on my stomach...",
+    "speaker_en": "Subaru"
+  },
+  "70": {
+    "text": "—Looks like you've woken up.",
+    "speaker_en": "Dignified Woman in Men's Clothing"
+  },
+  "71": {
+    "text": "Ah...",
+    "speaker_en": "Subaru"
+  },
+  "72": {
+    "text": "Ferris found you and treated a dangerous wound. I'd trust Ferris's work, but...",
+    "speaker_en": "Dignified Woman in Men's Clothing"
+  },
+  "73": {
+    "text": "Oh, Lady Crusch, you flatter me! When you say it with that straight face, you make Ferris swoon!",
+    "speaker_en": "Cat-Eared Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask about \"Lady\"",
+        "quote": "\"Lady,\" huh? So you're the cat-eared kid's boss?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask about Ferris",
+        "quote": "So the one with cat ears... Ferris, was it? Ferris saved me?"
+      }
+    ]
+  },
+  "74": {
+    "text": "Your head seems clear enough. Still, calling me \"you\" so casually... That's a novel way to be addressed.",
+    "speaker_en": "Crusch"
+  },
+  "75": {
+    "text": "Lady Crusch, Lady Crusch, is that really what you're focusing on?",
+    "speaker_en": "Ferris"
+  },
+  "76": {
+    "text": "Which means...",
+    "speaker_en": "Subaru"
+  },
+  "77": {
+    "text": "Yup. I just happened to be there. Easy as pie for Ferris♪",
+    "speaker_en": "Ferris"
+  },
+  "78": {
+    "text": "Which means...",
+    "speaker_en": "Subaru"
+  },
+  "79": {
+    "text": "Ferris used magic to fix that wound in your belly. Now you're recovering in a fancy manor. Lucky you!",
+    "speaker_en": "Ferris",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Marvel at Ferris",
+        "quote": "You're a spellcaster <i>and</i> you have cat ears?! Talk about stacking character traits!"
+      },
+      {
+        "i": 1,
+        "subject": "Thank the host",
+        "quote": "I-I see... I'll have to thank whoever's in charge here for taking me in."
+      }
+    ]
+  },
+  "80": {
+    "text": "Mm-hmm, that's right. Come on over this way.",
+    "speaker_en": "Ferris"
+  },
+  "81": {
+    "text": "I still don't really get what's going on. Who's the lovely lady over there...?",
+    "speaker_en": "Subaru"
+  },
+  "82": {
+    "text": "I haven't introduced myself. I am Crusch Karsten, head of House Karsten and mistress of this manor.",
+    "speaker_en": "Crusch"
+  },
+  "83": {
+    "text": "My knight, Ferris, is the finest healer in the kingdom. Stay here and rest until you recover.",
+    "speaker_en": "Crusch"
+  },
+  "84": {
+    "text": "Whoa, that's a lot to take in! So you're Crusch, a duchess, the head of a whole house, <i>and</i> a knockout?!",
+    "speaker_en": "Subaru"
+  },
+  "85": {
+    "text": "Ahaha, you're totally confused. That's fine, go ahead and puzzle over it all you want. So, what's your name, mister?",
+    "speaker_en": "Ferris"
+  },
+  "86": {
+    "text": "Oh... The name's Natsuki Subaru. Penniless in record time, I guess?",
+    "speaker_en": "Subaru"
+  },
+  "87": {
+    "text": "You can relax. Nobody's going to charge you for it, silly.",
+    "speaker_en": "Ferris"
+  },
+  "88": {
+    "text": "—Saved by Ferris and with his wounds healing, Subaru lies in bed pondering everything that has happened."
+  },
+  "89": {
+    "text": "—Guest Room, Crusch's Manor, Night"
+  },
+  "90": {
+    "text": "<i>That girl... Satella. It was an alias. Had to be. But why give me a fake name...?</i>",
+    "speaker_en": "Subaru"
+  },
+  "91": {
+    "text": "<i>Ferris healed my stab wound, but what about before that? What happened at the loot house?</i>",
+    "speaker_en": "Subaru"
+  },
+  "92": {
+    "text": "<i>Was I dreaming? It felt too real for a dream...</i>",
+    "speaker_en": "Subaru"
+  },
+  "93": {
+    "text": "<i>But then, how am I still alive...?</i>",
+    "speaker_en": "Subaru"
+  },
+  "94": {
+    "text": "<i>A bad dream... Is that the only thing that makes sense...?</i>",
+    "speaker_en": "Subaru"
+  },
+  "95": {
+    "text": "Subaru, sweetie, are you awake?",
+    "speaker_en": "Ferris"
+  },
+  "96": {
+    "text": "Oh, it's Ferris. Yeah, I'm awake.",
+    "speaker_en": "Subaru"
+  },
+  "97": {
+    "text": "I just came to check on you... Yup. You're looking pretty good.",
+    "speaker_en": "Ferris"
+  },
+  "98": {
+    "text": "Yeah, the pain's almost gone. I can't thank you enough, Ferris.",
+    "speaker_en": "Subaru"
+  },
+  "99": {
+    "text": "I think I can get around now. Anything I can do to help? Feels wrong having you put me up while I just lie here.",
+    "speaker_en": "Subaru"
+  },
+  "100": {
+    "text": "Nope. The wound's closed, but you've lost a lot of blood. Be a good boy and stay put, okay?",
+    "speaker_en": "Ferris"
+  },
+  "101": {
+    "text": "Ggah, still no good, huh... I really think I'm totally fine though...",
+    "speaker_en": "Subaru"
+  },
+  "102": {
+    "text": "Natsuki Subaru. Pardon my intrusion.",
+    "speaker_en": "Crusch"
+  },
+  "103": {
+    "text": "Lady Crusch, what brings you here?",
+    "speaker_en": "Ferris"
+  },
+  "104": {
+    "text": "Oh, Ferris. You're here too. Natsuki Subaru, how are you feeling?",
+    "speaker_en": "Crusch"
+  },
+  "105": {
+    "text": "He asked if he could help. I was just telling him he needs to rest a little longer.",
+    "speaker_en": "Ferris"
+  },
+  "106": {
+    "text": "I see. Judging by that, your recovery seems to be going smoothly.",
+    "speaker_en": "Crusch"
+  },
+  "107": {
+    "text": "Even so, you are not fully healed yet. Now is the time to rest your body.",
+    "speaker_en": "Crusch"
+  },
+  "108": {
+    "text": "If you wish to repay us, surely it can wait until then?",
+    "speaker_en": "Crusch"
+  },
+  "109": {
+    "text": "Exactly. You'll only make trouble wandering about half-healed. Be good and rest until you're back on your feet.",
+    "speaker_en": "Ferris"
+  },
+  "110": {
+    "text": "...Alright. Understood.",
+    "speaker_en": "Subaru"
+  },
+  "111": {
+    "text": "Is that a compliment? Are you messing with me? I can't really tell.",
+    "speaker_en": "Ferris"
+  },
+  "112": {
+    "text": "You barely escaped with your life, and that's your first thought? Did Ferris find herself a weirdo?",
+    "speaker_en": "Cat-Eared Girl"
+  },
+  "113": {
+    "text": "What the hell!? What's with that attitude?!",
+    "speaker_en": "Short Thug"
+  },
+  "114": {
+    "text": "You weren't in on the theft? But you know her name? How?",
+    "speaker_en": "Satella (?)"
+  },
+  "115": {
+    "text": "I don't know who put that idea in your head, but I have no obligation to give you my name.",
+    "speaker_en": "Satella (?)"
+  },
+  "116": {
+    "text": "...! Is that—?",
+    "speaker_en": "Satella"
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "1": {
+    "text": "Crusch and her household convince Subaru to let them help. Now the fight to put things right begins..."
+  },
+  "2": {
+    "text": "——A path through the forest, midday."
+  },
+  "3": {
+    "text": "Here they come. That's the Karsten coat of arms, all right.",
+    "speaker_en": "Elsa"
+  },
+  "4": {
+    "text": "I didn't expect to see that boy from the loot house coming and going from a duke's estate. Playtime is over.",
+    "speaker_en": "Elsa"
+  },
+  "5": {
+    "text": "Time I put an end to this tiresome little job.",
+    "speaker_en": "Elsa"
+  },
+  "6": {
+    "text": "——!",
+    "speaker_en": "Elsa"
+  },
+  "7": {
+    "text": "A dark figure bursts from the brush and leaps at the dragon carriage, blade aimed at the driver's throat—"
+  },
+  "8": {
+    "text": "Daaahhh!!",
+    "speaker_en": "Wilhelm"
+  },
+  "9": {
+    "text": "The driver whirls around. His sword knocks the black-clad assassin's blade aside."
+  },
+  "10": {
+    "text": "That strike...",
+    "speaker_en": "Elsa"
+  },
+  "11": {
+    "text": "What a rude greeting. Is that a custom where you come from?",
+    "speaker_en": "Wilhelm"
+  },
+  "12": {
+    "text": "You... You're not just a driver, are you?",
+    "speaker_en": "Elsa"
+  },
+  "13": {
+    "text": "I'm rather proud of my bad habits. Allow me to show you what a lifetime with a sword can do.",
+    "speaker_en": "Wilhelm"
+  },
+  "14": {
+    "text": "The old swordsman bows courteously, then swings with ferocious force. The woman barely parries with her dagger."
+  },
+  "15": {
+    "text": "Oh, how lovely! I didn't expect such a treat at the end of all this!",
+    "speaker_en": "Elsa"
+  },
+  "16": {
+    "text": "Come, let's enjoy ourselves a little, shall we?",
+    "speaker_en": "Elsa"
+  },
+  "17": {
+    "text": "I see. You're just the sort of person Mr. Subaru said you were.",
+    "speaker_en": "Wilhelm"
+  },
+  "18": {
+    "text": "I am an old man, as you can see, but I shall do my best to satisfy you.",
+    "speaker_en": "Wilhelm"
+  },
+  "19": {
+    "text": "——!",
+    "speaker_en": "Elsa"
+  },
+  "20": {
+    "text": "——!",
+    "speaker_en": "Wilhelm"
+  },
+  "21": {
+    "text": "——Wilhelm confronts Elsa to protect Subaru. Their battle begins."
+  },
+  "22": {
+    "text": "——A path through the forest, midday."
+  },
+  "23": {
+    "text": "——!",
+    "speaker_en": "Elsa"
+  },
+  "24": {
+    "text": "Hah!",
+    "speaker_en": "Wilhelm"
+  },
+  "25": {
+    "text": "Impressive. Fancy you keeping up with me this long. You're quite an old man, aren't you?",
+    "speaker_en": "Elsa"
+  },
+  "26": {
+    "text": "You flatter me. Yet there is something vile in the way you wield that blade. It offends me to watch.",
+    "speaker_en": "Wilhelm"
+  },
+  "27": {
+    "text": "Oh, how cold. I can't argue with that. Still, this blade will open your belly just fine.",
+    "speaker_en": "Elsa"
+  },
+  "28": {
+    "text": "Wilhelm and Elsa trade blows as everyone in the dragon carriage watches, barely daring to breathe."
+  },
+  "29": {
+    "text": "Whoa, are you seeing this? Wilhelm's incredible...",
+    "speaker_en": "Subaru"
+  },
+  "30": {
+    "text": "Oh, right. This is your first time seeing Old Man Wil fight, isn't it, Subaru?",
+    "speaker_en": "Ferris",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Awestruck",
+        "quote": "I can't believe someone can move like that. He's even better than I imagined..."
+      },
+      {
+        "i": 1,
+        "subject": "See why",
+        "quote": "I can't even follow him with my eyes. No wonder they call him the Sword Demon..."
+      }
+    ]
+  },
+  "31": {
+    "text": "Hee-hee, of course! At least, that's what I'd like to say. She might be a little stronger than I thought.",
+    "speaker_en": "Ferris"
+  },
+  "32": {
+    "text": "So she's that dangerous, too? Damn it. You've got this, Wilhelm!",
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "Zei-aaaaa-ahh!!",
+    "speaker_en": "Wilhelm"
+  },
+  "34": {
+    "text": "—Ku!!",
+    "speaker_en": "Elsa"
+  },
+  "35": {
+    "text": "Ah... wonderful. I really felt that one...",
+    "speaker_en": "Elsa"
+  },
+  "36": {
+    "text": "I never expected to see such skill. Honestly, it's impressive.",
+    "speaker_en": "Wilhelm"
+  },
+  "37": {
+    "text": "Oh? Did you like it?",
+    "speaker_en": "Elsa"
+  },
+  "38": {
+    "text": "Nonsense. I have all the more reason to see that you don't escape.",
+    "speaker_en": "Wilhelm"
+  },
+  "39": {
+    "text": "Fall here and leave your corpse behind.",
+    "speaker_en": "Wilhelm"
+  },
+  "40": {
+    "text": "How passionate. —You're just too irresistible, aren't you!",
+    "speaker_en": "Elsa"
+  },
+  "41": {
+    "text": "Shiiii-ya!!",
+    "speaker_en": "Wilhelm"
+  },
+  "42": {
+    "text": "Ah!!",
+    "speaker_en": "Elsa"
+  },
+  "43": {
+    "text": "The fight is decided. Without a weapon, you have no way to win.",
+    "speaker_en": "Wilhelm"
+  },
+  "44": {
+    "text": "Surrender gracefully, and I shall spare your life.",
+    "speaker_en": "Wilhelm"
+  },
+  "45": {
+    "text": "I'm afraid I can't. Surrender isn't to my taste.",
+    "speaker_en": "Elsa"
+  },
+  "46": {
+    "text": "I expected as much. Then prepare yourself.",
+    "speaker_en": "Wilhelm"
+  },
+  "47": {
+    "text": "No, not yet!",
+    "speaker_en": "Elsa"
+  },
+  "48": {
+    "text": "Wilhelm! She's still got another blade hidden...!",
+    "speaker_en": "Subaru"
+  },
+  "49": {
+    "text": "(No! I won't make it in time!)",
+    "speaker_en": "Subaru"
+  },
+  "50": {
+    "text": "I'm afraid I can't allow that."
+  },
+  "51": {
+    "text": "Haaah—!",
+    "speaker_en": "Crusch"
+  },
+  "52": {
+    "text": "What? The wind... cuts like a blade...",
+    "speaker_en": "Elsa"
+  },
+  "53": {
+    "text": "Ku—! Haaah—!!",
+    "speaker_en": "Elsa"
+  },
+  "54": {
+    "text": "A fierce gust tears through. Elsa is about to strike Wilhelm when the wind catches her and sends her flying."
+  },
+  "55": {
+    "text": "The assassin vanishes in a cloud of dust and crashes to the forest floor."
+  },
+  "56": {
+    "text": "Wh-What was that...?",
+    "speaker_en": "Subaru"
+  },
+  "57": {
+    "text": "Lady Crusch, of course! That's her specialty, the wind sword strike!",
+    "speaker_en": "Ferris"
+  },
+  "58": {
+    "text": "I use my Divine Protection of Wind Reading to send the force of a sword strike on the wind. It cuts from afar.",
+    "speaker_en": "Crusch"
+  },
+  "59": {
+    "text": "I thought I wouldn't be needed, but it was the right decision to stay ready.",
+    "speaker_en": "Crusch"
+  },
+  "60": {
+    "text": "My apologies for troubling you, Lady Crusch. I let my guard down at the last moment.",
+    "speaker_en": "Wilhelm"
+  },
+  "61": {
+    "text": "She was more skilled than we expected. There was always a chance of this.",
+    "speaker_en": "Crusch"
+  },
+  "62": {
+    "text": "Old Man Wil still needs a talking-to. No more stunts like that, okay?",
+    "speaker_en": "Ferris"
+  },
+  "63": {
+    "text": "Yes, I shall bear it in mind.",
+    "speaker_en": "Wilhelm"
+  },
+  "64": {
+    "speaker_en": "Subaru"
+  },
+  "65": {
+    "text": "What is it, Natsuki Subaru? We've dealt with the immediate threat.",
+    "speaker_en": "Crusch"
+  },
+  "66": {
+    "text": "Is this not what you wanted?",
+    "speaker_en": "Crusch"
+  },
+  "67": {
+    "text": "That's true, but...",
+    "speaker_en": "Subaru"
+  },
+  "68": {
+    "text": "But, what?",
+    "speaker_en": "Ferris"
+  },
+  "69": {
+    "text": "So much happened that I never even thought was possible. It doesn't feel real...",
+    "speaker_en": "Subaru"
+  },
+  "70": {
+    "text": "Heh, but... But, it's all taken care of, right?",
+    "speaker_en": "Subaru"
+  },
+  "71": {
+    "text": "So now we can finally—",
+    "speaker_en": "Subaru"
+  },
+  "72": {
+    "text": "It happened just as they let their guard down."
+  },
+  "73": {
+    "text": "—!",
+    "speaker_en": "Elsa"
+  },
+  "74": {
+    "text": "What?! After taking that blow...!",
+    "speaker_en": "Crusch"
+  },
+  "75": {
+    "text": "At the very least, the insignia—",
+    "speaker_en": "Elsa"
+  },
+  "76": {
+    "text": "Her target is... Mr. Subaru!",
+    "speaker_en": "Wilhelm"
+  },
+  "77": {
+    "text": "Damn, I'm too far away—!",
+    "speaker_en": "Crusch"
+  },
+  "78": {
+    "text": "You've made this quite difficult for me!",
+    "speaker_en": "Elsa"
+  },
+  "79": {
+    "text": "Aaaaah—!",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "Subaru!",
+    "speaker_en": "Ferris"
+  },
+  "81": {
+    "text": "Ferr—!",
+    "speaker_en": "Subaru"
+  },
+  "82": {
+    "text": "A blow from the side knocks Subaru away. A flash of steel cuts deep into Ferris's slender frame!"
+  },
+  "83": {
+    "text": "Ah... ngh...",
+    "speaker_en": "Ferris"
+  },
+  "84": {
+    "text": "He took the blow for you... You are a lucky boy, aren't you?",
+    "speaker_en": "Elsa"
+  },
+  "85": {
+    "text": "Ferris—!!",
+    "speaker_en": "Subaru"
+  },
+  "86": {
+    "text": "My lady—!",
+    "speaker_en": "Wilhelm"
+  },
+  "87": {
+    "text": "How dare you—!",
+    "speaker_en": "Crusch"
+  },
+  "88": {
+    "text": "—!!?",
+    "speaker_en": "Elsa"
+  },
+  "89": {
+    "text": "Hah... I don't suppose I can keep this up any longer.",
+    "speaker_en": "Elsa"
+  },
+  "90": {
+    "text": "That's enough for today. I'll cut open your bellies another time.",
+    "speaker_en": "Elsa"
+  },
+  "91": {
+    "text": "Be kind to those lovely bowels until we meet again.",
+    "speaker_en": "Elsa"
+  },
+  "92": {
+    "text": "Ferris...! Hey, Ferris—!!",
+    "speaker_en": "Subaru"
+  },
+  "93": {
+    "text": "She's gotten away...",
+    "speaker_en": "Crusch"
+  },
+  "94": {
+    "text": "It seems so. What a troublesome opponent.",
+    "speaker_en": "Wilhelm"
+  },
+  "95": {
+    "text": "Ferris... He protected me... And now he's... dead. Ferris...",
+    "speaker_en": "Subaru"
+  },
+  "96": {
+    "speaker_en": "Crusch"
+  },
+  "97": {
+    "text": "Why won't either of you say anything?! Look at what's happened to Ferris!",
+    "speaker_en": "Subaru"
+  },
+  "98": {
+    "text": "Calm down, Natsuki Subaru. I understand how you feel...",
+    "speaker_en": "Crusch"
+  },
+  "99": {
+    "text": "Calm down?! How am I supposed to calm down?! How can you say that?!",
+    "speaker_en": "Subaru"
+  },
+  "100": {
+    "text": "Mmm... Subaru, you're yelling right in my ear...",
+    "speaker_en": "Ferris"
+  },
+  "101": {
+    "text": "These ears are extra sensitive. A little quieter, please?",
+    "speaker_en": "Ferris"
+  },
+  "102": {
+    "text": "Wha—?! Ferris? You came back to life...? But she cut you open...",
+    "speaker_en": "Subaru"
+  },
+  "103": {
+    "text": "Eek, you pervert! Keep those hands to yourself. I'm alive, I promise!",
+    "speaker_en": "Ferris"
+  },
+  "104": {
+    "text": "You're... you're alive... Thank goodness. Oh, thank goodness...",
+    "speaker_en": "Subaru"
+  },
+  "105": {
+    "text": "But how...? What's the trick?",
+    "speaker_en": "Subaru"
+  },
+  "106": {
+    "text": "I like to keep it quiet, but I've got a little healing magic trick. I can die a few times and be just fine.",
+    "speaker_en": "Ferris"
+  },
+  "107": {
+    "text": "...Huh?",
+    "speaker_en": "Subaru"
+  },
+  "108": {
+    "text": "Forgive me for the shock. This is Ferris's trump card, so I kept it from you as well.",
+    "speaker_en": "Crusch"
+  },
+  "109": {
+    "text": "A-A trump card? You knew about this too, Wilhelm?",
+    "speaker_en": "Subaru"
+  },
+  "110": {
+    "text": "I had heard about it, but this is the first time I've seen it myself.",
+    "speaker_en": "Wilhelm"
+  },
+  "111": {
+    "text": "Ferris. My failings put you through something terrible. Forgive me.",
+    "speaker_en": "Crusch"
+  },
+  "112": {
+    "text": "Oh, please! Hearing you say that makes it all worthwhile, Lady Crusch!",
+    "speaker_en": "Ferris"
+  },
+  "113": {
+    "text": "But if I can ask for one little thing... I'd like you to hold me when it's just the two of us.",
+    "speaker_en": "Ferris"
+  },
+  "114": {
+    "text": "You gave your life for my sake. I can hardly call that selfish.",
+    "speaker_en": "Crusch"
+  },
+  "115": {
+    "text": "Yay! I can't wait!",
+    "speaker_en": "Ferris"
+  },
+  "116": {
+    "text": "H-Heh, ha ha...",
+    "speaker_en": "Subaru"
+  },
+  "117": {
+    "text": "Magic that auto-revives you... That's an outright cheat code.",
+    "speaker_en": "Subaru"
+  },
+  "118": {
+    "text": "And Wilhelm and Lady Crusch are both insanely strong...",
+    "speaker_en": "Subaru"
+  },
+  "119": {
+    "text": "Pretty amazing people I've had looking after me, huh...",
+    "speaker_en": "Subaru"
+  },
+  "120": {
+    "text": "Nya-ha! You're only now figuring that out? You're a little slow on the uptake, Subaru.",
+    "speaker_en": "Ferris"
+  },
+  "121": {
+    "text": "Remember this, Natsuki Subaru. The owner of that insignia and I are rivals for the throne.",
+    "speaker_en": "Crusch"
+  },
+  "122": {
+    "text": "Remember that we stand in the way of the girl to whom you owe so much.",
+    "speaker_en": "Crusch"
+  },
+  "123": {
+    "text": "...Ah, I'll remember that.",
+    "speaker_en": "Subaru"
+  },
+  "124": {
+    "text": "She actually kept up with the Sword Demon. Of all the people to catch the eye of, Subaru...!",
+    "speaker_en": "Ferris"
+  }
+}

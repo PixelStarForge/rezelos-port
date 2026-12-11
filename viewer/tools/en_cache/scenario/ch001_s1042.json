@@ -1,0 +1,655 @@
+{
+  "1": {
+    "text": "Terrified that Elsa was already in the slums, Subaru somehow made it to Felt's home."
+  },
+  "2": {
+    "text": "—Felt's Home, Evening"
+  },
+  "3": {
+    "text": "Someone lives here? In a place like this, no wonder she steals to get by... Poor kid.",
+    "speaker_en": "Subaru"
+  },
+  "4": {
+    "text": "Hey, you! First you snoop around my house, and now you're feeling sorry for me? Knock it off!"
+  },
+  "5": {
+    "text": "Sorry to disappoint, but there's nothing worth stealing here. Now get lost!",
+    "speaker_en": "Felt"
+  },
+  "6": {
+    "text": "Wait, wait, wait! No! That's not it! Listen to what I have to say, Felt!",
+    "speaker_en": "Subaru"
+  },
+  "7": {
+    "text": "Shut it! I don't wanna hear it! I told you to get lost!",
+    "speaker_en": "Felt"
+  },
+  "8": {
+    "text": "How the hell do you know my name anyway? What do you want?",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Offer a Deal",
+        "quote": "Actually, I came to make you an offer."
+      },
+      {
+        "i": 1,
+        "subject": "Buy the Insignia",
+        "quote": "I'm here for one thing! I wanna buy the insignia you stole!"
+      }
+    ]
+  },
+  "9": {
+    "text": "Huh? A business talk, what's that supposed to mean? Is this even worth listening to?",
+    "speaker_en": "Felt"
+  },
+  "10": {
+    "text": "Hear me out. I'll make it worth your while. Let's settle on a price for that insignia right here.",
+    "speaker_en": "Subaru"
+  },
+  "11": {
+    "text": "You don't work with the lady who hired me. You a rival of hers or something?",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Common Enemy",
+        "quote": "Rival? She's more like the one who killed my folks. Or the one who killed me, come to think of it."
+      },
+      {
+        "i": 1,
+        "subject": "Bad News",
+        "quote": "I'd be happy if I never saw her again. I want nothing to do with her."
+      }
+    ]
+  },
+  "12": {
+    "text": "I don't get it. Some kinda grudge? Keep me out of it, yeah?",
+    "speaker_en": "Felt"
+  },
+  "13": {
+    "text": "I don't want any part of it either. Anyway, I want to wrap up this deal before the sun goes down.",
+    "speaker_en": "Subaru"
+  },
+  "14": {
+    "text": "You're in quite a rush... Well, fine. So? How much are you offering, mister?",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Show It Off",
+        "quote": "I'm offering more than cash! Feast your eyes on the latest craze in town: a Metia!"
+      },
+      {
+        "i": 1,
+        "subject": "Name Its Value",
+        "quote": "How about this? It's worth more than twenty holy gold coins!"
+      }
+    ]
+  },
+  "15": {
+    "text": "A Metia? Never seen one before. Is it really that great?",
+    "speaker_en": "Felt"
+  },
+  "16": {
+    "text": "There's a loot house deep in the slums. It's only fair to let that cranky old coot, Old Man Rom, appraise it.",
+    "speaker_en": "Felt"
+  },
+  "17": {
+    "text": "N-No, the loot house is a bit...",
+    "speaker_en": "Subaru"
+  },
+  "18": {
+    "text": "What? Is there some reason you can't go to the loot house?",
+    "speaker_en": "Felt"
+  },
+  "19": {
+    "text": "Don't tell me you don't want him to appraise it?",
+    "speaker_en": "Felt"
+  },
+  "20": {
+    "text": "Idiot! That's not it! ...Fine. I guess I've got no choice.",
+    "speaker_en": "Subaru"
+  },
+  "21": {
+    "text": "Fine, let's go. Right now. Hurry, hurry, hurry!",
+    "speaker_en": "Subaru"
+  },
+  "22": {
+    "text": "But he takes one look, we make the deal, and we're out of there. Got it?",
+    "speaker_en": "Subaru"
+  },
+  "23": {
+    "text": "——The Slums, Evening"
+  },
+  "24": {
+    "text": "Why are you in such a hurry, pal? You're sweating buckets. Come on, toughen up.",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "No Detours",
+        "quote": "Never mind me. Just get us to Old Man Rom without any detours, okay?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask About That",
+        "quote": "Everyone in the slums says that. Is it your motto or something?!"
+      }
+    ]
+  },
+  "25": {
+    "text": "Yeah, yeah, I got it. If anything happens, I'll dump it all on Old Man Rom.",
+    "speaker_en": "Felt"
+  },
+  "26": {
+    "text": "Way to admit you're counting on someone else... The loot house it is, then.",
+    "speaker_en": "Subaru"
+  },
+  "27": {
+    "text": "And quit looking at the ground when you walk. You'll rub off on me, moping like that.",
+    "speaker_en": "Felt"
+  },
+  "28": {
+    "text": "Moping?",
+    "speaker_en": "Subaru"
+  },
+  "29": {
+    "text": "Yeah, like all the losers who live around here. Who else?",
+    "speaker_en": "Felt"
+  },
+  "30": {
+    "text": "Isn't that going a bit too far?",
+    "speaker_en": "Subaru"
+  },
+  "31": {
+    "text": "I'm different from the people here. I ain't spending the rest of my life in some back alley.",
+    "speaker_en": "Felt"
+  },
+  "32": {
+    "text": "...So, will the money from the insignia get you what you want?",
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "It'll get me closer, for sure. If it were just me, I could probably scrape by somehow.",
+    "speaker_en": "Felt"
+  },
+  "34": {
+    "text": "If it were just you?",
+    "speaker_en": "Subaru"
+  },
+  "35": {
+    "text": "...Tch. Forget it.",
+    "speaker_en": "Felt"
+  },
+  "36": {
+    "text": "(Could she mean Old Man Rom...?)",
+    "speaker_en": "Subaru"
+  },
+  "37": {
+    "speaker_en": "Subaru"
+  },
+  "38": {
+    "text": "What's with that stupid grin? It's ticking me off!",
+    "speaker_en": "Felt"
+  },
+  "39": {
+    "text": "Don't mind it. Let's hurry.",
+    "speaker_en": "Subaru"
+  },
+  "40": {
+    "text": "Hey! Quit patting my head! I said knock it off!",
+    "speaker_en": "Felt"
+  },
+  "41": {
+    "text": "I've gotta get this right. I'm the only one who can do it...",
+    "speaker_en": "Subaru"
+  },
+  "42": {
+    "text": "Quit mumbling weird crap to yourself! I'll bite you!",
+    "speaker_en": "Felt"
+  },
+  "43": {
+    "text": "This isn't just for her. I'm going to change what's waiting for us. To do that, I have to—",
+    "speaker_en": "Subaru"
+  },
+  "44": {
+    "text": "I told you to knock it off!!",
+    "speaker_en": "Felt"
+  },
+  "45": {
+    "text": "Aaaah!!",
+    "speaker_en": "Subaru"
+  },
+  "46": {
+    "text": "At Felt's insistence, they went to the loot house. With time running out, Subaru grew anxious..."
+  },
+  "47": {
+    "text": "—Loot House, Evening"
+  },
+  "48": {
+    "text": "Hmm... So this is a Metia.",
+    "speaker_en": "Old Man Rom"
+  },
+  "49": {
+    "text": "It's a pretty delicate piece of equipment, so handle it carefully, okay?",
+    "speaker_en": "Subaru"
+  },
+  "50": {
+    "text": "Well, I'll be. That's impressive.",
+    "speaker_en": "Old Man Rom"
+  },
+  "51": {
+    "text": "If I were selling it, I wouldn't take less than twenty holy gold coins. It's worth at least that.",
+    "speaker_en": "Old Man Rom"
+  },
+  "52": {
+    "text": "Alright!\nThat settles it, then!",
+    "speaker_en": "Subaru"
+  },
+  "53": {
+    "text": "Now that we've got a deal, who's up for a drink to celebrate?",
+    "speaker_en": "Subaru"
+  },
+  "54": {
+    "text": "Hold on a minute.\nWhy are you in such a hurry?",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Seal the Deal",
+        "quote": "Huh? Because I want to get my hands on it quick and make sure it's mine!"
+      },
+      {
+        "i": 1,
+        "subject": "Get Out Fast",
+        "quote": "It's dangerous here. Let's finish the deal and get moving."
+      }
+    ]
+  },
+  "55": {
+    "text": "I buy that much, but you look like there's more to it.",
+    "speaker_en": "Felt"
+  },
+  "56": {
+    "text": "The lad's suspicious from head to toe, I'll give you that. But everyone has a secret or two.",
+    "speaker_en": "Old Man Rom"
+  },
+  "57": {
+    "text": "Thanks for backing me up, Old Man Rom!",
+    "speaker_en": "Subaru"
+  },
+  "58": {
+    "text": "Come to think of it, why do you want this insignia anyway?",
+    "speaker_en": "Felt"
+  },
+  "59": {
+    "text": "What is this insignia, anyway? It's worth more than it looks, isn't it?",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Dodge It",
+        "quote": "I don't know what it's worth either. I just know I need it!"
+      },
+      {
+        "i": 1,
+        "subject": "Be Honest",
+        "quote": "I... want to give it back to its owner. That's all!"
+      }
+    ]
+  },
+  "60": {
+    "text": "How am I supposed to buy that? You don't know what it's worth, but you want it?",
+    "speaker_en": "Felt"
+  },
+  "61": {
+    "text": "I ain't making a deal till I know what this insignia's really worth.",
+    "speaker_en": "Felt"
+  },
+  "62": {
+    "text": "Ugh…!\nWe don't have time! Please, Felt!",
+    "speaker_en": "Subaru"
+  },
+  "63": {
+    "text": "You keep going on about time. I've got a client, too. I gotta hear her out. It's only fair.",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Warn Her",
+        "quote": "Th-That's the one thing you can't do! Make up your mind now!"
+      },
+      {
+        "i": 1,
+        "subject": "Name Her Bid",
+        "quote": "She won't go above twenty holy gold coins, no matter how hard you push. Take my offer!"
+      }
+    ]
+  },
+  "64": {
+    "text": "Dunno what you're scared of, but it's my call. I'm done listening to your lies.",
+    "speaker_en": "Felt"
+  },
+  "65": {
+    "text": "In any case, it's not a lie!\nPlease… believe me!",
+    "speaker_en": "Subaru"
+  },
+  "66": {
+    "text": "...Felt. The lad doesn't look like he's lying to me.",
+    "speaker_en": "Old Man Rom"
+  },
+  "67": {
+    "text": "Don't fall for it too, Old Man Rom. He ain't fooling me.",
+    "speaker_en": "Felt"
+  },
+  "68": {
+    "text": "Negotiations at the loot house had stalled when someone came to the door. But it was too early for Elsa..."
+  },
+  "69": {
+    "text": "—Loot House, Evening"
+  },
+  "70": {
+    "text": "...Who is it?",
+    "speaker_en": "Old Man Rom"
+  },
+  "71": {
+    "text": "Might be my client. Seems a little early, though.",
+    "speaker_en": "Felt"
+  },
+  "72": {
+    "text": "Don't open it!\nYou'll be killed!!",
+    "speaker_en": "Subaru"
+  },
+  "74": {
+    "speaker_en": "Everyone"
+  },
+  "75": {
+    "text": "I'm glad I found you. You're not getting away this time.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "76": {
+    "text": "W-Why is that girl here?\nIt's still so early in the day…",
+    "speaker_en": "Subaru"
+  },
+  "77": {
+    "text": "Could she get here this early because I wasn't in her way this time?",
+    "speaker_en": "Subaru"
+  },
+  "78": {
+    "text": "You knew the owner was coming? So that's it... You played me!",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "No Idea",
+        "quote": "Huh? I wasn't expecting her either! Especially not this early!"
+      },
+      {
+        "i": 1,
+        "subject": "Deny It",
+        "quote": "I didn't set you up! I've said from the start I just want a fair deal!"
+      }
+    ]
+  },
+  "79": {
+    "text": "All that talk about time... You mean she showed up before you planned!",
+    "speaker_en": "Felt"
+  },
+  "80": {
+    "text": "I knew something was off when you said you wanted to give it back to the owner!",
+    "speaker_en": "Felt"
+  },
+  "81": {
+    "text": "Give it back...? What do you mean? Aren't you two working together?",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Take Offense",
+        "quote": "As you can see, we're not together. Right now she's accusing me of being your accomplice."
+      },
+      {
+        "i": 1,
+        "subject": "See Her Point",
+        "quote": "I get why you'd think that, but it's not true. Please believe me!"
+      }
+    ]
+  },
+  "82": {
+    "text": "It does sound like you're telling the truth... But who are you, then?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "83": {
+    "text": "It's over, Felt. Give her back the insignia. And Sate—you need to get out of here now.",
+    "speaker_en": "Subaru"
+  },
+  "84": {
+    "text": "The silver-haired girl arrived before Elsa. Felt eyed Subaru warily as he tried to wrap up the deal..."
+  },
+  "85": {
+    "text": "—Loot House, Evening"
+  },
+  "86": {
+    "text": "It still doesn't make sense to me…",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "87": {
+    "text": "None of this makes sense to me either! What's your deal, pal?!",
+    "speaker_en": "Felt"
+  },
+  "88": {
+    "text": "That explanation is too complicated—",
+    "speaker_en": "Subaru"
+  },
+  "89": {
+    "text": "Puck! Block it!",
+    "speaker_en": "Subaru"
+  },
+  "90": {
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "91": {
+    "text": "Well, well. That was close. Thanks for the warning.",
+    "speaker_en": "Puck",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Thank Puck",
+        "quote": "Nice work, Puck. I'm glad we're still on the clock and it isn't twilight yet. Thanks!"
+      },
+      {
+        "i": 1,
+        "subject": "React to Elsa",
+        "quote": "I didn't expect her to jump us like that! And she's way earlier than I thought!"
+      }
+    ]
+  },
+  "92": {
+    "text": "You're welcome. I'm just glad I could protect my daughter.",
+    "speaker_en": "Puck"
+  },
+  "93": {
+    "text": "A spirit... How lovely. I've never opened up a spirit's belly before.",
+    "speaker_en": "Elsa"
+  },
+  "94": {
+    "text": "Hey! What's going on!?\nWhy did you suddenly attack!?",
+    "speaker_en": "Felt"
+  },
+  "95": {
+    "text": "You brought the owner here, too. So much for our deal. I've decided to change the plan.",
+    "speaker_en": "Elsa"
+  },
+  "96": {
+    "text": "I'll just kill everyone involved.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Curse Her",
+        "quote": "That was your plan from the start, you gut-obsessed sadist!"
+      },
+      {
+        "i": 1,
+        "subject": "Regret the Delay",
+        "quote": "This is why I wanted to finish the deal before she showed up..."
+      }
+    ]
+  },
+  "97": {
+    "text": "Oh, you're the boy who was so frightened earlier. How would you know that?",
+    "speaker_en": "Elsa"
+  },
+  "98": {
+    "text": "Damn it... I busted my ass to keep this exact thing from happening...",
+    "speaker_en": "Subaru"
+  },
+  "99": {
+    "text": "What has any of this got to do with you? Why would an outsider get involved?",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I'm Involved",
+        "quote": "Maybe I'm an outsider to you, but I stopped being one a long time ago!"
+      },
+      {
+        "i": 1,
+        "subject": "I'd Stay Out",
+        "quote": "I'd have stayed out of it if I could..."
+      }
+    ]
+  },
+  "100": {
+    "text": "I see... Yes. You're already involved. It can't be helped.",
+    "speaker_en": "Elsa"
+  },
+  "101": {
+    "text": "Wait a minute!",
+    "speaker_en": "Felt"
+  },
+  "102": {
+    "text": "I see... You're a little fool, then.",
+    "speaker_en": "Elsa"
+  },
+  "103": {
+    "text": "Wait a minute!",
+    "speaker_en": "Felt"
+  },
+  "104": {
+    "text": "You didn't do the job. An impressive talker, but your work leaves much to be desired.",
+    "speaker_en": "Elsa"
+  },
+  "105": {
+    "text": "I'll dispose of you along with the others.",
+    "speaker_en": "Elsa"
+  },
+  "106": {
+    "text": "What?!",
+    "speaker_en": "Felt"
+  },
+  "107": {
+    "text": "Ghh...!",
+    "speaker_en": "Felt"
+  },
+  "108": {
+    "text": "You bastard, cut that out!!",
+    "speaker_en": "Subaru"
+  },
+  "109": {
+    "text": "Quit picking on a little kid for kicks!",
+    "speaker_en": "Subaru"
+  },
+  "110": {
+    "speaker_en": "Felt"
+  },
+  "111": {
+    "text": "Things don't go your way, so you flip the table and ruin it for everyone? What are you, a kid?!",
+    "speaker_en": "Subaru"
+  },
+  "112": {
+    "text": "Have some respect for life! Do you know how much it hurts to get sliced open? Because I do!",
+    "speaker_en": "Subaru"
+  },
+  "113": {
+    "text": "...What are you talking about?",
+    "speaker_en": "Elsa"
+  },
+  "114": {
+    "text": "Turns out I've got a sense of justice and a chivalrous streak, so I'm calling out life's injustices!",
+    "speaker_en": "Subaru"
+  },
+  "115": {
+    "text": "And the injustice I'm looking at right now is you and this whole mess!",
+    "speaker_en": "Subaru"
+  },
+  "116": {
+    "text": "One hour of video games a day, tops!",
+    "speaker_en": "Subaru"
+  },
+  "117": {
+    "text": "All right! That's enough stalling. Get her, Puck!",
+    "speaker_en": "Subaru"
+  },
+  "118": {
+    "text": "That was a spectacular display of flailing. I'll make it worth your while.",
+    "speaker_en": "Puck"
+  },
+  "119": {
+    "speaker_en": "Elsa"
+  },
+  "120": {
+    "text": "I haven't introduced myself yet, miss. My name's Puck.",
+    "speaker_en": "Puck"
+  },
+  "121": {
+    "text": "Remember that much for me... and die!",
+    "speaker_en": "Puck"
+  },
+  "123": {
+    "text": "You may not be happy about it, but we did meet again, after all.",
+    "speaker_en": "Elsa"
+  },
+  "124": {
+    "text": "You saw that sneak attack coming. Pretty sharp. I'm impressed.",
+    "speaker_en": "Puck"
+  },
+  "125": {
+    "text": "Trust you? You know about my insignia, and you're with the girl who stole it. How can I trust you?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "126": {
+    "text": "Oh, sure! If you want to play fair, then outbid my client fair and square!",
+    "speaker_en": "Felt"
+  },
+  "127": {
+    "text": "How do you know that? If you're mixed up in this, who knows what the insignia is really worth?",
+    "speaker_en": "Felt"
+  },
+  "128": {
+    "text": "Huh? Give it back to the owner? Come up with a better lie.",
+    "speaker_en": "Felt"
+  },
+  "129": {
+    "text": "What danger? Something's felt off from the start. Old Man Rom, doesn't he seem shady to you?",
+    "speaker_en": "Felt"
+  },
+  "130": {
+    "text": "Don't lump me in with those people.",
+    "speaker_en": "Felt"
+  },
+  "131": {
+    "text": "More than twenty holy gold coins? For this? I'll need more than your word.",
+    "speaker_en": "Felt"
+  },
+  "132": {
+    "text": "You make it sound like my client did something to you. I'm not looking for trouble either, pal.",
+    "speaker_en": "Felt"
+  },
+  "133": {
+    "text": "Hey, why does my brother know about the insignia?",
+    "speaker_en": "Felt"
+  }
+}

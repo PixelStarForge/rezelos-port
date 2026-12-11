@@ -1,0 +1,566 @@
+{
+  "1": {
+    "text": "—To take back the insignia, Subaru waits outside the loot house for Felt to arrive. After a short while..."
+  },
+  "2": {
+    "text": "—Outside the loot house, dusk."
+  },
+  "3": {
+    "text": "Sheesh. It's almost dark. Where the hell is Felt? If she doesn't get here soon...",
+    "speaker_en": "Subaru"
+  },
+  "4": {
+    "text": "Hey mister, what are you doing in a place like this?"
+  },
+  "5": {
+    "text": "You're in my way, standing there like that.",
+    "speaker_en": "Felt"
+  },
+  "6": {
+    "text": "Felt!",
+    "speaker_en": "Subaru"
+  },
+  "7": {
+    "text": "Huh? Who are you? Do you know me?",
+    "speaker_en": "Felt"
+  },
+  "8": {
+    "text": "Of course I do. I've been waiting for you!",
+    "speaker_en": "Subaru"
+  },
+  "9": {
+    "text": "Wait, don't tell me you don't remember me?",
+    "speaker_en": "Subaru"
+  },
+  "10": {
+    "text": "Have we met? Unless you made one hell of an impression, I've got better things to do than remember you.",
+    "speaker_en": "Felt"
+  },
+  "11": {
+    "text": "It made an impression on me, anyway... Whatever. Forget it for now.",
+    "speaker_en": "Subaru"
+  },
+  "12": {
+    "text": "I've got a question. That insignia you stole? I'd like to buy it off you.",
+    "speaker_en": "Subaru"
+  },
+  "13": {
+    "text": "...The insignia, huh? All right, then. I'm listening.",
+    "speaker_en": "Felt"
+  },
+  "14": {
+    "text": "—Loot house, dusk."
+  },
+  "15": {
+    "text": "—The moment Subaru and Felt stepped inside, the old man handed them each a glass of milk."
+  },
+  "16": {
+    "text": "When it was just me, you wouldn't give me a glass of water...",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "text": "Old Man Rom's always been cheap. Get used to it.",
+    "speaker_en": "Felt"
+  },
+  "18": {
+    "text": "So, you want this insignia, right? How much can you shell out, mister?",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "No Cash",
+        "quote": "Honestly, I'm out of cash. But I've got something you can sell for cash!"
+      },
+      {
+        "i": 1,
+        "subject": "Offer Trade",
+        "quote": "Sorry, I'm flat broke. How about a trade instead?"
+      }
+    ]
+  },
+  "19": {
+    "text": "Huh? What is that supposed to mean?",
+    "speaker_en": "Felt"
+  },
+  "20": {
+    "text": "Hold on, hold on, Just a second.",
+    "speaker_en": "Subaru"
+  },
+  "21": {
+    "text": "Behold! A device with the power to freeze time itself. I give you... the cell phone!",
+    "speaker_en": "Subaru"
+  },
+  "22": {
+    "text": "What on earth is that...?",
+    "speaker_en": "Felt"
+  },
+  "23": {
+    "text": "The time of all things...? There he goes again with the strange talk.",
+    "speaker_en": "Old Man Rom",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Surprise",
+        "quote": "Take this! Nine pictures a second!"
+      },
+      {
+        "i": 1,
+        "subject": "Warn Them",
+        "quote": "I'm gonna capture a moment of your time. Ready? Say cheese!"
+      }
+    ]
+  },
+  "24": {
+    "text": "W-what was that?! What're you tryin' to pull?",
+    "speaker_en": "Felt"
+  },
+  "25": {
+    "text": "Are you trying to kill me?! Don't underestimate this old man!",
+    "speaker_en": "Old Man Rom"
+  },
+  "26": {
+    "text": "Sorry, didn't mean to scare you. It's harmless. Take a deep breath, do a little dance, then have a look.",
+    "speaker_en": "Subaru"
+  },
+  "27": {
+    "text": "This is... my face and Felt's, isn't it? What kind of magic trick is this?",
+    "speaker_en": "Old Man Rom"
+  },
+  "28": {
+    "text": "Like I said, it snips out a moment of your time and traps it inside.",
+    "speaker_en": "Subaru"
+  },
+  "29": {
+    "text": "Never seen one in person... Could this be one of those Metia I've heard about?",
+    "speaker_en": "Old Man Rom",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask About It",
+        "quote": "...A Metia? Is that what you call this?"
+      },
+      {
+        "i": 1,
+        "subject": "Play Along",
+        "quote": "The rumors! Yeah, that's it! So, worth a good price, right?"
+      }
+    ]
+  },
+  "30": {
+    "text": "I don't know much about them myself, but it's a rare thing to lay eyes on.",
+    "speaker_en": "Old Man Rom"
+  },
+  "31": {
+    "text": "Old Man Rom, is it really one of those Metia?",
+    "speaker_en": "Felt"
+  },
+  "32": {
+    "text": "Aye. It's a device that lets even a person with a closed Gate use magic.",
+    "speaker_en": "Old Man Rom"
+  },
+  "33": {
+    "text": "—Felt showed up and the cell phone passed for a valuable Metia. The trade looked like it might go smoothly..."
+  },
+  "34": {
+    "text": "—Loot house, dusk."
+  },
+  "35": {
+    "text": "Even in all my years, I've never handled a Metia...",
+    "speaker_en": "Old Man Rom"
+  },
+  "36": {
+    "text": "There's no comparison. The insignia's worth plenty, but that Metia will fetch a higher price.",
+    "speaker_en": "Old Man Rom"
+  },
+  "37": {
+    "text": "Really!?",
+    "speaker_en": "Felt"
+  },
+  "38": {
+    "text": "Then it's settled. My cell phone for your insignia. We've got a deal!",
+    "speaker_en": "Subaru"
+  },
+  "39": {
+    "text": "No, not yet.",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Too Greedy",
+        "quote": "You're still trying to squeeze me? Turn me upside down and shake me. Nothing else is coming out."
+      },
+      {
+        "i": 1,
+        "subject": "Doubt Rom?",
+        "quote": "Oh, come on. You don't doubt Old Man Rom's appraisal, do you?"
+      }
+    ]
+  },
+  "40": {
+    "text": "I'm not that greedy. It's a simple matter, separate from that.",
+    "speaker_en": "Felt"
+  },
+  "41": {
+    "text": "You're not the only one making me an offer.",
+    "speaker_en": "Felt"
+  },
+  "42": {
+    "text": "I'm not the only one...?",
+    "speaker_en": "Subaru"
+  },
+  "43": {
+    "text": "See, someone hired me to steal this insignia in the first place.",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Be Surprised",
+        "quote": "Seriously? Somebody already hired you to steal it...?"
+      },
+      {
+        "i": 1,
+        "subject": "Call It Off",
+        "quote": "The job... Couldn't you call it off? Make up a good excuse or something."
+      }
+    ]
+  },
+  "44": {
+    "text": "That's right. The way I see it, now I've got another buyer.",
+    "speaker_en": "Felt"
+  },
+  "45": {
+    "text": "So highest bidder wins. You've got a head for business. ...How are my chances, Old Man Rom?",
+    "speaker_en": "Subaru"
+  },
+  "46": {
+    "text": "Depends on what Felt's client offered her for the job.",
+    "speaker_en": "Old Man Rom"
+  },
+  "47": {
+    "text": "They offered me ten holy gold coins for this thing.",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Holy Gold",
+        "quote": "Ten holy gold coins... I don't know what those are worth."
+      },
+      {
+        "i": 1,
+        "subject": "Insignia",
+        "quote": "How does that compare to the going price for this insignia?"
+      }
+    ]
+  },
+  "48": {
+    "text": "Holy gold coins are made of rarer metal than ordinary gold coins. They're worth about twice as much.",
+    "speaker_en": "Old Man Rom"
+  },
+  "49": {
+    "text": "Ugh, twenty gold coins... What's the going rate for the insignia?",
+    "speaker_en": "Subaru"
+  },
+  "50": {
+    "text": "Four or five gold coins. Could be three if the buyer drives a hard bargain.",
+    "speaker_en": "Old Man Rom"
+  },
+  "51": {
+    "text": "More than four times the going rate?",
+    "speaker_en": "Subaru"
+  },
+  "52": {
+    "text": "With the right buyer, four or five gold coins. Could be three if they drive a hard bargain.",
+    "speaker_en": "Old Man Rom"
+  },
+  "53": {
+    "text": "So the buyer's paying double? They must really want it.",
+    "speaker_en": "Subaru"
+  },
+  "54": {
+    "text": "Holy gold is rare. Ten holy gold coins are worth nearly twenty regular gold coins.",
+    "speaker_en": "Old Man Rom"
+  },
+  "55": {
+    "text": "More than four times?!",
+    "speaker_en": "Subaru"
+  },
+  "56": {
+    "text": "What's the surprise? Your Metia's worth twenty holy gold coins, easy. A collector might pay even more.",
+    "speaker_en": "Old Man Rom"
+  },
+  "57": {
+    "text": "R-really?",
+    "speaker_en": "Subaru"
+  },
+  "58": {
+    "text": "Don't sweat it, pal.",
+    "speaker_en": "Felt"
+  },
+  "59": {
+    "text": "We're meeting here. If I don't give you a fair shot, I might end up with less money myself.",
+    "speaker_en": "Felt"
+  },
+  "60": {
+    "text": "So, I can join the negotiation table too, right?",
+    "speaker_en": "Subaru"
+  },
+  "61": {
+    "text": "Of course.",
+    "speaker_en": "Felt"
+  },
+  "62": {
+    "text": "...Oh. That's probably my client. I'll go see.",
+    "speaker_en": "Felt"
+  },
+  "63": {
+    "text": "—Subaru had to outbid the client who hired Felt to steal the insignia. Before long, the client arrived..."
+  },
+  "64": {
+    "text": "—Loot house, dusk."
+  },
+  "65": {
+    "text": "From the looks of it, there are a lot of outsiders, don't you think?",
+    "speaker_en": "Woman in Black",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Admire Her",
+        "quote": "Whoa, she's gorgeous. I feel wildly out of place here..."
+      },
+      {
+        "i": 1,
+        "subject": "Speak Up",
+        "quote": "Oh, I'm actually here on business..."
+      }
+    ]
+  },
+  "66": {
+    "text": "Well done. But we were supposed to have an important business negotiation, weren't we?",
+    "speaker_en": "Woman in Black"
+  },
+  "67": {
+    "text": "I don't want to get stiffed. Us little guys look out for ourselves.",
+    "speaker_en": "Felt"
+  },
+  "68": {
+    "text": "I understand the elderly gentleman, but who is this young man?",
+    "speaker_en": "Woman in Black"
+  },
+  "69": {
+    "text": "The lad's bargaining with Felt. That makes him your competition.",
+    "speaker_en": "Old Man Rom",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Be Fair",
+        "quote": "Gramps, be fair, all right?"
+      },
+      {
+        "i": 1,
+        "subject": "Back Me Up",
+        "quote": "Gramps, you'll back me up, right?"
+      }
+    ]
+  },
+  "70": {
+    "text": "Of course. In this business, trust is important.",
+    "speaker_en": "Old Man Rom"
+  },
+  "71": {
+    "text": "Ah, I see, I can understand the situation.",
+    "speaker_en": "Woman in Black"
+  },
+  "72": {
+    "text": "Well, let's get to it. I'm selling to whoever pays more, so don't hold back!",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Plead",
+        "quote": "Come on, don't get greedy. Let's go with what it's worth. A fair price."
+      },
+      {
+        "i": 1,
+        "subject": "Warn Her",
+        "quote": "You're ruthless, you know that? One of these days somebody's gonna stab you!"
+      }
+    ]
+  },
+  "73": {
+    "text": "Don't be scared! I have to make a living too. I've worked hard for this!",
+    "speaker_en": "Felt"
+  },
+  "74": {
+    "text": "You've got nerve. I like that. Shall we begin?",
+    "speaker_en": "Woman in Black"
+  },
+  "75": {
+    "text": "—Subaru and the woman in black, who called herself Elsa, began laying out their bids for the insignia..."
+  },
+  "76": {
+    "text": "—Loot house, dusk."
+  },
+  "77": {
+    "text": "So, how much did you offer?",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Check Bid",
+        "quote": "Felt said you offered ten holy gold coins, right, Elsa?"
+      },
+      {
+        "i": 1,
+        "subject": "Hint at It",
+        "quote": "Full disclosure. I won't be offering gold."
+      }
+    ]
+  },
+  "78": {
+    "text": "Yes. It's hardly the sort of sum most people can come up with, is it?",
+    "speaker_en": "Elsa"
+  },
+  "79": {
+    "text": "I'm offering this Metia. The big guy over there tells me it's worth at least twenty holy gold coins.",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "I'd say my bid beats yours by a long way. How about you bow out?",
+    "speaker_en": "Subaru"
+  },
+  "81": {
+    "text": "'Metia'... You're quite the character, aren't you? To come up with something like that.",
+    "speaker_en": "Elsa"
+  },
+  "82": {
+    "text": "My client actually gave me a little extra money, in case I needed to raise my offer.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Be Wary",
+        "quote": "Don't tell me you can match that!"
+      },
+      {
+        "i": 1,
+        "subject": "Be Positive",
+        "quote": "Yeah, that figures. But there's no way you can go as high as double, right?"
+      }
+    ]
+  },
+  "83": {
+    "text": "Hee hee... I'm afraid so.",
+    "speaker_en": "Elsa"
+  },
+  "84": {
+    "text": "This is all the holy gold my employer gave me. A little close for you, perhaps?",
+    "speaker_en": "Elsa"
+  },
+  "85": {
+    "text": "...Exactly twenty.",
+    "speaker_en": "Old Man Rom",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Lose Heart",
+        "quote": "Huh? Old Man Rom... You're not saying...?"
+      },
+      {
+        "i": 1,
+        "subject": "Be Positive",
+        "quote": "If that's your limit, yeah, things are looking pretty tight... For you."
+      }
+    ]
+  },
+  "86": {
+    "text": "A man shouldn't make such a pitiful face.",
+    "speaker_en": "Old Man Rom"
+  },
+  "87": {
+    "text": "This Metia's worth twenty holy gold coins at least. In my estimation, the lad wins the bid.",
+    "speaker_en": "Old Man Rom"
+  },
+  "88": {
+    "text": "My apologies to you and your employer, but I'd put that gold back in your purse and take it home.",
+    "speaker_en": "Old Man Rom"
+  },
+  "89": {
+    "text": "Yes!",
+    "speaker_en": "Subaru"
+  },
+  "90": {
+    "speaker_en": "Felt"
+  },
+  "91": {
+    "text": "Wh-what?! I can pump my fist if I want! I'm happy, okay?!",
+    "speaker_en": "Subaru"
+  },
+  "92": {
+    "text": "I didn't say anything. Celebrate all you want. Long as I make money, I'm happy.",
+    "speaker_en": "Felt"
+  },
+  "93": {
+    "text": "Congratulations, you've won. I'll be going now.",
+    "speaker_en": "Elsa"
+  },
+  "94": {
+    "text": "Ah, sorry, Elsa. Your employer's probably going to give you an earful...",
+    "speaker_en": "Subaru"
+  },
+  "95": {
+    "text": "It can't be helped. My employer has only themself to blame for trying to keep the cost down.",
+    "speaker_en": "Elsa"
+  },
+  "96": {
+    "text": "Imagine bringing twenty holy gold coins and still being called cheap. Poor client.",
+    "speaker_en": "Old Man Rom"
+  },
+  "97": {
+    "text": "Lad... You've got more nerve than I gave you credit for.",
+    "speaker_en": "Old Man Rom"
+  },
+  "98": {
+    "text": "No, I can offer exactly twenty holy gold coins.",
+    "speaker_en": "Elsa"
+  },
+  "99": {
+    "text": "What do you mean by that? That's not even a negotiation, is it?",
+    "speaker_en": "Elsa"
+  },
+  "100": {
+    "text": "Ha! This ain't a game for me. Like I'd slip up bad enough to get myself stabbed!",
+    "speaker_en": "Felt"
+  },
+  "101": {
+    "text": "Don't be so naive. Trust my appraisal and bargain with confidence.",
+    "speaker_en": "Old Man Rom"
+  },
+  "102": {
+    "text": "You're not an outsider, are you? What do you mean by that?",
+    "speaker_en": "Woman in Black"
+  },
+  "103": {
+    "text": "There's a right way to do business. If that Metia fetches more than the insignia, great for me.",
+    "speaker_en": "Felt"
+  },
+  "104": {
+    "text": "Of course I trust Old Man Rom. I know the Metia's worth money, but that's beside the point.",
+    "speaker_en": "Felt"
+  },
+  "105": {
+    "text": "Hmm, indeed this is rare. It's certain that it can sell for a high price.",
+    "speaker_en": "Old Man Rom"
+  },
+  "106": {
+    "text": "W-whoa?!",
+    "speaker_en": "Old Man Rom"
+  },
+  "107": {
+    "text": "Ohhh! What sound is that! It's blinding!",
+    "speaker_en": "Felt"
+  },
+  "108": {
+    "text": "Barter? I only take cash.",
+    "speaker_en": "Felt"
+  }
+}

@@ -1,0 +1,754 @@
+{
+  "1": {
+    "text": "Elsa had Subaru cornered. It was the Sword Saint, Reinhard, who came to his rescue."
+  },
+  "2": {
+    "text": "—Loot House, Night"
+  },
+  "3": {
+    "text": "—Are you okay?",
+    "speaker_en": "Reinhard",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Recognize Him",
+        "quote": "Reinhard...? Is that you?!"
+      },
+      {
+        "i": 1,
+        "subject": "Feel Relieved",
+        "quote": "Someone really came to help..."
+      }
+    ]
+  },
+  "4": {
+    "text": "That's right, Subaru. We just parted ways, didn't we?",
+    "speaker_en": "Reinhard"
+  },
+  "5": {
+    "text": "I did what I could, but it was thanks to her that I made it in time. She's the one who called for help.",
+    "speaker_en": "Reinhard"
+  },
+  "6": {
+    "speaker_en": "Felt"
+  },
+  "7": {
+    "text": "Felt... You...",
+    "speaker_en": "Subaru"
+  },
+  "8": {
+    "text": "Wh-What's that look for?! You're the one who told me to!",
+    "speaker_en": "Felt"
+  },
+  "9": {
+    "text": "—Yeah, that's right. I did say it.\nThanks a lot.",
+    "speaker_en": "Subaru"
+  },
+  "10": {
+    "text": "Reinhard…\nDo you know Reinhard?",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Tell the Truth",
+        "quote": "Actually, he helped me out earlier."
+      },
+      {
+        "i": 1,
+        "subject": "Brag",
+        "quote": "Yeah! We made friends earlier!"
+      }
+    ]
+  },
+  "11": {
+    "text": "Oh, I see... You do look like you've been doing all sorts of reckless things.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "12": {
+    "text": "That's not a compliment, right!?",
+    "speaker_en": "Subaru"
+  },
+  "13": {
+    "text": "Anyway, if Reinhard is here, then…",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "14": {
+    "text": "...Black hair, black clothing, and a blade from the north.",
+    "speaker_en": "Reinhard"
+  },
+  "15": {
+    "text": "Those features leave little room for doubt. You're the Bowel Hunter, aren't you?",
+    "speaker_en": "Reinhard",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "What a Name",
+        "quote": "What kind of terrifying name is that...?!"
+      },
+      {
+        "i": 1,
+        "subject": "Is She Famous?",
+        "quote": "I knew she was bad news, but is she actually famous?"
+      }
+    ]
+  },
+  "16": {
+    "text": "Yes. She earned that name from her distinctive way of killing.",
+    "speaker_en": "Reinhard"
+  },
+  "17": {
+    "text": "So she really is a notorious murderer!",
+    "speaker_en": "Subaru"
+  },
+  "18": {
+    "text": "Reinhard, the knight among knights. Of the Sword Saint's line. Lovely! Everyone here is so much fun.",
+    "speaker_en": "Elsa"
+  },
+  "19": {
+    "text": "There's a lot I want to find out.\nI recommend you surrender.",
+    "speaker_en": "Reinhard"
+  },
+  "20": {
+    "text": "Would a hungry predator hold back with such fine, bloody prey right there in front of it?",
+    "speaker_en": "Elsa"
+  },
+  "21": {
+    "text": "Subaru, give me some room. I'd be grateful if you stayed with the young lady.",
+    "speaker_en": "Reinhard"
+  },
+  "22": {
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "23": {
+    "text": "You got it. She's a monster, though, so don't let your guard down.",
+    "speaker_en": "Subaru"
+  },
+  "24": {
+    "text": "Fortunately, monster hunting is my specialty.",
+    "speaker_en": "Reinhard"
+  },
+  "25": {
+    "text": "Reinhard and Elsa clashed. Subaru ran to the silver-haired girl and the fallen Old Man Rom."
+  },
+  "26": {
+    "text": "—Corner of the Loot House, Night"
+  },
+  "27": {
+    "text": "Nngh...",
+    "speaker_en": "Old Man Rom"
+  },
+  "28": {
+    "text": "Old Man Rom, you're alive!",
+    "speaker_en": "Subaru"
+  },
+  "29": {
+    "text": "He's not out of danger yet. I need to treat him right away...",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Warn Her",
+        "quote": "Are you sure? He's one of the people behind the theft of your insignia."
+      },
+      {
+        "i": 1,
+        "subject": "Question Her",
+        "quote": "Do you always just toss heals at anyone you run into?"
+      }
+    ]
+  },
+  "30": {
+    "text": "Exactly. I'll get him on his feet and use the favor to get some answers.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "31": {
+    "text": "I'm sure he wouldn't lie to the person who saved his life. See? I'm doing this for myself too.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "32": {
+    "text": "Ha…",
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "I'm doing this for myself, you know. I'll get him well and use the favor to find out where my insignia is.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "34": {
+    "text": "I'm sure he wouldn't lie to the person who saved his life.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "35": {
+    "text": "Ha...",
+    "speaker_en": "Subaru"
+  },
+  "36": {
+    "text": "—Center of the Loot House, Night"
+  },
+  "37": {
+    "text": "Hah!",
+    "speaker_en": "Elsa"
+  },
+  "39": {
+    "text": "Just as the rumors say... No, you're even better than they say.",
+    "speaker_en": "Elsa"
+  },
+  "40": {
+    "text": "I wonder if I can live up to your expectations...",
+    "speaker_en": "Reinhard"
+  },
+  "41": {
+    "text": "Won't you use the sword at your hip? I'd love a taste of that legendary blade.",
+    "speaker_en": "Elsa"
+  },
+  "42": {
+    "text": "This sword can only be drawn when the time is right.",
+    "speaker_en": "Reinhard"
+  },
+  "43": {
+    "text": "If the blade is still in its scabbard, that time hasn't come. And so—",
+    "speaker_en": "Reinhard"
+  },
+  "44": {
+    "text": "I'll face you with this sword instead. Does that disappoint you?",
+    "speaker_en": "Reinhard"
+  },
+  "45": {
+    "text": "Oh no. Wonderful. How wonderful. Do make it fun for me!",
+    "speaker_en": "Elsa"
+  },
+  "46": {
+    "speaker_en": "Elsa"
+  },
+  "47": {
+    "text": "...If you've lost your weapon, I suggest surrendering.",
+    "speaker_en": "Reinhard"
+  },
+  "48": {
+    "text": "She's got a second one, Reinhard!",
+    "speaker_en": "Subaru"
+  },
+  "49": {
+    "speaker_en": "Reinhard"
+  },
+  "50": {
+    "text": "How did you know?",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Boast",
+        "quote": "I've had firsthand experience!"
+      },
+      {
+        "i": 1,
+        "subject": "Keep It Secret",
+        "quote": "Like I'd give away my secret to you!"
+      }
+    ]
+  },
+  "51": {
+    "text": "However, those aren't my only fangs... Would you care to start over?",
+    "speaker_en": "Elsa"
+  },
+  "52": {
+    "text": "If I cut away all your weapons, will that satisfy you?",
+    "speaker_en": "Reinhard"
+  },
+  "53": {
+    "text": "No fangs? I'll use claws. No claws, then bones. No bones, then my life itself. That's how the Bowel Hunter fights.",
+    "speaker_en": "Elsa"
+  },
+  "54": {
+    "text": "Don't tell me even Reinhard can't finish her...",
+    "speaker_en": "Subaru"
+  },
+  "55": {
+    "text": "Because I'm using spirit arts, Reinhard can't go all out.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "56": {
+    "text": "What does one thing have to do with the other?",
+    "speaker_en": "Subaru"
+  },
+  "57": {
+    "text": "If Reinhard fought in earnest, the mana in the air would stop answering me...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "58": {
+    "text": "I'm nearly done healing him. When I signal, call to Reinhard.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "59": {
+    "text": "R-Right.",
+    "speaker_en": "Subaru"
+  },
+  "60": {
+    "text": "...He's all right now. Go ahead and tell him.",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Keep It Simple",
+        "quote": "Reinhard! I don't really get it, but go for it!"
+      },
+      {
+        "i": 1,
+        "subject": "Go All Out",
+        "quote": "You can give it everything you've got now, Reinhard!"
+      }
+    ]
+  },
+  "61": {
+    "speaker_en": "Reinhard"
+  },
+  "62": {
+    "text": "—What will you show me?",
+    "speaker_en": "Elsa"
+  },
+  "63": {
+    "text": "—Understood",
+    "speaker_en": "Reinhard"
+  },
+  "64": {
+    "text": "—What will you show me?",
+    "speaker_en": "Elsa"
+  },
+  "65": {
+    "text": "I'll show you the swordsmanship of House Astrea—",
+    "speaker_en": "Reinhard"
+  },
+  "66": {
+    "text": "With Reinhard here, they had a chance to win. Knowing Old Man Rom was alive, Subaru began to hope..."
+  },
+  "67": {
+    "text": "—Loot House, Night"
+  },
+  "68": {
+    "text": "Elsa Granhiert, the Bowel Hunter.",
+    "speaker_en": "Elsa"
+  },
+  "69": {
+    "text": "Reinhard van Astrea, of the Sword Saint's line.",
+    "speaker_en": "Reinhard"
+  },
+  "70": {
+    "speaker_en": "Reinhard"
+  },
+  "71": {
+    "speaker_en": "Reinhard"
+  },
+  "72": {
+    "text": "—!!",
+    "speaker_en": "Subaru"
+  },
+  "73": {
+    "text": "Eh?!",
+    "speaker_en": "Subaru"
+  },
+  "74": {
+    "text": "Whoa... There's nothing left. How does someone even...",
+    "speaker_en": "Subaru"
+  },
+  "75": {
+    "text": "So much for hunting monsters! You're more of a monster than she is!",
+    "speaker_en": "Subaru"
+  },
+  "76": {
+    "text": "Even I find that a little hurtful, Subaru.",
+    "speaker_en": "Reinhard",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Compliment",
+        "quote": "It was a compliment! I mean, I'm in awe here!"
+      },
+      {
+        "i": 1,
+        "subject": "Stare",
+        "quote": "Anyone would say that after seeing this..."
+      }
+    ]
+  },
+  "77": {
+    "text": "Thank you. I'd appreciate it if you said so a little more plainly next time.",
+    "speaker_en": "Reinhard"
+  },
+  "78": {
+    "text": "I've pushed you too hard. Rest now...",
+    "speaker_en": "Reinhard"
+  },
+  "79": {
+    "text": "Not even a trace of a body... He did all this with one swing of a sword?",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "Is it... over? Is everyone safe?",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Reassure Her",
+        "quote": "Yeah, thanks to him, everyone's still alive. For sure!"
+      },
+      {
+        "i": 1,
+        "subject": "Hesitate",
+        "quote": "Surely it's over after that... right?"
+      }
+    ]
+  },
+  "81": {
+    "text": "You're right... None of us died. I'm so relieved...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "82": {
+    "text": "...Yeah. Reinhard, you really saved us!",
+    "speaker_en": "Subaru"
+  },
+  "83": {
+    "text": "—Subaru!",
+    "speaker_en": "Reinhard"
+  },
+  "84": {
+    "speaker_en": "Elsa"
+  },
+  "86": {
+    "text": "—!!",
+    "speaker_en": "Subaru"
+  },
+  "87": {
+    "text": "(Reinhard won't make it. But if I can block the first blow, he'll take it from there.)",
+    "speaker_en": "Subaru"
+  },
+  "88": {
+    "text": "(What can I do...? No matter how many times I die, I'll protect her!)",
+    "speaker_en": "Subaru"
+  },
+  "89": {
+    "text": "Eek!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "90": {
+    "text": "She's aiming for the belly!",
+    "speaker_en": "Subaru"
+  },
+  "91": {
+    "text": "This boy's in my way again...!",
+    "speaker_en": "Elsa"
+  },
+  "92": {
+    "text": "Enough, Elsa!",
+    "speaker_en": "Reinhard"
+  },
+  "93": {
+    "text": "One day I'll open every belly in this room.",
+    "speaker_en": "Elsa"
+  },
+  "94": {
+    "text": "Until then, take good care of your intestines.",
+    "speaker_en": "Elsa"
+  },
+  "95": {
+    "text": "She's gone...? This time it's really over, right...?",
+    "speaker_en": "Subaru"
+  },
+  "96": {
+    "text": "It's... over...",
+    "speaker_en": "Subaru"
+  },
+  "97": {
+    "text": "With Elsa gone, it finally sank in that Subaru had escaped the loop of dying. At last..."
+  },
+  "98": {
+    "text": "—Ruined Loot House, Night"
+  },
+  "99": {
+    "text": "Phew. That was one hell of a detour, but I finally made it.",
+    "speaker_en": "Subaru"
+  },
+  "100": {
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "101": {
+    "text": "My name is Natsuki Subaru!",
+    "speaker_en": "Subaru"
+  },
+  "102": {
+    "text": "I just saved your life from a killer with a knife! Are we clear so far? Okay?!",
+    "speaker_en": "Subaru"
+  },
+  "103": {
+    "text": "Okay?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "104": {
+    "text": "It means, \"Are we clear?\" So, are we? O-kay?!",
+    "speaker_en": "Subaru"
+  },
+  "105": {
+    "text": "O-Okay...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "106": {
+    "text": "That makes me the big hero and you the heroine I just saved.",
+    "speaker_en": "Subaru"
+  },
+  "107": {
+    "text": "So I deserve a little reward, don't you think? Don't you?!",
+    "speaker_en": "Subaru"
+  },
+  "108": {
+    "text": "...Of course. As long as it's something I can do.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "109": {
+    "text": "Well then, I have one wish. One and only one.",
+    "speaker_en": "Subaru"
+  },
+  "110": {
+    "text": "That is, my wish is—",
+    "speaker_en": "Subaru"
+  },
+  "111": {
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "112": {
+    "text": "Hehe.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "113": {
+    "text": "——Emilia",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "114": {
+    "text": "Huh...?",
+    "speaker_en": "Subaru"
+  },
+  "116": {
+    "text": "(After all the pain, the despair, the hurt, and fighting for my life...)",
+    "speaker_en": "Subaru"
+  },
+  "117": {
+    "text": "(And all I get is her name and one smile—)",
+    "speaker_en": "Subaru"
+  },
+  "118": {
+    "text": "Man... what a bad deal.",
+    "speaker_en": "Subaru"
+  },
+  "119": {
+    "text": "I'm surprised you came through that unscathed, Subaru.",
+    "speaker_en": "Reinhard"
+  },
+  "120": {
+    "text": "I got that club up just in time. Without it, my torso would've been sliced in two.",
+    "speaker_en": "Subaru"
+  },
+  "121": {
+    "text": "Right. Without it—",
+    "speaker_en": "Reinhard"
+  },
+  "122": {
+    "text": "Wait.",
+    "speaker_en": "Reinhard"
+  },
+  "123": {
+    "text": "The club... sliced in two...",
+    "speaker_en": "Emilia"
+  },
+  "124": {
+    "text": "Huh...?",
+    "speaker_en": "Subaru"
+  },
+  "125": {
+    "text": "Oh, crap. Even I know where this is going.",
+    "speaker_en": "Subaru"
+  },
+  "126": {
+    "text": "——Subaru!?",
+    "speaker_en": "Emilia"
+  },
+  "127": {
+    "text": "(I finally heard her real name. And now it might be over for me again...)",
+    "speaker_en": "Subaru"
+  },
+  "128": {
+    "text": "(Even if it is, I'll do it all over again. However many times it takes...)",
+    "speaker_en": "Subaru"
+  },
+  "129": {
+    "text": "Subaru—!!",
+    "speaker_en": "Emilia"
+  },
+  "130": {
+    "text": "(Man, she's seriously cute even when she's freaking out. Life in another world, huh...)",
+    "speaker_en": "Subaru"
+  },
+  "131": {
+    "text": "Subaru finally learned the silver-haired girl's name, Emilia. Then his wound opened up and he collapsed..."
+  },
+  "132": {
+    "text": "—Ruined Loot House, Night"
+  },
+  "133": {
+    "text": "There, I've finished healing him. I think he's past the worst of it.",
+    "speaker_en": "Emilia"
+  },
+  "134": {
+    "text": "That's the best news.",
+    "speaker_en": "Reinhard"
+  },
+  "135": {
+    "text": "So… what about that girl and the old man?",
+    "speaker_en": "Emilia"
+  },
+  "136": {
+    "text": "In the course of my duties, I could hardly overlook what they've done.",
+    "speaker_en": "Reinhard"
+  },
+  "137": {
+    "text": "However... As it happens, I'm off duty today.",
+    "speaker_en": "Reinhard"
+  },
+  "138": {
+    "text": "Hehe. What a naughty knight.",
+    "speaker_en": "Emilia"
+  },
+  "139": {
+    "speaker_en": "Felt"
+  },
+  "140": {
+    "text": "So… that old man is your family?",
+    "speaker_en": "Emilia"
+  },
+  "141": {
+    "text": "S-Something like that. Old Man Rom's the only person I've got. He's like a grandpa to me.",
+    "speaker_en": "Felt"
+  },
+  "142": {
+    "text": "I have just one family member too. He sleeps through the important parts. I'd never tell him when he's awake.",
+    "speaker_en": "Emilia"
+  },
+  "143": {
+    "text": "I thought you'd come down a lot harder on me. ...Sorry.",
+    "speaker_en": "Felt"
+  },
+  "144": {
+    "text": "You saved my life. I can't repay that by being ungrateful. Here's what I stole.",
+    "speaker_en": "Felt"
+  },
+  "145": {
+    "text": "If it's important, hide it better next time so nobody can steal it.",
+    "speaker_en": "Felt"
+  },
+  "146": {
+    "text": "It's a little strange hearing that advice from you.",
+    "speaker_en": "Emilia"
+  },
+  "147": {
+    "speaker_en": "Reinhard"
+  },
+  "148": {
+    "text": "...It can't be...",
+    "speaker_en": "Reinhard"
+  },
+  "149": {
+    "text": "Reinhard! What are you doing!?",
+    "speaker_en": "Emilia"
+  },
+  "150": {
+    "text": "O-Ow... Let go of my arm...!",
+    "speaker_en": "Felt"
+  },
+  "151": {
+    "text": "Good grief...",
+    "speaker_en": "Reinhard"
+  },
+  "152": {
+    "text": "...What is your name?",
+    "speaker_en": "Reinhard"
+  },
+  "153": {
+    "text": "F-Felt...",
+    "speaker_en": "Felt"
+  },
+  "154": {
+    "text": "What is your family name? And how old are you?",
+    "speaker_en": "Reinhard"
+  },
+  "155": {
+    "text": "I don't have anything fancy like a family name. Maybe fifteen? I don't know my birthday... Let go already!",
+    "speaker_en": "Felt"
+  },
+  "156": {
+    "text": "My apologies, Lady Emilia. I can no longer honor the promise I just made.",
+    "speaker_en": "Reinhard"
+  },
+  "157": {
+    "text": "I'm taking her into my custody.",
+    "speaker_en": "Reinhard"
+  },
+  "158": {
+    "text": "...May I ask why? If it's punishment for stealing the insignia...",
+    "speaker_en": "Emilia"
+  },
+  "159": {
+    "text": "It's a serious offense, but it pales beside what I'd be doing if I turned a blind eye to what I see now.",
+    "speaker_en": "Reinhard"
+  },
+  "160": {
+    "text": "What are you going on about?! Let go! You...!",
+    "speaker_en": "Felt"
+  },
+  "161": {
+    "text": "I need you to come with me. I am sorry, but you have no right to refuse.",
+    "speaker_en": "Reinhard"
+  },
+  "162": {
+    "text": "Quit screwing... Just because you helped, don't get all high and...!",
+    "speaker_en": "Felt"
+  },
+  "163": {
+    "speaker_en": "Reinhard"
+  },
+  "164": {
+    "text": "Another rather unknightly thing to do...",
+    "speaker_en": "Emilia"
+  },
+  "165": {
+    "text": "I know how far I can go. Lady Emilia, you'll likely be summoned again before long. I trust you'll understand.",
+    "speaker_en": "Reinhard"
+  },
+  "166": {
+    "text": "Please take care of Subaru for me.",
+    "speaker_en": "Reinhard"
+  },
+  "167": {
+    "text": "Yes, I understand.",
+    "speaker_en": "Emilia"
+  },
+  "168": {
+    "text": "Tonight might be the last time we can look up at the moon in peace...",
+    "speaker_en": "Reinhard"
+  },
+  "169": {
+    "text": "Don't say things like that! I'm sure we've settled everything...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "170": {
+    "text": "I'd have preferred to settle it more peacefully, if I could.",
+    "speaker_en": "Reinhard"
+  },
+  "171": {
+    "text": "Yes. The capital's authorities have flagged her as dangerous.",
+    "speaker_en": "Reinhard"
+  },
+  "172": {
+    "text": "I know what Reinhard's like, but I never expected you two to be friends...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "173": {
+    "text": "I'm sorry for coming late.\nI'm glad you're safe.",
+    "speaker_en": "Reinhard"
+  }
+}

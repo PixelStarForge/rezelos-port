@@ -6,6 +6,7 @@ import { Backlog } from './backlog.js';
 import { Shell } from './shell/shell.js';
 import { settings } from './shell/ui.js';
 import { getCharacter } from './shell/characters.js';
+import { routeLabel, isMainRoute, isMainRoot } from './lang.js';
 
 window.PIXI = PIXI;   // pixi-live2d-display expects it
 
@@ -188,20 +189,24 @@ async function main() {
     .filter(ch => ch.sections.length);
   const story = storyChapters.flatMap(ch => ch.sections.map(s => ({ ...s, chapter: ch })));
   const storyById = new Map(story.map(s => [s.id, s]));
-  // story order inside a chapter: episode (第N話), main route before IF routes, 前編 / - / 後編, 本編 before its Ver. variants
+  // story order inside a chapter: episode (第N話 / Episode N), main route before IF routes, 前編/Part 1 before 後編/Part 2, 本編 before its Ver. variants
   function byStory(a, b) {
     const key = s => {
-      const m = /第(\d+)話(?:-(前編|後編))?/.exec(s.name) || [];
+      const m = /第(\d+)話(?:-(前編|後編))?/.exec(s.name)
+        || /(?:Episode|Ep\.?)\s*(\d+)(?:\s*[-–(]\s*(Part\s*1|Part\s*2|First Half|Second Half))?/i.exec(s.name)
+        || [];
       const route = s.route || '';
-      const r = route === '本編' ? 0 : route.startsWith('本編') ? 1 : 2;
-      return [m[1] ? +m[1] : 0, r === 2 ? 1 : 0, m[2] === '前編' ? 0 : m[2] === '後編' ? 2 : 1, r, route, s.id];
+      const r = isMainRoot(route) ? 0 : isMainRoute(route) ? 1 : 2;
+      const half = m[2] === '前編' || /Part\s*1|First/i.test(m[2] || '') ? 0
+        : m[2] === '後編' || /Part\s*2|Second/i.test(m[2] || '') ? 2 : 1;
+      return [m[1] ? +m[1] : 0, r === 2 ? 1 : 0, half, r, route, s.id];
     };
     const ka = key(a), kb = key(b);
     for (let i = 0; i < ka.length; i++) if (ka[i] !== kb[i]) return ka[i] < kb[i] ? -1 : 1;
     return 0;
   }
-  const routeTag = r => (r === '本編' ? '' : r.replace(/^本編：/, ''));
-  const label = s => `${s.chapter?.id === 0 ? 'プロローグ' : clean(s.name)}${routeTag(s.route) ? '　' + routeTag(s.route) : ''}`;
+  const routeTag = r => routeLabel(r, { stripMainPrefix: true });
+  const label = s => `${s.chapter?.id === 0 ? 'Prologue' : clean(s.name)}${routeTag(s.route) ? ' — ' + routeTag(s.route) : ''}`;
 
   // where each scene starts: the first line of the scene met walking the script from its first line (all branches, breadth first)
   function sceneStarts(lines) {
@@ -271,7 +276,7 @@ async function main() {
       const det = document.createElement('details');
       det.className = 'chapter';
       det.open = true;
-      det.innerHTML = `<summary>${ch.id === 0 ? 'プロローグ' : esc(ch.name)}</summary>`;
+      det.innerHTML = `<summary>${ch.id === 0 ? 'Prologue' : esc(ch.name)}</summary>`;
       for (const s of ch.sections) {
         const el = document.createElement('div');
         el.className = 'section story';
@@ -279,7 +284,7 @@ async function main() {
         el.dataset.search = `${s.id} ${s.name} ${s.route} ${ch.name} ${s.scenes.map(x => x.name).join(' ')}`.toLowerCase();
         const tag = routeTag(s.route);
         const scenes = s.scenes.map(x => clean(x.name)).filter(x => x && x !== '???');
-        el.innerHTML = `<div class="head"><span class="ep">${esc(ch.id === 0 ? 'プロローグ' : clean(s.name))}</span>`
+        el.innerHTML = `<div class="head"><span class="ep">${esc(ch.id === 0 ? 'Prologue' : clean(s.name))}</span>`
           + (tag ? `<span class="tag ${/IF/.test(tag) ? 'if' : 'ver'}">${esc(tag)}</span>` : '') + '</div>'
           + `<div class="scenes-line">${esc(scenes.join(' · '))}</div>`;
         el.onclick = () => openDetail(el, s);
@@ -306,14 +311,14 @@ async function main() {
     overlay.hidden = false;
     if (autoMs) overlay.timer = setTimeout(() => row.querySelector('button.primary')?.click(), autoMs);
   }
-  // play mode: the same card as a game dialog (shell.confirm); buttons [label, fn, cls] with play-mode labels in .jp
-  function notice({ kicker = '', title, text = '', jpTitle, jpText }, buttons, autoMs = 0) {
+  // play mode: the same card as a game dialog (shell.confirm); buttons [label, fn, cls]
+  function notice({ kicker = '', title, text = '' }, buttons, autoMs = 0) {
     if (dev || !shell) {
       return showOverlay(`${kicker ? `<div class="kicker">${esc(kicker)}</div>` : ''}<h2>${esc(title)}</h2>${text ? `<p>${text}</p>` : ''}`,
         buttons.map(([l, fn, cls]) => [l.en || l, fn, cls]), autoMs);
     }
-    const body = [kicker, jpText ?? text.replace(/<[^>]+>/g, '')].filter(Boolean).join('\n');
-    shell.confirm(jpTitle || title, body, buttons.map(([l, fn, cls]) => [l.jp || l, fn, cls === 'primary' ? 'purple' : 'white']), { autoMs });
+    const body = [kicker, text.replace(/<[^>]+>/g, '')].filter(Boolean).join('\n');
+    shell.confirm(title, body, buttons.map(([l, fn, cls]) => [l.en || l, fn, cls === 'primary' ? 'purple' : 'white']), { autoMs });
   }
   // the last choice the player made, to go back to when a path breaks off
   let lastChoice = null;
@@ -358,12 +363,12 @@ async function main() {
       if (!x.video && x.msg_text) {
         const voice = (x.voice || '').split('\n').map(s => s.trim()).find(v => v.includes('advs_'));
         out.push(x.msg_character
-          ? { name: x.msg_character === '???' ? '？？？' : x.msg_character, text: x.msg_text, voice: voice ? `/voice/${voice}.ogg` : null }
+          ? { name: x.msg_character, text: x.msg_text, voice: voice ? `/voice/${voice}.ogg` : null }
           : { system: true, text: x.msg_text });
       }
       // the option taken: Subaru's reply (route choices without one: the option's label), in the branch colours
       const b = h.choice?.branch;
-      if (b) out.push({ choice: true, name: 'スバル', text: (b.msg_quote_subject ? b.msg_quote : '') || b.msg_quote_subject || b.msg_quote || '' });
+      if (b) out.push({ choice: true, name: 'Subaru', text: (b.msg_quote_subject ? b.msg_quote : '') || b.msg_quote_subject || b.msg_quote || '' });
     }
     return out;
   }
@@ -395,7 +400,7 @@ async function main() {
     if (!cands.length && s.chapter.id === 0) cands = story.filter(x => x.chapter.id > 0).slice(0, 1);
     const scene = last?._src?.scene;
     const firstScene = x => Math.min(...x.scenes.map(c => c.num));
-    let follows = cands.filter(x => scene != null && x.route.startsWith('本編') && firstScene(x) === scene + 1);
+    let follows = cands.filter(x => scene != null && isMainRoute(x.route) && firstScene(x) === scene + 1);
     const lastScene = Math.max(...s.scenes.map(c => c.num));
     const branchNext = last?._src?.next_section != null ? storyById.get(last._src.next_section) : null;
     let pick = branchNext || (follows.length === 1 ? follows[0] : cands.length === 1 ? cands[0] : null);
@@ -464,7 +469,7 @@ async function main() {
     } else {
       const endRoute = endSceneObj?.route || s.route;
       const ifEnd = /IF/.test(endRoute);
-      const routeEnd = !ifEnd && endRoute && endRoute !== '本編' && endRoute !== '本編ルート';
+      const routeEnd = !ifEnd && endRoute && !isMainRoot(endRoute);
       notice({ kicker, title: 'Section clear',
                text: ifEnd ? 'End of this IF route.' : routeEnd ? 'End of this route.' : 'End of this chapter.',
                jpTitle: 'セクションクリア',
@@ -510,7 +515,7 @@ async function main() {
       el.dataset.search = `${s.id} ${s.name} ${s.route} ${ch.name}`.toLowerCase();
       el.innerHTML = `<span class="id">${s.id}</span><span>${s.name || '—'}`
         + `<span class="badge ${s.rebuilt ? 'rebuilt' : 'server'}">${s.rebuilt ? 'rebuilt' : 'server'}</span></span>`
-        + `<span class="route">${s.route}</span>`;
+        + `<span class="route">${esc(routeLabel(s.route))}</span>`;
       el.onclick = () => play(s);
       det.appendChild(el);
     }

@@ -1,0 +1,51 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.rezelos.en'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.rezelos.en"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0-en"
+    }
+
+    signingConfigs {
+        release {
+            def ksPath = System.getenv("ANDROID_KEYSTORE_PATH") ?: "${System.properties['user.home']}/.android/rezelos-release.jks"
+            def ksFile = file(ksPath)
+            if (ksFile.exists()) {
+                storeFile ksFile
+                storePassword System.getenv("ANDROID_KEYSTORE_PASSWORD") ?: file("${System.properties['user.home']}/.android/rezelos-release.pass").text.trim()
+                keyAlias System.getenv("ANDROID_KEY_ALIAS") ?: "rezelos"
+                keyPassword System.getenv("ANDROID_KEY_PASSWORD") ?: file("${System.properties['user.home']}/.android/rezelos-release.pass").text.trim()
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            def ksPath = System.getenv("ANDROID_KEYSTORE_PATH") ?: "${System.properties['user.home']}/.android/rezelos-release.jks"
+            signingConfig file(ksPath).exists() ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    androidResources {
+        noCompress 'ogg', 'webm', 'mp4', 'png', 'jpg', 'webp', 'moc3', 'fnt'
+    }
+}
+
+dependencies {
+    implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+}

@@ -1,0 +1,860 @@
+{
+  "1": {
+    "text": "—Subaru waited with Ram in the loot house until Felt arrived. She didn't remember him."
+  },
+  "2": {
+    "text": "—Loot house, dusk."
+  },
+  "3": {
+    "text": "...It's already getting dark. Gramps, where's Felt?",
+    "speaker_en": "Subaru"
+  },
+  "4": {
+    "text": "Do not rush so. Waiting always makes time feel longer.",
+    "speaker_en": "Huge Old Man"
+  },
+  "5": {
+    "text": "Yeah, but Ram's gonna lose patience before I do. If she goes on a rampage, nothing's stopping her.",
+    "speaker_en": "Subaru"
+  },
+  "6": {
+    "text": "What a deeply unpleasant remark. Ram's fragile heart has been terribly wounded.",
+    "speaker_en": "Ram"
+  },
+  "7": {
+    "text": "I will not forgive you.",
+    "speaker_en": "Ram"
+  },
+  "8": {
+    "text": "...She sounds like she means it. That's terrifying.",
+    "speaker_en": "Subaru"
+  },
+  "9": {
+    "text": "...Hmph, looks like they are here. Just wait a moment.",
+    "speaker_en": "Huge Old Man"
+  },
+  "10": {
+    "text": "--Ah, did she come?",
+    "speaker_en": "Subaru"
+  },
+  "11": {
+    "text": "We're about to find out whether you were telling the truth, Barusu. Ready to say goodbye to your tongue?",
+    "speaker_en": "Ram"
+  },
+  "12": {
+    "text": "As in liars get their tongues cut out...? No, I'm not ready! That's terrifying!",
+    "speaker_en": "Subaru"
+  },
+  "13": {
+    "text": "Then you'd better watch your step.",
+    "speaker_en": "Ram"
+  },
+  "14": {
+    "text": "Ah, I am so beat. Man, those guys are so damn persistent.",
+    "speaker_en": "Blonde-Haired Girl"
+  },
+  "15": {
+    "text": "Well, I can finally catch a breath now... Huh? Who the heck are you guys?",
+    "speaker_en": "Blonde-Haired Girl"
+  },
+  "16": {
+    "text": "Old Man Rom! Who are these people?! I told you to keep everyone out!",
+    "speaker_en": "Blonde-Haired Girl"
+  },
+  "17": {
+    "text": "Sorry, Felt. These two are customers of yours.",
+    "speaker_en": "Old Man Rom"
+  },
+  "18": {
+    "text": "My customers?",
+    "speaker_en": "Felt"
+  },
+  "19": {
+    "text": "They're after the thing you stole. It was an insignia, wasn't it?",
+    "speaker_en": "Old Man Rom"
+  },
+  "20": {
+    "text": "...Wow. You're surprisingly well-informed. Alright, I'll listen to your story.",
+    "speaker_en": "Felt"
+  },
+  "21": {
+    "text": "Hey, you two. I hear you need something from me?",
+    "speaker_en": "Felt"
+  },
+  "22": {
+    "text": "Yeah, I do. You're Felt, right?",
+    "speaker_en": "Subaru"
+  },
+  "23": {
+    "text": "Yep. And I've got what you're looking for, pal.",
+    "speaker_en": "Felt"
+  },
+  "25": {
+    "text": "—? What's that? Is something on my face?",
+    "speaker_en": "Felt"
+  },
+  "26": {
+    "text": "No, you... Do you have any recollection of me?",
+    "speaker_en": "Subaru"
+  },
+  "27": {
+    "text": "You? ...Nope. Have we met somewhere?",
+    "speaker_en": "Felt"
+  },
+  "28": {
+    "text": "I've got better things to do. Unless you made one hell of an impression, I wouldn't remember you.",
+    "speaker_en": "Felt"
+  },
+  "29": {
+    "text": "Of course. Barusu has a thoroughly forgettable face.",
+    "speaker_en": "Ram"
+  },
+  "30": {
+    "text": "I hate to say it, but nobody's ever called me forgettable with eyes like these.",
+    "speaker_en": "Subaru"
+  },
+  "31": {
+    "text": "True. I lied. Barusu has a glare so nasty it belongs in the history books.",
+    "speaker_en": "Ram"
+  },
+  "32": {
+    "text": "Who goes down in history for a nasty glare?!",
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "Hold it, you two. Don't leave me out of your little routine. Didn't you have something to ask me?",
+    "speaker_en": "Felt"
+  },
+  "34": {
+    "text": "So, about the thing I've got. Someone hired me to get it. What's your offer, pal?",
+    "speaker_en": "Felt"
+  },
+  "35": {
+    "text": "Appreciate you getting right to it. The thing is...",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Offer Trade",
+        "quote": "Truth is, I'm broke. A trade's all I can offer."
+      },
+      {
+        "i": 1,
+        "subject": "No Cash",
+        "quote": "Don't bother trying to squeeze me. No one in the world is broker than I am."
+      }
+    ]
+  },
+  "36": {
+    "text": "Barter? Come on, why would I go along with that?",
+    "speaker_en": "Felt"
+  },
+  "37": {
+    "text": "I understand why Barusu annoys you. Let's keep this civil for now.",
+    "speaker_en": "Ram"
+  },
+  "38": {
+    "text": "...I've been wondering. Is this your maid, pal?",
+    "speaker_en": "Felt"
+  },
+  "39": {
+    "text": "Don't say such revolting things. I'll slap you.",
+    "speaker_en": "Ram"
+  },
+  "40": {
+    "text": "What happened to keeping it civil?!",
+    "speaker_en": "Subaru"
+  },
+  "41": {
+    "text": "Well, I admit I lost my composure. Barusu, apologize.",
+    "speaker_en": "Ram"
+  },
+  "42": {
+    "text": "Yes, I take full responsibility for this—Wait, why me?!",
+    "speaker_en": "Subaru"
+  },
+  "43": {
+    "text": "Who asked for a comedy act? Damn, you two are throwing me off...",
+    "speaker_en": "Felt"
+  },
+  "44": {
+    "text": "Don't lump me in with him.",
+    "speaker_en": "Ram"
+  },
+  "45": {
+    "text": "With an attitude like that, you ought to fire her, pal.",
+    "speaker_en": "Felt"
+  },
+  "46": {
+    "text": "I'll take a look at the employment terms later. More importantly...",
+    "speaker_en": "Subaru"
+  },
+  "47": {
+    "text": "Oh, the insignia, right? Here it is.",
+    "speaker_en": "Felt"
+  },
+  "48": {
+    "text": "So that's it... First time I've actually seen it up close. Can I get a better look?",
+    "speaker_en": "Subaru"
+  },
+  "49": {
+    "text": "Don't be an idiot. I'd look pretty stupid if you just grabbed it.",
+    "speaker_en": "Felt"
+  },
+  "50": {
+    "text": "You want a good look? Buy it off me. One catch, though...",
+    "speaker_en": "Felt"
+  },
+  "51": {
+    "text": "But?",
+    "speaker_en": "Ram"
+  },
+  "52": {
+    "text": "I've got another buyer for this. I'll hear both offers and go with the better one.",
+    "speaker_en": "Felt"
+  },
+  "53": {
+    "text": "—Felt would only deal if Subaru bid against her client. The client arrived, and Subaru got ready to bargain..."
+  },
+  "54": {
+    "text": "—Loot house, dusk."
+  },
+  "55": {
+    "text": "The one who hired her, huh? I get the feeling this won't be easy...",
+    "speaker_en": "Subaru"
+  },
+  "56": {
+    "text": "That's your problem to solve, pal. We've almost hit the time we agreed on... Oh.",
+    "speaker_en": "Felt"
+  },
+  "57": {
+    "text": "Felt, what's the password?",
+    "speaker_en": "Old Man Rom"
+  },
+  "58": {
+    "text": "Ah, I never told her the password. It's probably my client. I'll go see.",
+    "speaker_en": "Felt"
+  },
+  "59": {
+    "text": "...Guess my opponent's here. Now I'm getting nervous.",
+    "speaker_en": "Subaru"
+  },
+  "60": {
+    "text": "Watch yourself, Barusu.",
+    "speaker_en": "Ram"
+  },
+  "61": {
+    "text": "Huh?",
+    "speaker_en": "Subaru"
+  },
+  "62": {
+    "text": "Knowing you, Barusu, you haven't thought this through. Anyone else after that insignia has a reason.",
+    "speaker_en": "Ram"
+  },
+  "63": {
+    "text": "So, be careful.",
+    "speaker_en": "Ram"
+  },
+  "64": {
+    "text": "Ram... Wait, can I ask why the insignia's such a big—",
+    "speaker_en": "Subaru"
+  },
+  "65": {
+    "text": "Sorry to keep you two waiting.",
+    "speaker_en": "Felt"
+  },
+  "66": {
+    "text": "It's my client, all right. Come on over.",
+    "speaker_en": "Felt"
+  },
+  "67": {
+    "text": "...We'll finish talking later.",
+    "speaker_en": "Ram"
+  },
+  "68": {
+    "text": "Agreed. So, is that our opponent...?",
+    "speaker_en": "Subaru"
+  },
+  "69": {
+    "speaker_en": "Woman in Black"
+  },
+  "70": {
+    "text": "She is a total beauty... but she certainly has a strange vibe about her.",
+    "speaker_en": "Subaru"
+  },
+  "71": {
+    "text": "--? Being stared at like that makes me feel a bit uneasy.",
+    "speaker_en": "Woman in Black"
+  },
+  "72": {
+    "text": "Ah, yeah, sorry, my bad. I just got lost gazing at a beauty...",
+    "speaker_en": "Subaru"
+  },
+  "73": {
+    "text": "My, aren't you smooth. Still... there seem to be a lot of outsiders here. What is the meaning of this?",
+    "speaker_en": "Woman in Black"
+  },
+  "74": {
+    "text": "Just in case you try to stiff me, you know. Call it the wisdom of the weak.",
+    "speaker_en": "Felt"
+  },
+  "75": {
+    "text": "Besides, those two over there are your competitors.",
+    "speaker_en": "Felt"
+  },
+  "76": {
+    "text": "Competitors?",
+    "speaker_en": "Woman in Black"
+  },
+  "77": {
+    "text": "They're after the insignia, same as you. I'm selling it to whoever pays more.",
+    "speaker_en": "Felt"
+  },
+  "78": {
+    "text": "I see. You've got nerve. I like that.",
+    "speaker_en": "Woman in Black"
+  },
+  "79": {
+    "text": "Sorry to spring it on you, but that's how it is. Let us make an offer too.",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "Is that so? And does that include the maid?",
+    "speaker_en": "Woman in Black"
+  },
+  "81": {
+    "speaker_en": "Ram"
+  },
+  "82": {
+    "text": "Yeah, that's the plan. If there's no issue with you...",
+    "speaker_en": "Subaru"
+  },
+  "83": {
+    "text": "You there.",
+    "speaker_en": "Woman in Black"
+  },
+  "84": {
+    "text": "...What?",
+    "speaker_en": "Ram"
+  },
+  "85": {
+    "text": "Sharp eyes. You've got your guard up around me. And...",
+    "speaker_en": "Woman in Black"
+  },
+  "86": {
+    "speaker_en": "Ram"
+  },
+  "87": {
+    "text": "And you haven't managed to hide your hostility.",
+    "speaker_en": "Woman in Black"
+  },
+  "88": {
+    "text": "—! Take cover!!",
+    "speaker_en": "Ram"
+  },
+  "89": {
+    "text": "Whoa!? What's going on!?",
+    "speaker_en": "Subaru"
+  },
+  "90": {
+    "text": "Wh-what the hell was that all of a sudden?!",
+    "speaker_en": "Felt"
+  },
+  "91": {
+    "text": "I said get down and stay back.",
+    "speaker_en": "Ram"
+  },
+  "92": {
+    "text": "R-Ram...?",
+    "speaker_en": "Subaru"
+  },
+  "93": {
+    "text": "That was abrupt... but you did the right thing.",
+    "speaker_en": "Woman in Black"
+  },
+  "94": {
+    "text": "Another moment and I'd have made the first move.",
+    "speaker_en": "Woman in Black"
+  },
+  "95": {
+    "text": "W-What...",
+    "speaker_en": "Subaru"
+  },
+  "96": {
+    "text": "To put it simply, we no longer need to negotiate with each other.",
+    "speaker_en": "Woman in Black"
+  },
+  "97": {
+    "text": "—They were about to begin bargaining when a fight broke out between Ram and the woman in black."
+  },
+  "98": {
+    "text": "—Loot house, dusk."
+  },
+  "99": {
+    "text": "Seems like a tricky opponent...",
+    "speaker_en": "Ram"
+  },
+  "100": {
+    "text": "Yes, you're quite skilled for a mere maid...",
+    "speaker_en": "Woman in Black"
+  },
+  "101": {
+    "text": "Even so, I doubt you'll be able to beat me.",
+    "speaker_en": "Woman in Black"
+  },
+  "102": {
+    "text": "R-Ram...",
+    "speaker_en": "Subaru"
+  },
+  "103": {
+    "text": "I'll make an opening. You run while you can!",
+    "speaker_en": "Ram"
+  },
+  "104": {
+    "text": "This...",
+    "speaker_en": "Woman in Black"
+  },
+  "105": {
+    "text": "You've blocked the way with wind magic? How clever of you to buy time.",
+    "speaker_en": "Woman in Black"
+  },
+  "106": {
+    "text": "! Go! Now!",
+    "speaker_en": "Ram"
+  },
+  "107": {
+    "text": "Damn! What the hell is going on!",
+    "speaker_en": "Felt"
+  },
+  "108": {
+    "text": "Felt, this is no time to ask questions! Leave it to the young lady and run!",
+    "speaker_en": "Old Man Rom"
+  },
+  "109": {
+    "text": "Damn it! You bastards won't get away with this!",
+    "speaker_en": "Felt"
+  },
+  "110": {
+    "text": "Ram! What about you?!",
+    "speaker_en": "Subaru"
+  },
+  "111": {
+    "text": "If everyone flees, who will stop that woman?",
+    "speaker_en": "Ram"
+  },
+  "112": {
+    "text": "B-but you can't just...",
+    "speaker_en": "Subaru"
+  },
+  "113": {
+    "text": "How kind. Too soft, perhaps. Naive, even.",
+    "speaker_en": "Woman in Black"
+  },
+  "114": {
+    "text": "Either way, time's up.",
+    "speaker_en": "Woman in Black"
+  },
+  "115": {
+    "text": "—! Guaaaaaaah!!",
+    "speaker_en": "Subaru"
+  },
+  "116": {
+    "text": "Barusu?! She cut right through my wind... How did she do that?!",
+    "speaker_en": "Ram"
+  },
+  "117": {
+    "text": "The knife the woman had thrown grazed Subaru's leg, and blood spurted out."
+  },
+  "118": {
+    "text": "Searing pain burned through his brain. It hurts, it hurts, it hurts, it hurts, it hurts, it hurts—!"
+  },
+  "119": {
+    "text": "Oh, I was aiming right for his belly. You deflected the blade with your wind, didn't you?",
+    "speaker_en": "Woman in Black"
+  },
+  "120": {
+    "text": "How clever. But how much longer can you hold out?",
+    "speaker_en": "Woman in Black"
+  },
+  "121": {
+    "text": "Damn you...",
+    "speaker_en": "Ram"
+  },
+  "122": {
+    "text": "Don't be so cold. We have a rare opportunity. Let's enjoy it, shall we?",
+    "speaker_en": "Woman in Black"
+  },
+  "123": {
+    "text": "—Too bad, but I'll decline!",
+    "speaker_en": "Ram"
+  },
+  "124": {
+    "text": "What a pity.",
+    "speaker_en": "Woman in Black"
+  },
+  "125": {
+    "text": "Come at me, woman in black.",
+    "speaker_en": "Ram"
+  },
+  "126": {
+    "text": "—Elsa. Elsa Granhiert.",
+    "speaker_en": "Woman in Black"
+  },
+  "127": {
+    "text": "I'll send you to meet the angels.",
+    "speaker_en": "Elsa"
+  },
+  "128": {
+    "text": "—Ram narrowly dodged the woman's attacks and fought back. All Subaru could do was watch..."
+  },
+  "129": {
+    "text": "—Loot house, night."
+  },
+  "130": {
+    "text": "Hee hee. Lovely. But how much longer can you keep dancing like that?",
+    "speaker_en": "Elsa"
+  },
+  "131": {
+    "text": "Ngh!",
+    "speaker_en": "Ram"
+  },
+  "132": {
+    "text": "R-Ram...!",
+    "speaker_en": "Subaru"
+  },
+  "133": {
+    "text": "(My leg... It feels like it's on fire. What the hell am I supposed to do?!)",
+    "speaker_en": "Subaru"
+  },
+  "134": {
+    "text": "Ha, ha...",
+    "speaker_en": "Ram"
+  },
+  "135": {
+    "text": "(Ram's not at her best either. I can't just lie here holding my leg and whimpering!)",
+    "speaker_en": "Subaru"
+  },
+  "136": {
+    "text": "Is there anything... anything I can do...?",
+    "speaker_en": "Subaru"
+  },
+  "137": {
+    "text": "There has to be something I can do...!",
+    "speaker_en": "Subaru"
+  },
+  "138": {
+    "text": "Wait, this is...",
+    "speaker_en": "Subaru"
+  },
+  "139": {
+    "text": "Ku... ah!",
+    "speaker_en": "Ram"
+  },
+  "140": {
+    "text": "You look about ready to drop. You've put up a lovely fight, though.",
+    "speaker_en": "Elsa"
+  },
+  "141": {
+    "text": "Now, before you go, why not show me if your bowels are even brighter than your hair?",
+    "speaker_en": "Elsa"
+  },
+  "142": {
+    "text": "Ngh!",
+    "speaker_en": "Ram"
+  },
+  "143": {
+    "text": "Hey...! Look at me, over here!!",
+    "speaker_en": "Subaru"
+  },
+  "144": {
+    "speaker_en": "Elsa"
+  },
+  "145": {
+    "text": "Say cheese!",
+    "speaker_en": "Subaru"
+  },
+  "146": {
+    "text": "—What!?",
+    "speaker_en": "Elsa"
+  },
+  "147": {
+    "text": "Ram, now, now, now!",
+    "speaker_en": "Subaru"
+  },
+  "148": {
+    "text": "Great job, Barusu!",
+    "speaker_en": "Ram"
+  },
+  "149": {
+    "text": "Take this! Haaah!",
+    "speaker_en": "Ram"
+  },
+  "150": {
+    "text": "—Ah!",
+    "speaker_en": "Elsa"
+  },
+  "151": {
+    "text": "Ha, ha...",
+    "speaker_en": "Ram"
+  },
+  "152": {
+    "text": "A-amazing... Half the building's gone...",
+    "speaker_en": "Subaru"
+  },
+  "153": {
+    "text": "I was saving that for last... That's all I've got.",
+    "speaker_en": "Ram"
+  },
+  "154": {
+    "text": "Ram!?",
+    "speaker_en": "Subaru"
+  },
+  "155": {
+    "text": "O, oh, your face is so pale... Are you okay!?",
+    "speaker_en": "Subaru"
+  },
+  "156": {
+    "text": "You can talk. Try fixing that glare of yours first.",
+    "speaker_en": "Ram"
+  },
+  "157": {
+    "text": "I'm talking about how pale you are! Damn, I'd forgotten about my leg. Now it's starting to hurt again!",
+    "speaker_en": "Subaru"
+  },
+  "158": {
+    "text": "...But, we won. With this—",
+    "speaker_en": "Subaru"
+  },
+  "159": {
+    "text": "—Ah.",
+    "speaker_en": "Ram"
+  },
+  "160": {
+    "text": "...Ram?",
+    "speaker_en": "Subaru"
+  },
+  "161": {
+    "text": "What a shame. I certainly felt that last attack, though.",
+    "speaker_en": "Elsa"
+  },
+  "162": {
+    "text": "N—!?",
+    "speaker_en": "Subaru"
+  },
+  "163": {
+    "text": "It pays to be prepared. I'm glad I wore this.",
+    "speaker_en": "Elsa"
+  },
+  "164": {
+    "text": "...",
+    "speaker_en": "Ram"
+  },
+  "165": {
+    "text": "Raaam!! You, why are you unharmed...!?",
+    "speaker_en": "Subaru"
+  },
+  "166": {
+    "text": "It's simple. My cloak had a spell woven into it to ward off one magical attack.",
+    "speaker_en": "Elsa"
+  },
+  "167": {
+    "text": "That's how I was able to survive.",
+    "speaker_en": "Elsa"
+  },
+  "168": {
+    "text": "...Su...",
+    "speaker_en": "Ram"
+  },
+  "169": {
+    "text": "Hm? What is it? If you've got something to say...",
+    "speaker_en": "Elsa"
+  },
+  "170": {
+    "text": "Run... Baru... su...",
+    "speaker_en": "Ram"
+  },
+  "171": {
+    "text": "—Beautiful.",
+    "speaker_en": "Elsa"
+  },
+  "172": {
+    "text": "Ra, Ram...",
+    "speaker_en": "Subaru"
+  },
+  "173": {
+    "text": "Even like this, you're still worried about your friend.",
+    "speaker_en": "Elsa"
+  },
+  "174": {
+    "text": "That's beautiful. That's why it's a pity.",
+    "speaker_en": "Elsa"
+  },
+  "175": {
+    "text": "She's trying so very hard, and you can't even stand.",
+    "speaker_en": "Elsa"
+  },
+  "176": {
+    "text": "G, k...!",
+    "speaker_en": "Subaru"
+  },
+  "177": {
+    "text": "Truly a pity. But, there's no need to grieve.",
+    "speaker_en": "Elsa"
+  },
+  "178": {
+    "text": "I'll send you both to the same place soon enough.",
+    "speaker_en": "Elsa"
+  },
+  "179": {
+    "text": "G, gyaahhh—!!",
+    "speaker_en": "Subaru"
+  },
+  "180": {
+    "text": "(Blood... Is that my blood?! Ah... I can't... It won't stop...!)",
+    "speaker_en": "Subaru"
+  },
+  "181": {
+    "text": "What's it like to have your belly cut open while you're still alive? It's one thing I'm very good at.",
+    "speaker_en": "Elsa"
+  },
+  "182": {
+    "text": "(This is bad, bad, bad... Why's there so much blood? It... hurts...!)",
+    "speaker_en": "Subaru"
+  },
+  "183": {
+    "text": "I thought so... Your bowels are such a lovely color.",
+    "speaker_en": "Elsa"
+  },
+  "184": {
+    "text": "(It hurts, it hurts, it hurts, it hurts—)",
+    "speaker_en": "Subaru"
+  },
+  "185": {
+    "text": "Does it hurt?",
+    "speaker_en": "Elsa"
+  },
+  "186": {
+    "text": "(It hurts... Wait, it doesn't hurt?)",
+    "speaker_en": "Subaru"
+  },
+  "187": {
+    "text": "Are you in pain? Are you suffering? Are you sad?",
+    "speaker_en": "Elsa"
+  },
+  "188": {
+    "text": "Do you want to die?",
+    "speaker_en": "Elsa"
+  },
+  "189": {
+    "text": "(Die? Am I dead? Am I still alive? When will I die? When will I die—?)",
+    "speaker_en": "Subaru"
+  },
+  "190": {
+    "text": "Slowly, slowly, slowly...",
+    "speaker_en": "Elsa"
+  },
+  "191": {
+    "text": "(I'm scared, I'm scared, I'm scared, I'm scared, I'm scared, I'm scared, I'm scared...)",
+    "speaker_en": "Subaru"
+  },
+  "192": {
+    "text": "That's right, slowly, as the heat fades...",
+    "speaker_en": "Elsa"
+  },
+  "193": {
+    "text": "I'm dying, I'm dying, I'm dying, I'm dying...",
+    "speaker_en": "Subaru"
+  },
+  "194": {
+    "text": "Slowly, as you grow cold...",
+    "speaker_en": "Elsa"
+  },
+  "195": {
+    "text": "Baru... su...",
+    "speaker_en": "Ram"
+  },
+  "196": {
+    "text": "Ra...",
+    "speaker_en": "Subaru"
+  },
+  "197": {
+    "text": "(...Oh. I'm dead.)",
+    "speaker_en": "Subaru"
+  },
+  "198": {
+    "text": "—Outside the fruit stand, midday."
+  },
+  "199": {
+    "text": "Hey, kid. You okay?",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "200": {
+    "text": "I have no idea what's going on...",
+    "speaker_en": "Subaru"
+  },
+  "201": {
+    "text": "Hh...!",
+    "speaker_en": "Subaru"
+  },
+  "202": {
+    "text": "You all right, kid? Keep your money. Here, have some water and an Appa.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "203": {
+    "text": "(What exactly is going on...)",
+    "speaker_en": "Subaru"
+  },
+  "205": {
+    "text": "Wai—",
+    "speaker_en": "Subaru"
+  },
+  "206": {
+    "text": "Hold on...wait for me...please, wait...",
+    "speaker_en": "Subaru"
+  },
+  "207": {
+    "text": "Wait for me, Satella—!",
+    "speaker_en": "Subaru"
+  },
+  "208": {
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "209": {
+    "text": "Don't... ignore me. Walking off and not listening to you, that was my fault.",
+    "speaker_en": "Subaru"
+  },
+  "210": {
+    "text": "But I was desperate too. I went to the loot house after that. But I couldn't see you...",
+    "speaker_en": "Subaru"
+  },
+  "211": {
+    "text": "Sorry, I've been thinking about myself this whole time. ...But I'm glad you're safe, Satella.",
+    "speaker_en": "Subaru"
+  },
+  "212": {
+    "text": "What do you think you're doing?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "213": {
+    "text": "...What?",
+    "speaker_en": "Subaru"
+  },
+  "214": {
+    "text": "I don't even know you. What do you mean by calling me by the Witch of Envy's name?!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "215": {
+    "text": "... ...What in the world is going on?",
+    "speaker_en": "Subaru"
+  },
+  "216": {
+    "text": "Then we got nothing to talk about! Are you screwing with me?!",
+    "speaker_en": "Felt"
+  },
+  "217": {
+    "speaker_en": "Subaru"
+  },
+  "48348": {
+    "speaker_en": "Subaru"
+  }
+}

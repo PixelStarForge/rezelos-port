@@ -1,0 +1,416 @@
+{
+  "1": {
+    "text": "Subaru talks Elsa into leaving. With her out of the way, he's ready to bargain for the insignia."
+  },
+  "2": {
+    "text": "—Loot House, Evening"
+  },
+  "3": {
+    "text": "Man, she's late. The meeting time's already passed, you know.",
+    "speaker_en": "Felt"
+  },
+  "4": {
+    "text": "I told you. She's not coming. Give it up and make a deal with me.",
+    "speaker_en": "Subaru"
+  },
+  "5": {
+    "text": "As if I could do that. My reputation's on the line here.",
+    "speaker_en": "Felt"
+  },
+  "6": {
+    "text": "I can't ditch the buyer I promised just because you've got a better offer.",
+    "speaker_en": "Felt"
+  },
+  "7": {
+    "text": "What the hell does a thief care about reputation...? Besides, Elsa isn't coming anymore.",
+    "speaker_en": "Subaru"
+  },
+  "8": {
+    "text": "Did you say something?",
+    "speaker_en": "Felt"
+  },
+  "9": {
+    "text": "<i>Cough, cough!</i> Nothing! C'mon, haven't you waited long enough? You don't owe her any more than that.",
+    "speaker_en": "Subaru"
+  },
+  "10": {
+    "text": "The kid's got a point. She's kept you waitin' this long. Far as I can see, you've done right by her.",
+    "speaker_en": "Old Man Rom"
+  },
+  "11": {
+    "text": "Nice assist! See, Old Man Rom is saying so, too...",
+    "speaker_en": "Subaru"
+  },
+  "12": {
+    "text": "Tch, all right. You've got a deal, mister. Now then—",
+    "speaker_en": "Felt"
+  },
+  "13": {
+    "text": "Eh?",
+    "speaker_en": "Subaru"
+  },
+  "14": {
+    "text": "Whoa, what was that? Looks like she made it after all.",
+    "speaker_en": "Felt"
+  },
+  "15": {
+    "text": "(W-No way, Elsa?! She came back?!)",
+    "speaker_en": "Subaru"
+  },
+  "16": {
+    "text": "(If she did, does that mean my lie was exposed? This is bad, bad, bad, bad, bad!)",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "text": "Don't open it! You'll get killed!!",
+    "speaker_en": "Subaru"
+  },
+  "18": {
+    "text": "Kill you? I wouldn't do something that awful without warning.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "19": {
+    "text": "You're...!",
+    "speaker_en": "Subaru"
+  },
+  "20": {
+    "text": "—? Who are you? Do you know me?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "21": {
+    "text": "Uh, it's a long story if I try to explain...",
+    "speaker_en": "Subaru"
+  },
+  "22": {
+    "text": "Anyway! I finally found you! Don't worry. The insignia you were looking for is...",
+    "speaker_en": "Subaru"
+  },
+  "23": {
+    "text": "That insignia—!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "24": {
+    "text": "I don't know who you are, but the fact that you're here means you must be a bad guy!",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Calm down",
+        "quote": "Hey, calm down a second!"
+      },
+      {
+        "i": 1,
+        "subject": "Listen to me",
+        "quote": "No, no, believe it or not, I'm..."
+      }
+    ]
+  },
+  "25": {
+    "text": "Saying things like that won't make me let my guard down!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "26": {
+    "text": "Hey! Quit getting carried away, you two!",
+    "speaker_en": "Felt"
+  },
+  "27": {
+    "text": "And who do you think you are, bursting into someone else's place? Don't you have any common sense?!",
+    "speaker_en": "Felt"
+  },
+  "28": {
+    "text": "T'ain't really your place either, though.",
+    "speaker_en": "Old Man Rom"
+  },
+  "29": {
+    "text": "I-I apologize for breaking in uninvited.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "30": {
+    "text": "But isn't the same thing true for you, since you stole something precious from someone else?",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Let's be calm",
+        "quote": "Hey Felt, please, don't complicate things."
+      },
+      {
+        "i": 1,
+        "subject": "Give it back",
+        "quote": "We already worked things out, Felt. Just give her back the insignia."
+      }
+    ]
+  },
+  "31": {
+    "text": "We just got blindsided out of nowhere! How can you expect me not to throw a fit?!",
+    "speaker_en": "Felt"
+  },
+  "32": {
+    "text": "I don't know what's going on, but take your falling-out somewhere else!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "33": {
+    "text": "Please, just listen to me!",
+    "speaker_en": "Subaru"
+  },
+  "34": {
+    "text": "No, I have nothing more to say to a thief!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "35": {
+    "text": "That stance... Wh-Whoa, calm down—!!",
+    "speaker_en": "Subaru"
+  },
+  "36": {
+    "text": "Enough talk! Puck, are you up for it?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "37": {
+    "text": "A little sleepy, but I can manage. Let's make this quick.",
+    "speaker_en": "Puck"
+  },
+  "38": {
+    "text": "Wait, wait, wait! Don't jump to conclusions!!",
+    "speaker_en": "Subaru"
+  },
+  "39": {
+    "text": "Felt! Old Man Rom! Take cover—!!",
+    "speaker_en": "Subaru"
+  },
+  "40": {
+    "text": "Wh-What the heckaaah?!",
+    "speaker_en": "Old Man Rom"
+  },
+  "41": {
+    "text": "Whaaaaaaaah?!",
+    "speaker_en": "Felt"
+  },
+  "42": {
+    "text": "Gyaaaaaaaah?!",
+    "speaker_en": "Subaru"
+  },
+  "43": {
+    "text": "The silver-haired girl mistook Subaru for a thief. He wishes he'd got her name, and he's still in awe of her."
+  },
+  "44": {
+    "text": "—Loot House, Evening"
+  },
+  "45": {
+    "text": "Ow ow ow... That really did a number on us...",
+    "speaker_en": "Subaru"
+  },
+  "46": {
+    "text": "Who'd have thought the lass was a spirit user? We sure had a rough time of it.",
+    "speaker_en": "Old Man Rom"
+  },
+  "47": {
+    "text": "It hurts like hell, and it's no joke! What rotten luck... Ow, ow, ow...",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Stay positive",
+        "quote": "Hey, at least we're still alive. How about looking at it that way?"
+      },
+      {
+        "i": 1,
+        "subject": "Curse fate",
+        "quote": "Tell me about it. I didn't expect to get beaten up too..."
+      }
+    ]
+  },
+  "48": {
+    "text": "Huh? You taking her side now? My job got completely ruined because of this, are you kidding me?",
+    "speaker_en": "Felt"
+  },
+  "49": {
+    "text": "W-Wait! It was just as unexpected for me that she'd show up here this early!",
+    "speaker_en": "Subaru"
+  },
+  "50": {
+    "text": "So all in all, you and that young miss actually knew each other?",
+    "speaker_en": "Old Man Rom",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Regret it",
+        "quote": "Man, I just wish she'd remembered me..."
+      },
+      {
+        "i": 1,
+        "subject": "Answer Rom",
+        "quote": "I knew her by sight. The name she gave me was probably fake..."
+      }
+    ]
+  },
+  "51": {
+    "text": "What's with that gloomy face? I'm the one who should be cryin' here.",
+    "speaker_en": "Old Man Rom"
+  },
+  "52": {
+    "text": "Either way, that insignia's trouble. Best forget about makin' any money off it.",
+    "speaker_en": "Old Man Rom"
+  },
+  "53": {
+    "text": "Sure sounds like it. Damn, we got screwed.",
+    "speaker_en": "Felt"
+  },
+  "54": {
+    "text": "I dragged Old Man Rom into this, and I've had enough of dealing with you, mister.",
+    "speaker_en": "Felt"
+  },
+  "55": {
+    "text": "Eh, me?",
+    "speaker_en": "Subaru"
+  },
+  "56": {
+    "text": "So with that said, why don't you get the hell out of here?",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Tally losses",
+        "quote": "Come on, you got the phone. It's not like you came away empty-handed, right?"
+      },
+      {
+        "i": 1,
+        "subject": "Push back",
+        "quote": "Don't pin this all on me! You saw what I went through. It was the same as you!"
+      }
+    ]
+  },
+  "57": {
+    "text": "I don't need this thing either! Who knows what kind of trouble might get dragged in next!",
+    "speaker_en": "Felt"
+  },
+  "58": {
+    "text": "I'm telling you, I didn't expect her to show up!",
+    "speaker_en": "Subaru"
+  },
+  "59": {
+    "text": "Besides, if I hadn't stepped in, it would've been even worse!",
+    "speaker_en": "Subaru"
+  },
+  "60": {
+    "text": "How is this \"only this badly\"?! It's an absolute disaster!",
+    "speaker_en": "Felt"
+  },
+  "61": {
+    "text": "Anyway, I never want to have anything to do with you again!",
+    "speaker_en": "Felt"
+  },
+  "62": {
+    "text": "Frankly I'd love to make you pay for damages to the shop, but I'm of the same mind as Felt.",
+    "speaker_en": "Old Man Rom"
+  },
+  "63": {
+    "text": "Guh... What ungrateful wretches...! I'm practically your savior, too...!",
+    "speaker_en": "Subaru"
+  },
+  "64": {
+    "text": "Stop talking nonsense! Get the hell out of here before I completely snap!",
+    "speaker_en": "Felt"
+  },
+  "65": {
+    "text": "No, you've already snapped!",
+    "speaker_en": "Subaru"
+  },
+  "66": {
+    "text": "If you know that, then hurry up and get out of here—!!",
+    "speaker_en": "Felt"
+  },
+  "67": {
+    "text": "Dammit!!",
+    "speaker_en": "Subaru"
+  },
+  "68": {
+    "text": "—Slum District, Night"
+  },
+  "69": {
+    "text": "Hah...",
+    "speaker_en": "Subaru"
+  },
+  "70": {
+    "text": "Why did it come to this...!",
+    "speaker_en": "Subaru"
+  },
+  "71": {
+    "text": "Where on earth did I go wrong?",
+    "speaker_en": "Subaru"
+  },
+  "72": {
+    "text": "What am I supposed to do from here on out? I don't even have anything resembling a goal anymore...",
+    "speaker_en": "Subaru"
+  },
+  "73": {
+    "text": "No goal, no isekai cheat powers, and lousy starter gear. Even a crappy game would give you something better—",
+    "speaker_en": "Subaru"
+  },
+  "74": {
+    "text": "Hey, this is proper gear after all!",
+    "speaker_en": "Subaru"
+  },
+  "75": {
+    "text": "If I sell this cell phone, I should be set for living expenses for a while!",
+    "speaker_en": "Subaru"
+  },
+  "76": {
+    "text": "No, wait. That won't work. Even if I'm fine for a bit, I'll end up dying in a ditch eventually...",
+    "speaker_en": "Subaru"
+  },
+  "77": {
+    "text": "Nobody's coming to save me. Time to get serious about surviving in this world.",
+    "speaker_en": "Subaru"
+  },
+  "78": {
+    "text": "If that's the case, I somehow need to find a job...",
+    "speaker_en": "Subaru"
+  },
+  "79": {
+    "text": "I can't read or write here, though. Good luck finding anyone who'll hire me...",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "Wait, isn't this where I'm supposed to cash in on what I know from the modern world?",
+    "speaker_en": "Subaru"
+  },
+  "81": {
+    "text": "Luckily, I've got something that could serve as startup capital! Now it's just a matter of what to make a profit on.",
+    "speaker_en": "Subaru"
+  },
+  "82": {
+    "text": "It has to be something I know how to make and people here would actually buy...",
+    "speaker_en": "Subaru"
+  },
+  "83": {
+    "text": "Haha, man, just thinking about it is getting me all excited!",
+    "speaker_en": "Subaru"
+  },
+  "84": {
+    "text": "Alright, you just wait! This time for sure, I'm gonna live it up in another world—!!",
+    "speaker_en": "Subaru"
+  },
+  "85": {
+    "text": "What does it matter if you went through the same thing! Besides, this whole mess was caused by you, mister!",
+    "speaker_en": "Felt"
+  },
+  "86": {
+    "text": "Still, it seemed the other party didn't know a thing about you.",
+    "speaker_en": "Old Man Rom"
+  },
+  "87": {
+    "text": "Don't play dumb with me. You're the one who pulled the strings to let that chick in!",
+    "speaker_en": "Felt"
+  },
+  "88": {
+    "text": "'We have a deal'? Wait, are you in on this with her?! Were you just stalling me?!",
+    "speaker_en": "Felt"
+  },
+  "89": {
+    "text": "Sorry, but I don't have time to listen to a thief!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "19435": {
+    "speaker_en": "Subaru"
+  }
+}

@@ -1,0 +1,796 @@
+{
+  "1": {
+    "text": "Subaru plans to sell his phone and use the money to live it up in this new world. A few months later..."
+  },
+  "2": {
+    "text": "—Slums, Night"
+  },
+  "3": {
+    "text": "Hey. I'll take the usual.",
+    "speaker_en": "Suspicious Man"
+  },
+  "4": {
+    "text": "Let's see the money first.",
+    "speaker_en": "Subaru"
+  },
+  "5": {
+    "text": "I know. I've got the money right here.",
+    "speaker_en": "Suspicious Man"
+  },
+  "6": {
+    "text": "Mind if I check it?",
+    "speaker_en": "Subaru"
+  },
+  "7": {
+    "text": "Sure, go ahead.",
+    "speaker_en": "Suspicious Man"
+  },
+  "8": {
+    "text": "Sorry. Last time I handed over the goods first, some guy took off without paying.",
+    "speaker_en": "Subaru"
+  },
+  "9": {
+    "text": "That kind of thing kills a business, so I've learned to be a bit more careful.",
+    "speaker_en": "Subaru"
+  },
+  "10": {
+    "text": "That just goes to show how tempting your stuff is.",
+    "speaker_en": "Suspicious Man"
+  },
+  "11": {
+    "text": "That's right. Plenty of my customers got hooked the first time they tried it.",
+    "speaker_en": "Subaru"
+  },
+  "12": {
+    "text": "Count me in. I still can't believe something that good turned up around here.",
+    "speaker_en": "Suspicious Man"
+  },
+  "13": {
+    "text": "Heh, though thanks to that, we have to run our business in the shadows.",
+    "speaker_en": "Subaru"
+  },
+  "14": {
+    "text": "Alright, the money checks out... Here you go. Don't go overdoing it now.",
+    "speaker_en": "Subaru"
+  },
+  "15": {
+    "text": "Ohhh, that's the stuff! The color, the smell... <i>Sniff</i>...",
+    "speaker_en": "Suspicious Man"
+  },
+  "16": {
+    "text": "Idiot! Don't open it here! Put it away, quick!",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "text": "Mr. Natsuki! I think they found us!",
+    "speaker_en": "Gray-Haired Young Man"
+  },
+  "18": {
+    "text": "Tch... Persistent bastards. Time to run, Otto!",
+    "speaker_en": "Subaru"
+  },
+  "19": {
+    "text": "Right!",
+    "speaker_en": "Otto"
+  },
+  "20": {
+    "text": "—Outskirts of the slums, Night"
+  },
+  "21": {
+    "text": "Hah, hah... W-We managed to shake them...",
+    "speaker_en": "Otto"
+  },
+  "22": {
+    "text": "Yeah. Good thing you've got the Divine Protection of the Soul of Language, Otto!",
+    "speaker_en": "Subaru"
+  },
+  "23": {
+    "text": "Your product makes it all worthwhile, Mr. Natsuki. I'm living the dream thanks to it.",
+    "speaker_en": "Otto"
+  },
+  "24": {
+    "text": "Yes... All thanks to mayonnaise!",
+    "speaker_en": "Otto"
+  },
+  "25": {
+    "text": "Heh, I never imagined it would be this profitable either.",
+    "speaker_en": "Subaru"
+  },
+  "26": {
+    "text": "What are you talking about! There has never been such a revolutionary flavor before!",
+    "speaker_en": "Otto"
+  },
+  "27": {
+    "text": "Dip vegetables in it, dress them with it, eat it straight off the spoon!",
+    "speaker_en": "Otto"
+  },
+  "28": {
+    "text": "A condiment this versatile was always going to sell!",
+    "speaker_en": "Otto"
+  },
+  "29": {
+    "text": "Exactly! No condiment can do what mayonnaise does. It's the nectar of the gods!",
+    "speaker_en": "Subaru"
+  },
+  "30": {
+    "text": "Well, I'm not that big a fan of it myself, so I can't quite understand the people who get addicted to it...",
+    "speaker_en": "Otto"
+  },
+  "31": {
+    "text": "You little traitor! You set me up just to pull the rug out!",
+    "speaker_en": "Subaru"
+  },
+  "32": {
+    "text": "Come now. Getting hooked on my own goods would make me a terrible seller. This works out best, surely?",
+    "speaker_en": "Otto"
+  },
+  "33": {
+    "text": "Jeez. Well, maybe you're right.",
+    "speaker_en": "Subaru"
+  },
+  "34": {
+    "text": "(Honestly, Otto has a point. Still, I've come a long way...)",
+    "speaker_en": "Subaru"
+  },
+  "35": {
+    "text": "(I got the idea because there was something missing.)",
+    "speaker_en": "Subaru"
+  },
+  "36": {
+    "text": "(The food here isn't bad, but I just couldn't get over the lack of mayonnaise.)",
+    "speaker_en": "Subaru"
+  },
+  "37": {
+    "text": "(I'm a die-hard mayo fan. Without mayo, I'm doomed! So what do I do...?)",
+    "speaker_en": "Subaru"
+  },
+  "38": {
+    "text": "(If it doesn't exist, you just make it yourself!)",
+    "speaker_en": "Subaru"
+  },
+  "39": {
+    "text": "(I figured I could make it with ingredients from this world. I tried a batch, and that started it all.)",
+    "speaker_en": "Subaru"
+  },
+  "40": {
+    "text": "You've got a sharp eye for a deal, though. I'll give you that.",
+    "speaker_en": "Subaru"
+  },
+  "41": {
+    "text": "What is?",
+    "speaker_en": "Otto"
+  },
+  "42": {
+    "text": "The mayo, what else?!",
+    "speaker_en": "Subaru"
+  },
+  "43": {
+    "text": "Who was it that heard I was selling it on the side for pocket money and came asking to go into business together?",
+    "speaker_en": "Subaru"
+  },
+  "44": {
+    "text": "Honestly, I only meant to sample the mayonnaise everyone was talking about.",
+    "speaker_en": "Otto"
+  },
+  "45": {
+    "text": "It was a revelation. Then my merchant's instincts kicked in.",
+    "speaker_en": "Otto"
+  },
+  "46": {
+    "text": "This will sell!",
+    "speaker_en": "Otto"
+  },
+  "47": {
+    "text": "Look where we are now! They call it the miracle condiment!",
+    "speaker_en": "Otto"
+  },
+  "48": {
+    "text": "Some miracle. We're practically running a black market.",
+    "speaker_en": "Subaru"
+  },
+  "49": {
+    "text": "It can't be helped. It's gotten so popular that supply simply can't keep up with demand...",
+    "speaker_en": "Otto"
+  },
+  "50": {
+    "text": "Besides, other merchants are sniffing around for the recipe to cash in on the mayonnaise craze, you know?",
+    "speaker_en": "Otto"
+  },
+  "51": {
+    "text": "Selling it out in the open is just out of the question...",
+    "speaker_en": "Otto"
+  },
+  "52": {
+    "text": "Even so, did you really have to set up something like this?",
+    "speaker_en": "Subaru"
+  },
+  "53": {
+    "text": "You mean the dragon carriage?",
+    "speaker_en": "Otto"
+  },
+  "54": {
+    "text": "I originally used this for my own trade, after all.",
+    "speaker_en": "Otto"
+  },
+  "55": {
+    "text": "If we made it in one place, someone would track it down right away.",
+    "speaker_en": "Otto"
+  },
+  "56": {
+    "text": "And who'd ever dream we're making mayonnaise by the barrel in a dragon carriage?",
+    "speaker_en": "Otto"
+  },
+  "57": {
+    "text": "Man, you're resourceful, Otto...",
+    "speaker_en": "Subaru"
+  },
+  "58": {
+    "text": "Subaru and Otto are making a killing selling mayonnaise. Who'd guess they make it in a dragon carriage?"
+  },
+  "59": {
+    "text": "—Inside Otto's dragon carriage, Day"
+  },
+  "60": {
+    "text": "I bought the cooking oil, Mr. Natsuki.",
+    "speaker_en": "Otto"
+  },
+  "61": {
+    "text": "Oh, perfect timing. We were just about to run out.",
+    "speaker_en": "Subaru"
+  },
+  "62": {
+    "text": "Sorry for leaving all that stuff to you.",
+    "speaker_en": "Subaru"
+  },
+  "63": {
+    "text": "Don't worry about it. Besides, I'm used to this kind of work.",
+    "speaker_en": "Otto"
+  },
+  "64": {
+    "text": "Believe it or not, I do have a few connections.",
+    "speaker_en": "Otto"
+  },
+  "65": {
+    "text": "I'm counting on you. Last time I tried to buy oil, they got suspicious and asked what it was for.",
+    "speaker_en": "Subaru"
+  },
+  "66": {
+    "text": "Of course they did. A fellow who isn't a merchant comes in asking for barrels of cooking oil?",
+    "speaker_en": "Otto"
+  },
+  "67": {
+    "text": "I'd rather forget that ever happened... Right, let's get today's mayo made.",
+    "speaker_en": "Subaru"
+  },
+  "68": {
+    "text": "Right!",
+    "speaker_en": "Otto"
+  },
+  "69": {
+    "text": "Ugh, my arms hurt... Making this much with just the two of us is honestly a bit much.",
+    "speaker_en": "Subaru"
+  },
+  "70": {
+    "text": "I know how you feel, but if we're going to hire help, we need to be careful...",
+    "speaker_en": "Otto",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask why",
+        "quote": "What are you so worried about, anyway?"
+      },
+      {
+        "i": 1,
+        "subject": "Take it easy",
+        "quote": "Do we really have to be this careful just to hire some part-time help?"
+      }
+    ]
+  },
+  "71": {
+    "text": "Good grief... Taking on help comes with a few risks, you know.",
+    "speaker_en": "Otto"
+  },
+  "72": {
+    "text": "There's the cost, of course. But what worries me is the secret getting out.",
+    "speaker_en": "Otto"
+  },
+  "73": {
+    "text": "What if someone we hired leaked the mayonnaise recipe? It would ruin us!",
+    "speaker_en": "Otto"
+  },
+  "74": {
+    "text": "As it is, other merchants are already scrambling to figure out how to make it, you know.",
+    "speaker_en": "Otto"
+  },
+  "75": {
+    "text": "I think you're worrying too much... but well, I'll follow your judgment.",
+    "speaker_en": "Subaru"
+  },
+  "76": {
+    "text": "Then it looks like we'll just have to keep doing it the two of us, like before.",
+    "speaker_en": "Subaru"
+  },
+  "77": {
+    "text": "Once we have steady earnings and can afford a shop, it'll be a different story.",
+    "speaker_en": "Otto"
+  },
+  "78": {
+    "text": "It's always been my dream to have my own shop, you see.",
+    "speaker_en": "Otto"
+  },
+  "79": {
+    "text": "Really? Well, I guess every traveling merchant wants a shop someday.",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "Yes! I never thought my dream would be within reach so soon, though...",
+    "speaker_en": "Otto"
+  },
+  "81": {
+    "text": "I see, I see. Then we've gotta work even harder!",
+    "speaker_en": "Subaru"
+  },
+  "82": {
+    "text": "Right!",
+    "speaker_en": "Otto"
+  },
+  "83": {
+    "text": "Speaking of which, what would you like to do, Mr. Natsuki?",
+    "speaker_en": "Otto"
+  },
+  "84": {
+    "text": "Me?",
+    "speaker_en": "Subaru"
+  },
+  "85": {
+    "text": "Anything you've been itching to do if you come into a lot of money?",
+    "speaker_en": "Otto"
+  },
+  "86": {
+    "text": "Anything I'd want to do, huh.",
+    "speaker_en": "Subaru"
+  },
+  "87": {
+    "text": "...Nah, I haven't really thought about it.",
+    "speaker_en": "Subaru"
+  },
+  "88": {
+    "text": "Whaaaat!?",
+    "speaker_en": "Otto"
+  },
+  "89": {
+    "text": "Ever since I got here, it's been one thing after another...",
+    "speaker_en": "Subaru"
+  },
+  "90": {
+    "text": "I just put my head down and kept going. Told myself I'd show them...",
+    "speaker_en": "Subaru"
+  },
+  "91": {
+    "text": "M-Mr. Natsuki... <i>Sob</i>...",
+    "speaker_en": "Otto"
+  },
+  "92": {
+    "text": "Hey now, why are you crying?",
+    "speaker_en": "Subaru"
+  },
+  "93": {
+    "text": "But... But what if the tang in this mayonnaise was just the taste of your tears?!",
+    "speaker_en": "Otto"
+  },
+  "94": {
+    "text": "How am I supposed to hold back tears after thinking about that?!",
+    "speaker_en": "Otto"
+  },
+  "95": {
+    "text": "There are no tears in the mayo! Don't go spreading gross rumors about how we make it!",
+    "speaker_en": "Subaru"
+  },
+  "96": {
+    "text": "Once we're rich, shall we go show off to these people you wanted to prove wrong?",
+    "speaker_en": "Otto"
+  },
+  "97": {
+    "text": "We can slap their cheeks with gold coins and show them how rich we are!",
+    "speaker_en": "Otto"
+  },
+  "98": {
+    "text": "Gold coins can actually kill someone! They're not a wad of bills!",
+    "speaker_en": "Subaru"
+  },
+  "99": {
+    "text": "...Besides, I don't hold a grudge like that.",
+    "speaker_en": "Subaru"
+  },
+  "100": {
+    "text": "I was only mad right at the start. That's way behind me now.",
+    "speaker_en": "Subaru"
+  },
+  "101": {
+    "text": "No, but if you put it that way, what on earth do I even want to do...? Just breathe...?",
+    "speaker_en": "Subaru"
+  },
+  "102": {
+    "text": "Please don't start talking like a houseplant. Surely you want <i>something</i>, Mr. Natsuki?",
+    "speaker_en": "Otto"
+  },
+  "103": {
+    "text": "Oh, I've got a ton of dreams. I'm greed incarnate! But what do I want to do next...?",
+    "speaker_en": "Subaru"
+  },
+  "104": {
+    "text": "I haven't given it any thought. Guess I've been too busy. That's not such a bad thing, though.",
+    "speaker_en": "Subaru"
+  },
+  "105": {
+    "text": "In that case, how about this?",
+    "speaker_en": "Otto"
+  },
+  "106": {
+    "text": "Hm?",
+    "speaker_en": "Subaru"
+  },
+  "107": {
+    "text": "When I open my own shop, why don't I take you on, Mr. Natsuki?",
+    "speaker_en": "Otto"
+  },
+  "108": {
+    "text": "Otto, you...",
+    "speaker_en": "Subaru"
+  },
+  "109": {
+    "text": "Don't push your luck! Mayo was my idea. If anything, it should be the other way around!",
+    "speaker_en": "Subaru"
+  },
+  "110": {
+    "text": "I'm the one hiring you! I'm gonna work you to the bone on minimum wage!",
+    "speaker_en": "Subaru"
+  },
+  "111": {
+    "text": "Can't you at least make me a business partner?!",
+    "speaker_en": "Otto"
+  },
+  "112": {
+    "text": "...Hehe.",
+    "speaker_en": "Subaru"
+  },
+  "113": {
+    "text": "Pfft... Ahahaha!",
+    "speaker_en": "Otto"
+  },
+  "114": {
+    "text": "Dahahaha!",
+    "speaker_en": "Subaru"
+  },
+  "115": {
+    "text": "Oh man, that was good. But if you want a shop, getting on Russell's bad side is bad news, right?",
+    "speaker_en": "Subaru"
+  },
+  "116": {
+    "text": "Yeah, it really is...",
+    "speaker_en": "Otto"
+  },
+  "117": {
+    "text": "The capital's merchants' guild leader, right? Why would a big shot like him pick on small fry like us?",
+    "speaker_en": "Subaru"
+  },
+  "118": {
+    "text": "That's exactly why. He looks after his own, but I've heard he's a fearsome enemy.",
+    "speaker_en": "Otto"
+  },
+  "119": {
+    "text": "You never paid him a courtesy visit before you started selling mayonnaise, did you, Mr. Natsuki?",
+    "speaker_en": "Otto"
+  },
+  "120": {
+    "text": "I didn't even know that was a thing you were supposed to do in the first place.",
+    "speaker_en": "Subaru"
+  },
+  "121": {
+    "text": "I would've thought that was common knowledge...",
+    "speaker_en": "Otto"
+  },
+  "122": {
+    "text": "Though by now, that's probably not the only reason.",
+    "speaker_en": "Otto"
+  },
+  "123": {
+    "text": "My merchant's instincts tell me...",
+    "speaker_en": "Otto"
+  },
+  "124": {
+    "text": "Their true target is the recipe for mayonnaise!",
+    "speaker_en": "Otto"
+  },
+  "125": {
+    "text": "So their scheme is to rake in the profits themselves, huh.",
+    "speaker_en": "Subaru"
+  },
+  "126": {
+    "text": "Good grief, they're already making a killing by the looks of it, and they still want more?",
+    "speaker_en": "Subaru"
+  },
+  "127": {
+    "text": "You don't get to run the merchants' guild without being that ambitious.",
+    "speaker_en": "Otto"
+  },
+  "128": {
+    "text": "Maybe so, but what are we gonna do? At this rate, your dream is gonna stay a dream, you know?",
+    "speaker_en": "Subaru"
+  },
+  "129": {
+    "text": "It might be tough in the capital, true, but this isn't the only place we can do business.",
+    "speaker_en": "Otto"
+  },
+  "130": {
+    "text": "Take Kararagi, to the west. They welcome trade and new ideas. It helps that their first ruler was a merchant.",
+    "speaker_en": "Otto"
+  },
+  "131": {
+    "text": "If we're thinking long term, we might do well to find a large trading company to back us.",
+    "speaker_en": "Otto"
+  },
+  "132": {
+    "text": "A trading company, huh...",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask the fee",
+        "quote": "Wouldn't a company like that take a cut, though?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask who leads",
+        "quote": "What says the head of that company isn't as greedy as Russell?"
+      }
+    ]
+  },
+  "133": {
+    "text": "That comes with the territory. Think of it as paying to avoid trouble...",
+    "speaker_en": "Otto"
+  },
+  "134": {
+    "text": "By the way, there's a certain trading company I've got my eye on right now.",
+    "speaker_en": "Otto"
+  },
+  "135": {
+    "text": "Hoshin Trading Company is our best bet among the big names. They like to try new things.",
+    "speaker_en": "Otto"
+  },
+  "136": {
+    "text": "Oh, a famous place? Liking new things definitely sounds good.",
+    "speaker_en": "Subaru"
+  },
+  "137": {
+    "text": "If we have backing like that, we won't need to be sneaking around doing under-the-table deals anymore.",
+    "speaker_en": "Subaru"
+  },
+  "138": {
+    "text": "Yes. The head of the Hoshin Trading Company is Anastasia Hoshin. She's young, but she's very sharp.",
+    "speaker_en": "Otto"
+  },
+  "139": {
+    "text": "For someone who wants to make his way as a merchant, she's someone to look up to.",
+    "speaker_en": "Otto"
+  },
+  "140": {
+    "text": "Anastasia Hoshin, huh.",
+    "speaker_en": "Subaru"
+  },
+  "141": {
+    "text": "Even if we don't join, there's no harm in remembering her name.",
+    "speaker_en": "Otto"
+  },
+  "142": {
+    "text": "Yeah, I'll keep it in the back of my mind.",
+    "speaker_en": "Subaru"
+  },
+  "143": {
+    "text": "Otto's dream gets Subaru thinking about what he wants for himself. In the meantime, the months go by..."
+  },
+  "144": {
+    "text": "—Otto's shop, Day"
+  },
+  "145": {
+    "text": "We finally did it, Otto!",
+    "speaker_en": "Subaru"
+  },
+  "146": {
+    "text": "Yes, Mr. Natsuki!",
+    "speaker_en": "Otto"
+  },
+  "147": {
+    "text": "With this, we're masters of our own domain!",
+    "speaker_en": "Subaru"
+  },
+  "148": {
+    "text": "I told you it was my dream, but... I never thought I'd have a shop of my own... <i>Sob</i>...",
+    "speaker_en": "Otto"
+  },
+  "149": {
+    "text": "Don't cry, Otto. It just goes to show how hard we worked!",
+    "speaker_en": "Subaru"
+  },
+  "150": {
+    "text": "Th-That's right!",
+    "speaker_en": "Otto"
+  },
+  "151": {
+    "text": "Um, Mr. Natsuki... There's something down in the basement...",
+    "speaker_en": "Otto"
+  },
+  "152": {
+    "text": "Hm? What is it?",
+    "speaker_en": "Subaru"
+  },
+  "153": {
+    "text": "Take a look! I made a mayonnaise bath!",
+    "speaker_en": "Otto"
+  },
+  "154": {
+    "text": "Wha—seriously?! What kind of crazy thing did you make?!",
+    "speaker_en": "Subaru"
+  },
+  "155": {
+    "text": "Isn't it marvelous? I feel like I'm floating on a sea of platinum, Mr. Natsuki!",
+    "speaker_en": "Otto"
+  },
+  "156": {
+    "text": "Hey, you idiot! Don't just jump into a mayonnaise bath!",
+    "speaker_en": "Subaru"
+  },
+  "157": {
+    "text": "Ahaha! Come on in, Mr. Natsuki!",
+    "speaker_en": "Otto"
+  },
+  "158": {
+    "text": "Okay, that's too much, even for me. I'd rather take a bath in gold coins.",
+    "speaker_en": "Subaru"
+  },
+  "159": {
+    "text": "Ahaha! Ahahahaha!",
+    "speaker_en": "Otto"
+  },
+  "160": {
+    "text": "Otto, I know you're happy, but don't go drowning, okay?",
+    "speaker_en": "Subaru"
+  },
+  "161": {
+    "text": "I'm fine, Mr. Natsuki! Ahaha!",
+    "speaker_en": "Otto"
+  },
+  "162": {
+    "text": "Guh!",
+    "speaker_en": "Otto"
+  },
+  "163": {
+    "text": "Otto?",
+    "speaker_en": "Subaru"
+  },
+  "164": {
+    "text": "Hey, what's wrong, Otto? Quit fooling around.",
+    "speaker_en": "Subaru"
+  },
+  "165": {
+    "text": "I told you not to drown. Faking it is a pretty lousy joke, you know.",
+    "speaker_en": "Subaru"
+  },
+  "166": {
+    "speaker_en": "Subaru"
+  },
+  "167": {
+    "text": "Otto! Answer me, Otto!!",
+    "speaker_en": "Subaru"
+  },
+  "168": {
+    "text": "Hee-hee...",
+    "speaker_en": "Elsa"
+  },
+  "169": {
+    "text": "E—Elsa? Wh-What are you doing here...",
+    "speaker_en": "Subaru"
+  },
+  "170": {
+    "text": "Ah... Wh-What did you do to Otto?!",
+    "speaker_en": "Subaru"
+  },
+  "171": {
+    "text": "Oh, could you mean this?",
+    "speaker_en": "Elsa"
+  },
+  "172": {
+    "text": "Agh! Aaagh!",
+    "speaker_en": "Subaru"
+  },
+  "173": {
+    "text": "Ottooooo!!",
+    "speaker_en": "Subaru"
+  },
+  "174": {
+    "text": "Mayonnaise even in your bowels. Lucky you. You got to die happy.",
+    "speaker_en": "Elsa"
+  },
+  "175": {
+    "text": "Now, you're next. I'll stuff your bowels full of mayonnaise too—",
+    "speaker_en": "Elsa"
+  },
+  "176": {
+    "text": "Gyaaaaaaaah!!",
+    "speaker_en": "Subaru"
+  },
+  "177": {
+    "text": "—Inside Otto's dragon carriage, Early morning"
+  },
+  "178": {
+    "text": "Aaaaaah!!",
+    "speaker_en": "Subaru"
+  },
+  "179": {
+    "text": "Hah... hah... A-A dream...",
+    "speaker_en": "Subaru"
+  },
+  "180": {
+    "text": "Mmm... All hail mayonnaise...",
+    "speaker_en": "Otto"
+  },
+  "181": {
+    "text": "Damn it, quit looking so happy in your sleep!",
+    "speaker_en": "Subaru"
+  },
+  "182": {
+    "text": "Mrrm...",
+    "speaker_en": "Otto"
+  },
+  "183": {
+    "text": "What a ridiculous dream.",
+    "speaker_en": "Subaru"
+  },
+  "184": {
+    "text": "I make mayo all day, every day, and now I've got it in my dreams, too.",
+    "speaker_en": "Subaru"
+  },
+  "185": {
+    "text": "And did Elsa really have to show up? Talk about a nightmare.",
+    "speaker_en": "Subaru"
+  },
+  "186": {
+    "text": "I guess it was a dream, but even she was acting kind of out of character.",
+    "speaker_en": "Subaru"
+  },
+  "187": {
+    "text": "Mmm, Mr. Natsuki... That's my mayonnaise...",
+    "speaker_en": "Otto"
+  },
+  "188": {
+    "text": "What's he dreaming about? I woke up feeling like hell.",
+    "speaker_en": "Subaru"
+  },
+  "189": {
+    "speaker_en": "Subaru"
+  },
+  "190": {
+    "text": "Still, I wouldn't have made it this far without him, would I?",
+    "speaker_en": "Subaru"
+  },
+  "191": {
+    "text": "I'm counting on you, partner!",
+    "speaker_en": "Subaru"
+  },
+  "192": {
+    "text": "Mmm... Leave it to me, Mr. Natsu... <i>Snore</i>...",
+    "speaker_en": "Otto"
+  },
+  "193": {
+    "text": "Is he seriously asleep?",
+    "speaker_en": "Subaru"
+  },
+  "194": {
+    "text": "Y-Yes, that's true. It may be even worse than that...",
+    "speaker_en": "Otto"
+  },
+  "195": {
+    "text": "If anything, Mr. Natsuki, you're far too optimistic!",
+    "speaker_en": "Otto"
+  }
+}

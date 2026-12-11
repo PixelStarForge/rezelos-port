@@ -1,0 +1,1172 @@
+{
+  "1": {
+    "text": "Introductions over, Subaru and Satella resume their search. With no leads, Satella spots a little girl..."
+  },
+  "2": {
+    "text": "—Royal Capital - Commercial District - Day"
+  },
+  "3": {
+    "text": "Hey, Subaru. Don't you think that girl over there looks lost?",
+    "speaker_en": "Satella"
+  },
+  "4": {
+    "text": "Lost? Yeah, looks like it. We're in the middle of looking for something ourselves, though...",
+    "speaker_en": "Subaru"
+  },
+  "5": {
+    "text": "What if she wanders off while we're standing here? We should go talk to her...",
+    "speaker_en": "Satella",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Question her",
+        "quote": "It's sweet of you, and I know you helped me too, but have you thought about the spot we're in?"
+      },
+      {
+        "i": 1,
+        "subject": "Explain risk",
+        "quote": "I get it, but the thief's getting away. Every minute we lose is another chance we won't get the insignia back."
+      }
+    ]
+  },
+  "6": {
+    "text": "Yeah... I know. I know, but...",
+    "speaker_en": "Satella"
+  },
+  "7": {
+    "text": "If you do—",
+    "speaker_en": "Subaru"
+  },
+  "8": {
+    "text": "But that girl is crying right now. Isn't that right, Subaru?",
+    "speaker_en": "Satella"
+  },
+  "9": {
+    "text": "It's okay if you'd rather leave me to it.",
+    "speaker_en": "Satella",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Correct her",
+        "quote": "That's not what I'm trying to say..."
+      },
+      {
+        "i": 1,
+        "subject": "Agree",
+        "quote": "All right, fine! I'll go along with you."
+      }
+    ]
+  },
+  "10": {
+    "text": "Thanks for everything up to now, Subaru... Wait, huh? You'll go along with me...?",
+    "speaker_en": "Satella"
+  },
+  "11": {
+    "text": "I mean what I said. Remember? I'm helping because I want to.",
+    "speaker_en": "Subaru"
+  },
+  "12": {
+    "speaker_en": "Green-Haired Girl"
+  },
+  "13": {
+    "text": "Sorry, sweetie. I know I'm not who you were hoping to see.",
+    "speaker_en": "Satella"
+  },
+  "14": {
+    "text": "Hey, what's wrong? Where are your mom and dad? Aren't they with you?",
+    "speaker_en": "Satella"
+  },
+  "15": {
+    "text": "<i>Sob... sniff... sob...</i>",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "16": {
+    "text": "Um, it's okay. Don't cry. I won't hurt you.",
+    "speaker_en": "Satella",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Show a coin",
+        "quote": "Behold! One rare, ridged ten-yen coin!"
+      },
+      {
+        "i": 1,
+        "subject": "Offer a snack",
+        "quote": "First, we've gotta get her to calm down. And for that... this'll do the trick!"
+      }
+    ]
+  },
+  "17": {
+    "text": "Eh? W-Wait, Subaru, what are you...",
+    "speaker_en": "Satella"
+  },
+  "18": {
+    "text": "Now then, can you see this coin in my right hand? Alright, now if I squeeze this tight in my hand...",
+    "speaker_en": "Subaru"
+  },
+  "19": {
+    "text": "...And just like that, the coin's gone! Where could it possibly be?",
+    "speaker_en": "Subaru"
+  },
+  "20": {
+    "speaker_en": "Green-Haired Girl"
+  },
+  "21": {
+    "text": "...Ta-da, the missing coin was right over here.",
+    "speaker_en": "Subaru"
+  },
+  "22": {
+    "text": "Whoa...",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "23": {
+    "text": "She stopped crying...",
+    "speaker_en": "Satella"
+  },
+  "24": {
+    "text": "I'll give it to you as a present. It's valuable, so take good care of it.",
+    "speaker_en": "Subaru"
+  },
+  "25": {
+    "text": "Thank you!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "26": {
+    "text": "Hold on, Subaru... How did you just do that?",
+    "speaker_en": "Satella"
+  },
+  "27": {
+    "text": "Oh, you're curious? Well then, once we safely get the insignia back, I'll explain the trick to you.",
+    "speaker_en": "Subaru"
+  },
+  "28": {
+    "text": "Ah! Mommy!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "29": {
+    "text": "...Looks like she's found her mom.",
+    "speaker_en": "Subaru"
+  },
+  "30": {
+    "text": "Yeah. I'm glad...",
+    "speaker_en": "Satella"
+  },
+  "31": {
+    "text": "Well then, shall we resume asking around?",
+    "speaker_en": "Subaru"
+  },
+  "32": {
+    "text": "Right, let's get going.",
+    "speaker_en": "Satella"
+  },
+  "33": {
+    "text": "Hey, Subaru.",
+    "speaker_en": "Satella"
+  },
+  "34": {
+    "text": "Hm?",
+    "speaker_en": "Subaru"
+  },
+  "35": {
+    "text": "Thanks for helping that little girl.",
+    "speaker_en": "Satella"
+  },
+  "36": {
+    "text": "N-No, it was nothing special...",
+    "speaker_en": "Subaru"
+  },
+  "37": {
+    "text": "That's not true. It's not something just anyone can do.",
+    "speaker_en": "Satella"
+  },
+  "38": {
+    "text": "Y-You think so? Well then, I suppose, yeah.",
+    "speaker_en": "Subaru"
+  },
+  "39": {
+    "text": "That's right. So thank you.",
+    "speaker_en": "Satella"
+  },
+  "40": {
+    "text": "Oh, yeah! Come on, let's hurry!",
+    "speaker_en": "Subaru"
+  },
+  "41": {
+    "text": "Hee-hee. Come on, then.",
+    "speaker_en": "Satella"
+  },
+  "42": {
+    "text": "The lost girl"
+  },
+  "43": {
+    "text": "Um, it's okay. Don't cry. I won't hurt you.",
+    "speaker_en": "Satella"
+  },
+  "44": {
+    "text": "What is this...? It's weird, I've never seen it before...",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "45": {
+    "text": "It's a rare snack you won't find just anywhere! It's delicious, trust me.",
+    "speaker_en": "Subaru"
+  },
+  "46": {
+    "text": "...It tastes kinda strange... But it's good!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "47": {
+    "text": "She stopped crying...!",
+    "speaker_en": "Satella"
+  },
+  "48": {
+    "text": "Yep, you can't go wrong with snacks and kids.",
+    "speaker_en": "Subaru"
+  },
+  "49": {
+    "text": "Ah! Mommy!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "50": {
+    "text": "...Looks like she's found her mom.",
+    "speaker_en": "Subaru"
+  },
+  "51": {
+    "text": "Yeah. I'm glad...",
+    "speaker_en": "Satella"
+  },
+  "52": {
+    "text": "Well, shall we get back to asking around? I'll head that way, so could you take this area?",
+    "speaker_en": "Subaru"
+  },
+  "53": {
+    "text": "Understood. Hey, Subaru...",
+    "speaker_en": "Satella"
+  },
+  "54": {
+    "text": "Hm?",
+    "speaker_en": "Subaru"
+  },
+  "55": {
+    "text": "Thanks for helping that little girl. I really needed a hand back there.",
+    "speaker_en": "Satella"
+  },
+  "56": {
+    "text": "I-It wasn't really anything major...",
+    "speaker_en": "Subaru"
+  },
+  "57": {
+    "text": "Even so, thank you. Well then, take care, Subaru.",
+    "speaker_en": "Satella"
+  },
+  "58": {
+    "text": "Subaru gives the lost girl a corn potage snack, then leaves Satella to ask around on the main avenue..."
+  },
+  "59": {
+    "text": "—Royal Capital - Main Avenue - Day"
+  },
+  "60": {
+    "text": "Sniff sniff, sniff sniff. I smell something super delicious! Mister, what's that, what's that?",
+    "speaker_en": "Kitten-Like Girl"
+  },
+  "61": {
+    "text": "Oh? Well if it isn't a cat-eared girl straight out of a fantasy.",
+    "speaker_en": "Subaru"
+  },
+  "62": {
+    "text": "Corn pota... Guess that doesn't mean much to you.",
+    "speaker_en": "Subaru"
+  },
+  "63": {
+    "text": "Pon-kota...?",
+    "speaker_en": "Kitten-Like Girl"
+  },
+  "64": {
+    "text": "Close! It's corn pota. Corn. Po. Ta.",
+    "speaker_en": "Subaru"
+  },
+  "65": {
+    "text": "Pon-kota! Pon-kota!",
+    "speaker_en": "Kitten-Like Girl"
+  },
+  "66": {
+    "text": "Well, whatever, close enough.",
+    "speaker_en": "Subaru"
+  },
+  "67": {
+    "text": "Mister, Mimi wants some of that! Pretty please?",
+    "speaker_en": "Kitten-Like Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Sure thing",
+        "quote": "Alright, fine. But just a little bit, okay? It's rare stuff around here, after all."
+      },
+      {
+        "i": 1,
+        "subject": "Refuse",
+        "quote": "Sorry, no can do. After all, this is my precious emergency food supply."
+      }
+    ]
+  },
+  "68": {
+    "text": "Ooh! Mister, you're a super nice guy! Mimi is super impressed!",
+    "speaker_en": "Mimi"
+  },
+  "69": {
+    "text": "Flattery isn't going to get you anything other than corn potage.",
+    "speaker_en": "Subaru"
+  },
+  "70": {
+    "text": "Yay! Nom nom nom nom!",
+    "speaker_en": "Mimi"
+  },
+  "71": {
+    "text": "So good! This is SO good! Super-duper yummy! That's one heck of a flavor!",
+    "speaker_en": "Mimi"
+  },
+  "72": {
+    "text": "Hahaha, I'm kind of glad you like it that much.",
+    "speaker_en": "Subaru"
+  },
+  "73": {
+    "text": "Mimi wants to eat more pon-kota. Can I have some more?",
+    "speaker_en": "Mimi"
+  },
+  "74": {
+    "text": "Hold on, hold on, I said just a bit, didn't I? If you eat any more, I'll run out.",
+    "speaker_en": "Subaru"
+  },
+  "75": {
+    "text": "Aw, pleeease? If you want money, the miss can...",
+    "speaker_en": "Mimi"
+  },
+  "76": {
+    "text": "The miss! She's not here!",
+    "speaker_en": "Mimi"
+  },
+  "77": {
+    "text": "Sorry, but this isn't a money problem. Wait, if I could trade it for cash, maybe?",
+    "speaker_en": "Subaru"
+  },
+  "79": {
+    "text": "You said 'the miss,' right? Is she your guardian or something? I don't see her around.",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "Guardy-an? The miss is the miss!",
+    "speaker_en": "Mimi"
+  },
+  "81": {
+    "text": "That's not what I meant... Where'd she go? Did you get separated?",
+    "speaker_en": "Subaru"
+  },
+  "82": {
+    "text": "Mmm-hmm?",
+    "speaker_en": "Mimi"
+  },
+  "83": {
+    "text": "Don't tell me you're a poor lost kitty. Sorry, I'm not the doggy cop from the song.",
+    "speaker_en": "Subaru"
+  },
+  "84": {
+    "text": "—Oh? Ooh! There you are! Finally found you!"
+  },
+  "85": {
+    "text": "You've got us searching all over the place! Finally found you, Mimi!",
+    "speaker_en": "Large Dog Demi-Human"
+  },
+  "86": {
+    "text": "What the heck?! You've got a loud voice, man!",
+    "speaker_en": "Subaru"
+  },
+  "87": {
+    "text": "Uh, so you two know each other, is that right?",
+    "speaker_en": "Subaru"
+  },
+  "88": {
+    "text": "Sorry, random question... You wouldn't happen to be 'the miss,' would you?",
+    "speaker_en": "Subaru"
+  },
+  "90": {
+    "text": "Not a chance! In what world am I 'the miss'? Am I that cute to you?",
+    "speaker_en": "Large Dog Demi-Human"
+  },
+  "91": {
+    "text": "Yeah, didn't think so. She said she came with 'the miss,' and I was hoping against hope...",
+    "speaker_en": "Subaru"
+  },
+  "92": {
+    "text": "With judgment like yours, stay away from the gambling tables. The miss is one of us, though!",
+    "speaker_en": "Large Dog Demi-Human"
+  },
+  "93": {
+    "text": "I see, I see... Let me double-check, then. You're this kid's guardian, right?",
+    "speaker_en": "Subaru"
+  },
+  "94": {
+    "text": "Yeah, that's it, that's it! No problem there at all!",
+    "speaker_en": "Large Dog Demi-Human"
+  },
+  "95": {
+    "text": "Say, pal. You weren't giving Mimi any trouble, were you?",
+    "speaker_en": "Large Dog Demi-Human",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Just a snack",
+        "quote": "Yeah, she's as cute as a kitten, but I was only feeding her."
+      },
+      {
+        "i": 1,
+        "subject": "Her permission",
+        "quote": "She's got great petting potential, but I wouldn't touch that fluff without her permission."
+      }
+    ]
+  },
+  "96": {
+    "text": "I don't really get your logic, but it doesn't seem like you approached her with shady intentions.",
+    "speaker_en": "Large Dog Demi-Human"
+  },
+  "97": {
+    "text": "Anyway, if you tried anything, Mimi would make short work of you. She's that good!",
+    "speaker_en": "Large Dog Demi-Human"
+  },
+  "98": {
+    "text": "Haha, nice joke. Such a tiny, cute cat-girl—",
+    "speaker_en": "Subaru"
+  },
+  "99": {
+    "text": "Gahahahahahaha!",
+    "speaker_en": "Large Dog Demi-Human"
+  },
+  "100": {
+    "text": "Ahahahahahahaha!",
+    "speaker_en": "Subaru"
+  },
+  "101": {
+    "text": "Wait, seriously?",
+    "speaker_en": "Subaru"
+  },
+  "102": {
+    "text": "Who's joking? If it was you, she'd send you to the next world in two seconds flat.",
+    "speaker_en": "Large Dog Demi-Human"
+  },
+  "103": {
+    "text": "Ooh, two seconds! You'd do real well to last that long, mister!",
+    "speaker_en": "Mimi"
+  },
+  "104": {
+    "text": "Isekai fantasy is super terrifying!",
+    "speaker_en": "Subaru"
+  },
+  "105": {
+    "text": "Still, Mimi! The miss told you not to go wandering off, didn't she?",
+    "speaker_en": "Large Dog Demi-Human"
+  },
+  "106": {
+    "text": "Mimi didn't wander off! The Captain did! You think about what you did!",
+    "speaker_en": "Mimi"
+  },
+  "107": {
+    "text": "And this mister is a super nice guy! He gave Mimi some pon-kota!",
+    "speaker_en": "Mimi"
+  },
+  "108": {
+    "text": "Geez, Mimi, getting yourself fed by someone you just met. You really are hopeless.",
+    "speaker_en": "Large Dog Demi-Human"
+  },
+  "109": {
+    "text": "Sorry about that, pal. Looks like our Mimi caused you some trouble.",
+    "speaker_en": "Large Dog Demi-Human"
+  },
+  "110": {
+    "text": "Name's Ricardo. Got plans, pal? Let me buy you a meal for looking after Mimi.",
+    "speaker_en": "Ricardo",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "In a hurry",
+        "quote": "Sorry, I'll have to pass. I'm in a bit of a rush right now."
+      },
+      {
+        "i": 1,
+        "subject": "On a search",
+        "quote": "Thanks for the offer, but I'm in the middle of looking for someone. Sorry."
+      }
+    ]
+  },
+  "111": {
+    "text": "No helping it, then. Feels wrong to leave without doing something for ya, though.",
+    "speaker_en": "Ricardo"
+  },
+  "112": {
+    "text": "Well, see ya, pal. Come on, Mimi, say your thanks.",
+    "speaker_en": "Ricardo"
+  },
+  "113": {
+    "text": "Mister, thanks for the pon-kota. It was super delicious!",
+    "speaker_en": "Mimi"
+  },
+  "114": {
+    "text": "Helping the lost girl set them back. Footsore and short on leads, Subaru and Satella take a break in the park..."
+  },
+  "115": {
+    "text": "—Capital Park, Daytime"
+  },
+  "116": {
+    "text": "Now that we've rescued the lost child, does the young lady have anything to say about that huge detour?",
+    "speaker_en": "Subaru"
+  },
+  "117": {
+    "text": "It's simple. This way, we can go back to searching with a clear conscience, right?",
+    "speaker_en": "Satella"
+  },
+  "118": {
+    "speaker_en": "Subaru"
+  },
+  "119": {
+    "text": "Even if we got the insignia back, I'm sure I would've regretted it if I'd just abandoned that girl.",
+    "speaker_en": "Satella"
+  },
+  "120": {
+    "text": "We can help that girl and get the insignia back. Wouldn't that be best?",
+    "speaker_en": "Satella",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "See her point",
+        "quote": "Well, guess I've got you all wrong. You're trying to have it all, aren't you?"
+      },
+      {
+        "i": 1,
+        "subject": "Mock yourself",
+        "quote": "Right! Now I won't have to say, \"I left a little girl lost and crying, but I got the insignia back, so all's well!\""
+      }
+    ]
+  },
+  "121": {
+    "text": "More importantly... why did you help out? Subaru, you were against it.",
+    "speaker_en": "Satella"
+  },
+  "122": {
+    "text": "No deep reason at all. Didn't I tell you? One good deed a day.",
+    "speaker_en": "Subaru"
+  },
+  "123": {
+    "text": "So, since you helped the girl, you've already done your good deed for the day, right?",
+    "speaker_en": "Satella",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Read intent",
+        "quote": "Can't argue with that! Wait, are you trying to talk me out of helping you find the insignia again?"
+      },
+      {
+        "i": 1,
+        "subject": "Find a loophole",
+        "quote": "You can do more than one good deed a day. I'll do tomorrow's early!"
+      }
+    ]
+  },
+  "124": {
+    "text": "Doesn't that drift further and further away from our original goal...?",
+    "speaker_en": "Satella"
+  },
+  "125": {
+    "text": "It all adds up in the end, so it's fine!",
+    "speaker_en": "Subaru"
+  },
+  "126": {
+    "text": "I see. You're the sort of person who always draws the short straw, Subaru.",
+    "speaker_en": "Satella"
+  },
+  "127": {
+    "text": "Of all people, I really don't want to hear that from you!",
+    "speaker_en": "Subaru"
+  },
+  "128": {
+    "text": "You really aren't a bad boy, are you?",
+    "speaker_en": "Satella"
+  },
+  "129": {
+    "text": "Why do you keep talking like I'm a kid? There can't be that much of an age gap between us.",
+    "speaker_en": "Subaru"
+  },
+  "130": {
+    "text": "I wouldn't count on that guess... Because I'm a half-elf.",
+    "speaker_en": "Satella"
+  },
+  "131": {
+    "speaker_en": "Subaru"
+  },
+  "132": {
+    "speaker_en": "Satella"
+  },
+  "133": {
+    "text": "...That explains why you're so cute. Everybody knows elves are beautiful.",
+    "speaker_en": "Subaru"
+  },
+  "134": {
+    "text": "Eh...?",
+    "speaker_en": "Satella"
+  },
+  "135": {
+    "text": "...Hm? What is it?",
+    "speaker_en": "Subaru"
+  },
+  "136": {
+    "text": "What is it, you ask... Um, look, I'm a half-elf...",
+    "speaker_en": "Satella"
+  },
+  "137": {
+    "text": "I heard you?",
+    "speaker_en": "Subaru"
+  },
+  "138": {
+    "text": "—Ah.",
+    "speaker_en": "Satella"
+  },
+  "140": {
+    "text": "Ow... It didn't really hurt, but what's with the sudden violence?!",
+    "speaker_en": "Subaru"
+  },
+  "141": {
+    "text": "I got this urge I couldn't ignore, and I just had to let it out.",
+    "speaker_en": "Puck"
+  },
+  "142": {
+    "text": "Easy for you to say. I'm the one you hit! Lucky for you those paws are soft.",
+    "speaker_en": "Subaru"
+  },
+  "143": {
+    "text": "I didn't hit you because I'm mad. If anything, it's the opposite.",
+    "speaker_en": "Puck"
+  },
+  "144": {
+    "text": "...Honestly! Subaru, you blockhead!",
+    "speaker_en": "Satella"
+  },
+  "145": {
+    "text": "A blockhead? People don't even use that word these days. And why am I the one getting chewed out?",
+    "speaker_en": "Subaru"
+  },
+  "146": {
+    "text": "Hmph, I won't tell you. More importantly, we need to get back to searching.",
+    "speaker_en": "Satella"
+  },
+  "147": {
+    "text": "Ah, hold on. Wandering around with zero plan isn't going to get us good results.",
+    "speaker_en": "Subaru"
+  },
+  "148": {
+    "text": "You mean where the insignia was stolen? We don't have time to go back a hundred times...",
+    "speaker_en": "Satella"
+  },
+  "149": {
+    "text": "The point is to keep going back if you have to. And right now we could use any lead we can get, right?",
+    "speaker_en": "Subaru"
+  },
+  "150": {
+    "text": "I get that, but... what are we going to do by heading back to the scene?",
+    "speaker_en": "Satella",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask around",
+        "quote": "We don't know which way the thief ran, but if we ask around where it happened..."
+      },
+      {
+        "i": 1,
+        "subject": "Look for clues",
+        "quote": "We won't know until we look. Maybe the thief left a clue behind."
+      }
+    ]
+  },
+  "151": {
+    "text": "It's hardly a lead, but we're getting nowhere here. All right, let's go back to where it happened.",
+    "speaker_en": "Satella"
+  },
+  "152": {
+    "text": "Ah, hold on. Wandering around with zero plan isn't going to get us good results.",
+    "speaker_en": "Subaru"
+  },
+  "153": {
+    "text": "We can't. I'm sorry. There's a reason I can't ask the guards for help, but I can't tell you what it is...",
+    "speaker_en": "Satella"
+  },
+  "154": {
+    "text": "I see... Ah, but wouldn't it be fine if I went alone without mentioning you, just to ask about the culprit?",
+    "speaker_en": "Subaru"
+  },
+  "155": {
+    "text": "Alright, then I'll head over to sort of a guard post or something. You wait here for me.",
+    "speaker_en": "Subaru"
+  },
+  "156": {
+    "text": "Eh?! W-Wait a minute, Subaru!",
+    "speaker_en": "Satella"
+  },
+  "157": {
+    "text": "Back home, you'd go to a police box. With that in mind, Subaru tries the guard post..."
+  },
+  "158": {
+    "text": "Um, excuse me. I had something stolen, and I was wondering if any stolen goods have been turned in?",
+    "speaker_en": "Subaru"
+  },
+  "159": {
+    "text": "That's awfully abrupt... Umm, where and what kind of thing was stolen from you?",
+    "speaker_en": "Guard",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Give details",
+        "quote": "Uh, a key item. Lose it and the quest is stuck. It went missing on the main street..."
+      },
+      {
+        "i": 1,
+        "subject": "Go by feel",
+        "quote": "You know, that thing! The shiny one! Looks really important!"
+      }
+    ]
+  },
+  "160": {
+    "text": "Sigh, I have no idea what you're talking about... Give me some more specific details.",
+    "speaker_en": "Guard"
+  },
+  "161": {
+    "text": "What is it? Did something happen?",
+    "speaker_en": "Purple-Haired Knight"
+  },
+  "162": {
+    "text": "Hm? Who's this?",
+    "speaker_en": "Subaru"
+  },
+  "163": {
+    "text": "Ah, Sir Julius! There's no need to trouble a knight over this...!",
+    "speaker_en": "Guard"
+  },
+  "164": {
+    "text": "One's social standing has little to do with extending a helping hand to a citizen in trouble.",
+    "speaker_en": "Julius"
+  },
+  "165": {
+    "text": "Whoa, a handsome guy showed up...!",
+    "speaker_en": "Subaru"
+  },
+  "166": {
+    "text": "From what I managed to overhear, it seems you are looking for something?",
+    "speaker_en": "Julius",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Check goods",
+        "quote": "Someone stole something important. Can I see any goods you've seized?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask for help",
+        "quote": "Guards help the public, right? I need to get something important back. Can you help?"
+      }
+    ]
+  },
+  "167": {
+    "text": "I see. However, in a situation where we cannot even be certain what this important item is...",
+    "speaker_en": "Julius"
+  },
+  "168": {
+    "text": "Even if we wanted to help, we'd need a name or a description of the item.",
+    "speaker_en": "Julius"
+  },
+  "169": {
+    "text": "I know I don't have much of a leg to stand on, but I really am in trouble. Can't you hear me out somehow?",
+    "speaker_en": "Subaru"
+  },
+  "170": {
+    "text": "I believe you, but there are procedures we must follow before we act. I'm afraid we can't help.",
+    "speaker_en": "Julius",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Drop it",
+        "quote": "Well, figured that'd be the case... Sorry for taking up your time."
+      },
+      {
+        "i": 1,
+        "subject": "Back down",
+        "quote": "Honestly, I'd love to push the issue, but I understand your side of it too. Sorry for taking up your time."
+      }
+    ]
+  },
+  "171": {
+    "text": "I hope you understand. If there is anything we can do for you, we will gladly help.",
+    "speaker_en": "Julius"
+  },
+  "172": {
+    "text": "Well, it was a long shot anyway, time to head back to Satella.",
+    "speaker_en": "Subaru"
+  },
+  "173": {
+    "text": "Obtained Key for Chapter 1: Encounter in the Alley."
+  },
+  "174": {
+    "text": "Subaru and Satella return to the scene of the theft. It turns out to be near the Appa stand."
+  },
+  "175": {
+    "text": "—In Front of the Appa Stand - Day"
+  },
+  "176": {
+    "text": "To think the scene was right here... This place really follows me around.",
+    "speaker_en": "Subaru"
+  },
+  "177": {
+    "text": "What now? I thought you were a customer, but it's just you again, you penniless punk.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "178": {
+    "text": "Hey, is that how you greet a guy who brought you a potential regular?",
+    "speaker_en": "Subaru"
+  },
+  "179": {
+    "text": "Um, Subaru? I think you're giving him the wrong idea...",
+    "speaker_en": "Satella"
+  },
+  "180": {
+    "text": "I don't have any money on me either, you know?",
+    "speaker_en": "Satella"
+  },
+  "181": {
+    "text": "What?! Huh? Seriously?",
+    "speaker_en": "Subaru"
+  },
+  "182": {
+    "text": "So now I've got two broke kids. What'd you want, exactly?",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "183": {
+    "text": "Actually, I was looking for someone, so I was hoping you could answer a few questions—sort of thing?",
+    "speaker_en": "Subaru"
+  },
+  "184": {
+    "text": "I'm telling you I don't have time to deal with vagrants! Get lost! Get lost!",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "185": {
+    "text": "Ah! Mister...!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "186": {
+    "text": "Thank you for earlier...",
+    "speaker_en": "Girl's Mother"
+  },
+  "187": {
+    "text": "Hey, it's the little girl and her mom! What are you doing here? All you'll find here's a nasty guy with a scary face.",
+    "speaker_en": "Subaru"
+  },
+  "188": {
+    "text": "Hee-hee. This is my husband's shop. We just came by to see him.",
+    "speaker_en": "Girl's Mother"
+  },
+  "189": {
+    "text": "Husband?",
+    "speaker_en": "Subaru"
+  },
+  "190": {
+    "text": "Hee-hee!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "191": {
+    "text": "Aw, there, there.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "192": {
+    "text": "Hey, do you know these two penniless bums?",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "193": {
+    "text": "Dear, please don't say such rude things. These people are the ones who found our daughter when she got lost.",
+    "speaker_en": "Girl's Mother"
+  },
+  "194": {
+    "text": "Miss, here...",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "195": {
+    "text": "Please accept it. It seems our daughter wants to thank you in her own way.",
+    "speaker_en": "Girl's Mother"
+  },
+  "196": {
+    "text": "...Thank you. I'm so, so happy.",
+    "speaker_en": "Satella"
+  },
+  "197": {
+    "text": "...I owe you an apology. You helped my girl. Least I can do is answer a few questions.",
+    "speaker_en": "Appa Stand Owner",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Call him out",
+        "quote": "Huh. You're singing a pretty different tune now."
+      },
+      {
+        "i": 1,
+        "subject": "Play it modest",
+        "quote": "Look at you. You've got a sense of honor under that scowl!"
+      }
+    ]
+  },
+  "198": {
+    "text": "You helped my girl. Of course I'll treat you different! You're still just as full of yourself, though.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "199": {
+    "text": "See? A little kindness comes back around. It helped us after all, didn't it?",
+    "speaker_en": "Satella"
+  },
+  "200": {
+    "text": "True. Well, all's well that ends well. Old man, like I said before, we're actually searching for someone.",
+    "speaker_en": "Subaru"
+  },
+  "201": {
+    "text": "Looking for someone, huh? It's a big city. That's a tall order, kid.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "202": {
+    "text": "Yeah, we're painfully aware of that.",
+    "speaker_en": "Subaru"
+  },
+  "203": {
+    "text": "So, what kind of person are they? Any identifying features?",
+    "speaker_en": "Appa Stand Owner",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Describe Felt",
+        "quote": "Short blonde hair. Probably younger than my friend here. Pretty small, and fast!"
+      },
+      {
+        "i": 1,
+        "subject": "Show a sketch",
+        "quote": "I tried drawing her. She looks like this. She's blonde, by the way. And a girl."
+      }
+    ]
+  },
+  "204": {
+    "text": "...What a crappy drawing. There's no way to tell she's blonde from this! Anything else?",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "205": {
+    "text": "I tried my best... Umm, let's see, she's about up to my chin in height, and she's super nimble!",
+    "speaker_en": "Subaru"
+  },
+  "206": {
+    "text": "...Come to think of it, that might be Felt. She's famous in the slums for being quick on her feet.",
+    "speaker_en": "Appa Stand Owner",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Note her name",
+        "quote": "Felt. So that's her name!"
+      },
+      {
+        "i": 1,
+        "subject": "Ask where",
+        "quote": "You know her? Any chance you know where she lives too?"
+      }
+    ]
+  },
+  "207": {
+    "text": "Yeah. If you're looking for her, that probably means you had something stolen, right?",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "208": {
+    "text": "Yes, exactly. So, um, if you know where she lives...",
+    "speaker_en": "Satella"
+  },
+  "209": {
+    "text": "Ah, it was stolen from you, miss? Sorry, I don't know where she lives.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "210": {
+    "text": "No, thank you. We might find a clue if we go to the slums. —Let's go check it out.",
+    "speaker_en": "Satella"
+  },
+  "211": {
+    "text": "...Miss, I don't know what was stolen from you, but you'd be better off giving up on getting it back.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "212": {
+    "text": "A dangerous place... is that what you mean? Thanks for the warning. But it's something I can't just give up on.",
+    "speaker_en": "Satella"
+  },
+  "213": {
+    "text": "Nah... I don't even know where she lives. Sorry I couldn't be of much help.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "214": {
+    "text": "I see, that's plenty of description. Oh, hold on a second, is it a boy or a girl?",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "215": {
+    "text": "My bad, that's an important detail. She's a girl.",
+    "speaker_en": "Subaru"
+  },
+  "216": {
+    "text": "Cut it out. Are you trying to make me blush? Though \"despite how you look\" was totally uncalled for!",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "217": {
+    "text": "This time didn't work out, but please don't hesitate to ask again. Next time, I'll do what I can to help.",
+    "speaker_en": "Julius"
+  },
+  "218": {
+    "text": "I am terribly sorry, but I cannot simply show confiscated items to just anyone.",
+    "speaker_en": "Julius"
+  },
+  "219": {
+    "text": "Hm? Who's there?",
+    "speaker_en": "Subaru"
+  },
+  "220": {
+    "text": "That alone isn't much... Can't you tell us what kind of shape it was?",
+    "speaker_en": "Guard"
+  },
+  "221": {
+    "text": "There's a high chance we can find a witness. Right, let's head back to the scene.",
+    "speaker_en": "Satella"
+  },
+  "222": {
+    "text": "Because if you get dragged into something like this...",
+    "speaker_en": "Satella"
+  },
+  "223": {
+    "text": "I thought we were done! Fine, helping you find the insignia is tomorrow's good deed, done early!",
+    "speaker_en": "Subaru"
+  },
+  "224": {
+    "text": "Is that supposed to be a compliment?",
+    "speaker_en": "Satella"
+  },
+  "225": {
+    "text": "You've got a really mean way of putting it.",
+    "speaker_en": "Satella"
+  },
+  "226": {
+    "text": "Oh, is that how it was? Well then, can't be helped!",
+    "speaker_en": "Ricardo"
+  },
+  "227": {
+    "text": "Feeding her like a stray, eh? Well, that's the quickest way to win Mimi over!",
+    "speaker_en": "Large Dog Demi-Human"
+  },
+  "228": {
+    "text": "Aww, I want some! I want some SO bad! Pleeease?",
+    "speaker_en": "Mimi"
+  },
+  "229": {
+    "text": "Jeez, you leave me no choice... Just a little bit, okay?",
+    "speaker_en": "Subaru"
+  },
+  "230": {
+    "text": "A kitten-like girl"
+  },
+  "231": {
+    "text": "A kitten-like girl"
+  },
+  "232": {
+    "text": "What is this...? It's so weird, I've never seen it before...",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "233": {
+    "text": "You won't find this sold just anywhere. It's a rare treat! It's delicious, trust me.",
+    "speaker_en": "Subaru"
+  },
+  "234": {
+    "text": "...It has a strange taste... But it's good!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "235": {
+    "text": "She stopped crying...!",
+    "speaker_en": "Satella"
+  },
+  "236": {
+    "text": "Yep, you can't go wrong with snacks and kids.",
+    "speaker_en": "Subaru"
+  },
+  "237": {
+    "text": "Ah! Mommy!",
+    "speaker_en": "Green-Haired Girl"
+  },
+  "238": {
+    "text": "...Looks like she's found her mom.",
+    "speaker_en": "Subaru"
+  },
+  "239": {
+    "text": "Yeah. I'm so glad...",
+    "speaker_en": "Satella"
+  },
+  "240": {
+    "text": "Well then, shall we get back to asking around? I'll head that way, so can you take care of this area?",
+    "speaker_en": "Subaru"
+  },
+  "241": {
+    "text": "Understood. Hey, Subaru...",
+    "speaker_en": "Satella"
+  },
+  "242": {
+    "text": "Hm?",
+    "speaker_en": "Subaru"
+  },
+  "243": {
+    "text": "Thanks for helping that little girl. I really needed a hand back there.",
+    "speaker_en": "Satella"
+  },
+  "244": {
+    "text": "I-It wasn't really a big deal...",
+    "speaker_en": "Subaru"
+  },
+  "245": {
+    "text": "Even so, thank you. Stay safe, Subaru.",
+    "speaker_en": "Satella"
+  },
+  "246": {
+    "text": "Yeah, I know. Thanks for everything up to here, Subaru.",
+    "speaker_en": "Satella"
+  },
+  "247": {
+    "text": "I'll manage from here. ...Once I've helped that girl, anyway.",
+    "speaker_en": "Satella"
+  },
+  "248": {
+    "text": "That might be true... But...",
+    "speaker_en": "Satella"
+  },
+  "249": {
+    "text": "Hey, wait a minute. Running around with no plan isn't going to get us any good results.",
+    "speaker_en": "Subaru"
+  },
+  "250": {
+    "text": "We can't. I'm sorry. There's a reason I can't ask the guards for help, but I can't tell you what it is...",
+    "speaker_en": "Satella"
+  },
+  "251": {
+    "text": "I see... What if I go alone and ask about the thief? I'll leave you out of it. That should be okay, right?",
+    "speaker_en": "Subaru"
+  },
+  "252": {
+    "text": "All right, then I'll head over to the guard post or somewhere like that, so you wait here.",
+    "speaker_en": "Subaru"
+  },
+  "253": {
+    "text": "What?! W-Wait a second, Subaru!",
+    "speaker_en": "Satella"
+  },
+  "26063": {
+    "speaker_en": "Subaru"
+  },
+  "70042": {
+    "speaker_en": "Subaru"
+  },
+  "34756": {
+    "speaker_en": "Satella"
+  }
+}

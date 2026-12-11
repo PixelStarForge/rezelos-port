@@ -1,0 +1,1125 @@
+{
+  "1": {
+    "text": "—The pair thought they'd escaped. But the Sword Saint is already in the distant port town."
+  },
+  "2": {
+    "text": "—Port Town Alley, Day"
+  },
+  "3": {
+    "text": "Phew... Looks like we shook him off for now.",
+    "speaker_en": "Felt"
+  },
+  "4": {
+    "text": "Even so, I don't get it. We got through the checkpoint without any trouble, so how the hell...?",
+    "speaker_en": "Subaru"
+  },
+  "5": {
+    "text": "Maybe he's just searching everywhere at random.",
+    "speaker_en": "Felt"
+  },
+  "6": {
+    "text": "Better than him knowing exactly where we are. Still, what kind of luck would it take to guess right?",
+    "speaker_en": "Subaru"
+  },
+  "7": {
+    "text": "So, mister. What now?",
+    "speaker_en": "Felt"
+  },
+  "8": {
+    "text": "Let's see...",
+    "speaker_en": "Subaru"
+  },
+  "9": {
+    "text": "Since the search has reached this far, we can't afford to linger in this town much longer.",
+    "speaker_en": "Subaru"
+  },
+  "10": {
+    "text": "You mean...?",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Act brave",
+        "quote": "Look on the bright side, Felt. Bonus round in the dragon carriage!"
+      },
+      {
+        "i": 1,
+        "subject": "Be disheartened",
+        "quote": "Lucky us. More dragon carriage, more musty cloak."
+      }
+    ]
+  },
+  "11": {
+    "text": "Easy for you to say. Look at the face you're making.",
+    "speaker_en": "Felt"
+  },
+  "12": {
+    "text": "Anyway, we're leaving this town ASAP.",
+    "speaker_en": "Subaru"
+  },
+  "13": {
+    "text": "Let's find the next dragon carriage out. We'll hop on and ditch this place.",
+    "speaker_en": "Subaru"
+  },
+  "14": {
+    "text": "Got it... Then let's get a move on.",
+    "speaker_en": "Felt"
+  },
+  "15": {
+    "text": "—Neighboring Town, Day"
+  },
+  "16": {
+    "text": "Phew... Good thing there was a dragon carriage leaving right away.",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "text": "Didn't even get to rest. This time, let's get a room at an inn and—",
+    "speaker_en": "Felt"
+  },
+  "18": {
+    "text": "Wh-What, that guy...?! No way...!",
+    "speaker_en": "Felt"
+  },
+  "19": {
+    "text": "Wh-Why's he here too?! We rode all the way here in a dragon carriage!",
+    "speaker_en": "Subaru"
+  },
+  "20": {
+    "text": "H-Hey?",
+    "speaker_en": "Felt"
+  },
+  "21": {
+    "text": "This is no time to be freaking out! We gotta run from here too!",
+    "speaker_en": "Subaru"
+  },
+  "22": {
+    "text": "—Eastern Post Town, Day"
+  },
+  "23": {
+    "text": "Hah... Hah... We should be safe this far out...",
+    "speaker_en": "Subaru"
+  },
+  "24": {
+    "speaker_en": "Red-Haired Knight"
+  },
+  "25": {
+    "text": "Why the hell is he here?!",
+    "speaker_en": "Subaru"
+  },
+  "26": {
+    "text": "Next town, then! Go!",
+    "speaker_en": "Felt"
+  },
+  "27": {
+    "text": "—Northern Town, Day"
+  },
+  "28": {
+    "speaker_en": "Red-Haired Knight"
+  },
+  "29": {
+    "text": "N-No matter where we go, he catches up... Is that guy a monster?!",
+    "speaker_en": "Subaru"
+  },
+  "30": {
+    "text": "We'll never shake him at this rate...!",
+    "speaker_en": "Felt"
+  },
+  "31": {
+    "text": "—The Sword Saint keeps finding them. Just as they're losing hope, they run into someone new..."
+  },
+  "32": {
+    "text": "—Northern Town, Day"
+  },
+  "33": {
+    "text": "Hah, hah... No matter how far we run, he shows up.",
+    "speaker_en": "Subaru"
+  },
+  "34": {
+    "text": "We're still in the palm of the Buddha's hand. I feel like Sun Wukong. At least I don't have to wear the headband.",
+    "speaker_en": "Subaru"
+  },
+  "35": {
+    "text": "Easy, mister. I don't have a clue what you're going on about...",
+    "speaker_en": "Felt"
+  },
+  "36": {
+    "text": "But we're stuck. We've gotta find some way to lose the Sword Saint...",
+    "speaker_en": "Felt"
+  },
+  "37": {
+    "text": "Oh? What an interesting conversation."
+  },
+  "38": {
+    "text": "Were you just talking about the Sword Saint? I'd love to hear more.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Show surprise",
+        "quote": "Oh, it's you..."
+      },
+      {
+        "i": 1,
+        "subject": "Act startled",
+        "quote": "Huh...? Th-Why are you here...?"
+      }
+    ]
+  },
+  "39": {
+    "text": "Oh, look at that. I know that face.",
+    "speaker_en": "Elsa"
+  },
+  "40": {
+    "text": "You're that lady from back then!",
+    "speaker_en": "Felt"
+  },
+  "41": {
+    "text": "If I recall, you're Elsa, right? What are you doing in a place like this...",
+    "speaker_en": "Subaru"
+  },
+  "42": {
+    "text": "Ha! Don't tell me Elsa is after us too...?",
+    "speaker_en": "Subaru"
+  },
+  "43": {
+    "text": "Wouldn't that be fun? Unfortunately, I'm only in town on business. You two, on the other hand...",
+    "speaker_en": "Elsa"
+  },
+  "44": {
+    "text": "You seem to be in quite a bit of trouble. I saw those wanted posters going around.",
+    "speaker_en": "Elsa"
+  },
+  "45": {
+    "text": "Ugh... So you saw them. Well, it's only natural considering how plastered they are everywhere.",
+    "speaker_en": "Subaru"
+  },
+  "46": {
+    "text": "So, are you here to capture me too, lady?",
+    "speaker_en": "Felt"
+  },
+  "47": {
+    "text": "I could, I suppose. But it seems you have something rather more interesting to tell me.",
+    "speaker_en": "Elsa"
+  },
+  "48": {
+    "text": "More interesting...? You mean the Sword Saint you asked about just now?",
+    "speaker_en": "Subaru"
+  },
+  "49": {
+    "text": "Yes, exactly. I wonder why that name came up?",
+    "speaker_en": "Elsa"
+  },
+  "50": {
+    "text": "You saw the wanted poster, right? The Sword Saint's the one after me.",
+    "speaker_en": "Felt"
+  },
+  "51": {
+    "text": "Oh, I thought you might say that! What a lovely predicament.",
+    "speaker_en": "Elsa"
+  },
+  "52": {
+    "text": "Excuse me?",
+    "speaker_en": "Subaru"
+  },
+  "53": {
+    "text": "Now, what do you say?",
+    "speaker_en": "Elsa"
+  },
+  "54": {
+    "text": "How would you like me to be your bodyguard? I'll give you a very good price.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Take the offer",
+        "quote": "A-A bodyguard?! Seriously?! If you can do that, it'd be a huge help!"
+      },
+      {
+        "i": 1,
+        "subject": "Hesitate",
+        "quote": "I appreciate it, but we can't ask you to get mixed up in all this trouble..."
+      }
+    ]
+  },
+  "55": {
+    "text": "Yes, there is no problem. Please rest assured.",
+    "speaker_en": "Elsa"
+  },
+  "56": {
+    "text": "But, Elsa... We're kind of broke.",
+    "speaker_en": "Subaru"
+  },
+  "57": {
+    "text": "I said a good price, didn't I? How could I pass up the chance to cross swords with the Sword Saint?",
+    "speaker_en": "Elsa"
+  },
+  "58": {
+    "text": "Great, she's a battle maniac?!",
+    "speaker_en": "Subaru"
+  },
+  "59": {
+    "text": "Okay, we'll take it! I mean, thanks! Can we count on you?",
+    "speaker_en": "Subaru"
+  },
+  "60": {
+    "text": "Are you sure about this, mister?",
+    "speaker_en": "Felt"
+  },
+  "61": {
+    "text": "Honestly, I have no idea! But no matter how far we run, that guy shows up. We have no other choice.",
+    "speaker_en": "Subaru"
+  },
+  "62": {
+    "text": "Ngh... You've got a point. She's no pushover either. It should be okay to trust her with this... right?",
+    "speaker_en": "Felt"
+  },
+  "63": {
+    "text": "How kind of you to worry. If I die, that's the end of it. You needn't concern yourselves.",
+    "speaker_en": "Elsa"
+  },
+  "64": {
+    "text": "Of course I'm going to worry! Please <i>don't</i> die!",
+    "speaker_en": "Subaru"
+  },
+  "65": {
+    "text": "...I'll do my best. You just need me to hold off the Sword Saint, yes?",
+    "speaker_en": "Elsa"
+  },
+  "66": {
+    "text": "Y-Yeah. All you've gotta do for now is stick with us. The Sword Saint'll come looking for us and—",
+    "speaker_en": "Felt"
+  },
+  "67": {
+    "text": "—Lovely. It's just as you said.",
+    "speaker_en": "Elsa"
+  },
+  "68": {
+    "text": "Huh?",
+    "speaker_en": "Subaru"
+  },
+  "69": {
+    "text": "Pardon me, do you have a moment?",
+    "speaker_en": "Red-Haired Knight"
+  },
+  "70": {
+    "speaker_en": "Subaru"
+  },
+  "71": {
+    "text": "Crap!",
+    "speaker_en": "Felt"
+  },
+  "72": {
+    "text": "Sorry to startle you. I'm looking for someone, and I wondered if you could help.",
+    "speaker_en": "Red-Haired Knight"
+  },
+  "73": {
+    "text": "See the girl on this poster? Do either of you recognize her?",
+    "speaker_en": "Red-Haired Knight"
+  },
+  "74": {
+    "text": "N-No idea! She's got a regular background NPC face. How should I recognize anybody that plain—ow!",
+    "speaker_en": "Subaru"
+  },
+  "75": {
+    "text": "—!",
+    "speaker_en": "Felt"
+  },
+  "76": {
+    "text": "I-Idiot, I was making an excuse... Quit stepping on my foot...!",
+    "speaker_en": "Subaru"
+  },
+  "77": {
+    "text": "Are you all right? I thought I heard you cry out.",
+    "speaker_en": "Red-Haired Knight"
+  },
+  "78": {
+    "text": "It's nothing, nothing at all, I'm totally fine! Thanks, kind knight, my good friend!",
+    "speaker_en": "Subaru"
+  },
+  "79": {
+    "text": "...Well, if you're sure. And you, over there?",
+    "speaker_en": "Red-Haired Knight"
+  },
+  "80": {
+    "text": "M-Me?",
+    "speaker_en": "Felt"
+  },
+  "81": {
+    "text": "Yes. I know this is rather impolite, but may I ask a favor...?",
+    "speaker_en": "Red-Haired Knight"
+  },
+  "82": {
+    "text": "May I see your face beneath the hood?",
+    "speaker_en": "Red-Haired Knight",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Make an excuse",
+        "quote": "Ah, sorry. She can't take the hood off. She's got this nasty condition, you see."
+      },
+      {
+        "i": 1,
+        "subject": "Dodge it",
+        "quote": "We're in a bit of a rush here. Sorry, but we don't have time right now."
+      }
+    ]
+  },
+  "83": {
+    "text": "I see. You're unwell. Could you lift it just a little?",
+    "speaker_en": "Red-Haired Knight"
+  },
+  "84": {
+    "text": "Uh, no can do, sorry. Could you let us get going now?",
+    "speaker_en": "Subaru"
+  },
+  "85": {
+    "text": "This is troubling... Is there nothing we can do?",
+    "speaker_en": "Red-Haired Knight"
+  },
+  "86": {
+    "text": "No! I think you get the picture. We're—",
+    "speaker_en": "Subaru"
+  },
+  "87": {
+    "text": "—Then it cannot be helped. I had hoped to avoid heavy-handed methods.",
+    "speaker_en": "Red-Haired Knight"
+  },
+  "88": {
+    "text": "—! Look out!",
+    "speaker_en": "Felt"
+  },
+  "89": {
+    "text": "Wha—?!",
+    "speaker_en": "Subaru"
+  },
+  "90": {
+    "text": "<i>Felt threw herself at me, and right where I'd been standing—</i>",
+    "speaker_en": "Subaru"
+  },
+  "91": {
+    "text": "Elsa's got a dagger?!",
+    "speaker_en": "Subaru"
+  },
+  "92": {
+    "text": "That was a rather rough way to interrupt. You could have hit the very people you're protecting.",
+    "speaker_en": "Red-Haired Knight"
+  },
+  "93": {
+    "text": "Oh? You stopped me easily enough.",
+    "speaker_en": "Elsa"
+  },
+  "94": {
+    "text": "—And you are?",
+    "speaker_en": "Red-Haired Knight"
+  },
+  "95": {
+    "text": "I'm these children's bodyguard, O knight among knights...",
+    "speaker_en": "Elsa"
+  },
+  "96": {
+    "text": "The Sword Saint himself. Reinhard.",
+    "speaker_en": "Elsa"
+  },
+  "97": {
+    "text": "Would you mind stepping aside? I have something I must attend to.",
+    "speaker_en": "Reinhard"
+  },
+  "98": {
+    "text": "I'm afraid I can't do that.",
+    "speaker_en": "Elsa"
+  },
+  "99": {
+    "text": "I see, that's a shame.",
+    "speaker_en": "Reinhard"
+  },
+  "100": {
+    "text": "Hehe. This couldn't have gone better...",
+    "speaker_en": "Elsa"
+  },
+  "101": {
+    "text": "Hey, mister. This feels bad...",
+    "speaker_en": "Felt",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask",
+        "quote": "Fight right here...?"
+      },
+      {
+        "i": 1,
+        "subject": "Suggest moving",
+        "quote": "I-If you're going to fight, wouldn't it be better to do it somewhere else...?"
+      }
+    ]
+  },
+  "102": {
+    "text": "I'd avoid a fight if I could, but she seems eager for one.",
+    "speaker_en": "Reinhard"
+  },
+  "103": {
+    "text": "No, seriously, right in the middle of town like this...",
+    "speaker_en": "Subaru"
+  },
+  "104": {
+    "text": "It's fine. I'll make sure the surroundings aren't caught in the crossfire.",
+    "speaker_en": "Reinhard"
+  },
+  "105": {
+    "text": "I'm glad to hear it. Having to go somewhere else...",
+    "speaker_en": "Elsa"
+  },
+  "106": {
+    "text": "...would waste such precious time when things are just getting good!",
+    "speaker_en": "Elsa"
+  },
+  "107": {
+    "speaker_en": "Reinhard"
+  },
+  "108": {
+    "text": "Whoa! They're actually at it!",
+    "speaker_en": "Felt"
+  },
+  "109": {
+    "text": "Wh-What am I even looking at?! They're way beyond human...",
+    "speaker_en": "Subaru"
+  },
+  "110": {
+    "text": "Idiot! Is this the time to be spacing out?! We're making a run for it while we can!",
+    "speaker_en": "Felt"
+  },
+  "111": {
+    "text": "Huh?! But what about Elsa...?",
+    "speaker_en": "Subaru"
+  },
+  "112": {
+    "text": "She stuck her neck out for us! Come on, move!",
+    "speaker_en": "Felt"
+  },
+  "113": {
+    "text": "S-Sorry, Elsa! We're counting on you!",
+    "speaker_en": "Subaru"
+  },
+  "114": {
+    "text": "—With Elsa's help, the pair flee town, aiming to get as far away as they can. But someone's waiting..."
+  },
+  "115": {
+    "text": "—Highroad, Day"
+  },
+  "116": {
+    "text": "Hah, hah... <i>Cough!</i> W-Wait up, Felt! I can't catch my breath!",
+    "speaker_en": "Subaru"
+  },
+  "117": {
+    "text": "You're pathetic! We gotta run as far away from that guy as we possibly can right now, you get that?!",
+    "speaker_en": "Felt"
+  },
+  "118": {
+    "text": "Keep running even if your lungs feel like they're gonna burst! That's all we can do!",
+    "speaker_en": "Felt"
+  },
+  "119": {
+    "text": "Crap... Ah, yeah! Dammit! You're right!",
+    "speaker_en": "Subaru"
+  },
+  "120": {
+    "text": "Felt... if I'm just dead weight, you should go on by yourself...!",
+    "speaker_en": "Subaru"
+  },
+  "121": {
+    "text": "Ah, damn it! I can't just leave you now! Will you shut up already?!",
+    "speaker_en": "Felt"
+  },
+  "122": {
+    "text": "—?! Felt!!",
+    "speaker_en": "Subaru"
+  },
+  "123": {
+    "text": "I told you to shut up and—",
+    "speaker_en": "Felt"
+  },
+  "124": {
+    "text": "—Huh?!",
+    "speaker_en": "Felt"
+  },
+  "125": {
+    "text": "We've finally cornered you."
+  },
+  "126": {
+    "text": "I'd prefer you didn't underestimate us.",
+    "speaker_en": "Purple-Haired Knight"
+  },
+  "127": {
+    "text": "Or the reach of Lugunica's knights.",
+    "speaker_en": "Purple-Haired Knight"
+  },
+  "128": {
+    "text": "Dammit...! You've got to be kidding me!",
+    "speaker_en": "Subaru"
+  },
+  "129": {
+    "text": "Tch... We're turning back!",
+    "speaker_en": "Felt"
+  },
+  "130": {
+    "speaker_en": "Another Squad of Guards"
+  },
+  "131": {
+    "text": "N-No way, behind us too...! We're surrounded...!",
+    "speaker_en": "Subaru"
+  },
+  "132": {
+    "text": "I'm afraid you have no other option. Will you come with us quietly?",
+    "speaker_en": "Purple-Haired Knight"
+  },
+  "133": {
+    "text": "You chase us all over the damn country and then expect us to come quietly...?!",
+    "speaker_en": "Subaru"
+  },
+  "134": {
+    "text": "—Hm.",
+    "speaker_en": "Purple-Haired Knight"
+  },
+  "135": {
+    "text": "...Wait, now that I look at you, aren't you the knight who first spoke to us in the Capital?",
+    "speaker_en": "Subaru"
+  },
+  "136": {
+    "text": "Don't tell me you've been chasing Felt this whole time since then?",
+    "speaker_en": "Subaru"
+  },
+  "137": {
+    "text": "Correct. Letting you slip away once was a bitter failure. On my honor as a knight, there won't be a second time.",
+    "speaker_en": "Purple-Haired Knight"
+  },
+  "138": {
+    "text": "What kind of knight goes around wrecking people's lives and acting like he's doing them a favor?!",
+    "speaker_en": "Subaru"
+  },
+  "139": {
+    "text": "—You bastard!",
+    "speaker_en": "Guard"
+  },
+  "140": {
+    "text": "That stings. Still, it had to be done.",
+    "speaker_en": "Purple-Haired Knight"
+  },
+  "141": {
+    "text": "Good. I'm glad you caught them."
+  },
+  "142": {
+    "text": "Sorry, Julius. I hope it wasn't too much trouble.",
+    "speaker_en": "Red-Haired Knight"
+  },
+  "143": {
+    "text": "—What?!",
+    "speaker_en": "Subaru"
+  },
+  "144": {
+    "text": "That guy...!",
+    "speaker_en": "Felt"
+  },
+  "145": {
+    "text": "No trouble at all, Reinhard. With you looking for them, I didn't expect us to have a part to play.",
+    "speaker_en": "Julius"
+  },
+  "146": {
+    "text": "They'd found themselves quite a capable bodyguard. Convincing her to step aside took some effort.",
+    "speaker_en": "Reinhard"
+  },
+  "147": {
+    "text": "Elsa...?! Hey, what happened to Elsa?!",
+    "speaker_en": "Subaru"
+  },
+  "148": {
+    "text": "There's no need to worry. She isn't so fragile. That said, I doubt she'll be able to come here.",
+    "speaker_en": "Reinhard"
+  },
+  "149": {
+    "text": "R-Really? She's safe, then...?",
+    "speaker_en": "Subaru"
+  },
+  "150": {
+    "text": "...Jeez. Is this the time to worry about anyone else?",
+    "speaker_en": "Felt"
+  },
+  "151": {
+    "text": "—I'm worrying about myself here.",
+    "speaker_en": "Subaru"
+  },
+  "152": {
+    "text": "I mean, it's my turn now. I'll make a scene, Felt. When they're distracted, run.",
+    "speaker_en": "Subaru"
+  },
+  "153": {
+    "text": "D-Don't be stupid! How's you kicking up a fuss gonna get us out of this? Get real!",
+    "speaker_en": "Felt"
+  },
+  "154": {
+    "text": "Well, we won't know if we don't try. Ready? On the count of three—",
+    "speaker_en": "Subaru"
+  },
+  "155": {
+    "text": "Uwooooooh—!",
+    "speaker_en": "Subaru"
+  },
+  "156": {
+    "text": "What?! Wait! That's far enough!",
+    "speaker_en": "Guard"
+  },
+  "157": {
+    "text": "Don't resist!",
+    "speaker_en": "Another Guard"
+  },
+  "158": {
+    "text": "Hey! What're you doing?!",
+    "speaker_en": "Felt"
+  },
+  "159": {
+    "text": "Now, Felt! Run—!!",
+    "speaker_en": "Subaru"
+  },
+  "160": {
+    "text": "—Tch.",
+    "speaker_en": "Felt"
+  },
+  "161": {
+    "text": "What's wrong, Felt...?! Why...!",
+    "speaker_en": "Subaru"
+  },
+  "162": {
+    "text": "What do you mean, why? It's over, don't you get it? This is the only way...",
+    "speaker_en": "Felt"
+  },
+  "163": {
+    "text": "You've made a wise decision. You have my deepest gratitude.",
+    "speaker_en": "Reinhard"
+  },
+  "164": {
+    "text": "You... Are you kidding me! Get away from Felt!",
+    "speaker_en": "Subaru"
+  },
+  "165": {
+    "text": "Stop struggling!",
+    "speaker_en": "Guard"
+  },
+  "166": {
+    "text": "Gha...!",
+    "speaker_en": "Subaru"
+  },
+  "167": {
+    "text": "Stop it!",
+    "speaker_en": "Felt"
+  },
+  "168": {
+    "text": "Don't touch him! You get what you want if I go with you, right?",
+    "speaker_en": "Felt"
+  },
+  "169": {
+    "text": "Idiot, stop... What are you saying, Felt...",
+    "speaker_en": "Subaru"
+  },
+  "170": {
+    "text": "...Let me say goodbye first. You can give me that much, right?",
+    "speaker_en": "Felt"
+  },
+  "171": {
+    "text": "Sir Julius?",
+    "speaker_en": "Guard"
+  },
+  "172": {
+    "text": "Knights of the realm are expected to show restraint. Let him go.",
+    "speaker_en": "Julius"
+  },
+  "173": {
+    "text": "Sir!",
+    "speaker_en": "Guard"
+  },
+  "174": {
+    "text": "...This is as far as we go. You put up a good fight, though.",
+    "speaker_en": "Felt"
+  },
+  "175": {
+    "text": "Felt... Why are you...",
+    "speaker_en": "Subaru"
+  },
+  "176": {
+    "text": "Don't look at me like that. You're making a really ugly face.",
+    "speaker_en": "Felt"
+  },
+  "177": {
+    "text": "But, come on...",
+    "speaker_en": "Subaru"
+  },
+  "178": {
+    "text": "Here, I'm giving this back.",
+    "speaker_en": "Felt"
+  },
+  "179": {
+    "speaker_en": "Subaru"
+  },
+  "180": {
+    "text": "Take care, all right? ...Scouting ahead with you wasn't half bad.",
+    "speaker_en": "Felt"
+  },
+  "181": {
+    "text": "Even if the real thing never comes...",
+    "speaker_en": "Felt"
+  },
+  "182": {
+    "text": "—! F-Felt...!",
+    "speaker_en": "Subaru"
+  },
+  "183": {
+    "speaker_en": "Felt"
+  },
+  "184": {
+    "text": "Are you quite finished?",
+    "speaker_en": "Reinhard"
+  },
+  "185": {
+    "text": "—Yeah. Now make sure you treat me real nice, Sir Knight.",
+    "speaker_en": "Felt"
+  },
+  "186": {
+    "text": "Of course.",
+    "speaker_en": "Reinhard"
+  },
+  "187": {
+    "text": "Felt...!",
+    "speaker_en": "Subaru"
+  },
+  "188": {
+    "text": "Why, Felt?! We came all this way together! Don't just give up on us!",
+    "speaker_en": "Subaru"
+  },
+  "189": {
+    "speaker_en": "Felt"
+  },
+  "190": {
+    "text": "Wait, please, just wait!",
+    "speaker_en": "Subaru"
+  },
+  "191": {
+    "speaker_en": "Guard"
+  },
+  "192": {
+    "speaker_en": "Another Guard"
+  },
+  "193": {
+    "text": "Damn it, let go of me...!!",
+    "speaker_en": "Subaru"
+  },
+  "194": {
+    "speaker_en": "Felt"
+  },
+  "195": {
+    "text": "Felt...! Felt—!!",
+    "speaker_en": "Subaru"
+  },
+  "196": {
+    "text": "—We're leaving.",
+    "speaker_en": "Julius"
+  },
+  "197": {
+    "text": "Why'd she have to go and...",
+    "speaker_en": "Subaru"
+  },
+  "198": {
+    "text": "What she did just now... Did she slip something into my pocket?",
+    "speaker_en": "Subaru"
+  },
+  "199": {
+    "text": "This is...!",
+    "speaker_en": "Subaru"
+  },
+  "200": {
+    "text": "Right... She still had it on her...",
+    "speaker_en": "Subaru"
+  },
+  "201": {
+    "text": "What am I supposed to do with this, Felt? You can't just leave me with this...",
+    "speaker_en": "Subaru"
+  },
+  "202": {
+    "text": "Damn it... I...",
+    "speaker_en": "Subaru"
+  },
+  "203": {
+    "text": "—It's been some time since the Royal Guard took Felt. Battered and worn out, Subaru returns to the capital."
+  },
+  "204": {
+    "text": "—Loot House, Night"
+  },
+  "205": {
+    "text": "—Hm.",
+    "speaker_en": "Old Man Rom"
+  },
+  "206": {
+    "text": "In the short time I've been gone, this place got filthy again...",
+    "speaker_en": "Subaru"
+  },
+  "207": {
+    "text": "It's you...",
+    "speaker_en": "Old Man Rom"
+  },
+  "208": {
+    "text": "Well? Took me leaving for you to see just how much work I was doing around here, huh?",
+    "speaker_en": "Subaru"
+  },
+  "209": {
+    "speaker_en": "Old Man Rom"
+  },
+  "210": {
+    "speaker_en": "Subaru"
+  },
+  "211": {
+    "text": "...Sorry.",
+    "speaker_en": "Subaru"
+  },
+  "212": {
+    "text": "I couldn't do a damn thing...",
+    "speaker_en": "Subaru"
+  },
+  "213": {
+    "text": "Don't blame yourself. I couldn't do anything either.",
+    "speaker_en": "Old Man Rom"
+  },
+  "214": {
+    "text": "Hey... What the hell is going on with Felt?",
+    "speaker_en": "Subaru"
+  },
+  "215": {
+    "text": "Old Man Rom, you know the reason she was taken away, right?",
+    "speaker_en": "Subaru"
+  },
+  "216": {
+    "text": "...Fair enough. I'll tell you.",
+    "speaker_en": "Old Man Rom"
+  },
+  "217": {
+    "speaker_en": "Subaru"
+  },
+  "218": {
+    "text": "Were you aware there's no king in this country at the moment?",
+    "speaker_en": "Old Man Rom"
+  },
+  "219": {
+    "text": "No... I had no idea. Things were in such a chaotic state...",
+    "speaker_en": "Subaru"
+  },
+  "220": {
+    "text": "Aye. The kingdom is in the process of choosing a new ruler.",
+    "speaker_en": "Old Man Rom"
+  },
+  "221": {
+    "text": "The insignia's how they identify candidates for the throne.",
+    "speaker_en": "Old Man Rom"
+  },
+  "222": {
+    "text": "...Huh?",
+    "speaker_en": "Subaru"
+  },
+  "223": {
+    "text": "The dragon stone set in the insignia glows when someone with a claim to the throne touches it.",
+    "speaker_en": "Old Man Rom"
+  },
+  "224": {
+    "text": "W-Wait just a second...! Then that means Felt is...",
+    "speaker_en": "Subaru"
+  },
+  "225": {
+    "text": "She's a candidate to become queen. Of course, Felt doesn't know a thing about it.",
+    "speaker_en": "Old Man Rom"
+  },
+  "226": {
+    "speaker_en": "Subaru"
+  },
+  "227": {
+    "text": "There's a story behind where Felt comes from. That's why I took her in...",
+    "speaker_en": "Old Man Rom"
+  },
+  "228": {
+    "text": "And someone just happened to see it glow in her hands...",
+    "speaker_en": "Subaru"
+  },
+  "229": {
+    "text": "You went to all that trouble to keep her hidden, and now she's been dragged right back into it...",
+    "speaker_en": "Subaru"
+  },
+  "230": {
+    "text": "I pushed her into a life she never wanted...",
+    "speaker_en": "Subaru"
+  },
+  "231": {
+    "text": "I told you before... This is not your fault.",
+    "speaker_en": "Old Man Rom"
+  },
+  "232": {
+    "text": "Enough of this. This conversation is over.",
+    "speaker_en": "Old Man Rom"
+  },
+  "233": {
+    "text": "Is that so... I had no idea it meant all that.",
+    "speaker_en": "Subaru"
+  },
+  "234": {
+    "text": "You mean you've held on to it all this time?",
+    "speaker_en": "Old Man Rom"
+  },
+  "235": {
+    "text": "...Yeah. Felt handed it to me—",
+    "speaker_en": "Subaru"
+  },
+  "236": {
+    "speaker_en": "Subaru"
+  },
+  "237": {
+    "text": "Wait a minute. Then the real owner of this thing is, just like Felt...!",
+    "speaker_en": "Subaru"
+  },
+  "238": {
+    "text": "What are you thinking, lad?",
+    "speaker_en": "Old Man Rom"
+  },
+  "239": {
+    "text": "Who knows... Even I don't know. But... but...!",
+    "speaker_en": "Subaru"
+  },
+  "240": {
+    "text": "—I'm not giving up until I decide to give up.",
+    "speaker_en": "Subaru"
+  },
+  "241": {
+    "text": "—Felt was a candidate in the Royal Selection. With the insignia in hand, Subaru's search leads him to..."
+  },
+  "242": {
+    "text": "—Outside Roswaal Manor, Day"
+  },
+  "243": {
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "244": {
+    "text": "Ah! Hey, you! Wait a second!",
+    "speaker_en": "Subaru"
+  },
+  "245": {
+    "text": "Hear me out! I've got something important to talk about!",
+    "speaker_en": "Subaru"
+  },
+  "246": {
+    "text": "Eh? Me?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "247": {
+    "text": "That's right. I've been waiting for you.",
+    "speaker_en": "Subaru"
+  },
+  "248": {
+    "text": "The Royal Selection candidate I met that day... I've finally found you...!",
+    "speaker_en": "Subaru"
+  },
+  "249": {
+    "text": "—! You're the one who was with the thief...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "250": {
+    "text": "Heh... I guess that's what it looked like the last time we met.",
+    "speaker_en": "Subaru"
+  },
+  "251": {
+    "text": "There was a misunderstanding. All I ever wanted was to give this back to you...",
+    "speaker_en": "Subaru"
+  },
+  "252": {
+    "text": "That is...!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "253": {
+    "text": "You came all this way just to return this to me?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "254": {
+    "text": "Yeah, it was a real pain getting here.",
+    "speaker_en": "Subaru"
+  },
+  "255": {
+    "text": "I see...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "256": {
+    "text": "I'm sorry... No. Thank you. I was in sooo much trouble without it.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "257": {
+    "text": "I'm glad you're happy. I went through a lot getting it back.",
+    "speaker_en": "Subaru"
+  },
+  "258": {
+    "text": "...A whole lot, really.",
+    "speaker_en": "Subaru"
+  },
+  "259": {
+    "text": "It's sooo important to me. I can't thank you enough.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "260": {
+    "text": "I want to reward you somehow, but what should I do...?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "261": {
+    "text": "In that case, can I ask you for one favor?",
+    "speaker_en": "Subaru"
+  },
+  "262": {
+    "text": "If it's something I can do, please don't hesitate to ask.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "263": {
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "264": {
+    "speaker_en": "Subaru"
+  },
+  "265": {
+    "text": "Take me to the Royal Selection.",
+    "speaker_en": "Subaru"
+  },
+  "266": {
+    "text": "Eh...?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "267": {
+    "text": "There's a girl there I owe a huge favor to.",
+    "speaker_en": "Subaru"
+  },
+  "268": {
+    "text": "—She and her family helped me when I needed it most.",
+    "speaker_en": "Subaru"
+  },
+  "269": {
+    "text": "Oh, are you still here? Would you mind stepping back? You're in the way.",
+    "speaker_en": "Elsa"
+  },
+  "270": {
+    "text": "It's fine, I won't take up much of your time.",
+    "speaker_en": "Red-Haired Knight"
+  },
+  "271": {
+    "text": "It's fine. I'm offering because I want to.",
+    "speaker_en": "Elsa"
+  },
+  "272": {
+    "text": "To think we really would meet again...",
+    "speaker_en": "Elsa"
+  },
+  "273": {
+    "text": "Ugh, figures it'd end up like this...",
+    "speaker_en": "Felt"
+  },
+  "84974": {
+    "speaker_en": "Red-Haired Knight"
+  },
+  "43535": {
+    "speaker_en": "Guard Squad"
+  }
+}

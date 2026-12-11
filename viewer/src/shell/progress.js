@@ -47,7 +47,7 @@ export class Progression {
     // otherwise it came from the medal shop / event exchange which the viewer has none of, so count it as met
     // (the section's other story-route condition still gates it: s4411, s5111, s5211, s5311, s5312).
     if (c.key) {
-      const match = Object.entries(this.data.keys).filter(([, k]) => k.name && c.key.includes(k.name));
+      const match = Object.entries(this.data.keys).filter(([, k]) => (k.name_ja || k.name) && c.key.includes(k.name_ja || k.name));
       return !match.length || match.some(([kid]) => this.p.keys[kid]);
     }
     if (!c.any) return true;
@@ -90,7 +90,7 @@ export class Progression {
   chapterLockTexts(ch) {
     const out = this.chapterConditions(ch).filter(c => !this.chapterReached(c.after)).map(c => c.text);
     const sc = this.data.chapters[ch.id]?.shortcut;
-    if (out.length && sc) out.push(`または「${sc.name}」を入手する`);
+    if (out.length && sc) out.push(`or obtain "${sc.name}"`);
     return out;
   }
 

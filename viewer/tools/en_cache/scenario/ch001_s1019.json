@@ -1,0 +1,787 @@
+{
+  "1": {
+    "text": "—A silver-haired girl and a kitten drove the thugs off. Subaru passed out in relief. When he finally came to..."
+  },
+  "2": {
+    "text": "—Capital back alley, midday."
+  },
+  "3": {
+    "text": "Ah, you're awake?"
+  },
+  "4": {
+    "text": "A lap pillow...? I never knew pretty girls could be so furry... Wait, that can't be right!",
+    "speaker_en": "Subaru"
+  },
+  "5": {
+    "text": "I thought I'd let you enjoy the feeling till you woke up. Pretty thoughtful of me, huh?",
+    "speaker_en": "Talking Kitten"
+  },
+  "6": {
+    "text": "That kitten from before...? Wait, you're huge!",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Disappointed",
+        "quote": "...First, quit it with that creepy falsetto. There's no way I'd mistake a cat for the heroine."
+      },
+      {
+        "i": 1,
+        "subject": "Get Comfy",
+        "quote": "...Oh, this is nice... Too nice. Now I see why someone would pet a cat till it goes bald."
+      }
+    ]
+  },
+  "7": {
+    "text": "That look on your face makes getting this big worth the trouble.",
+    "speaker_en": "Talking Kitten"
+  },
+  "8": {
+    "text": "Puck, are you done?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "9": {
+    "text": "Oh, you're... Right. You saved me.",
+    "speaker_en": "Subaru"
+  },
+  "10": {
+    "text": "Sorry about that. You stuck around till I woke up, huh?",
+    "speaker_en": "Subaru"
+  },
+  "11": {
+    "text": "Don't get the wrong idea. I healed you because I needed to ask you something.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "12": {
+    "text": "And after all that, you're going to answer me.",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Think It Over",
+        "quote": "You're dressing it up like I owe you, but aren't you just asking me for a favor?"
+      },
+      {
+        "i": 1,
+        "subject": "Feel Deflated",
+        "quote": "I guess... I heard you say you'd never help me, right before I passed out..."
+      }
+    ]
+  },
+  "13": {
+    "text": "That's different. This is an order, plain and simple.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "14": {
+    "text": "That's what she says, folks. What do you make of it, Puck?",
+    "speaker_en": "Subaru"
+  },
+  "15": {
+    "text": "Hee hee. You caught on pretty quick.",
+    "speaker_en": "Talking Kitten"
+  },
+  "17": {
+    "text": "Puck! Anyway, we're in a hurry. Answer my question.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "18": {
+    "text": "Know anything about a stolen insignia? It's got a jewel in the middle and fits in your palm...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "19": {
+    "text": "Huh? Déjà vu? Sorry, but nothing comes to mind.",
+    "speaker_en": "Subaru"
+  },
+  "20": {
+    "text": "I see. Well, it can't be helped.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "21": {
+    "text": "The girl had a stolen insignia to find and still stopped to help Subaru. He had no answers for her..."
+  },
+  "22": {
+    "text": "—Capital back alley, midday."
+  },
+  "23": {
+    "text": "You went to all that trouble patching me up, and I haven't got a single lead for you. I'm really sorry.",
+    "speaker_en": "Subaru"
+  },
+  "24": {
+    "text": "There's no need to apologize.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "25": {
+    "text": "You told me you don't know anything, didn't you? That's all the payment I needed for healing you.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "26": {
+    "text": "I've got to go. This is just a warning, okay? Empty alleys are dangerous when you're on your own.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "27": {
+    "text": "If this happens again, I won't have a reason to help you. So don't count on it, all right?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "28": {
+    "text": "...Uh...",
+    "speaker_en": "Subaru"
+  },
+  "29": {
+    "text": "Sorry about that. My little girl has trouble saying what she means. Don't hold it against her.",
+    "speaker_en": "Talking Kitten"
+  },
+  "30": {
+    "text": "Trouble saying what she means? That's putting it mildly.",
+    "speaker_en": "Subaru"
+  },
+  "31": {
+    "text": "Something precious gets stolen, and she still takes the time to help me...",
+    "speaker_en": "Subaru"
+  },
+  "32": {
+    "text": "Then she comes up with the clumsiest excuse ever so a complete stranger won't feel like he owes her...",
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "If that's how she lives, she's gonna get the short end of the stick every time!",
+    "speaker_en": "Subaru"
+  },
+  "34": {
+    "text": "—Capital shopping district, midday."
+  },
+  "35": {
+    "text": "Hey! Wait up!",
+    "speaker_en": "Subaru"
+  },
+  "36": {
+    "text": "What is it? Just so you know, I can only spare another minute.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "37": {
+    "text": "Still making time for me, huh?! Anyway, that thing's important to you. Let me help find it.",
+    "speaker_en": "Subaru"
+  },
+  "38": {
+    "text": "But, you don't know anything...",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Make a Case",
+        "quote": "...True, but another pair of eyes can't hurt. And I'm pretty sure I saw the thief's face!"
+      },
+      {
+        "i": 1,
+        "subject": "Insist",
+        "quote": "I don't know her name or where she's from, but I remember her face! I'd know her if I saw her."
+      }
+    ]
+  },
+  "39": {
+    "text": "You remember her face...? Really? I can trust you on that?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "40": {
+    "text": "Absolutely. I'm as sure of that as I am that I'm flat broke.",
+    "speaker_en": "Subaru"
+  },
+  "41": {
+    "text": "You're a strange one. Just so you know, I really can't give you anything in return.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "42": {
+    "text": "Don't worry about that. I'm the one who owes you. That's why I want to help.",
+    "speaker_en": "Subaru"
+  },
+  "43": {
+    "text": "I haven't done anything that needs thanking. Like I said, you already paid me for healing you.",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Use Feelings",
+        "quote": "I want to help you for my own sake!"
+      },
+      {
+        "i": 1,
+        "subject": "Use Logic",
+        "quote": "Come on, I owe you more than that! I paid for the healing. Saving me from those thugs was separate!"
+      }
+    ]
+  },
+  "44": {
+    "text": "For your... sake? You're making no sense... Why go to all this trouble for me?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "45": {
+    "text": "What's in it for me? Well... I've got it! One good deed a day!",
+    "speaker_en": "Subaru"
+  },
+  "46": {
+    "text": "One good deed a day?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "47": {
+    "text": "Do one good deed a day and it's straight to heaven when you die. Then it's eat, sleep, repeat forever!",
+    "speaker_en": "Subaru"
+  },
+  "48": {
+    "text": "So, I'm helping you for my own selfish reasons.",
+    "speaker_en": "Subaru"
+  },
+  "49": {
+    "text": "I don't think this kid means any harm. Why not take him at his word?",
+    "speaker_en": "Talking Kitten"
+  },
+  "50": {
+    "text": "...Alright. But really, I can't do anything in return.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "51": {
+    "text": "Ah, I really want to thank you. Don't worry, leave it to me!",
+    "speaker_en": "Subaru"
+  },
+  "52": {
+    "text": "Honestly... All right, what's your first move?",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Main Street",
+        "quote": "Let's find a busy street and ask as many people as we can."
+      },
+      {
+        "i": 1,
+        "subject": "Try a Tavern",
+        "quote": "Let's try a tavern or somewhere people trade information."
+      }
+    ]
+  },
+  "53": {
+    "text": "Ask around... Yeah, that makes sense. Let's head for the main street.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "54": {
+    "text": "All Subaru has to go on is the thief's face. He and the girl set out to find the stolen insignia..."
+  },
+  "55": {
+    "text": "—Capital main street, midday."
+  },
+  "56": {
+    "text": "Time to find that thief. She looked like she'd put all her stat points into evasion over attack.",
+    "speaker_en": "Subaru"
+  },
+  "57": {
+    "text": "She's probably younger than I am. Someone my age or younger might know her.",
+    "speaker_en": "Subaru"
+  },
+  "58": {
+    "text": "I think I should talk to a young man.",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Flashy Man",
+        "quote": "Excuse me! Got a second?"
+      },
+      {
+        "i": 1,
+        "subject": "Neat Dresser",
+        "quote": "Excuse me, I'm looking for someone..."
+      }
+    ]
+  },
+  "59": {
+    "text": "Hm? You talkin' to me? What is it, kid?",
+    "speaker_en": "Dapper Man"
+  },
+  "60": {
+    "text": "I'm looking for a girl. Short blond hair, comes up to my chin, cute little snaggletooth. Seen her?",
+    "speaker_en": "Subaru"
+  },
+  "62": {
+    "text": "Can't say I have. Someone that small's gonna be hard to spot in this crowd, though.",
+    "speaker_en": "Dapper Man"
+  },
+  "63": {
+    "text": "No luck. Let's take a break! The main street's too crowded. Guess people don't remember faces that well.",
+    "speaker_en": "Subaru"
+  },
+  "64": {
+    "text": "That's a tough one... Want to try somewhere else?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "65": {
+    "text": "Yeah. What about that broad street over there, just past the intersection?",
+    "speaker_en": "Subaru"
+  },
+  "66": {
+    "text": "Agreed.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "68": {
+    "text": "Hmm, a tavern might indeed give us some suspicious information...",
+    "speaker_en": "Talking Kitten"
+  },
+  "69": {
+    "text": "If you're taking my little girl somewhere like that, you can be her shield if anyone starts trouble.",
+    "speaker_en": "Talking Kitten"
+  },
+  "70": {
+    "text": "Subaru's memory is their only lead. They start looking, but he can speak the language without reading it..."
+  },
+  "71": {
+    "text": "—Capital street corner, midday."
+  },
+  "72": {
+    "text": "(What should I do?)",
+    "speaker_en": "Subaru"
+  },
+  "73": {
+    "text": "What's wrong? Weren't we looking for a tavern?",
+    "speaker_en": "Talking Kitten"
+  },
+  "74": {
+    "text": "Oh, yeah, I mean, uh...",
+    "speaker_en": "Subaru"
+  },
+  "75": {
+    "text": "(I can't read a word, so these signs are useless to me.)",
+    "speaker_en": "Subaru"
+  },
+  "76": {
+    "text": "Huh? Could it be that you can't read?",
+    "speaker_en": "Talking Kitten"
+  },
+  "77": {
+    "text": "N-n-no, of coursh I can!",
+    "speaker_en": "Subaru"
+  },
+  "78": {
+    "text": "Ah, yes! That sign is definitely for a tavern!",
+    "speaker_en": "Subaru"
+  },
+  "79": {
+    "text": "Excuse me!",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "Demi-humans only. Can't you read the sign out front?",
+    "speaker_en": "Beastman Customer",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Say Sorry",
+        "quote": "S-sorry, I didn't mean any harm."
+      },
+      {
+        "i": 1,
+        "subject": "Press On",
+        "quote": "Ah, sorry, my mistake! While I'm here, can I ask you something? I'm looking for something..."
+      }
+    ]
+  },
+  "81": {
+    "text": "You got that? Then get out!",
+    "speaker_en": "Beastman Customer"
+  },
+  "83": {
+    "text": "Watch out! The canal's right there—",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "84": {
+    "text": "Glub, glub, glub...",
+    "speaker_en": "Subaru"
+  },
+  "85": {
+    "text": "You got so startled you fell into the canal. You've got a real gift for slapstick!",
+    "speaker_en": "Talking Kitten",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Check Bag",
+        "quote": "Whoa, even my bag's soaked!"
+      },
+      {
+        "i": 1,
+        "subject": "Play It Off",
+        "quote": "I just felt like taking a dip..."
+      }
+    ]
+  },
+  "86": {
+    "text": "Was there anything in your bag that shouldn't get wet?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "87": {
+    "text": "No, I think it's fine. But I'd like to dry my clothes and belongings a bit.",
+    "speaker_en": "Subaru"
+  },
+  "88": {
+    "text": "Good idea. I'll ask around here while you do that.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "89": {
+    "text": "—Subaru fell in the canal and soaked his convenience store bag. To his relief, the contents were dry..."
+  },
+  "90": {
+    "text": "—Capital street corner, midday."
+  },
+  "91": {
+    "text": "No water... Nothing got in. That was close!",
+    "speaker_en": "Subaru"
+  },
+  "92": {
+    "text": "Hmm? Did I just hear something that sounded a little funny?",
+    "speaker_en": "Cat-Eared Girl"
+  },
+  "93": {
+    "text": "Fluffy ears! A tail just the right length! A catgirl has appeared!",
+    "speaker_en": "Subaru"
+  },
+  "94": {
+    "text": "Whoa, what's with the big reaction? Cat ears aren't exactly rare around here.",
+    "speaker_en": "Cat-Eared Girl"
+  },
+  "95": {
+    "text": "R-r-right, that's normal here. My bad. Don't mind me.",
+    "speaker_en": "Subaru"
+  },
+  "96": {
+    "text": "<i>Stare...</i>",
+    "speaker_en": "Cat-Eared Girl"
+  },
+  "97": {
+    "text": "Oh, what is it?",
+    "speaker_en": "Subaru"
+  },
+  "98": {
+    "text": "I've never seen one of those. It's safe, right?",
+    "speaker_en": "Cat-Eared Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Be Honest",
+        "quote": "Yeah. There's just food in there."
+      },
+      {
+        "i": 1,
+        "subject": "Startle Her",
+        "quote": "One good whack and it goes boom! ...What would you do if it really did explode?"
+      }
+    ]
+  },
+  "99": {
+    "text": "Hmm, that's weird. I've never seen a bag made of that stuff, even here in the capital.",
+    "speaker_en": "Cat-Eared Girl"
+  },
+  "100": {
+    "text": "Yep. I brought it from back home. It's, uh, special. You don't see these around here.",
+    "speaker_en": "Subaru"
+  },
+  "101": {
+    "text": "Special, huh? Is it really that rare?",
+    "speaker_en": "Cat-Eared Girl"
+  },
+  "102": {
+    "text": "Yep! It's light, tough, and it keeps your stuff dry in the rain. Neat little thing, huh?",
+    "speaker_en": "Subaru"
+  },
+  "103": {
+    "text": "I see. Your clothes and that bag had me a teensy bit worried. Looks like everything's fine, though!",
+    "speaker_en": "Cat-Eared Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Grumble",
+        "quote": "I know I've got a nasty glare, but being treated like I'm dangerous still stings."
+      },
+      {
+        "i": 1,
+        "subject": "Puff Up",
+        "quote": "You can count on me! I'm the picture of a perfectly ordinary citizen!"
+      }
+    ]
+  },
+  "104": {
+    "text": "Calling yourself an ordinary citizen is kinda suspicious... Oh, well.",
+    "speaker_en": "Cat-Eared Girl"
+  },
+  "105": {
+    "text": "See, I'm a knight. If I spot someone weird in the street, I've gotta check up on them.",
+    "speaker_en": "Cat-Eared Girl"
+  },
+  "106": {
+    "text": "Hey! Since when am I someone weird?!",
+    "speaker_en": "Subaru"
+  },
+  "107": {
+    "text": "...You're <i>sure</i> everything's okay?",
+    "speaker_en": "Ferris"
+  },
+  "108": {
+    "text": "I, Natsuki Subaru, swear to the heavens I haven't done a thing wrong!",
+    "speaker_en": "Subaru"
+  },
+  "109": {
+    "text": "Weird for sure... I guess you check out, though.",
+    "speaker_en": "Ferris"
+  },
+  "110": {
+    "text": "Well, okay then. Stay out of trouble, got it? See ya!",
+    "speaker_en": "Ferris"
+  },
+  "111": {
+    "text": "Ah, I'm sorry for worrying you!",
+    "speaker_en": "Subaru"
+  },
+  "112": {
+    "speaker_en": "Subaru"
+  },
+  "113": {
+    "text": "That cat-eared girl called herself Ferris. Who would've guessed she's a knight? Looks can be deceiving.",
+    "speaker_en": "Subaru"
+  },
+  "114": {
+    "text": "None of my business, anyway. Better get back, quick!",
+    "speaker_en": "Subaru"
+  },
+  "115": {
+    "text": "—Subaru and the silver-haired girl scour the city for the insignia thief. They end up exhausted, with no leads..."
+  },
+  "116": {
+    "text": "—Capital main street, midday."
+  },
+  "117": {
+    "text": "I know I talked big before, but isn't this city a little too big to find anything?",
+    "speaker_en": "Subaru"
+  },
+  "118": {
+    "text": "It's the capital of Lugunica. Of course it's big and crowded.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "119": {
+    "text": "Wait... Did you really have no idea where you were? Um...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "120": {
+    "text": "Come to think of it, we don't know each other's names yet. Want to do introductions?",
+    "speaker_en": "Talking Kitten"
+  },
+  "121": {
+    "text": "Right, that's a good idea. Let me introduce myself first!",
+    "speaker_en": "Subaru"
+  },
+  "122": {
+    "text": "I'm Natsuki Subaru! The world's most clueless, indestructible, and penniless man! Nice to meet you!",
+    "speaker_en": "Subaru"
+  },
+  "123": {
+    "text": "Sounds like you're doomed already. Anyway, I'm Puck. Nice to meet you!",
+    "speaker_en": "Talking Kitten"
+  },
+  "124": {
+    "text": "You talk to spirits so casually. That's unusual. So's your name, and your black hair and eyes...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "125": {
+    "text": "And your clothes are well made, but I've never seen that cut before. Where are you from?",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Stock Reply",
+        "quote": "Going by how these stories usually go, I'm from a small island nation in the east."
+      },
+      {
+        "i": 1,
+        "subject": "Be Honest",
+        "quote": "I'm a traveler. I just kind of ended up here."
+      }
+    ]
+  },
+  "126": {
+    "text": "So you <i>are</i> a traveler. Still...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "127": {
+    "text": "You don't know where you are, you have no money, you can't read, and you've got nobody to turn to.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "128": {
+    "text": "You might be in more trouble than I am... Um, Subaru, was it?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "129": {
+    "text": "Huh? Oh, yep, that's me.",
+    "speaker_en": "Subaru"
+  },
+  "130": {
+    "text": "Say, now that I get a good look at you, Subaru, it looks like you work out a lot.",
+    "speaker_en": "Puck"
+  },
+  "131": {
+    "text": "Those muscles don't look like they came from manual labor. Are you from a well-to-do family, Subaru?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "132": {
+    "text": "Your fingers, too. They're so smooth. These aren't the hands of someone who has to work for a living.",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Tease Her",
+        "quote": "Uh, h-hey, wait... If you keep touching me like that, my heart's gonna start racing..."
+      },
+      {
+        "i": 1,
+        "subject": "Be Modest",
+        "quote": "No, really, I'm from an ordinary middle-class family..."
+      }
+    ]
+  },
+  "133": {
+    "text": "An ordinary middle-class family...? Really? I guessed wrong again...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "134": {
+    "text": "Hey, don't feel bad. You didn't say anything wrong.",
+    "speaker_en": "Subaru"
+  },
+  "135": {
+    "text": "S-speaking of names, I got your cat's, but I still haven't heard yours.",
+    "speaker_en": "Subaru"
+  },
+  "136": {
+    "text": "My name?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "137": {
+    "text": "That's right.",
+    "speaker_en": "Subaru"
+  },
+  "138": {
+    "text": "I am—",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "139": {
+    "text": "Satella.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "140": {
+    "text": "Oh?",
+    "speaker_en": "Subaru"
+  },
+  "141": {
+    "text": "I don't have a family name. Just call me Satella.",
+    "speaker_en": "Satella"
+  },
+  "142": {
+    "text": "Satella, huh? Yeah! That's a great name!",
+    "speaker_en": "Subaru"
+  },
+  "143": {
+    "text": "Huh...?",
+    "speaker_en": "Satella"
+  },
+  "144": {
+    "text": "You've got awful taste...",
+    "speaker_en": "Puck"
+  },
+  "145": {
+    "text": "What's wrong?",
+    "speaker_en": "Subaru"
+  },
+  "146": {
+    "text": "No, it's just... I was a bit surprised.",
+    "speaker_en": "Satella"
+  },
+  "147": {
+    "text": "Huh? Did I say something that would surprise you?",
+    "speaker_en": "Subaru"
+  },
+  "148": {
+    "text": "Don't worry about it. It's nothing major.",
+    "speaker_en": "Satella"
+  },
+  "150": {
+    "text": "Got it... Shall we get back to asking around, then?",
+    "speaker_en": "Subaru"
+  },
+  "151": {
+    "text": "Yes, let's do that.",
+    "speaker_en": "Satella"
+  },
+  "152": {
+    "text": "Huh? I only touched your hand. You're a strange one.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "153": {
+    "text": "Lugunica's the easternmost country on the map. There isn't anything east of here...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "154": {
+    "text": "Seriously?! So this is the far east?! Zipangu?!",
+    "speaker_en": "Subaru"
+  },
+  "155": {
+    "text": "\"Shocked\"...? I don't really get it, but sorry for doubting you.",
+    "speaker_en": "Cat-Eared Girl"
+  },
+  "156": {
+    "text": "W-why would you carry something so dangerrrous?! ...Just kidding. It's a little unusual, that's all.",
+    "speaker_en": "Cat-Eared Girl"
+  },
+  "157": {
+    "text": "Uh... It looked like you just fell in...?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "158": {
+    "text": "Ugh... I look like such an idiot...",
+    "speaker_en": "Subaru"
+  },
+  "159": {
+    "text": "Okay, I get it now. You can't read, can you?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "160": {
+    "text": "Looking for something? Sorry, pal, try somewhere else!",
+    "speaker_en": "Beastman Customer"
+  },
+  "161": {
+    "text": "Looking for someone? I'd ask for details, but I'm busy. The guards at the guard post should be able to help.",
+    "speaker_en": "Well-Dressed Man"
+  },
+  "162": {
+    "text": "Hey, wait up... Come on, you could at least stop walking.",
+    "speaker_en": "Subaru"
+  },
+  "163": {
+    "text": "Uh... Put it that way and... But why? I told you I'd already counted that as payment...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "164": {
+    "text": "You sure are pushy... Still, \"probably\" doesn't give me much to go on...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "165": {
+    "text": "Ah, that came out wrong. Sorry. I swear on everything under heaven I saw the thief's face.",
+    "speaker_en": "Subaru"
+  },
+  "166": {
+    "text": "...Ah, that...?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "167": {
+    "text": "Oh, you heard that? Your wounds are all healed, though, right? For the record, I didn't say a word.",
+    "speaker_en": "Talking Kitten"
+  },
+  "168": {
+    "text": "Aw, what a cold reaction.",
+    "speaker_en": "Talking Kitten"
+  },
+  "169": {
+    "text": "Puck, are you done?",
+    "speaker_en": "Silver-Haired Girl"
+  }
+}

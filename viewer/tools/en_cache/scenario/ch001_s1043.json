@@ -1,0 +1,557 @@
+{
+  "1": {
+    "text": "A barrage of icicles sent up a white cloud. Who would prevail: the mighty spirit Puck or the deadly Elsa...?"
+  },
+  "2": {
+    "text": "—Loot House, Evening"
+  },
+  "3": {
+    "text": "Did that get her?!",
+    "speaker_en": "Old Man Rom"
+  },
+  "4": {
+    "text": "Don't jinx it, old man!",
+    "speaker_en": "Subaru"
+  },
+  "5": {
+    "text": "...It pays to be prepared. I hated how heavy it was, but I'm glad I wore it.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "The Weight",
+        "quote": "Wait, is this the part where you take off the heavy coat and get way faster?!"
+      },
+      {
+        "i": 1,
+        "subject": "The Cloak",
+        "quote": "Even a bulletproof vest can't do that! It didn't even look like it had steel plates in it!"
+      }
+    ]
+  },
+  "6": {
+    "text": "That would be interesting too, but the reality is much simpler.",
+    "speaker_en": "Elsa"
+  },
+  "7": {
+    "text": "My cloak had a spell woven into it. It can repel magic once. That saved my life.",
+    "speaker_en": "Elsa"
+  },
+  "8": {
+    "text": "Look out, Sate—!",
+    "speaker_en": "Subaru"
+  },
+  "9": {
+    "text": "Don't underestimate a spirit arts user. We're scary when we're on the other side.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "10": {
+    "text": "She's used to fighting, isn't she? And here I thought she was a young lady.",
+    "speaker_en": "Puck"
+  },
+  "11": {
+    "text": "My, how long it's been since I was treated like a young lady.",
+    "speaker_en": "Elsa"
+  },
+  "12": {
+    "text": "From where I'm sitting, just about everyone is a baby.",
+    "speaker_en": "Puck"
+  },
+  "13": {
+    "text": "Still, you're so strong it's almost a pity.",
+    "speaker_en": "Puck"
+  },
+  "14": {
+    "text": "To be praised by a spirit is quite an honor.",
+    "speaker_en": "Elsa"
+  },
+  "15": {
+    "text": "We've got the upper hand, and Elsa is entirely on the defensive...!",
+    "speaker_en": "Subaru"
+  },
+  "16": {
+    "text": "If we drag this out into a war of attrition, can't we somehow win...?",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "text": "No, the question is how much longer the spirit can remain manifested...",
+    "speaker_en": "Old Man Rom",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Watch the Time",
+        "quote": "...Is it almost five already?!"
+      },
+      {
+        "i": 1,
+        "subject": "Pray",
+        "quote": "Come on, Puck. Just this once, please hold out a bit longer!"
+      }
+    ]
+  },
+  "18": {
+    "text": "My, things were just getting fun, how cold of you.",
+    "speaker_en": "Elsa"
+  },
+  "19": {
+    "text": "It's tough being a popular guy. The girls won't even let me sleep.",
+    "speaker_en": "Puck"
+  },
+  "20": {
+    "text": "But hey, staying up late is bad for your skin, so let's bring this to a close—",
+    "speaker_en": "Puck"
+  },
+  "21": {
+    "text": "Oh? I can't move?",
+    "speaker_en": "Elsa"
+  },
+  "22": {
+    "text": "—My feet are frozen.",
+    "speaker_en": "Elsa"
+  },
+  "23": {
+    "text": "You didn't think I'd scattered all that ice for nothing, did mew?",
+    "speaker_en": "Puck"
+  },
+  "24": {
+    "text": "I suppose I've been had?",
+    "speaker_en": "Elsa"
+  },
+  "25": {
+    "text": "Good night.",
+    "speaker_en": "Puck"
+  },
+  "26": {
+    "text": "Ah, how wonderful. I thought I was going to die...",
+    "speaker_en": "Elsa"
+  },
+  "27": {
+    "text": "She cut off the soles of her own feet to escape!",
+    "speaker_en": "Old Man Rom"
+  },
+  "28": {
+    "text": "...I can't say I like seeing you do that, young lady. It must hurt an awful lot.",
+    "speaker_en": "Puck"
+  },
+  "29": {
+    "text": "Yes, well. It hurts. But it's wonderful. It makes me feel alive. Besides...",
+    "speaker_en": "Elsa"
+  },
+  "30": {
+    "text": "And now I have ice shoes. They're a little awkward, but they'll do.",
+    "speaker_en": "Elsa"
+  },
+  "31": {
+    "text": "...She's going that far? That's just insane.",
+    "speaker_en": "Subaru"
+  },
+  "32": {
+    "text": "Puck, can you keep going?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "33": {
+    "text": "Sorry, I'm really sleepy. I underestimated her. I'm out of mana... I'm fading...",
+    "speaker_en": "Puck"
+  },
+  "34": {
+    "text": "I'll handle things from here, so just rest. Thank you.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "35": {
+    "text": "If anything happens, I'll honor our contract. If you have to, use your own Od to call me.",
+    "speaker_en": "Puck"
+  },
+  "36": {
+    "text": "...You're leaving? That is terribly disappointing...",
+    "speaker_en": "Elsa"
+  },
+  "37": {
+    "text": "Subaru panicked as Puck faded. Even after cutting off her own soles, Elsa didn't let up on the silver-haired girl..."
+  },
+  "38": {
+    "text": "—Loot House, Evening"
+  },
+  "39": {
+    "text": "—Ugh.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "40": {
+    "text": "...It's about time I stopped just watching from the sidelines.",
+    "speaker_en": "Old Man Rom",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Advise Rom",
+        "quote": "Don't let your guard down, Old Man Rom! She's tough!"
+      },
+      {
+        "i": 1,
+        "subject": "Warn Rom",
+        "quote": "Don't do it, Old Man Rom! You're no match for her! She'll kill you!"
+      }
+    ]
+  },
+  "41": {
+    "text": "One look tells the tale! I don't take her for an easy opponent either!",
+    "speaker_en": "Old Man Rom"
+  },
+  "42": {
+    "text": "My, isn't cutting in rather unrefined?",
+    "speaker_en": "Elsa"
+  },
+  "43": {
+    "text": "I'm still here, you know! You don't have time to be looking away!",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Warn Her",
+        "quote": "Puck's gone! Don't do anything reckless!"
+      },
+      {
+        "i": 1,
+        "subject": "Encourage Her",
+        "quote": "You've got this! With your magic, you'll win for sure!"
+      }
+    ]
+  },
+  "44": {
+    "text": "That's my line! You're the one who shouldn't be doing such reckless things!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "45": {
+    "text": "How much can you do now that your spirit's gone, I wonder?",
+    "speaker_en": "Elsa"
+  },
+  "46": {
+    "text": "Come at me, as many of you as you like. Won't you entertain me at least a little?",
+    "speaker_en": "Elsa"
+  },
+  "47": {
+    "text": "—Eat this!",
+    "speaker_en": "Old Man Rom"
+  },
+  "48": {
+    "text": "What in the world is that?!",
+    "speaker_en": "Old Man Rom"
+  },
+  "49": {
+    "text": "Hehe. You're so strong I could perch right on your weapon.",
+    "speaker_en": "Elsa"
+  },
+  "51": {
+    "text": "Gwah...!",
+    "speaker_en": "Old Man Rom"
+  },
+  "52": {
+    "text": "Old Man Rom—!",
+    "speaker_en": "Felt"
+  },
+  "53": {
+    "text": "Naughty girl...",
+    "speaker_en": "Elsa"
+  },
+  "54": {
+    "text": "—!",
+    "speaker_en": "Felt"
+  },
+  "55": {
+    "text": "...You weren't ready to fight, and you don't have the strength for it. You should've curled up in a corner...",
+    "speaker_en": "Elsa"
+  },
+  "56": {
+    "text": "...Damn it! We can't touch her. Is she really going to kill us again...?",
+    "speaker_en": "Subaru"
+  },
+  "57": {
+    "text": "No, I don't want to go through agony like that again. I don't want to die...",
+    "speaker_en": "Subaru"
+  },
+  "58": {
+    "text": "...As long as I'm still alive, I've gotta fight with everything I've got!",
+    "speaker_en": "Subaru"
+  },
+  "59": {
+    "speaker_en": "Felt"
+  },
+  "60": {
+    "text": "Hehe.",
+    "speaker_en": "Elsa"
+  },
+  "61": {
+    "text": "Hyaaaaaah!",
+    "speaker_en": "Subaru"
+  },
+  "62": {
+    "text": "Felt, are you okay!?",
+    "speaker_en": "Subaru"
+  },
+  "63": {
+    "text": "—Why...",
+    "speaker_en": "Felt"
+  },
+  "64": {
+    "text": "Listen to me, alright, Felt? I'm going to buy some time.",
+    "speaker_en": "Subaru"
+  },
+  "65": {
+    "text": "I'll make an opening. When I do, run as fast as you can.",
+    "speaker_en": "Subaru"
+  },
+  "66": {
+    "text": "What kind of nonsense is that? You want me to turn tail and run away!?",
+    "speaker_en": "Felt"
+  },
+  "67": {
+    "text": "You're probably the youngest here. Of course we'd do whatever gives you the best shot at living. Of course we would!",
+    "speaker_en": "Subaru"
+  },
+  "68": {
+    "text": "What is this? Are you kidding me? You were shaking in your boots just a second ago!",
+    "speaker_en": "Felt"
+  },
+  "69": {
+    "text": "That was then! This is now! I'm not shaking anymore, so we're good!",
+    "speaker_en": "Subaru"
+  },
+  "70": {
+    "text": "Hraaaaaaah!",
+    "speaker_en": "Subaru"
+  },
+  "71": {
+    "speaker_en": "Elsa"
+  },
+  "72": {
+    "text": "Now! Go, Felt—!",
+    "speaker_en": "Subaru"
+  },
+  "73": {
+    "text": "Do you really think I'll let her go?",
+    "speaker_en": "Elsa"
+  },
+  "74": {
+    "text": "I'd sure appreciate it if you did! Take this!",
+    "speaker_en": "Subaru"
+  },
+  "75": {
+    "speaker_en": "Elsa"
+  },
+  "76": {
+    "text": "Subaru managed to get Felt out of the fight. Now he had to keep Elsa looking his way while Felt ran..."
+  },
+  "77": {
+    "text": "—Loot House, Night"
+  },
+  "78": {
+    "text": "I'm amazing! Ow, my toes hurt more than I thought they would... Oof?!",
+    "speaker_en": "Subaru"
+  },
+  "79": {
+    "text": "For once, I found myself feeling slightly annoyed.",
+    "speaker_en": "Elsa"
+  },
+  "80": {
+    "text": "Serves you right! I managed to let one of them get away clean...!",
+    "speaker_en": "Subaru"
+  },
+  "81": {
+    "text": "Fine then, I'll play along. But make sure you keep this dance entertaining.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Joke About It",
+        "quote": "You sure you wanna dance with me? Nobody taught me how. I'll step all over your feet."
+      },
+      {
+        "i": 1,
+        "subject": "Refuse",
+        "quote": "I'm not playing by your rules!"
+      }
+    ]
+  },
+  "82": {
+    "text": "Hehe. I'll give you credit for your nerve.",
+    "speaker_en": "Elsa"
+  },
+  "83": {
+    "text": "Don't forget about me, either!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "84": {
+    "text": "I'm getting a little bored of these games. Have you got anything else to entertain me with?",
+    "speaker_en": "Elsa"
+  },
+  "85": {
+    "text": "If you've got some secret ultimate power, now's the time to use it, you know?",
+    "speaker_en": "Subaru"
+  },
+  "86": {
+    "text": "...I've got one last trick, but if I use it, I'll be the only one left.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "87": {
+    "text": "No self-destruct moves. Okay, damn it. Please don't do anything hasty, all right?",
+    "speaker_en": "Subaru"
+  },
+  "88": {
+    "text": "I won't. Not while you're still...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "89": {
+    "text": "...trying so hard.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "90": {
+    "speaker_en": "Subaru"
+  },
+  "91": {
+    "text": "...I didn't see anything just now.",
+    "speaker_en": "Subaru"
+  },
+  "92": {
+    "text": "Eh...?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "93": {
+    "text": "Forget that whole exchange. All of it! I finally remembered why I'm here!",
+    "speaker_en": "Subaru"
+  },
+  "94": {
+    "text": "Bring it on, damn it! There's no way I'm letting you use that trump card!",
+    "speaker_en": "Subaru"
+  },
+  "95": {
+    "text": "I'm gonna send you flying and get a happy ending!",
+    "speaker_en": "Subaru"
+  },
+  "96": {
+    "text": "...You seem to have energy to spare.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Play Along",
+        "quote": "I've got brains to spare, too!"
+      },
+      {
+        "i": 1,
+        "subject": "Show Off",
+        "quote": "This is the climax! I've got a whole new head of steam!"
+      }
+    ]
+  },
+  "97": {
+    "text": "Your wits might be sharp, but your movements are sloppy.",
+    "speaker_en": "Elsa"
+  },
+  "98": {
+    "text": "You spider woman...!",
+    "speaker_en": "Subaru"
+  },
+  "99": {
+    "text": "What a pity, but you have no chance of winning at all, you know?",
+    "speaker_en": "Elsa"
+  },
+  "100": {
+    "text": "You spider woman...!",
+    "speaker_en": "Subaru"
+  },
+  "101": {
+    "text": "Though there is no doubt you'll end up snared in my threads.",
+    "speaker_en": "Elsa"
+  },
+  "102": {
+    "text": "Look out!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "103": {
+    "text": "An ice shield! Thanks for the save!",
+    "speaker_en": "Subaru"
+  },
+  "104": {
+    "text": "I'm not good at making it appear right where I want it! I almost made an ice statue!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "105": {
+    "text": "Of her, not me, right?!",
+    "speaker_en": "Subaru"
+  },
+  "106": {
+    "text": "These gnats are getting on my nerves. Time to end this, I think.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Distract",
+        "quote": "Hey, hey, over here! Take good aim, okay?"
+      },
+      {
+        "i": 1,
+        "subject": "Taunt",
+        "quote": "Don't look down on us little bugs. One sting and you'll break out in a rash!"
+      }
+    ]
+  },
+  "107": {
+    "text": "Planning to shield the girl, are you? How chummy.",
+    "speaker_en": "Elsa"
+  },
+  "108": {
+    "text": "Ow, damn it! How about this?! Here comes the club! Fooled you! Roundhouse kick!",
+    "speaker_en": "Subaru"
+  },
+  "109": {
+    "text": "Gotcha.",
+    "speaker_en": "Elsa"
+  },
+  "110": {
+    "text": "Guh...",
+    "speaker_en": "Subaru"
+  },
+  "111": {
+    "text": "Hehe.",
+    "speaker_en": "Elsa"
+  },
+  "112": {
+    "text": "!!",
+    "speaker_en": "Subaru"
+  },
+  "113": {
+    "text": "That's far enough."
+  },
+  "115": {
+    "text": "You certainly have a way with words.",
+    "speaker_en": "Elsa"
+  },
+  "116": {
+    "text": "How cold of you. That's fine, though.",
+    "speaker_en": "Elsa"
+  },
+  "117": {
+    "text": "I have no idea why you believe in me, but... yes! I'll find a way to win!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "118": {
+    "text": "Don't underestimate a giant. She's tired too, and now's our chance!",
+    "speaker_en": "Old Man Rom"
+  },
+  "119": {
+    "text": "Yes, we still need more, more.",
+    "speaker_en": "Elsa"
+  },
+  "120": {
+    "text": "There aren't any steel plates in it, by the way—",
+    "speaker_en": "Elsa"
+  },
+  "36436": {
+    "speaker_en": "Elsa"
+  },
+  "62734": {
+    "speaker_en": "Elsa"
+  },
+  "17359": {
+    "text": "!!",
+    "speaker_en": "Felt"
+  }
+}

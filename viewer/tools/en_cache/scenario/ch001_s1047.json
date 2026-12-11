@@ -1,0 +1,809 @@
+{
+  "1": {
+    "text": "Subaru tried to get ahead of things by dealing with Felt directly. He ended up at the loot house anyway..."
+  },
+  "2": {
+    "text": "—Loot House, Evening"
+  },
+  "3": {
+    "text": "Hmm, this is... I see...",
+    "speaker_en": "Old Man Rom"
+  },
+  "4": {
+    "text": "Indeed, this Metia is easily worth twenty holy gold coins.",
+    "speaker_en": "Old Man Rom"
+  },
+  "5": {
+    "text": "For real?!",
+    "speaker_en": "Felt"
+  },
+  "6": {
+    "text": "Well, would you look at that, it was the real deal! That makes you a rich man, kid!",
+    "speaker_en": "Ricardo"
+  },
+  "7": {
+    "text": "Say, kid, need any help with anything? I'm completely free starting tomorrow.",
+    "speaker_en": "Ricardo"
+  },
+  "8": {
+    "text": "Don't cozy up to me so shamelessly! Adults are so corrupt!",
+    "speaker_en": "Subaru"
+  },
+  "9": {
+    "text": "Hey, hey! How many hamburbers can you buy for twenty gold coins?",
+    "speaker_en": "Mimi"
+  },
+  "10": {
+    "text": "Oh, loads and loads, little buddy. You could buy a mountain of 'em.",
+    "speaker_en": "Ricardo"
+  },
+  "11": {
+    "text": "Loads! A whole mountain! <i>Slurp...</i>",
+    "speaker_en": "Mimi"
+  },
+  "12": {
+    "text": "You two are so easy to read... Is this what money does to people?",
+    "speaker_en": "Subaru"
+  },
+  "13": {
+    "text": "While you're busy being tragic, what's it to be, Felt?",
+    "speaker_en": "Old Man Rom"
+  },
+  "14": {
+    "text": "You showed up with way more people than I heard, so you caught me off guard at first...",
+    "speaker_en": "Old Man Rom"
+  },
+  "15": {
+    "text": "Yeah, sorry about that, Old Man Rom. And sorry I doubted you, pal. I figured you were pulling a scam.",
+    "speaker_en": "Felt"
+  },
+  "16": {
+    "text": "I really didn't need to know you thought that. So? Will you hand over the insignia?",
+    "speaker_en": "Subaru"
+  },
+  "17": {
+    "text": "About that. Someone paid me to swipe this insignia. So there's already a client who wants it.",
+    "speaker_en": "Felt"
+  },
+  "18": {
+    "text": "Whether you get your hands on it depends on what she does.",
+    "speaker_en": "Felt"
+  },
+  "19": {
+    "text": "What the other buyer... What she does...?",
+    "speaker_en": "Subaru"
+  },
+  "20": {
+    "text": "--What?!",
+    "speaker_en": "Subaru"
+  },
+  "21": {
+    "text": "Hm, there's no password. Who the blazes could be visiting?",
+    "speaker_en": "Old Man Rom"
+  },
+  "22": {
+    "text": "Probably my client. Your rival for the insignia. Better be ready to go up against her.",
+    "speaker_en": "Felt"
+  },
+  "23": {
+    "text": "Mimi, Ricardo. I need a favor.",
+    "speaker_en": "Subaru"
+  },
+  "24": {
+    "text": "Huh?",
+    "speaker_en": "Mimi"
+  },
+  "25": {
+    "text": "...What's up, kid? You've been on edge since we got here. This is what you really came for, huh?",
+    "speaker_en": "Ricardo"
+  },
+  "26": {
+    "speaker_en": "Subaru"
+  },
+  "27": {
+    "text": "Ah, why not? We're already this deep. Wouldn't feel right to back out now.",
+    "speaker_en": "Ricardo"
+  },
+  "28": {
+    "text": "Mimi too! Mimi can help! Payback for the sorn coup, a hundred times over!",
+    "speaker_en": "Mimi"
+  },
+  "29": {
+    "text": "...I can always count on you. I might not have any more corn soup snacks, but I'll pay you back a hundredfold!",
+    "speaker_en": "Subaru"
+  },
+  "30": {
+    "text": "My bad, my bad. Turns out it was my customer after all.",
+    "speaker_en": "Felt"
+  },
+  "31": {
+    "text": "My, there are quite a few people here, aren't there?",
+    "speaker_en": "Elsa"
+  },
+  "32": {
+    "text": "There you are, Elsa...!",
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "Subaru tried to wrap up the deal with Felt as soon as they got to the loot house. Then Elsa arrived..."
+  },
+  "34": {
+    "text": "—Loot House, Evening"
+  },
+  "35": {
+    "text": "Well now, aren't you a sight! You give our lady a run for her money.",
+    "speaker_en": "Ricardo"
+  },
+  "36": {
+    "text": "You flatter me. Thank you. All the same...",
+    "speaker_en": "Elsa"
+  },
+  "37": {
+    "text": "There are an awful lot of outsiders here, aren't there?",
+    "speaker_en": "Elsa"
+  },
+  "38": {
+    "text": "People like us gotta be smart. We can't afford to get cheated out of what we're owed.",
+    "speaker_en": "Felt"
+  },
+  "39": {
+    "text": "Ah, I see. I can understand that.\nBut, still, I'm curious about...",
+    "speaker_en": "Elsa"
+  },
+  "40": {
+    "text": "Hey, you over there.",
+    "speaker_en": "Elsa"
+  },
+  "41": {
+    "text": "...Me?",
+    "speaker_en": "Subaru"
+  },
+  "42": {
+    "text": "Yes, you. Can I ask you something?",
+    "speaker_en": "Elsa"
+  },
+  "43": {
+    "text": "...Wh-What is it?",
+    "speaker_en": "Subaru"
+  },
+  "44": {
+    "text": "It's a simple question.",
+    "speaker_en": "Elsa"
+  },
+  "45": {
+    "speaker_en": "Subaru"
+  },
+  "46": {
+    "text": "Why do you hate me so much?",
+    "speaker_en": "Elsa"
+  },
+  "47": {
+    "text": "—What!?",
+    "speaker_en": "Subaru"
+  },
+  "48": {
+    "text": "Ah, that look confirms it. You're mixed up in this.",
+    "speaker_en": "Elsa"
+  },
+  "49": {
+    "text": "—What!?\nYou fool! Why are you standing there like that!?",
+    "speaker_en": "Felt"
+  },
+  "50": {
+    "text": "Whoa!?",
+    "speaker_en": "Subaru"
+  },
+  "51": {
+    "text": "S-Sorry, thanks for the—",
+    "speaker_en": "Subaru"
+  },
+  "52": {
+    "text": "Oh, I'm not finished yet.",
+    "speaker_en": "Elsa"
+  },
+  "53": {
+    "text": "Hey, lady! No doing that!",
+    "speaker_en": "Mimi"
+  },
+  "54": {
+    "text": "Oh… You're the one who just…",
+    "speaker_en": "Elsa"
+  },
+  "55": {
+    "text": "The guy and Felt promised Mimi hamburbers! Mimi can't let you slice 'em up before that!",
+    "speaker_en": "Mimi"
+  },
+  "56": {
+    "text": "Mimi, you...",
+    "speaker_en": "Felt"
+  },
+  "57": {
+    "text": "And from here on out, you'll be fighting us!",
+    "speaker_en": "Ricardo"
+  },
+  "58": {
+    "text": "—Nice. Rough and passionate.",
+    "speaker_en": "Elsa"
+  },
+  "59": {
+    "text": "I'll burn you to a crisp, lady!",
+    "speaker_en": "Ricardo"
+  },
+  "60": {
+    "text": "Ricardo roared. Elsa laughed. Cleaver and dagger flashed as the fight began."
+  },
+  "61": {
+    "text": "Damn it! What the hell is going on?!",
+    "speaker_en": "Felt"
+  },
+  "62": {
+    "text": "Elsa... She was planning to do this from the start.",
+    "speaker_en": "Subaru"
+  },
+  "63": {
+    "text": "Felt, you've been played.",
+    "speaker_en": "Subaru"
+  },
+  "64": {
+    "text": "Me? Damn that woman in black...!",
+    "speaker_en": "Felt"
+  },
+  "65": {
+    "text": "Felt and the rest of you, run! This is a job for Mimi and the boss!",
+    "speaker_en": "Mimi"
+  },
+  "66": {
+    "text": "What?! You want me to run away like a coward...?",
+    "speaker_en": "Felt"
+  },
+  "67": {
+    "text": "She's right, Felt. Do as the little cat girl says.",
+    "speaker_en": "Old Man Rom"
+  },
+  "68": {
+    "text": "We'd only get in the way here. Best thing we can do is run.",
+    "speaker_en": "Old Man Rom"
+  },
+  "69": {
+    "text": "Maybe that's true…!\nAh, damn it! Shit!",
+    "speaker_en": "Felt"
+  },
+  "70": {
+    "text": "Hey, Mimi!",
+    "speaker_en": "Felt"
+  },
+  "71": {
+    "text": "Huh? What's up?",
+    "speaker_en": "Mimi"
+  },
+  "72": {
+    "text": "Hamburbers! We're getting them together, right?!",
+    "speaker_en": "Felt"
+  },
+  "73": {
+    "text": "We're gonna clean out that wallet, so be ready! Don't you dare die before then!",
+    "speaker_en": "Felt"
+  },
+  "74": {
+    "text": "Yeah! We'll make the boss's money go poof!",
+    "speaker_en": "Mimi"
+  },
+  "75": {
+    "text": "Good, we got them to run.\nNow…",
+    "speaker_en": "Subaru"
+  },
+  "76": {
+    "text": "What's so good about it?! Why'd you stay, kid? Get out of here. You're in the way!",
+    "speaker_en": "Ricardo"
+  },
+  "77": {
+    "text": "My, do you think I'll still let you get away?",
+    "speaker_en": "Elsa"
+  },
+  "78": {
+    "text": "Figured you'd say that! Damn it, Mimi! Keep the kid safe!",
+    "speaker_en": "Ricardo"
+  },
+  "79": {
+    "text": "Got it!",
+    "speaker_en": "Mimi"
+  },
+  "80": {
+    "text": "Relax, you two. I didn't stay behind just to get in the way.",
+    "speaker_en": "Subaru"
+  },
+  "81": {
+    "text": "I'm planning to empty Ricardo's wallet too!",
+    "speaker_en": "Subaru"
+  },
+  "82": {
+    "text": "Stop being such a pest!!",
+    "speaker_en": "Ricardo"
+  },
+  "83": {
+    "text": "Felt and Old Man Rom got away. Now Subaru had to face Elsa in a fight for his life..."
+  },
+  "84": {
+    "text": "—Loot House, Evening"
+  },
+  "85": {
+    "text": "What delightful children. I bet you'd look lovely laid out side by side!",
+    "speaker_en": "Elsa"
+  },
+  "86": {
+    "text": "You're one scary lady! I'm not listening to another word of that!",
+    "speaker_en": "Ricardo"
+  },
+  "87": {
+    "text": "They traded quips even as they struck to kill."
+  },
+  "88": {
+    "text": "Their blows were too fast for an untrained eye. Only fighters on their level could keep up."
+  },
+  "89": {
+    "text": "Wonderful! You've kept up with me this whole time. You're worth dancing with!",
+    "speaker_en": "Elsa"
+  },
+  "90": {
+    "text": "What are you so happy about?! You're one creepy lady!",
+    "speaker_en": "Ricardo"
+  },
+  "91": {
+    "text": "——Hmph!!",
+    "speaker_en": "Elsa"
+  },
+  "92": {
+    "text": "Don't say such unkind things.\nI'm very happy to be able to fight someone like you.",
+    "speaker_en": "Elsa"
+  },
+  "93": {
+    "text": "The deal is ruined, but I'm grateful for it.",
+    "speaker_en": "Elsa"
+  },
+  "94": {
+    "text": "I can understand why it's fun to fight a strong opponent, I suppose!",
+    "speaker_en": "Ricardo"
+  },
+  "95": {
+    "text": "But the fighting's only half the fun for you, isn't it?",
+    "speaker_en": "Ricardo"
+  },
+  "96": {
+    "text": "Oh? You understand?",
+    "speaker_en": "Elsa"
+  },
+  "97": {
+    "text": "I understand enough to wish I didn't!",
+    "speaker_en": "Ricardo"
+  },
+  "98": {
+    "speaker_en": "Subaru"
+  },
+  "99": {
+    "text": "Hey, don't go too far forward! You'll get in the boss's way!",
+    "speaker_en": "Mimi"
+  },
+  "100": {
+    "text": "I know. I'm not gonna do anything stupid. But I didn't stay to be dead weight, either.",
+    "speaker_en": "Subaru"
+  },
+  "101": {
+    "text": "Hm~?",
+    "speaker_en": "Mimi"
+  },
+  "102": {
+    "text": "More, give me more. Come on, show me your true strength.",
+    "speaker_en": "Elsa"
+  },
+  "103": {
+    "text": "You don't even have to ask, I'll show ya right now!",
+    "speaker_en": "Ricardo"
+  },
+  "104": {
+    "text": "With a roar, Ricardo swept his cleaver in a wide arc and jumped back. Just like last time."
+  },
+  "105": {
+    "text": "Which meant—"
+  },
+  "106": {
+    "text": "Give 'em hell, Mimi! It's your time to shine!",
+    "speaker_en": "Ricardo"
+  },
+  "107": {
+    "text": "Hiyah!",
+    "speaker_en": "Mimi"
+  },
+  "108": {
+    "text": "Ghk?!",
+    "speaker_en": "Elsa"
+  },
+  "109": {
+    "text": "White light swallowed Elsa. She couldn't dodge it in time. It should have blown her to pieces..."
+  },
+  "110": {
+    "text": "Phew, what a tough opponent. But with this--",
+    "speaker_en": "Ricardo"
+  },
+  "111": {
+    "text": "Not yet! It's not over yet!",
+    "speaker_en": "Subaru"
+  },
+  "112": {
+    "text": "Boss!",
+    "speaker_en": "Mimi"
+  },
+  "113": {
+    "text": "Whoa?!",
+    "speaker_en": "Ricardo"
+  },
+  "114": {
+    "text": "...How did you know?",
+    "speaker_en": "Elsa"
+  },
+  "115": {
+    "text": "Like I'd tell you. Trade secret. I also know that trick of yours only works once.",
+    "speaker_en": "Subaru"
+  },
+  "116": {
+    "text": "Elsa emerged from the wreckage unscathed. Mimi and Ricardo braced themselves."
+  },
+  "117": {
+    "text": "...It seems this is as far as we go.",
+    "speaker_en": "Elsa"
+  },
+  "118": {
+    "text": "What's the matter, ain't it fun fighting to the death?",
+    "speaker_en": "Ricardo"
+  },
+  "119": {
+    "text": "I wouldn't say I dislike it, but circumstances are a bit inconvenient right now.",
+    "speaker_en": "Elsa"
+  },
+  "120": {
+    "text": "In that case, another time?",
+    "speaker_en": "Mimi"
+  },
+  "121": {
+    "text": "Yes, let's. I'll save your entrails for another time.",
+    "speaker_en": "Elsa"
+  },
+  "122": {
+    "text": "See you.",
+    "speaker_en": "Elsa"
+  },
+  "123": {
+    "text": "Wait a minute!! Damn it, she's fast on her feet...",
+    "speaker_en": "Ricardo"
+  },
+  "124": {
+    "text": "I-If she ran away, that's fine. Let her be, let her be... phew.",
+    "speaker_en": "Subaru"
+  },
+  "125": {
+    "text": "Oh? Are you chicken, mister?",
+    "speaker_en": "Mimi"
+  },
+  "126": {
+    "text": "My knees really did give out... Though calling me a chicken isn't totally wrong...",
+    "speaker_en": "Subaru"
+  },
+  "127": {
+    "text": "Nah, you did good, kid! Without you, I'd have taken that last hit head-on. It would've been bad.",
+    "speaker_en": "Ricardo"
+  },
+  "128": {
+    "text": "Totally. The boss woulda been sliced right in half!",
+    "speaker_en": "Mimi"
+  },
+  "129": {
+    "text": "Th-That's not funny... But I'm really glad I could help.",
+    "speaker_en": "Subaru"
+  },
+  "130": {
+    "text": "We came to pay you back for feeding Mimi. You made us work a little harder than we planned, but we're square now.",
+    "speaker_en": "Ricardo"
+  },
+  "131": {
+    "text": "All debts settled fair and square!",
+    "speaker_en": "Mimi"
+  },
+  "132": {
+    "text": "Yeah, that's right... Wait, oh yeah! The place is totally wrecked, but...",
+    "speaker_en": "Subaru"
+  },
+  "133": {
+    "text": "Th-There it is! It dropped! This is it, the insignia! I finally got it back!",
+    "speaker_en": "Subaru"
+  },
+  "134": {
+    "text": "Ooh, congrats!",
+    "speaker_en": "Mimi"
+  },
+  "135": {
+    "text": "Oh, thanks! Now all I have to do is...",
+    "speaker_en": "Subaru"
+  },
+  "136": {
+    "text": "With Mimi and Ricardo's help, Subaru drove Elsa off and finally got his hands on the insignia."
+  },
+  "137": {
+    "text": "—Loot House, Night"
+  },
+  "138": {
+    "text": "Huh? What happened in here? The place is an absolute wreck..."
+  },
+  "139": {
+    "text": "Huh? That voice...",
+    "speaker_en": "Subaru"
+  },
+  "140": {
+    "text": "Um, are you all right? What happened here?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "141": {
+    "text": "Oh? A lady Mimi doesn't know.",
+    "speaker_en": "Mimi"
+  },
+  "142": {
+    "text": "Y-You...!",
+    "speaker_en": "Subaru"
+  },
+  "143": {
+    "text": "Oh, you're badly hurt! Wait right there. I'll heal you right away...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "144": {
+    "text": "That's kind of you, miss, but it's just a scratch. You can leave it alone...",
+    "speaker_en": "Ricardo"
+  },
+  "145": {
+    "text": "No! Germs can get in if you don't treat it!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "146": {
+    "text": "S-Sorry, sorry... You sound like my mum.",
+    "speaker_en": "Ricardo"
+  },
+  "147": {
+    "text": "The boss got told!",
+    "speaker_en": "Mimi"
+  },
+  "148": {
+    "text": "Yeah... She really can be pushy.",
+    "speaker_en": "Subaru"
+  },
+  "149": {
+    "text": "There, all done!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "150": {
+    "text": "...Um, this is the loot house, right?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "151": {
+    "text": "Is it okay if I ask what happened?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "152": {
+    "text": "Well, you can see we had a little trouble. It all started with this guy here...",
+    "speaker_en": "Ricardo"
+  },
+  "153": {
+    "text": "U-Um!",
+    "speaker_en": "Subaru"
+  },
+  "154": {
+    "text": "Huh?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "155": {
+    "text": "This is yours, right?",
+    "speaker_en": "Subaru"
+  },
+  "156": {
+    "text": "My insignia?! How'd you get it?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "157": {
+    "text": "It's a long story, but I was looking for it so I could give it back to you.",
+    "speaker_en": "Subaru"
+  },
+  "158": {
+    "text": "To give it back to me...? Why? We've only just met...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "159": {
+    "text": "This'll sound crazy, but it's like I'm paying you back for something you did in a past life.",
+    "speaker_en": "Subaru"
+  },
+  "160": {
+    "text": "Sorry, I have no idea what you're talking about.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "161": {
+    "text": "Ahaha...",
+    "speaker_en": "Subaru"
+  },
+  "162": {
+    "text": "But—",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "163": {
+    "text": "You're a really good person, you know that?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "164": {
+    "speaker_en": "Subaru"
+  },
+  "165": {
+    "text": "Um, there's one thing I want to ask you.",
+    "speaker_en": "Subaru"
+  },
+  "166": {
+    "text": "A favor? Sure. Anything I can do.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "167": {
+    "text": "By anything, I don't mean anything too unreasonable, okay?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "168": {
+    "text": "I know. I've known what I wanted from the start.",
+    "speaker_en": "Subaru"
+  },
+  "169": {
+    "text": "Yeah, my wish is—",
+    "speaker_en": "Subaru"
+  },
+  "170": {
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "171": {
+    "text": "Hehe.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "172": {
+    "text": "...Emilia.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "173": {
+    "text": "Huh...?",
+    "speaker_en": "Subaru"
+  },
+  "174": {
+    "text": "My name is Emilia. Just Emilia.",
+    "speaker_en": "Emilia"
+  },
+  "175": {
+    "text": "Um... Come to think of it, what's your name?",
+    "speaker_en": "Emilia"
+  },
+  "176": {
+    "text": "...I'm Subaru. Natsuki Subaru!",
+    "speaker_en": "Subaru"
+  },
+  "177": {
+    "text": "I see...",
+    "speaker_en": "Emilia"
+  },
+  "178": {
+    "text": "Thank you, Subaru. I've been in an awful tizzy.",
+    "speaker_en": "Emilia"
+  },
+  "179": {
+    "text": "A tizzy? You don't hear that one much these days...",
+    "speaker_en": "Subaru"
+  },
+  "180": {
+    "text": "Hey, you guys!",
+    "speaker_en": "Felt"
+  },
+  "181": {
+    "text": "Huh? Oh, Felt!",
+    "speaker_en": "Mimi"
+  },
+  "182": {
+    "text": "Sounds like it's quiet now. You all okay? Nobody died?",
+    "speaker_en": "Felt"
+  },
+  "183": {
+    "text": "Hey, we're fine. Everyone made it back in one piece!",
+    "speaker_en": "Ricardo"
+  },
+  "184": {
+    "text": "Huh? Isn't that girl...?",
+    "speaker_en": "Emilia"
+  },
+  "185": {
+    "text": "Time out, time out! They're having a touching reunion over there!",
+    "speaker_en": "Subaru"
+  },
+  "186": {
+    "text": "Good grief. You really tore this place up...",
+    "speaker_en": "Old Man Rom"
+  },
+  "187": {
+    "text": "Sorry, old man. I had my hands full.",
+    "speaker_en": "Ricardo"
+  },
+  "188": {
+    "text": "Never mind the place. We're still alive, and that's what counts.",
+    "speaker_en": "Old Man Rom"
+  },
+  "189": {
+    "text": "The woman in black got away, huh? Damn. I wanted to make her pay.",
+    "speaker_en": "Felt"
+  },
+  "190": {
+    "text": "Next time! Next time, Mimi and Felt will knock her dead!",
+    "speaker_en": "Mimi"
+  },
+  "191": {
+    "text": "Yeah, we'll get her good!",
+    "speaker_en": "Felt"
+  },
+  "192": {
+    "text": "You've both got fire in you, that's for sure...",
+    "speaker_en": "Ricardo"
+  },
+  "193": {
+    "text": "What a pain in the ass. I'm the only one who came out empty-handed...",
+    "speaker_en": "Felt"
+  },
+  "194": {
+    "text": "Hey, hey, Felt! When are we going? When?",
+    "speaker_en": "Mimi"
+  },
+  "195": {
+    "text": "Huh? What're you talking about?",
+    "speaker_en": "Felt"
+  },
+  "196": {
+    "text": "We promised! Hamburbers! The boss is paying!",
+    "speaker_en": "Mimi"
+  },
+  "197": {
+    "text": "...Oh, right. Can't argue with someone else's money!",
+    "speaker_en": "Felt"
+  },
+  "198": {
+    "text": "The boss is so generous!",
+    "speaker_en": "Mimi"
+  },
+  "199": {
+    "text": "Am I really paying for all this...? Kid, any chance you could chip in...?",
+    "speaker_en": "Ricardo"
+  },
+  "200": {
+    "text": "Sorry. I'm respectable, hardworking, and flat broke.",
+    "speaker_en": "Subaru"
+  },
+  "201": {
+    "text": "I thought you were loaded!",
+    "speaker_en": "Ricardo"
+  },
+  "202": {
+    "text": "All right! Let's eat till we burst!",
+    "speaker_en": "Felt"
+  },
+  "203": {
+    "text": "Yeah!",
+    "speaker_en": "Mimi"
+  },
+  "204": {
+    "text": "Um, what is going on?",
+    "speaker_en": "Emilia"
+  },
+  "205": {
+    "text": "Now, now. First things first...",
+    "speaker_en": "Subaru"
+  },
+  "206": {
+    "text": "First things first?",
+    "speaker_en": "Emilia"
+  },
+  "207": {
+    "text": "Let's eat our fill. We can talk about the rest after that!",
+    "speaker_en": "Subaru"
+  }
+}

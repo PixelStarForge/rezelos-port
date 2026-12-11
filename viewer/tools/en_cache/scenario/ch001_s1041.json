@@ -1,0 +1,464 @@
+{
+  "1": {
+    "text": "After the red-haired knight Reinhard made short work of the three thugs, Subaru thanked him politely..."
+  },
+  "2": {
+    "text": "—Back Alley, Royal Capital, Day"
+  },
+  "3": {
+    "text": "No need to be so formal. It didn't even come to a fight.",
+    "speaker_en": "Reinhard"
+  },
+  "4": {
+    "text": "It was three against two. They'd lost their edge. I couldn't have done that alone.",
+    "speaker_en": "Reinhard",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Praise Him",
+        "quote": "Aren't you being way too modest? I'm useless in a fight."
+      },
+      {
+        "i": 1,
+        "subject": "Call Him Modest",
+        "quote": "You're way too modest. How do you make it sound so sincere?"
+      }
+    ]
+  },
+  "5": {
+    "text": "I wouldn't say that. That's how I see it, anyway.",
+    "speaker_en": "Reinhard"
+  },
+  "6": {
+    "text": "...Uh, should I call you Mr. Reinhard?",
+    "speaker_en": "Subaru"
+  },
+  "7": {
+    "text": "Just Reinhard is fine, Subaru.",
+    "speaker_en": "Reinhard"
+  },
+  "8": {
+    "text": "Well, he got friendly fast. Uh, thanks again, Reinhard.",
+    "speaker_en": "Subaru"
+  },
+  "9": {
+    "text": "You were the only one who came running when I yelled. Pretty lonely, huh?",
+    "speaker_en": "Subaru"
+  },
+  "10": {
+    "text": "It's understandable. Most people would rather avoid the risk of crossing men like that.",
+    "speaker_en": "Reinhard"
+  },
+  "11": {
+    "text": "You were right to call for the guards.",
+    "speaker_en": "Reinhard",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask His Job",
+        "quote": "Are you a guard, Reinhard? You sure don't look like one."
+      },
+      {
+        "i": 1,
+        "subject": "Agree",
+        "quote": "Guess criminals are afraid of the law no matter the time or world."
+      }
+    ]
+  },
+  "12": {
+    "text": "Something like that. I'm off duty and out of uniform. I know I don't exactly look imposing.",
+    "speaker_en": "Reinhard"
+  },
+  "13": {
+    "text": "Come to think of it... Didn't they call you the Sword Saint?",
+    "speaker_en": "Subaru"
+  },
+  "14": {
+    "text": "Ah... My family is a bit unusual.",
+    "speaker_en": "Reinhard",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask His Title",
+        "quote": "Does Sword Saint have something to do with your family?"
+      },
+      {
+        "i": 1,
+        "subject": "Read His Face",
+        "quote": "Did I ask something I shouldn't have?"
+      }
+    ]
+  },
+  "15": {
+    "text": "You really don't know, do you? It's more of a role than a matter of pedigree.",
+    "speaker_en": "Reinhard"
+  },
+  "16": {
+    "text": "It's a daily struggle to live up to the expectations placed on me.",
+    "speaker_en": "Reinhard"
+  },
+  "17": {
+    "text": "As Subaru spoke with the handsome, easygoing knight, who never put on airs..."
+  },
+  "18": {
+    "text": "—Back Alley, Royal Capital, Day"
+  },
+  "19": {
+    "text": "By the way, Subaru, what brings you to this alley? Are you looking for something?",
+    "speaker_en": "Reinhard"
+  },
+  "20": {
+    "text": "If you don't mind, I'd like to hear more about it.",
+    "speaker_en": "Reinhard"
+  },
+  "21": {
+    "text": "Ah, it's a long story... You've done enough for me already. I'll manage.",
+    "speaker_en": "Subaru"
+  },
+  "22": {
+    "text": "(I'd love Reinhard's help, but she said she wanted to avoid the guards.)",
+    "speaker_en": "Subaru"
+  },
+  "23": {
+    "text": "But if you could pass on a message for me, that would be great.",
+    "speaker_en": "Subaru"
+  },
+  "24": {
+    "text": "Of course. Who's it for, and what should I tell them?",
+    "speaker_en": "Reinhard",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Give a Name",
+        "quote": "Sate—no, I don't actually know her name."
+      },
+      {
+        "i": 1,
+        "subject": "Describe Her",
+        "quote": "Well... she's pretty easy to pick out..."
+      }
+    ]
+  },
+  "25": {
+    "text": "Delivering a message to someone you don't know by name? It's getting more complicated.",
+    "speaker_en": "Reinhard"
+  },
+  "26": {
+    "text": "A silver-haired girl in a white robe. And let me add that she's drop-dead gorgeous!",
+    "speaker_en": "Subaru"
+  },
+  "27": {
+    "text": "A white robe and silver hair...",
+    "speaker_en": "Reinhard",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Read His Face",
+        "quote": "Does that ring any bells?"
+      },
+      {
+        "i": 1,
+        "subject": "Repeat It",
+        "quote": "Yep. White robe, silver hair, drop-dead gorgeous."
+      }
+    ]
+  },
+  "28": {
+    "text": "No... but she does sound distinctive. I'll keep it in mind.",
+    "speaker_en": "Reinhard"
+  },
+  "29": {
+    "text": "If you see her, tell her to stay away from the loot house, no matter what.",
+    "speaker_en": "Subaru"
+  },
+  "30": {
+    "text": "Tell her I'll find what she's looking for and bring it to her myself.",
+    "speaker_en": "Subaru"
+  },
+  "31": {
+    "text": "Understood. If I see her, I'll make sure she gets your message.",
+    "speaker_en": "Reinhard"
+  },
+  "32": {
+    "text": "Thanks a lot!\nI'll make it up to you someday!",
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "Ah, take care.",
+    "speaker_en": "Reinhard"
+  },
+  "34": {
+    "speaker_en": "Reinhard"
+  },
+  "35": {
+    "text": "The Sword Saint Reinhard"
+  },
+  "36": {
+    "text": "Following his own plan, Subaru headed to the slums and found out where Felt lived. But..."
+  },
+  "37": {
+    "text": "—Slums, Evening"
+  },
+  "38": {
+    "text": "The real question is whether Felt will actually come back...",
+    "speaker_en": "Subaru"
+  },
+  "39": {
+    "text": "Ideally, I want to catch her before she enters the loot house... Woah!",
+    "speaker_en": "Subaru"
+  },
+  "40": {
+    "text": "My, I am sorry. Are you alright?",
+    "speaker_en": "Hooded Woman",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Apologize",
+        "quote": "It's my fault. I wasn't watching where I was going. Sorry..."
+      },
+      {
+        "i": 1,
+        "subject": "Say You're Fine",
+        "quote": "I'm fine, I'm fine! I may not look it, but I'm built tough..."
+      }
+    ]
+  },
+  "41": {
+    "text": "Hehe. You know how to apologize properly. I think that's important.",
+    "speaker_en": "Elsa"
+  },
+  "42": {
+    "text": "Hehe. So you are. I could feel it when we bumped into each other.",
+    "speaker_en": "Elsa"
+  },
+  "43": {
+    "text": "—Gh!?",
+    "speaker_en": "Subaru"
+  },
+  "44": {
+    "text": "...What's wrong? There's no need to be afraid. I'm not going to do anything.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Voice Suspicion",
+        "quote": "Th-That's exactly what someone planning something would say..."
+      },
+      {
+        "i": 1,
+        "subject": "Act tough",
+        "quote": "I-I'm not scared, okay?"
+      }
+    ]
+  },
+  "45": {
+    "text": "Oh? I do apologize if that's how it sounded. I've only frightened you more.",
+    "speaker_en": "Elsa"
+  },
+  "46": {
+    "text": "What makes you think I'm...",
+    "speaker_en": "Subaru"
+  },
+  "47": {
+    "text": "Oh... playing brave, are we? I can tell, you know.",
+    "speaker_en": "Elsa"
+  },
+  "48": {
+    "text": "What makes you think I'm—",
+    "speaker_en": "Subaru"
+  },
+  "49": {
+    "text": "The smell. People give off a certain scent when they're afraid.",
+    "speaker_en": "Elsa"
+  },
+  "50": {
+    "text": "You're afraid right now. You're angry, too... at me.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Play it off",
+        "quote": "Not really... We just met, didn't we?"
+      },
+      {
+        "i": 1,
+        "subject": "Lose Composure",
+        "quote": "I'm not... I don't have any reason to be scared. Do I?"
+      }
+    ]
+  },
+  "51": {
+    "text": "Oh, really?\nIt seems the smell has grown stronger.",
+    "speaker_en": "Elsa"
+  },
+  "52": {
+    "text": "...Never mind. I am curious, but I can't afford to cause a scene right now.",
+    "speaker_en": "Elsa"
+  },
+  "53": {
+    "text": "Then, I'll take my leave.\nI have a feeling we'll meet again.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Say Goodbye",
+        "quote": "If we get another chance…"
+      },
+      {
+        "i": 1,
+        "subject": "Stop Her",
+        "quote": "W-Wait a second!"
+      }
+    ]
+  },
+  "54": {
+    "text": "Hehe...",
+    "speaker_en": "Elsa"
+  },
+  "55": {
+    "text": "What is it?",
+    "speaker_en": "Elsa"
+  },
+  "56": {
+    "text": "Summoning his courage, Subaru kept Elsa talking in the street to buy as much time as he could..."
+  },
+  "57": {
+    "text": "—Slums, Evening"
+  },
+  "58": {
+    "text": "Wait! If you go that way, uh... Right!",
+    "speaker_en": "Subaru"
+  },
+  "59": {
+    "text": "Yeah, it's guards!\nLooks like a bunch of them are coming this way!",
+    "speaker_en": "Subaru"
+  },
+  "60": {
+    "text": "Guards?\nThat's quite sudden.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Name the Crime",
+        "quote": "Apparently there's a killer on the loose who slices people's bellies open."
+      },
+      {
+        "i": 1,
+        "subject": "Describe Her",
+        "quote": "I hear they're after a killer with black hair and black eyes."
+      }
+    ]
+  },
+  "61": {
+    "text": "Hmm…\nBut why did you tell me that?",
+    "speaker_en": "Elsa"
+  },
+  "62": {
+    "text": "Anyway! It's serious stuff!\nDon't worry about the details, okay!",
+    "speaker_en": "Subaru"
+  },
+  "63": {
+    "text": "That's quite a way of putting it, but alright, thank you for your concern.",
+    "speaker_en": "Elsa"
+  },
+  "64": {
+    "text": "If you think I'm being considerate, that's fine.\nI won't let you drag me into this!",
+    "speaker_en": "Subaru"
+  },
+  "65": {
+    "text": "Do you want me to leave quickly?",
+    "speaker_en": "Elsa"
+  },
+  "66": {
+    "text": "Anyway, the guards are following me, right?",
+    "speaker_en": "Elsa"
+  },
+  "67": {
+    "text": "I thought I'd kept a low profile. The capital's guards are quite good, then.",
+    "speaker_en": "Elsa",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Outnumbered",
+        "quote": "Exactly! There's only one of you, and a whole bunch of them."
+      },
+      {
+        "i": 1,
+        "subject": "A Strong Guard",
+        "quote": "Some of them might be really strong. Then even you could be in trouble, right?"
+      }
+    ]
+  },
+  "68": {
+    "text": "I wonder. That depends on how good they are.",
+    "speaker_en": "Elsa"
+  },
+  "69": {
+    "text": "I understand what you're saying.\nI'll be careful from now on.",
+    "speaker_en": "Elsa"
+  },
+  "70": {
+    "text": "Thank you. I owe you one. If we get the chance, I'll take a job for you.",
+    "speaker_en": "Elsa"
+  },
+  "71": {
+    "text": "Hehe, that's a relief…",
+    "speaker_en": "Subaru"
+  },
+  "72": {
+    "text": "...Is she gone?",
+    "speaker_en": "Subaru"
+  },
+  "73": {
+    "text": "Yeah. She's nowhere in sight... I got the better of her!",
+    "speaker_en": "Subaru"
+  },
+  "74": {
+    "text": "H-Heh... Can it really be that easy?",
+    "speaker_en": "Subaru"
+  },
+  "75": {
+    "text": "Crap! This is no time to let my guard down!",
+    "speaker_en": "Subaru"
+  },
+  "76": {
+    "text": "I've still got a job to do!",
+    "speaker_en": "Subaru"
+  },
+  "77": {
+    "text": "Even run-down, the capital is still the heart of the kingdom.",
+    "speaker_en": "Elsa"
+  },
+  "78": {
+    "text": "I see... Come to think of it, you have black hair and black eyes too.",
+    "speaker_en": "Elsa"
+  },
+  "79": {
+    "text": "Hehe... Are you all right? You look pale.",
+    "speaker_en": "Elsa"
+  },
+  "80": {
+    "text": "I see, a beautiful woman.\nI'll make sure to remember that.",
+    "speaker_en": "Reinhard"
+  },
+  "81": {
+    "text": "So you can't tell me her name... Can you tell me what she looks like?",
+    "speaker_en": "Reinhard"
+  },
+  "82": {
+    "text": "No, it's all right. I don't mind you asking.",
+    "speaker_en": "Reinhard"
+  },
+  "83": {
+    "text": "You're resourceful. Perhaps you didn't need me after all?",
+    "speaker_en": "Reinhard"
+  },
+  "84": {
+    "text": "I think you're giving me a little too much credit...",
+    "speaker_en": "Subaru"
+  },
+  "85": {
+    "text": "Am I? I'll take that as a compliment.",
+    "speaker_en": "Reinhard"
+  }
+}

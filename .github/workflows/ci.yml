@@ -1,0 +1,60 @@
+name: CI Build & Localization Check
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Guard against committed media or secrets
+        run: |
+          if git ls-files viewer/public | grep -q .; then
+            echo "ERROR: viewer/public/ media must stay out of git (use Releases instead)."
+            exit 1
+          fi
+          if git ls-files '*.jks' '*.keystore' '*.pass' '.env' | grep -q .; then
+            echo "ERROR: Keystore or secret files must never be committed to git."
+            exit 1
+          fi
+
+      - name: Setup Node.js & build viewer
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: viewer/package-lock.json
+      - run: cd viewer && npm ci && npm run build
+
+      - name: Validate en_cache JSONs and Python syntax
+        run: |
+          python3 -m py_compile viewer/tools/apply_en_ci.py viewer/tools/qa_translation.py viewer/tools/pack_chapters.py viewer/tools/prepare_android_assets.py viewer/tools/translate_gemini.py
+          python3 - <<'EOF'
+          import glob, json
+          files = sorted(glob.glob('viewer/tools/en_cache/**/*.json', recursive=True))
+          assert files, 'Expected cached translations under viewer/tools/en_cache/'
+          for p in files:
+              json.load(open(p, encoding='utf-8'))
+          print(f'Validated {len(files)} en_cache JSON files.')
+          EOF
+
+      - name: Setup Java 17 & Android SDK
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - name: Stage viewer/dist into Android assets and compile debug APK
+        run: |
+          mkdir -p android/app/src/main/assets/public
+          cp -r viewer/dist/. android/app/src/main/assets/public/
+          sdkmanager "platforms;android-34" "build-tools;34.0.0"
+          wget -q https://services.gradle.org/distributions/gradle-8.7-bin.zip -O /tmp/gradle.zip
+          unzip -q /tmp/gradle.zip -d /tmp/gradle
+          cd android && /tmp/gradle/gradle-8.7/bin/gradle assembleDebug --no-daemon

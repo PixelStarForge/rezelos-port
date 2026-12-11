@@ -1,0 +1,587 @@
+{
+  "1": {
+    "text": "Summoned to another world, Subaru looks around town, comparing it to the stories he knows..."
+  },
+  "2": {
+    "text": "—Capital Main Street, Day"
+  },
+  "3": {
+    "text": "Medieval, check. Swords, magic, adventure... probably all the usual stuff. So, what do I do now?",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Explore",
+        "quote": "First things first, time to check the place out!"
+      },
+      {
+        "i": 1,
+        "subject": "Ask around",
+        "quote": "Either way, I need to gather some info!"
+      }
+    ]
+  },
+  "4": {
+    "text": "From the looks of it, it's a world chock-full of demi-humans, and probably wars and adventures, too.",
+    "speaker_en": "Subaru"
+  },
+  "5": {
+    "text": "And here in this world, I'm gonna—",
+    "speaker_en": "Subaru"
+  },
+  "6": {
+    "text": "Waaaah!",
+    "speaker_en": "A Child Who Tripped"
+  },
+  "7": {
+    "text": "There it is! This has gotta be where I unlock my magic! Save the kid, become a local hero!",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Move the kid",
+        "quote": "Haaaaaah—!"
+      },
+      {
+        "i": 1,
+        "subject": "Stop it",
+        "quote": "Stop right there—!"
+      }
+    ]
+  },
+  "8": {
+    "text": "Idiot—!!",
+    "speaker_en": "Dragon Carriage Driver"
+  },
+  "10": {
+    "text": "Whoa! Nice work!",
+    "speaker_en": "Passersby"
+  },
+  "11": {
+    "speaker_en": "Subaru"
+  },
+  "13": {
+    "text": "Ah, uh... Yeah. Maybe I was getting ahead of myself with the whole magic thing.",
+    "speaker_en": "Subaru"
+  },
+  "14": {
+    "text": "—Outside the Appa Stand, Day"
+  },
+  "15": {
+    "text": "Hey, kid. Don't see clothes like yours every day. You traveling? How about a look at what I've got?",
+    "speaker_en": "Appa Stand Owner",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Inspect the fruit",
+        "quote": "It looks exactly like an apple! Does it taste sweet and tart like first love here, too?"
+      },
+      {
+        "i": 1,
+        "subject": "Read the sign",
+        "quote": "I can understand what people are saying, but I can't read a word of this sign."
+      }
+    ]
+  },
+  "16": {
+    "text": "First love? You're a funny kid. It's an Appa, an Appa.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "17": {
+    "text": "So, you want an Appa?",
+    "speaker_en": "Appa Stand Owner",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I can buy it",
+        "quote": "Oh, I'll take it! I only have... 230 yen in loose change, but that should be enough, right?"
+      },
+      {
+        "i": 1,
+        "subject": "Yen won't work",
+        "quote": "Sorry, old man. As you can see, I'm from out of town. I'm the most penniless guy you'll ever meet."
+      }
+    ]
+  },
+  "18": {
+    "text": "What country is this money from? You can't spend it anywhere in the Kingdom of Lugunica.",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "19": {
+    "text": "So much for a warm welcome in another world... Couldn't you cut a guy a little slack?",
+    "speaker_en": "Subaru"
+  },
+  "21": {
+    "text": "—Led by the mysterious girl Shion, Subaru begins exploring the world within his memories."
+  },
+  "22": {
+    "text": "—Capital Shopping Street (Remembrance Village), Day"
+  },
+  "23": {
+    "text": "This is where I first set foot when I got here. Natsuki Subaru makes his debut in another world!",
+    "speaker_en": "Subaru"
+  },
+  "24": {
+    "text": "Yes. It seems the capital was recreated from your memories, Subaru.",
+    "speaker_en": "Shion"
+  },
+  "25": {
+    "text": "These shops look familiar. Beast ears, a knight in armor... Whoa, a dragon in the street!",
+    "speaker_en": "Subaru"
+  },
+  "26": {
+    "text": "You're really excited, aren't you...",
+    "speaker_en": "Shion"
+  },
+  "27": {
+    "text": "I mean, I got summoned to another world! The more I let it sink in, the more psyched I get!",
+    "speaker_en": "Subaru"
+  },
+  "28": {
+    "text": "So, where's the beautiful girl who summoned me?!",
+    "speaker_en": "Subaru"
+  },
+  "29": {
+    "text": "I'll unlock my secret cheat skill, rack up wins, and climb straight to the top!",
+    "speaker_en": "Subaru"
+  },
+  "30": {
+    "text": "I'm starting to worry you'll have a breakdown just reliving your memories...!",
+    "speaker_en": "Shion"
+  },
+  "31": {
+    "speaker_en": "Appa Stand Owner"
+  },
+  "32": {
+    "text": "Oh, the guy who sells apples... Appas, was it? I kinda remember him!",
+    "speaker_en": "Subaru"
+  },
+  "33": {
+    "text": "Heeey!",
+    "speaker_en": "Subaru"
+  },
+  "34": {
+    "speaker_en": "Appa Stand Owner"
+  },
+  "35": {
+    "text": "What's with the silent treatment? Bet that does wonders for business.",
+    "speaker_en": "Subaru"
+  },
+  "36": {
+    "text": "Honestly, Subaru...",
+    "speaker_en": "Shion"
+  },
+  "37": {
+    "text": "Please don't run off on your own.",
+    "speaker_en": "Shion"
+  },
+  "38": {
+    "text": "He's part of the scenery, there to make the capital look real. You can talk to him, but he won't answer.",
+    "speaker_en": "Shion"
+  },
+  "39": {
+    "text": "In terms you'd understand, Subaru... I guess he's a background NPC?",
+    "speaker_en": "Shion"
+  },
+  "40": {
+    "text": "Ah, got it... Still, even a random NPC gets a line or two these days, right?",
+    "speaker_en": "Subaru"
+  },
+  "41": {
+    "text": "Who'd go to all that trouble? My motto is to keep development costs as low as possible!",
+    "speaker_en": "Shion"
+  },
+  "42": {
+    "text": "That's a little cutthroat! These are my memories we're talking about, right?!",
+    "speaker_en": "Subaru"
+  },
+  "43": {
+    "text": "Anyway... Does the sight of this place jog your memory at all? A little light bulb going off?",
+    "speaker_en": "Shion"
+  },
+  "44": {
+    "text": "A light bulb, huh...",
+    "speaker_en": "Subaru"
+  },
+  "45": {
+    "text": "—Ah!",
+    "speaker_en": "Subaru"
+  },
+  "46": {
+    "text": "Did something come back to you?!",
+    "speaker_en": "Shion"
+  },
+  "48": {
+    "text": "I found money! This is money, right? Finally, I'm not broke anymore!",
+    "speaker_en": "Subaru"
+  },
+  "49": {
+    "text": "Sigh... You've got so few memories back that it still feels like you just got here, huh...",
+    "speaker_en": "Shion"
+  },
+  "50": {
+    "text": "Now I'm the problem child?!",
+    "speaker_en": "Subaru"
+  },
+  "51": {
+    "text": "Let's keep looking. I think your memories are probably sealed away somewhere.",
+    "speaker_en": "Shion"
+  },
+  "52": {
+    "text": "Why? Who in their right mind would seal away my memories?",
+    "speaker_en": "Subaru"
+  },
+  "53": {
+    "text": "That should become clear as you relive your memories and get them back.",
+    "speaker_en": "Shion"
+  },
+  "54": {
+    "text": "The more I stop and think about it, the more it freaks me out...",
+    "speaker_en": "Subaru"
+  },
+  "55": {
+    "text": "You say you're calm, but one minute you're thrilled and the next you're worried. You're all over the place...",
+    "speaker_en": "Shion"
+  },
+  "56": {
+    "text": "—Capital Back Alley (Remembrance Village), Day"
+  },
+  "57": {
+    "text": "They really went all out recreating even a back alley like this.",
+    "speaker_en": "Subaru"
+  },
+  "58": {
+    "text": "This world was made from your memories, so it makes sense that it looks real to you.",
+    "speaker_en": "Shion"
+  },
+  "59": {
+    "text": "I see, I suppose that makes sense...",
+    "speaker_en": "Subaru"
+  },
+  "60": {
+    "text": "Of course, only a handful of veteran phantasmists can make a world this lifelike! Ahem!",
+    "speaker_en": "Shion"
+  },
+  "61": {
+    "text": "Huh... But why go to all the trouble of making a dream world this detailed in the first place?",
+    "speaker_en": "Subaru"
+  },
+  "62": {
+    "text": "Why, to blur the line between dreams and reality, of course—",
+    "speaker_en": "Shion"
+  },
+  "63": {
+    "text": "—Ah!",
+    "speaker_en": "Shion"
+  },
+  "64": {
+    "text": "Blur it to do what? What exactly is an phantasmist—",
+    "speaker_en": "Subaru"
+  },
+  "65": {
+    "text": "Aaaaah! Subaru, look straight ahead!",
+    "speaker_en": "Shion"
+  },
+  "66": {
+    "text": "You can't just change the subject by yelling!",
+    "speaker_en": "Subaru"
+  },
+  "67": {
+    "text": "Maybe I am changing the subject, but those three shady figures up ahead come first.",
+    "speaker_en": "Shion"
+  },
+  "68": {
+    "text": "Three shady figures? Bet they're just background NPCs.",
+    "speaker_en": "Subaru"
+  },
+  "69": {
+    "speaker_en": "Thugs"
+  },
+  "70": {
+    "text": "Wait, you guys are—!",
+    "speaker_en": "Subaru"
+  },
+  "71": {
+    "text": "You remember them, Subaru?!",
+    "speaker_en": "Shion"
+  },
+  "72": {
+    "text": "It's right on the tip of my tongue... But looking at those faces is starting to piss me off...",
+    "speaker_en": "Subaru"
+  },
+  "73": {
+    "text": "Feels like I had an awful run-in with them... Yeah, I definitely did! I just can't remember the details!",
+    "speaker_en": "Subaru"
+  },
+  "74": {
+    "speaker_en": "Thugs"
+  },
+  "75": {
+    "text": "These guys are just props like the other NPCs, huh...",
+    "speaker_en": "Subaru"
+  },
+  "76": {
+    "text": "Subaru, wait! Don't!",
+    "speaker_en": "Shion"
+  },
+  "77": {
+    "text": "Eh?",
+    "speaker_en": "Subaru"
+  },
+  "78": {
+    "speaker_en": "Thugs"
+  },
+  "79": {
+    "text": "Whoa! That was close! What's with this guy...?!",
+    "speaker_en": "Subaru"
+  },
+  "80": {
+    "text": "It seems these people have been <i>altered</i>.",
+    "speaker_en": "Shion"
+  },
+  "81": {
+    "text": "Altered?",
+    "speaker_en": "Subaru"
+  },
+  "82": {
+    "text": "I think someone set a trap so they'd ambush us when we got here.",
+    "speaker_en": "Shion"
+  },
+  "83": {
+    "text": "A trap means I'm the one being targeted...!",
+    "speaker_en": "Subaru"
+  },
+  "84": {
+    "text": "I can't be sure, but if our enemy can use <i>Alteration</i>, we have a problem.",
+    "speaker_en": "Shion"
+  },
+  "85": {
+    "text": "Someone sent assassins into my own head? Boy, I must've been popular before I lost my memory!",
+    "speaker_en": "Subaru"
+  },
+  "86": {
+    "speaker_en": "Thugs"
+  },
+  "87": {
+    "text": "—Huh?! Anyway, we can take them out with the Re-enactor's power, like before, right?",
+    "speaker_en": "Subaru"
+  },
+  "89": {
+    "text": "Yes! No need to hold back! Let's blast them away!",
+    "speaker_en": "Shion"
+  },
+  "90": {
+    "text": "I'm counting on you!",
+    "speaker_en": "Subaru"
+  },
+  "91": {
+    "text": "Haaaaaahhh!?",
+    "speaker_en": "Shion"
+  },
+  "92": {
+    "speaker_en": "Thugs"
+  },
+  "93": {
+    "text": "Phew... We got 'em. Glad they didn't put up much of a fight...",
+    "speaker_en": "Subaru"
+  },
+  "94": {
+    "text": "Nicely done! Let's keep it up and get the hang of fighting with the Re-enactor.",
+    "speaker_en": "Shion"
+  },
+  "95": {
+    "text": "Hey... I sort of remember those guys we fought. That means they're Re-enactors too, right?",
+    "speaker_en": "Subaru"
+  },
+  "96": {
+    "text": "Yes... But they were rewritten to attack you, Subaru.",
+    "speaker_en": "Shion"
+  },
+  "97": {
+    "text": "Illusionists call that technique <i>Alteration</i>.",
+    "speaker_en": "Shion"
+  },
+  "98": {
+    "text": "So the one who sicced them on us is an phantasmist like you, Shion.",
+    "speaker_en": "Subaru"
+  },
+  "99": {
+    "text": "...Yes. I believe so.",
+    "speaker_en": "Shion"
+  },
+  "100": {
+    "text": "The culprit is probably nearby. Let's look for them.",
+    "speaker_en": "Shion"
+  },
+  "101": {
+    "text": "So someone's sneaking around inside my memories... Gives me the creeps just thinking about it.",
+    "speaker_en": "Subaru"
+  },
+  "102": {
+    "text": "All right. Let's catch them already.",
+    "speaker_en": "Subaru"
+  },
+  "103": {
+    "text": "You betcha! The more memories we relive, the more of the village we'll be able to explore!",
+    "speaker_en": "Shion"
+  },
+  "104": {
+    "text": "So I progress through the <i>Story</i> to relive memories and do <i>Quests</i> to explore Remembrance Village, right?",
+    "speaker_en": "Subaru"
+  },
+  "105": {
+    "text": "That's right! Now then, let's move on to the next memory!",
+    "speaker_en": "Shion"
+  },
+  "106": {
+    "text": "These events might have come to pass."
+  },
+  "107": {
+    "text": "Come on, everyone! It's almost time for <i>Magical Girl White Gloxinia</i>!",
+    "speaker_en": "White Gloxinia"
+  },
+  "108": {
+    "text": "Character Selection"
+  },
+  "109": {
+    "text": "What? You're flat broke? Hey, I've got a business to run. If you're just here to look, beat it. Go on, shoo!",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "110": {
+    "text": "Two coppers an Appa. How're you gonna get by if you can't even read the sign?",
+    "speaker_en": "Appa Stand Owner"
+  },
+  "111": {
+    "text": "You damn fool—!!",
+    "speaker_en": "Dragon Carriage Driver"
+  },
+  "112": {
+    "text": "Whoa! Nice work!",
+    "speaker_en": "Passersby"
+  },
+  "113": {
+    "text": "Watch out!",
+    "speaker_en": "Passing Armored Man"
+  },
+  "114": {
+    "text": "Whoa! Nice work!",
+    "speaker_en": "Passersby"
+  },
+  "115": {
+    "speaker_en": "Subaru"
+  },
+  "116": {
+    "text": "Way too many people here! I don't even know who to ask, or what to ask them!",
+    "speaker_en": "Subaru"
+  },
+  "117": {
+    "text": "—As Subaru looks for someone to ask, a girl in an unusual outfit catches his eye."
+  },
+  "118": {
+    "text": "...Huh? Is that...?",
+    "speaker_en": "Subaru"
+  },
+  "119": {
+    "speaker_en": "Pink-Haired Girl"
+  },
+  "120": {
+    "text": "No way... Maid outfits exist in this world too?",
+    "speaker_en": "Subaru"
+  },
+  "121": {
+    "text": "To me, maids were the epitome of modesty, but...",
+    "speaker_en": "Subaru"
+  },
+  "122": {
+    "text": "That's not bad either! Not bad at all!",
+    "speaker_en": "Subaru"
+  },
+  "123": {
+    "text": "...Following me around with that look in your eye. What exactly do you think you're doing?",
+    "speaker_en": "Pink-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Deny it",
+        "quote": "Whoa, sorry. I'm not here to make trouble."
+      },
+      {
+        "i": 1,
+        "subject": "Admit it",
+        "quote": "Sorry, I was staring! I didn't think there'd be maids in this world, so I couldn't help myself..."
+      }
+    ]
+  },
+  "124": {
+    "text": "...Of course a creep wouldn't admit he's a creep. I think that answers my question.",
+    "speaker_en": "Pink-Haired Girl"
+  },
+  "125": {
+    "text": "...Fine. I'll let you off. I have no time to waste on you. Run along, you animal.",
+    "speaker_en": "Pink-Haired Girl"
+  },
+  "126": {
+    "text": "\"Animal\"? Come on, that's a little harsh!",
+    "speaker_en": "Subaru"
+  },
+  "127": {
+    "text": "...What a nuisance. She goes and gets herself lost, and now I'm stuck talking to a pervert.",
+    "speaker_en": "Pink-Haired Girl"
+  },
+  "128": {
+    "text": "First an animal, now a pervert?! Wait, did you say someone's lost?",
+    "speaker_en": "Subaru"
+  },
+  "129": {
+    "text": "So what if I did? It's none of your business, pervert.",
+    "speaker_en": "Pink-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Offer to help",
+        "quote": "Hold on, I'll help you out!"
+      },
+      {
+        "i": 1,
+        "subject": "Ask her target",
+        "quote": "What does the person you're looking for look like?"
+      }
+    ]
+  },
+  "130": {
+    "text": "As if I would ever ask the likes of you.",
+    "speaker_en": "Pink-Haired Girl"
+  },
+  "131": {
+    "text": "No need to bite my head off. When someone's in trouble, you lend 'em a hand, right?",
+    "speaker_en": "Subaru"
+  },
+  "132": {
+    "text": "Persistent, aren't you? Get out of Ram's sight. Unless you'd prefer Ram move you herself.",
+    "speaker_en": "Pink-Haired Girl"
+  },
+  "133": {
+    "text": "O-Okay, my bad! Just quit looking at me like that!",
+    "speaker_en": "Subaru"
+  },
+  "134": {
+    "text": "Hah... Good grief, what a chore.",
+    "speaker_en": "Ram"
+  },
+  "135": {
+    "text": "Ram's in a hurry. With any luck, we won't meet again.",
+    "speaker_en": "Ram"
+  },
+  "136": {
+    "text": "...And she's gone. You'd think a maid would put you at ease. That one was all thorns.",
+    "speaker_en": "Subaru"
+  },
+  "137": {
+    "text": "As if I'd tell a pervert I just met.",
+    "speaker_en": "Pink-Haired Girl"
+  },
+  "138": {
+    "text": "What a strange thing to say. You seem sincere enough, and you don't mean any harm... Still, it's annoying. Stop it.",
+    "speaker_en": "Pink-Haired Girl"
+  }
+}

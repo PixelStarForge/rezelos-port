@@ -1,0 +1,773 @@
+{
+  "1": {
+    "text": "Subaru's injuries have healed enough for him to walk. Now he's looking for a way to repay his hosts."
+  },
+  "2": {
+    "text": "—Guest room at Crusch's manor, Morning"
+  },
+  "3": {
+    "text": "...I can't sit here doing nothing. It's driving me up the wall.",
+    "speaker_en": "Subaru"
+  },
+  "4": {
+    "text": "What can I do, though? Last time I asked, they turned me down flat...",
+    "speaker_en": "Subaru"
+  },
+  "5": {
+    "text": "Ferris and Lady Crusch both seem a little wary of me. Well, who wouldn't be...?",
+    "speaker_en": "Subaru"
+  },
+  "6": {
+    "text": "You've been groaning a while. What's got you thinking so hard?",
+    "speaker_en": "Ferris"
+  },
+  "7": {
+    "text": "Whoa! You scared me... When did you even get here?",
+    "speaker_en": "Subaru"
+  },
+  "8": {
+    "text": "I called out and knocked. What's a cat to do if you don't notice?",
+    "speaker_en": "Ferris"
+  },
+  "9": {
+    "text": "R-Right. My bad, then.",
+    "speaker_en": "Subaru"
+  },
+  "10": {
+    "text": "So what were you muttering about? Something on your mind? I can listen.",
+    "speaker_en": "Ferris"
+  },
+  "11": {
+    "text": "Uh, no... I'm just trying to think something through. Can't quite sort it out.",
+    "speaker_en": "Subaru"
+  },
+  "12": {
+    "text": "Hmm, I see. Want to take a little walk to clear your head? The courtyard's fine.",
+    "speaker_en": "Ferris"
+  },
+  "13": {
+    "text": "Really? I've been cooped up in here so long I can barely breathe.",
+    "speaker_en": "Subaru"
+  },
+  "14": {
+    "text": "Come on, then. I'll show you the courtyard.",
+    "speaker_en": "Ferris"
+  },
+  "15": {
+    "text": "Thanks, Ferris.",
+    "speaker_en": "Subaru"
+  },
+  "16": {
+    "text": "—Garden at Crusch's manor, Morning"
+  },
+  "17": {
+    "text": "Whoa, this place is huge! A noble's garden really is something else. Look at all those flowers!",
+    "speaker_en": "Subaru"
+  },
+  "18": {
+    "text": "Hm? Who's that over there...?",
+    "speaker_en": "Subaru"
+  },
+  "19": {
+    "speaker_en": "Elderly Gentleman"
+  },
+  "20": {
+    "text": "That swordplay is incredible... Talk about a master.",
+    "speaker_en": "Subaru"
+  },
+  "21": {
+    "text": "Good eye, Subaru. Old Man Wil comes here to practice with his sword a lot.",
+    "speaker_en": "Ferris"
+  },
+  "22": {
+    "text": "Ah, Ferris. And you're the gentleman I found collapsed in the alley.",
+    "speaker_en": "Old Man Wil"
+  },
+  "23": {
+    "text": "Ah, the name's Natsuki Subaru.",
+    "speaker_en": "Subaru"
+  },
+  "24": {
+    "text": "I'm glad to see you recovering. My name is Wilhelm. I serve this household.",
+    "speaker_en": "Wilhelm"
+  },
+  "25": {
+    "text": "You should thank Old Man Wil, Subaru. I healed you after you collapsed, but he's the one who carried you here.",
+    "speaker_en": "Ferris"
+  },
+  "26": {
+    "text": "You did? Thank you. Between the two of us, me and my stomach came through okay.",
+    "speaker_en": "Subaru"
+  },
+  "27": {
+    "text": "It was nothing. Save your thanks for Ferris and his lady, Crusch.",
+    "speaker_en": "Wilhelm"
+  },
+  "28": {
+    "text": "Man, a real gentleman... Sure, I'm grateful to them, but I owe you one too, Wilhelm.",
+    "speaker_en": "Subaru"
+  },
+  "29": {
+    "text": "Very well. I shall accept your thanks.",
+    "speaker_en": "Wilhelm"
+  },
+  "30": {
+    "text": "Oh, you're a stubborn one. But sorry to interrupt your practice.",
+    "speaker_en": "Ferris"
+  },
+  "31": {
+    "text": "Not at all. I was just finishing.",
+    "speaker_en": "Wilhelm"
+  },
+  "32": {
+    "text": "There you are, Sir Ferris. There's something I'd like you to look at. Do you have a moment?",
+    "speaker_en": "Mansion Servant"
+  },
+  "33": {
+    "text": "Something for me to look at? All right, coming!",
+    "speaker_en": "Ferris"
+  },
+  "34": {
+    "text": "Sorry, Subaru. Duty calls. Old Man Wil, he's all yours!",
+    "speaker_en": "Ferris"
+  },
+  "35": {
+    "text": "Ah! Hey, Ferris!",
+    "speaker_en": "Subaru"
+  },
+  "36": {
+    "text": "Good grief, Ferris can be quite a handful.",
+    "speaker_en": "Wilhelm"
+  },
+  "37": {
+    "text": "Y-Yeah, really...",
+    "speaker_en": "Subaru"
+  },
+  "38": {
+    "speaker_en": "Wilhelm"
+  },
+  "39": {
+    "speaker_en": "Subaru"
+  },
+  "40": {
+    "text": "S-Speaking of which, I saw you practicing, Wilhelm. That was amazing! Swoosh! Swish-swoosh!",
+    "speaker_en": "Subaru"
+  },
+  "41": {
+    "text": "I mean, you really look like a master. What else would you call it?",
+    "speaker_en": "Subaru"
+  },
+  "42": {
+    "text": "Nothing so grand. I've simply reached this age without ever being able to put down my sword.",
+    "speaker_en": "Wilhelm"
+  },
+  "43": {
+    "text": "You don't need to be so modest...",
+    "speaker_en": "Subaru"
+  },
+  "44": {
+    "text": "It's no modesty. I know how to wield a sword. Beyond that, I have very few talents.",
+    "speaker_en": "Wilhelm"
+  },
+  "45": {
+    "text": "(Crap, that killed the conversation. What else can I talk about...?)",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Talk weather",
+        "quote": "Fine weather today, isn't it?"
+      },
+      {
+        "i": 1,
+        "subject": "Talk gardening",
+        "quote": "Quite a garden you've got here..."
+      }
+    ]
+  },
+  "46": {
+    "text": "Indeed.",
+    "speaker_en": "Wilhelm"
+  },
+  "47": {
+    "text": "Aaargh! What do I say now?!",
+    "speaker_en": "Subaru"
+  },
+  "48": {
+    "text": "Well. This is an interesting pair.",
+    "speaker_en": "Crusch"
+  },
+  "49": {
+    "text": "Lady Crusch! Talk about great timing!",
+    "speaker_en": "Subaru"
+  },
+  "50": {
+    "text": "Hm? Great timing?",
+    "speaker_en": "Crusch"
+  },
+  "51": {
+    "text": "No, no, nothing, just talking to myself. Now, please, come right this way!",
+    "speaker_en": "Subaru"
+  },
+  "52": {
+    "text": "Is that so? You're an odd man.",
+    "speaker_en": "Crusch"
+  },
+  "53": {
+    "text": "If it isn't Lady Crusch. Is something the matter?",
+    "speaker_en": "Wilhelm"
+  },
+  "54": {
+    "text": "I had a moment to spare, so I came out to get some air.",
+    "speaker_en": "Crusch"
+  },
+  "55": {
+    "text": "I see.",
+    "speaker_en": "Wilhelm"
+  },
+  "56": {
+    "text": "How are you feeling, Natsuki Subaru? I see you're up and about.",
+    "speaker_en": "Crusch"
+  },
+  "57": {
+    "text": "Thanks to you, I'm back to being a healthy, upstanding young man!",
+    "speaker_en": "Subaru"
+  },
+  "58": {
+    "text": "With time to spare and nothing to do, I take it?",
+    "speaker_en": "Crusch"
+  },
+  "59": {
+    "text": "You saw right through me... I asked if I could help, but I got turned down.",
+    "speaker_en": "Subaru"
+  },
+  "60": {
+    "text": "I did turn you down. But I suppose keeping you idle will only slow your recovery.",
+    "speaker_en": "Crusch"
+  },
+  "61": {
+    "text": "Wilhelm. Can you think of any work we might entrust to Natsuki Subaru?",
+    "speaker_en": "Crusch"
+  },
+  "62": {
+    "text": "Mr. Subaru is only just back on his feet. We ought not to overtax him...",
+    "speaker_en": "Wilhelm"
+  },
+  "63": {
+    "text": "...Come to think of it, the flowers in one of the beds have withered.",
+    "speaker_en": "Wilhelm"
+  },
+  "64": {
+    "text": "Ah, the one the gardener was looking after before we gave him leave?",
+    "speaker_en": "Crusch"
+  },
+  "65": {
+    "text": "I intended to hire a replacement, but things became so busy that it slipped my mind.",
+    "speaker_en": "Crusch"
+  },
+  "66": {
+    "text": "Yes. What if he tended that bed? It ought not to be too strenuous.",
+    "speaker_en": "Wilhelm"
+  },
+  "67": {
+    "text": "Yes, that would be good exercise after some time laid up.",
+    "speaker_en": "Crusch"
+  },
+  "68": {
+    "text": "Well, Natsuki Subaru? Our flower beds are the face of our household. It's a serious responsibility...",
+    "speaker_en": "Crusch"
+  },
+  "69": {
+    "text": "When you put it that way... You really know how to get a guy on board.",
+    "speaker_en": "Subaru"
+  },
+  "70": {
+    "text": "Alright, leave it to me! I'll work hard to pay you back for everything you've done for me!",
+    "speaker_en": "Subaru"
+  },
+  "71": {
+    "text": "With a chance to repay his hosts, Subaru starts work on the flower beds the very next day."
+  },
+  "72": {
+    "text": "—Garden at Crusch's manor, Morning"
+  },
+  "73": {
+    "text": "...Whew. This must've been left alone for a while. It's full of weeds.",
+    "speaker_en": "Subaru"
+  },
+  "74": {
+    "text": "Wow, this flower bed's huge. This might be a bigger job than I thought...",
+    "speaker_en": "Subaru"
+  },
+  "75": {
+    "text": "Hard at work already, Mr. Subaru?",
+    "speaker_en": "Wilhelm"
+  },
+  "76": {
+    "text": "Oh, morning, Wilhelm. Getting some sword practice in?",
+    "speaker_en": "Subaru"
+  },
+  "77": {
+    "text": "It's my morning routine. Are you pulling the weeds, Mr. Subaru?",
+    "speaker_en": "Wilhelm"
+  },
+  "78": {
+    "text": "First I'll pull the weeds. The ground's pretty hard, so I'll loosen it up before we plant.",
+    "speaker_en": "Subaru"
+  },
+  "79": {
+    "text": "I see. I may have suggested the work, but it seems you know far more about it than I do.",
+    "speaker_en": "Wilhelm"
+  },
+  "80": {
+    "text": "I'm hardly an expert. It's just stuff I've picked up. But if you're counting on me, I'll give it everything I've got.",
+    "speaker_en": "Subaru"
+  },
+  "81": {
+    "text": "That's a good attitude. I'm looking forward to it.",
+    "speaker_en": "Wilhelm"
+  },
+  "82": {
+    "text": "Heh, that's a lot of pressure. Well, I'll do my best.",
+    "speaker_en": "Subaru"
+  },
+  "83": {
+    "speaker_en": "Wilhelm"
+  },
+  "84": {
+    "text": "Um, Wilhelm? It's a little hard to work with you watching me like that.",
+    "speaker_en": "Subaru"
+  },
+  "85": {
+    "text": "Oh, forgive me. I found it rather fascinating.",
+    "speaker_en": "Wilhelm"
+  },
+  "86": {
+    "text": "Fascinating? You're not interested in gardening too, are you, Wilhelm—",
+    "speaker_en": "Subaru"
+  },
+  "87": {
+    "text": "Yoo-hoo, Subaru!",
+    "speaker_en": "Ferris"
+  },
+  "88": {
+    "text": "I heard you're looking after the flower beds. You're a funny one, asking for more work.",
+    "speaker_en": "Ferris"
+  },
+  "89": {
+    "text": "You're off to an eager start, Natsuki Subaru. Just take care not to overdo it.",
+    "speaker_en": "Crusch"
+  },
+  "90": {
+    "text": "Ferris! Lady Crusch, too. Well, you gave me a job. I'll give it all I've got without overdoing it.",
+    "speaker_en": "Subaru"
+  },
+  "91": {
+    "text": "Hey, you mean it! You've even been pulling the weeds. Looks like you know what you're doing.",
+    "speaker_en": "Ferris"
+  },
+  "92": {
+    "text": "Indeed. Hard to believe it's the same bed as yesterday.",
+    "speaker_en": "Crusch",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Be modest",
+        "quote": "Oh, no. I've still got a long way to go."
+      },
+      {
+        "i": 1,
+        "subject": "Show off",
+        "quote": "Back home they called me Subaru the Lawn Mower!"
+      }
+    ]
+  },
+  "93": {
+    "text": "You may say so, but you've put your heart into this, Mr. Subaru.",
+    "speaker_en": "Wilhelm"
+  },
+  "94": {
+    "text": "Yeah, it feels a bit embarrassing when you say that...",
+    "speaker_en": "Subaru"
+  },
+  "95": {
+    "text": "I even stopped my practice to watch you at work.",
+    "speaker_en": "Wilhelm"
+  },
+  "96": {
+    "text": "You did, Old Man Wil? Are you interested in gardening too?",
+    "speaker_en": "Ferris"
+  },
+  "97": {
+    "text": "Indeed. I have a certain attachment to flowers.",
+    "speaker_en": "Wilhelm"
+  },
+  "98": {
+    "text": "Huh, I thought you'd deny it. You really do like flowers?",
+    "speaker_en": "Ferris"
+  },
+  "99": {
+    "text": "If that's the case, Wilhelm. Why don't you join Natsuki Subaru and help with the flower beds?",
+    "speaker_en": "Crusch"
+  },
+  "100": {
+    "text": "But, Lady Crusch... Tending flowers is hardly something I...",
+    "speaker_en": "Wilhelm"
+  },
+  "101": {
+    "text": "Nya-ha! Old Man Wil never has a hobby. Might be just what he needs.",
+    "speaker_en": "Ferris"
+  },
+  "102": {
+    "text": "Et tu, Ferris? Besides, I have other duties to attend to...",
+    "speaker_en": "Wilhelm"
+  },
+  "103": {
+    "text": "Then, this is an order. Join Natsuki Subaru and help with the flower beds.",
+    "speaker_en": "Crusch"
+  },
+  "104": {
+    "text": "Lady Crusch...!",
+    "speaker_en": "Wilhelm"
+  },
+  "105": {
+    "text": "Listen, Wilhelm. I am asking this for a reason.",
+    "speaker_en": "Crusch"
+  },
+  "106": {
+    "speaker_en": "Wilhelm"
+  },
+  "107": {
+    "text": "If you recognize me as your liege, you will obey, even if the purpose escapes you for now.",
+    "speaker_en": "Crusch"
+  },
+  "108": {
+    "text": "That...",
+    "speaker_en": "Wilhelm"
+  },
+  "109": {
+    "text": "Ah-ah, no arguing. Lady Crusch gave you an order, Old Man Wil. How are you supposed to turn that down?",
+    "speaker_en": "Ferris"
+  },
+  "110": {
+    "text": "You know what Lady Crusch is like. Do you think she'd order you to do this for a laugh?",
+    "speaker_en": "Ferris"
+  },
+  "111": {
+    "text": "Understood. If it is an order, I shall carry it out with all my strength.",
+    "speaker_en": "Wilhelm"
+  },
+  "112": {
+    "text": "Good. I trust you heard us, Natsuki Subaru?",
+    "speaker_en": "Crusch"
+  },
+  "113": {
+    "text": "It got so serious I couldn't get a word in. Are you really okay with this, Wilhelm?",
+    "speaker_en": "Subaru"
+  },
+  "114": {
+    "text": "I am ashamed to say I know nothing of tending flowers. I shall follow your lead, Mr. Subaru.",
+    "speaker_en": "Wilhelm"
+  },
+  "115": {
+    "text": "There you have it. I leave the flower beds in your hands and Wilhelm's.",
+    "speaker_en": "Crusch"
+  },
+  "116": {
+    "text": "Play nice with Old Man Wil, Subaru.",
+    "speaker_en": "Ferris"
+  },
+  "117": {
+    "text": "O-Okay... I don't really get it, but if we're doing this, I'm giving it everything I've got.",
+    "speaker_en": "Subaru"
+  },
+  "118": {
+    "text": "It'll be great working with you, Wilhelm!",
+    "speaker_en": "Subaru"
+  },
+  "119": {
+    "text": "Likewise, Mr. Subaru. I am sorry for the trouble.",
+    "speaker_en": "Wilhelm"
+  },
+  "120": {
+    "text": "Subaru and Wilhelm have finished preparing the soil. Now they're ready to plant the flowers..."
+  },
+  "121": {
+    "text": "—Garden at Crusch's manor, Day"
+  },
+  "122": {
+    "text": "Whew. We finally got the soil ready.",
+    "speaker_en": "Subaru"
+  },
+  "123": {
+    "text": "I had no idea tending a flower bed was so much work.",
+    "speaker_en": "Wilhelm"
+  },
+  "124": {
+    "text": "You get attached when you put in the work. We can finally plant something... What should it be?",
+    "speaker_en": "Subaru"
+  },
+  "125": {
+    "text": "Indeed, we weren't told what to plant. I believe there are seeds in the shed. I shall fetch a few.",
+    "speaker_en": "Wilhelm"
+  },
+  "126": {
+    "text": "I have the seeds, but... There appear to be several kinds.",
+    "speaker_en": "Wilhelm"
+  },
+  "127": {
+    "text": "Great, but how do we tell what they are from the seeds? Any ideas, Wilhelm?",
+    "speaker_en": "Subaru"
+  },
+  "128": {
+    "text": "I am no expert on flowers, I fear. With only the seeds to go by, I haven't the faintest idea.",
+    "speaker_en": "Wilhelm"
+  },
+  "129": {
+    "text": "Yeah, figured. What are we supposed to do, then?",
+    "speaker_en": "Subaru"
+  },
+  "130": {
+    "text": "What has the two of you huddled up in discussion?",
+    "speaker_en": "Crusch"
+  },
+  "131": {
+    "text": "Lady Crusch. Forgive us, this is rather embarrassing.",
+    "speaker_en": "Wilhelm"
+  },
+  "132": {
+    "text": "Think nothing of it. Wilhelm seems to have taken to the work. The beds look well enough, too.",
+    "speaker_en": "Crusch"
+  },
+  "133": {
+    "text": "Wilhelm's a natural. He's careful with everything, and the weeds don't stand a chance.",
+    "speaker_en": "Subaru"
+  },
+  "134": {
+    "text": "Please, no more teasing an old man, Lady Crusch. Now, about the flowers we should plant...",
+    "speaker_en": "Wilhelm"
+  },
+  "135": {
+    "text": "Wilhelm found the seeds, but we're both beginners. We can't tell which flowers they'll grow into.",
+    "speaker_en": "Subaru"
+  },
+  "136": {
+    "text": "That makes sense. Let me see. If I recognize the seeds, I can tell you what will grow.",
+    "speaker_en": "Crusch"
+  },
+  "137": {
+    "text": "Here they are...",
+    "speaker_en": "Subaru"
+  },
+  "138": {
+    "text": "Agares, Eirik, and Diana. These bloom red and this one blue. The rest will be white.",
+    "speaker_en": "Crusch"
+  },
+  "139": {
+    "text": "Wow, you really know your flowers! Is it because you get them a lot?",
+    "speaker_en": "Subaru"
+  },
+  "140": {
+    "text": "No. I'm more often the one who gives them.",
+    "speaker_en": "Crusch"
+  },
+  "141": {
+    "text": "I receive flowers as well, of course. I just give them more often than I receive them.",
+    "speaker_en": "Crusch"
+  },
+  "142": {
+    "text": "Lady Crusch is beautiful, but somehow I can much more easily picture her giving flowers...",
+    "speaker_en": "Subaru"
+  },
+  "143": {
+    "text": "B-But anyway, thanks for the help, Lady Crusch.",
+    "speaker_en": "Subaru"
+  },
+  "144": {
+    "text": "Indeed. Now we can choose what to plant. Lady Crusch, what would you...",
+    "speaker_en": "Wilhelm"
+  },
+  "145": {
+    "text": "Wait, Wilhelm. I told you both the flower beds are yours to tend. You two may decide what to plant.",
+    "speaker_en": "Crusch"
+  },
+  "146": {
+    "text": "Whatever blooms, you won't hear a word of complaint from me. I look forward to seeing them.",
+    "speaker_en": "Crusch"
+  },
+  "147": {
+    "text": "You tease me... But very well, as you wish.",
+    "speaker_en": "Wilhelm"
+  },
+  "148": {
+    "text": "Well, Mr. Subaru, which seeds shall we plant?",
+    "speaker_en": "Wilhelm",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Red seeds",
+        "quote": "How about the red flower seeds? They'll surely make a vibrant flower bed when they bloom."
+      },
+      {
+        "i": 1,
+        "subject": "Blue seeds",
+        "quote": "Let's go with the blue flower seeds! They'll create a calm atmosphere in the flower bed."
+      }
+    ]
+  },
+  "149": {
+    "text": "Red, I see... That's a very good color.",
+    "speaker_en": "Wilhelm"
+  },
+  "150": {
+    "text": "Wilhelm, do you like red?",
+    "speaker_en": "Subaru"
+  },
+  "151": {
+    "text": "I don't usually have a favorite color, but there's a strength to red that appeals to me.",
+    "speaker_en": "Wilhelm"
+  },
+  "152": {
+    "text": "That's great! Let's plant them then!",
+    "speaker_en": "Subaru"
+  },
+  "153": {
+    "text": "After a few days of tending the seeds, little shoots begin to poke up through the soil."
+  },
+  "154": {
+    "text": "—Garden at Crusch's manor, Morning"
+  },
+  "155": {
+    "text": "Oh! Look, Wilhelm! They're sprouting!",
+    "speaker_en": "Subaru"
+  },
+  "156": {
+    "text": "Well, well... That's rather moving, isn't it?",
+    "speaker_en": "Wilhelm"
+  },
+  "157": {
+    "text": "Look at that! It's good to see all that hard work pay off.",
+    "speaker_en": "Subaru"
+  },
+  "158": {
+    "text": "Yes... I'm more pleased than I expected to be.",
+    "speaker_en": "Wilhelm"
+  },
+  "159": {
+    "speaker_en": "Wilhelm"
+  },
+  "160": {
+    "text": "Wilhelm? Is something wrong?",
+    "speaker_en": "Subaru"
+  },
+  "161": {
+    "text": "...No, nothing. Let's leave it there for this morning. I'll return to my sword practice.",
+    "speaker_en": "Wilhelm"
+  },
+  "162": {
+    "text": "Oh, r-right. I'll go back to my room, then...",
+    "speaker_en": "Subaru"
+  },
+  "163": {
+    "text": "—Main hall at Crusch's manor, Morning"
+  },
+  "164": {
+    "text": "Just back from the garden? You've been putting in a good deal of work every day.",
+    "speaker_en": "Crusch"
+  },
+  "165": {
+    "text": "Oh, morning, Lady Crusch! Hey, guess what? The seeds finally sprouted this morning!",
+    "speaker_en": "Subaru"
+  },
+  "166": {
+    "text": "Oh? Coming along nicely, then. And how is Wilhelm?",
+    "speaker_en": "Crusch"
+  },
+  "167": {
+    "text": "Wilhelm was happy, too. He didn't seem too keen at first, but I think he's warming up to it.",
+    "speaker_en": "Subaru"
+  },
+  "168": {
+    "text": "He beat me to the beds yesterday. Maybe he's starting to enjoy looking after the flowers.",
+    "speaker_en": "Subaru"
+  },
+  "169": {
+    "text": "Hmm, I see... That's a good sign.",
+    "speaker_en": "Crusch"
+  },
+  "170": {
+    "text": "Hm?",
+    "speaker_en": "Subaru"
+  },
+  "171": {
+    "text": "Oh, I was just thinking aloud.",
+    "speaker_en": "Crusch"
+  },
+  "172": {
+    "text": "You've done quite well. At first I gave you the beds because I thought they might keep you occupied...",
+    "speaker_en": "Crusch"
+  },
+  "173": {
+    "text": "Perhaps I should take you on as our gardener.",
+    "speaker_en": "Crusch",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Decline politely",
+        "quote": "I really appreciate the offer, Lady Crusch, but you should leave the work to a pro."
+      },
+      {
+        "i": 1,
+        "subject": "Consider it",
+        "quote": "If this is enough, I'll give it a shot! It feels weird, though. I started all this to repay you."
+      }
+    ]
+  },
+  "174": {
+    "text": "You take it seriously. You're quite right, of course. I got a little carried away.",
+    "speaker_en": "Crusch"
+  },
+  "175": {
+    "text": "Let's leave that for later. For now, see the sprouts are well tended. I look forward to seeing them grow.",
+    "speaker_en": "Crusch"
+  },
+  "176": {
+    "text": "Got it. Sounds dramatic, but it's like we're keeping them alive now. Just wait and see how they turn out!",
+    "speaker_en": "Subaru"
+  },
+  "177": {
+    "speaker_en": "Subaru"
+  },
+  "178": {
+    "text": "A gardener, huh... A way to keep food on the table in another world. It's a generous offer, but...",
+    "speaker_en": "Subaru"
+  },
+  "179": {
+    "text": "...What am I supposed to do here? What's my place in this world?",
+    "speaker_en": "Subaru"
+  },
+  "180": {
+    "text": "It's admirable that you wish to repay us. If you're interested, the offer is worth considering.",
+    "speaker_en": "Crusch"
+  },
+  "181": {
+    "text": "A fine choice, Natsuki Subaru. Blue is lovely. That flower turns a particularly pretty shade.",
+    "speaker_en": "Crusch"
+  },
+  "182": {
+    "text": "Do you like blue, Lady Crusch?",
+    "speaker_en": "Subaru"
+  },
+  "183": {
+    "text": "I do. The sight of it puts my mind at ease.",
+    "speaker_en": "Crusch"
+  },
+  "184": {
+    "text": "The Lawn Mower, I see. Given the way you work, I can understand the name.",
+    "speaker_en": "Wilhelm"
+  },
+  "185": {
+    "text": "Well, keep up the good work, Natsuki Subaru.",
+    "speaker_en": "Crusch"
+  }
+}

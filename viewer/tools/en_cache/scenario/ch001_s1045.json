@@ -1,0 +1,764 @@
+{
+  "1": {
+    "text": "Subaru tried to buy back the insignia before Elsa arrived. Nothing was going to plan, and time was slipping away..."
+  },
+  "2": {
+    "text": "—Loot House, Late Afternoon"
+  },
+  "3": {
+    "text": "First you agree, then you start fighting?! Knock it off! This is supposed to be my turn to bargain!",
+    "speaker_en": "Subaru"
+  },
+  "4": {
+    "text": "I told you we're done. I can't just sell something off when somebody hired me to steal it.",
+    "speaker_en": "Felt"
+  },
+  "5": {
+    "text": "...Your client was a real beauty, wasn't she? Did you know she's dangerous as hell?",
+    "speaker_en": "Subaru"
+  },
+  "6": {
+    "text": "Huh? How do you know anything about my client...?",
+    "speaker_en": "Felt"
+  },
+  "7": {
+    "text": "That's Elsa, the Bowel Hunter. Nothing good comes of dealing with her. Take my advice: leave the insignia and run.",
+    "speaker_en": "Subaru"
+  },
+  "8": {
+    "text": "Hey, quit making stuff up. Who'd believe a story like that...?",
+    "speaker_en": "Felt"
+  },
+  "9": {
+    "text": "Hold on, Felt. I know the name. I've heard of a dangerous assassin who goes by it.",
+    "speaker_en": "Old Man Rom"
+  },
+  "10": {
+    "text": "...Yeah, she didn't exactly look like a law-abiding citizen.",
+    "speaker_en": "Felt"
+  },
+  "11": {
+    "text": "Your instincts were right. We can still get out of this mess before she shows up.",
+    "speaker_en": "Subaru"
+  },
+  "12": {
+    "text": "Here's my offer. Trade the insignia for the Metia, then you and Old Man Rom get out of here.",
+    "speaker_en": "Subaru"
+  },
+  "13": {
+    "text": "We'll handle the rest. I can't promise you'll survive if you stay.",
+    "speaker_en": "Subaru"
+  },
+  "14": {
+    "text": "So, what do you think?",
+    "speaker_en": "Subaru"
+  },
+  "15": {
+    "text": "What do I think? Well...",
+    "speaker_en": "Felt"
+  },
+  "16": {
+    "text": "Something's got you worked up... It doesn't sound like you're bluffing...",
+    "speaker_en": "Old Man Rom"
+  },
+  "17": {
+    "text": "I'm asking you as well. The longer the Bowel Hunter goes unchecked, the more people will die.",
+    "speaker_en": "Julius"
+  },
+  "18": {
+    "text": "They call me the Finest of Knights. I cannot turn a blind eye to this.",
+    "speaker_en": "Julius"
+  },
+  "19": {
+    "text": "The Finest of Knights... I see. Even for a knight, you're somebody important.",
+    "speaker_en": "Old Man Rom"
+  },
+  "20": {
+    "text": "Listen to you. Like some big shot would come to a dump like this and bow his head to me!",
+    "speaker_en": "Felt"
+  },
+  "21": {
+    "text": "You get it, right? We've got bigger problems now.",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Only One Life",
+        "quote": "Once you're dead, that's it! You don't get a do-over... You know that, right?!"
+      },
+      {
+        "i": 1,
+        "subject": "I Want to Live",
+        "quote": "I'm in trouble too if we stay here. I don't want to die, and I sure as hell don't want to be killed!"
+      }
+    ]
+  },
+  "22": {
+    "text": "I know that already! But...",
+    "speaker_en": "Felt"
+  },
+  "23": {
+    "text": "I don't want to die either! But...",
+    "speaker_en": "Felt"
+  },
+  "24": {
+    "text": "Stand back!",
+    "speaker_en": "Julius"
+  },
+  "25": {
+    "text": "Whoa!?",
+    "speaker_en": "Subaru"
+  },
+  "26": {
+    "text": "I thought I heard voices. My, there are quite a few people here already.",
+    "speaker_en": "Elsa"
+  },
+  "27": {
+    "text": "Damn! We didn't make it in time!",
+    "speaker_en": "Subaru"
+  },
+  "28": {
+    "text": "...You must be the Bowel Hunter.",
+    "speaker_en": "Julius"
+  },
+  "29": {
+    "text": "Oh, you know of me? Though I believe this is our first time meeting.",
+    "speaker_en": "Elsa"
+  },
+  "30": {
+    "text": "H-Hey, what's the big idea?! Why'd you come at us swinging...?",
+    "speaker_en": "Felt"
+  },
+  "31": {
+    "text": "Get back, Felt! I hate to admit it, but those two were right. That girl's far too dangerous.",
+    "speaker_en": "Old Man Rom"
+  },
+  "32": {
+    "text": "Nngh...!",
+    "speaker_en": "Felt"
+  },
+  "33": {
+    "text": "That's right. This is my job now. Stand back.",
+    "speaker_en": "Julius"
+  },
+  "34": {
+    "text": "You look like you know what you're doing. I thought this job would be dull, but it could be fun after all...!",
+    "speaker_en": "Elsa"
+  },
+  "35": {
+    "text": "I'm afraid I won't give you the chance to enjoy it!",
+    "speaker_en": "Julius"
+  },
+  "36": {
+    "text": "Trying to blind me...?!",
+    "speaker_en": "Elsa"
+  },
+  "37": {
+    "text": "Ha!",
+    "speaker_en": "Julius"
+  },
+  "38": {
+    "text": "Ghk?!",
+    "speaker_en": "Elsa"
+  },
+  "39": {
+    "text": "Now! Everyone, get out of here!",
+    "speaker_en": "Julius"
+  },
+  "40": {
+    "text": "What?! Why the hell should I do what a knight says...?",
+    "speaker_en": "Felt"
+  },
+  "41": {
+    "text": "Felt, stop talking and get away quickly!",
+    "speaker_en": "Old Man Rom"
+  },
+  "42": {
+    "text": "Dammit! Don't expect me to thank you!",
+    "speaker_en": "Felt"
+  },
+  "43": {
+    "text": "Subaru! You too!",
+    "speaker_en": "Julius"
+  },
+  "44": {
+    "text": "No, not yet! There's still something I can do…!",
+    "speaker_en": "Subaru"
+  },
+  "45": {
+    "text": "You've underestimated me.",
+    "speaker_en": "Elsa"
+  },
+  "46": {
+    "text": "Gah?!",
+    "speaker_en": "Subaru"
+  },
+  "47": {
+    "text": "Subaru?!",
+    "speaker_en": "Julius"
+  },
+  "48": {
+    "text": "Too bad. Time's up. You won't be getting far on that leg.",
+    "speaker_en": "Elsa"
+  },
+  "49": {
+    "text": "Ow... but I'm not dead! Julius, I'm fine! Keep your eyes on her!",
+    "speaker_en": "Subaru"
+  },
+  "50": {
+    "text": "...Very well. Stay still for a moment!",
+    "speaker_en": "Julius"
+  },
+  "51": {
+    "text": "Felt and Old Man Rom escaped the loot house alive. Rom was grateful they'd made it, but Felt had her doubts."
+  },
+  "52": {
+    "text": "—Slums, Evening"
+  },
+  "53": {
+    "text": "Hah, hah... We're safe for now, I reckon.",
+    "speaker_en": "Old Man Rom"
+  },
+  "54": {
+    "text": "I run into wanted folk now and then, but it's been a long time since I met anyone that dangerous.",
+    "speaker_en": "Old Man Rom"
+  },
+  "55": {
+    "text": "Running from people like that is the best option.",
+    "speaker_en": "Old Man Rom"
+  },
+  "56": {
+    "speaker_en": "Felt"
+  },
+  "57": {
+    "text": "...What's with the face? Does leaving those lads behind bother you that much?",
+    "speaker_en": "Old Man Rom"
+  },
+  "58": {
+    "text": "Of course it does! I got us into this mess, and now I've left a damn knight to clean it up.",
+    "speaker_en": "Felt"
+  },
+  "59": {
+    "text": "I hate it. Every bit of it... I hate it...",
+    "speaker_en": "Felt"
+  },
+  "60": {
+    "text": "Plenty of things don't go the way you want. That's life, girl.",
+    "speaker_en": "Old Man Rom"
+  },
+  "61": {
+    "text": "Maybe. But…",
+    "speaker_en": "Felt"
+  },
+  "62": {
+    "text": "I won't stand for it.",
+    "speaker_en": "Felt"
+  },
+  "63": {
+    "text": "It makes my blood boil to leave things owing them like this.",
+    "speaker_en": "Felt"
+  },
+  "64": {
+    "text": "One's a preachy knight, the other's a guy I can't figure out. But they tried to save us. Can we really leave them?",
+    "speaker_en": "Felt"
+  },
+  "65": {
+    "text": "That'd be worse than awful. I'd never live it down!",
+    "speaker_en": "Felt"
+  },
+  "66": {
+    "text": "I'm going back! Don't try to stop me, Old Man Rom.",
+    "speaker_en": "Felt"
+  },
+  "67": {
+    "text": "Ah, you stubborn girl... If you're going back, I can't stay here cowering.",
+    "speaker_en": "Old Man Rom"
+  },
+  "68": {
+    "text": "Heh! I'll show that woman in black a thing or two!",
+    "speaker_en": "Felt"
+  },
+  "69": {
+    "text": "But the instant it gets dangerous, we run. No arguing about that!",
+    "speaker_en": "Old Man Rom"
+  },
+  "70": {
+    "text": "As Julius and Elsa's battle intensified, help came from someone Subaru hadn't expected..."
+  },
+  "71": {
+    "text": "—Loot House, Evening"
+  },
+  "72": {
+    "text": "I hadn't thought you were capable of this much...!",
+    "speaker_en": "Julius"
+  },
+  "73": {
+    "text": "You've exceeded my expectations. But you seem a bit off. Are you planning some big move?",
+    "speaker_en": "Elsa"
+  },
+  "74": {
+    "text": "You see through me. Then there's no need to hide any further.",
+    "speaker_en": "Julius"
+  },
+  "75": {
+    "text": "Come to me, my buds... Al Clari—!",
+    "speaker_en": "Julius"
+  },
+  "76": {
+    "text": "Wait, Julius! She's baiting you!",
+    "speaker_en": "Subaru"
+  },
+  "77": {
+    "text": "Wh—Subaru?!",
+    "speaker_en": "Julius"
+  },
+  "78": {
+    "text": "G-Aaagh!",
+    "speaker_en": "Subaru"
+  },
+  "79": {
+    "text": "You're a perceptive boy. But I'm having such fun. Would you mind not getting in the way?",
+    "speaker_en": "Elsa"
+  },
+  "80": {
+    "text": "Nngh... I'm in trouble...",
+    "speaker_en": "Subaru"
+  },
+  "81": {
+    "text": "Subaru! Damn! If I shield him while he's wounded...",
+    "speaker_en": "Julius"
+  },
+  "82": {
+    "text": "Is this it for me...? Something... somebody...",
+    "speaker_en": "Subaru"
+  },
+  "83": {
+    "text": "What an anticlimax. You can cry for help in these slums all you like. Nobody will hear you.",
+    "speaker_en": "Elsa"
+  },
+  "84": {
+    "speaker_en": "Julius"
+  },
+  "85": {
+    "text": "...Perhaps. Most of the people here have more than enough trouble of their own. And yet—",
+    "speaker_en": "Julius"
+  },
+  "86": {
+    "text": "I'm nothing like the rest of these losers!",
+    "speaker_en": "Felt"
+  },
+  "87": {
+    "text": "Ghk?!",
+    "speaker_en": "Elsa"
+  },
+  "88": {
+    "text": "Felt!?",
+    "speaker_en": "Subaru"
+  },
+  "89": {
+    "text": "An opening... Now I can do it...!",
+    "speaker_en": "Julius"
+  },
+  "90": {
+    "text": "Julius! Her cloak can block exactly one spell! So—",
+    "speaker_en": "Subaru"
+  },
+  "91": {
+    "text": "A cloak woven with a spell to repel magic...! In that case...",
+    "speaker_en": "Julius",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Break Her Guard",
+        "quote": "Wanna hit her with something big? Land a small hit first!"
+      },
+      {
+        "i": 1,
+        "subject": "Use a Combo",
+        "quote": "Start small, then follow up with the big hit! That's how you lock her down with a combo!"
+      }
+    ]
+  },
+  "92": {
+    "text": "Break her guard first... Understood!",
+    "speaker_en": "Julius"
+  },
+  "93": {
+    "text": "Ia!",
+    "speaker_en": "Julius"
+  },
+  "94": {
+    "text": "A combo...?\nThat's true.",
+    "speaker_en": "Julius"
+  },
+  "95": {
+    "text": "Ia!",
+    "speaker_en": "Julius"
+  },
+  "96": {
+    "text": "The spell in my cloak... How lovely. How wonderful!",
+    "speaker_en": "Elsa"
+  },
+  "97": {
+    "text": "Scatter before the light of the rainbow! Al Clauzeria!",
+    "speaker_en": "Julius"
+  },
+  "98": {
+    "text": "——Ah!?",
+    "speaker_en": "Elsa"
+  },
+  "99": {
+    "text": "Whoa... That's some firepower! Did that get her?",
+    "speaker_en": "Subaru"
+  },
+  "100": {
+    "text": "M-My shop...!",
+    "speaker_en": "Old Man Rom"
+  },
+  "101": {
+    "text": "My apologies. I couldn't afford to hold back.",
+    "speaker_en": "Julius"
+  },
+  "102": {
+    "text": "I'll cover the cost of repairing your shop.",
+    "speaker_en": "Julius"
+  },
+  "103": {
+    "text": "More importantly...",
+    "speaker_en": "Julius"
+  },
+  "104": {
+    "text": "What? If you're planning to lecture me for coming back, I don't wanna hear it...",
+    "speaker_en": "Felt"
+  },
+  "105": {
+    "text": "You saved us.",
+    "speaker_en": "Julius"
+  },
+  "106": {
+    "text": "You really know how to get on my nerves! I told you not to thank me...",
+    "speaker_en": "Felt"
+  },
+  "107": {
+    "text": "—!? Watch out!",
+    "speaker_en": "Julius"
+  },
+  "108": {
+    "text": "Haah!",
+    "speaker_en": "Elsa"
+  },
+  "109": {
+    "text": "Hehe, impressive. You stayed on guard even after a spell like that.",
+    "speaker_en": "Elsa"
+  },
+  "110": {
+    "text": "You surprise me too. You're badly wounded, yet you still move and strike like that.",
+    "speaker_en": "Julius"
+  },
+  "111": {
+    "text": "Elsa?! No way... You're still alive?!",
+    "speaker_en": "Subaru"
+  },
+  "112": {
+    "text": "I'll yield for today. Let's meet again, sometime soon...",
+    "speaker_en": "Elsa"
+  },
+  "113": {
+    "text": "What!? Damn... she got away.",
+    "speaker_en": "Julius"
+  },
+  "114": {
+    "text": "Is she immortal or something...?",
+    "speaker_en": "Subaru"
+  },
+  "115": {
+    "text": "I can't say. I have an idea what could explain it, but the danger seems to have passed for now.",
+    "speaker_en": "Julius"
+  },
+  "116": {
+    "text": "Then we can relax... Wait. Someone's coming. It ain't one of her friends, is it?!",
+    "speaker_en": "Felt"
+  },
+  "117": {
+    "text": "No, wait. If somebody's turning up this late...",
+    "speaker_en": "Subaru"
+  },
+  "118": {
+    "text": "This place looks pretty battered... are you sure this is the right spot?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "119": {
+    "text": "Gah! That woman!",
+    "speaker_en": "Felt"
+  },
+  "120": {
+    "text": "I knew it...!",
+    "speaker_en": "Subaru"
+  },
+  "121": {
+    "text": "——So, that's the case.",
+    "speaker_en": "Julius"
+  },
+  "122": {
+    "text": "It's been some time, Lady Emilia.",
+    "speaker_en": "Julius"
+  },
+  "123": {
+    "text": "Huh, Julius? Why? What are you doing here?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "124": {
+    "text": "…Let me explain in order.",
+    "speaker_en": "Julius"
+  },
+  "125": {
+    "text": "Repaying a Debt"
+  },
+  "126": {
+    "text": "With Elsa driven off, the silver-haired owner of the insignia arrived at the loot house."
+  },
+  "127": {
+    "text": "—Loot House, Night"
+  },
+  "128": {
+    "text": "...I understand. But how did this boy know my insignia had been stolen?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "129": {
+    "text": "Yeah! I knew it! You two were working together to set me up!",
+    "speaker_en": "Felt"
+  },
+  "130": {
+    "text": "I don't know him. Don't jump to conclusions!",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "131": {
+    "text": "It's complicated. But if I'd really meant to set you up...",
+    "speaker_en": "Subaru",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "You'd Be Caught",
+        "quote": "You'd have been caught ages ago. There would've been no reason to fight Elsa."
+      },
+      {
+        "i": 1,
+        "subject": "You'd Be Dead",
+        "quote": "You'd be dead by now, Felt. One run-in with the Bowel Hunter and it's game over."
+      }
+    ]
+  },
+  "132": {
+    "text": "...Tch, I know. That knight would have me in ropes by now.",
+    "speaker_en": "Felt"
+  },
+  "133": {
+    "text": "So you're the one I don't understand. Why were you trying to buy the insignia from her?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "134": {
+    "text": "To return it to the original owner.",
+    "speaker_en": "Subaru"
+  },
+  "135": {
+    "text": "Eh…?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "136": {
+    "text": "You helped me before. I wanted to return the favor.",
+    "speaker_en": "Subaru"
+  },
+  "137": {
+    "text": "...Did I? I don't remember that at all.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "138": {
+    "text": "It's okay. Don't worry about it.",
+    "speaker_en": "Subaru"
+  },
+  "139": {
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "140": {
+    "text": "So, why is Julius here?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "141": {
+    "text": "Chance, or perhaps fate. But you have Juli before you today. I would ask you to remember that.",
+    "speaker_en": "Julius",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Play It Off",
+        "quote": "Oh, right. That's the story we're going with..."
+      },
+      {
+        "i": 1,
+        "subject": "Play Along",
+        "quote": "Right, Juli. I knew I could count on you."
+      }
+    ]
+  },
+  "142": {
+    "text": "This is more important than you realize. Please be sure to remember it.",
+    "speaker_en": "Julius"
+  },
+  "143": {
+    "text": "I'm honored you think so.",
+    "speaker_en": "Julius"
+  },
+  "144": {
+    "text": "I get it, okay? Without you two butting in, I'd probably be in real trouble.",
+    "speaker_en": "Felt"
+  },
+  "145": {
+    "text": "With the silver-haired girl at the loot house, all eyes turned to Felt. Would she give the insignia back...?"
+  },
+  "146": {
+    "text": "Here, miss. If it's that important to you, keep it somewhere it won't get stolen!",
+    "speaker_en": "Felt"
+  },
+  "147": {
+    "text": "Oh, thank you… But, is it necessary to say thank you in this case…?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "148": {
+    "text": "Leave this to me, Lady Emilia. I'll see to it that it goes no further.",
+    "speaker_en": "Julius"
+  },
+  "149": {
+    "text": "Thank you, Julius... or should I say Juli...? You've done so much for me...",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "150": {
+    "text": "He's the one who deserves the credit. I simply answered his request. Please thank him.",
+    "speaker_en": "Julius"
+  },
+  "151": {
+    "text": "Is that so?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "152": {
+    "text": "All I did was bring you here to help. Thanks. You really saved me back there.",
+    "speaker_en": "Subaru"
+  },
+  "153": {
+    "text": "You needn't thank me. You did the right thing. I'm glad I could help. ...I do have one question.",
+    "speaker_en": "Julius"
+  },
+  "154": {
+    "text": "Uh, sure. What is it?",
+    "speaker_en": "Subaru"
+  },
+  "155": {
+    "text": "That tracksuit you lent me. Could you tell me where you got it? It's quite unlike anything I've seen.",
+    "speaker_en": "Julius"
+  },
+  "156": {
+    "text": "My tracksuit? That's hard to explain. I can tell you they don't sell them around here.",
+    "speaker_en": "Subaru"
+  },
+  "157": {
+    "text": "Hmm, I see. Did you make it yourself...? A fabric like this, though... Hmm.",
+    "speaker_en": "Julius"
+  },
+  "158": {
+    "text": "Ah, I shouldn't overstay my welcome. Until we meet again.",
+    "speaker_en": "Julius"
+  },
+  "159": {
+    "text": "Yeah, see you later!\nThanks a lot, Julius!",
+    "speaker_en": "Subaru"
+  },
+  "160": {
+    "text": "Hm.",
+    "speaker_en": "Julius"
+  },
+  "161": {
+    "text": "Phew. That was one hell of a detour, but I finally made it.",
+    "speaker_en": "Subaru"
+  },
+  "162": {
+    "text": "I'm Natsuki Subaru! And I've finally done what I came to do!",
+    "speaker_en": "Subaru"
+  },
+  "163": {
+    "text": "...Subaru. I see. This insignia means so much to me. Thank you for getting it back.",
+    "speaker_en": "Silver-Haired Girl",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Get Flustered",
+        "quote": "H-Hearing you say my name... I'm more flustered than I expected."
+      },
+      {
+        "i": 1,
+        "subject": "Admire Her",
+        "quote": "That smile is blinding... Risking my life was worth it."
+      }
+    ]
+  },
+  "164": {
+    "text": "Really? I didn't do anything special. You're a funny one, aren't you?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "165": {
+    "text": "And so! I, the one who made all this possible, helped you, the heroine!",
+    "speaker_en": "Subaru"
+  },
+  "166": {
+    "text": "So I deserve a little reward, don't you think? Don't you?!",
+    "speaker_en": "Subaru"
+  },
+  "167": {
+    "text": "Mm, I know. If there's anything I can do, let me thank you. It's that important to me.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "168": {
+    "text": "Well then, I have one wish. One and only one. And my wish is—",
+    "speaker_en": "Subaru"
+  },
+  "169": {
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "170": {
+    "text": "Hehe.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "171": {
+    "text": "—Emilia.",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "172": {
+    "text": "Huh...?",
+    "speaker_en": "Subaru"
+  },
+  "173": {
+    "text": "My name is Emilia. Just Emilia.",
+    "speaker_en": "Emilia"
+  },
+  "174": {
+    "text": "Thank you, Subaru. Thank you for helping me.",
+    "speaker_en": "Emilia"
+  },
+  "175": {
+    "text": "(After all the pain, the despair, the hurt, and fighting for my life...)",
+    "speaker_en": "Subaru"
+  },
+  "176": {
+    "text": "(And all I get is her name and one smile—)",
+    "speaker_en": "Subaru"
+  },
+  "177": {
+    "text": "Man... what a bad deal.",
+    "speaker_en": "Subaru"
+  },
+  "178": {
+    "text": "You risked your life...? You went through something that dangerous for me?",
+    "speaker_en": "Silver-Haired Girl"
+  },
+  "74005": {
+    "text": "—!",
+    "speaker_en": "Julius"
+  }
+}
