@@ -151,12 +151,7 @@ jobs:
           "$SDKMGR" "platforms;android-34" "build-tools;34.0.0"
 
           TAG="${{ steps.meta.outputs.tag }}"
-          VC=$(python3 - "$TAG" "${{ github.run_number }}" <<'EOF'
-          import re, sys
-          m = re.match(r'^v?(\d+)\.(\d+)\.(\d+)', sys.argv[1])
-          print(int(m.group(1))*10000 + int(m.group(2))*100 + int(m.group(3)) if m else int(sys.argv[2]) + 100)
-          EOF
-          )
+          VC=$(tr -d '[:space:]' < android/version_code.txt)
           export ANDROID_VERSION_CODE="$VC"
           export ANDROID_VERSION_NAME="${TAG#v}"
           if [ -n "$ANDROID_KEYSTORE_B64" ]; then
