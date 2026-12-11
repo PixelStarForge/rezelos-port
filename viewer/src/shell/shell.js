@@ -2732,6 +2732,74 @@ export class Shell {
     this.startStory(sec, s.line, { points: s.points, resume: true, loaded: true });
   }
 
+  // Show compact modal + small floating HUD progress pill during external pack download / patch / import
+  async runWithProgress(title, runner) {
+    if (this._activePackTask) {
+      this._activePackTask.restore?.();
+      this.toast('Download already in progress');
+      return null;
+    }
+    const BAR_W = 640, BAR_H = 26;
+    const pillRoot = new PIXI.Container();
+    pillRoot.zIndex = 950;
+    const pf = frame();
+    pillRoot.addChild(pf);
+    const pill = new PIXI.Container();
+    pill.position.set(FW / 2, 56);
+    const pBg = new PIXI.Graphics().lineStyle(2, 0xb89ef2, 0.95).beginFill(0x221b33, 0.94).drawRoundedRect(-270, -28, 540, 56, 28).endFill();
+    const pFill = new PIXI.Graphics().beginFill(0xa78bfa).drawRoundedRect(0, 0, 504, 6, 3).endFill();
+    pFill.position.set(-252, 16);
+    pFill.scale.x = 0.02;
+    pill.addChild(pBg, pFill);
+    const pTxt = labelAt(pill, `${title}: 0%`, 0, -4, { size: 24, color: '#ffffff', w: 500, font: 'DB' });
+    pf.addChild(pill);
+    this.layer.addChild(pillRoot);
+
+    let dlg = null;
+    let stLbl = null;
+    let dFill = null;
+    const openDlg = () => {
+      if (dlg) return;
+      dlg = this.dialog(title, { height: 520 });
+      stLbl = labelAt(dlg.body, 'Connecting...', 0, 80, { size: 30, color: '#51505a', w: 720, font: 'DB' });
+      const track = new PIXI.Graphics().beginFill(0xe6e0f0).drawRoundedRect(-BAR_W / 2, 145, BAR_W, BAR_H, 13).endFill();
+      dFill = new PIXI.Graphics().beginFill(0x7c5cc4).drawRoundedRect(0, 0, BAR_W, BAR_H, 13).endFill();
+      dFill.position.set(-BAR_W / 2, 145);
+      dFill.scale.x = 0.02;
+      dlg.body.addChild(track, dFill);
+      const minBtn = commonButton('Minimize', () => {
+        const d = dlg;
+        dlg = null;
+        if (d) this.closeDialog(d);
+      }, { w: 360 });
+      minBtn.position.set(0, 275);
+      dlg.body.addChild(minBtn);
+    };
+    openDlg();
+    button(pill, () => openDlg(), { hit: new PIXI.Rectangle(-270, -28, 540, 56), press: pill });
+
+    const onProgress = (pct, msg) => {
+      const clamped = Math.max(0, Math.min(100, Number(pct) || 0));
+      const frac = Math.max(0.02, clamped / 100);
+      pFill.scale.x = frac;
+      if (dFill && !dFill.destroyed) dFill.scale.x = frac;
+      const pctInt = Math.round(clamped);
+      const line = msg ? `${msg} (${pctInt}%)` : `${title}: ${pctInt}%`;
+      if (stLbl && !stLbl.view?.destroyed) stLbl.set(line);
+      pTxt.set(`${title} · ${pctInt}%`);
+    };
+
+    this._activePackTask = { restore: openDlg };
+    try {
+      const res = await runner(onProgress);
+      return res;
+    } finally {
+      this._activePackTask = null;
+      if (dlg) this.closeDialog(dlg);
+      if (!pillRoot.destroyed) pillRoot.destroy({ children: true });
+    }
+  }
+
   async promptDownloadChapter(ch, onDone) {
     try {
       const m = await fetchManifest();
@@ -2740,18 +2808,13 @@ export class Shell {
       const mb = (entry.bytes / (1024 * 1024)).toFixed(1);
       this.confirm('Download Chapter', `${this.chapterTitle(ch)}\nSize: ${mb} MB\nDownload now?`, [
         ['Download', async () => {
-          const progD = this.dialog('Downloading...', { height: 420 });
-          const st = labelAt(progD.body, 'Connecting...', 0, 120, { size: 32, color: '#51505a', w: 720, font: 'DB' });
           try {
             const url = `${getPackBaseUrl().replace(/\/+$/, '')}/${entry.file}`;
-            await downloadPackNative(`ch${String(ch.id).padStart(3, '0')}`, url, entry.sha256, p => {
-              st.set(`Downloading ${this.chapterLabel(ch)}: ${Math.round(p)}%`);
-            });
-            this.closeDialog(progD);
+            await this.runWithProgress(this.chapterLabel(ch), onProg =>
+              downloadPackNative(`ch${String(ch.id).padStart(3, '0')}`, url, entry.sha256, onProg));
             this.toast('Chapter downloaded');
             onDone?.();
           } catch (e) {
-            this.closeDialog(progD);
             this.toast(`Download failed: ${e.message}`);
           }
         }],
@@ -2801,7 +2864,8 @@ export class Shell {
       if (!manifest?.patch) { this.toast('Manifest unavailable'); return; }
       const url = `${getPackBaseUrl().replace(/\/+$/, '')}/${manifest.patch.file}`;
       try {
-        await downloadPackNative('patch', url, manifest.patch.sha256, p => status.set(`Updating patch: ${Math.round(p)}%`));
+        await this.runWithProgress('Updating Patch', onProg =>
+          downloadPackNative('patch', url, manifest.patch.sha256, onProg));
         this.toast('Updated! Reloading...');
         setTimeout(() => location.reload(), 600);
       } catch (e) { this.toast(`Update failed: ${e.message}`); }
@@ -2809,7 +2873,7 @@ export class Shell {
     upd.position.set(-200, 1210);
     const imp = commonButton('Import .zip', async () => {
       try {
-        await importZipNative(p => status.set(`Importing: ${Math.round(p)}%`));
+        await this.runWithProgress('Importing Pack', onProg => importZipNative(onProg));
         this.toast('Pack imported! Reloading...');
         setTimeout(() => location.reload(), 600);
       } catch (e) { this.toast(`Import failed: ${e.message}`); }

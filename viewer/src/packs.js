@@ -53,6 +53,17 @@ export function isChapterInstalled(chId) {
 
 export async function fetchManifest(baseUrl = getPackBaseUrl()) {
   const url = `${baseUrl.replace(/\/+$/, '')}/manifest.json?t=${Date.now()}`;
+  if (isNativePacks() && window.RezelosNative?.fetchText) {
+    const raw = await new Promise((resolve, reject) => {
+      const cb = `__manCb_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
+      window[cb] = (ev, _val, msg) => {
+        if (ev === 'done') { delete window[cb]; resolve(msg); }
+        else if (ev === 'error') { delete window[cb]; reject(new Error(msg || 'Manifest fetch failed')); }
+      };
+      window.RezelosNative.fetchText(String(url), cb);
+    });
+    return JSON.parse(raw);
+  }
   const res = await fetch(url, { cache: 'no-store' });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();

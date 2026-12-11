@@ -301,11 +301,14 @@ public class MainActivity extends AppCompatActivity {
     private void extractZipStream(InputStream in, long totalBytes, String cb) throws IOException {
         byte[] buf = new byte[65536];
         long readBytes = 0;
+        long lastEmit = 0;
+        int files = 0;
         String canonBase = packsDir.getCanonicalPath() + File.separator;
         try (ZipInputStream zis = new ZipInputStream(new BufferedInputStream(in))) {
             ZipEntry entry;
             while ((entry = zis.getNextEntry()) != null) {
                 if (entry.isDirectory()) continue;
+                files++;
                 File out = new File(packsDir, entry.getName());
                 if (!out.getCanonicalPath().startsWith(canonBase)) throw new IOException("Bad zip path");
                 File parent = out.getParentFile();
@@ -317,9 +320,15 @@ public class MainActivity extends AppCompatActivity {
                         readBytes += n;
                     }
                 }
-                if (totalBytes > 0) emitCb(cb, "progress", Math.min(99.0, (readBytes * 50.0) / totalBytes + 50.0), entry.getName());
+                long now = System.currentTimeMillis();
+                if (now - lastEmit > 150) {
+                    lastEmit = now;
+                    double pct = totalBytes > 0 ? Math.min(99.0, 72.0 + (readBytes * 27.0) / totalBytes) : 85.0;
+                    emitCb(cb, "progress", pct, "Unpacking... (" + files + " files)");
+                }
             }
         }
+        emitCb(cb, "progress", 99.0, "Finalizing (" + files + " files)...");
     }
 
     private JSONObject refreshInstalledState(String patchVer) {
@@ -366,17 +375,57 @@ public class MainActivity extends AppCompatActivity {
             return refreshInstalledState(null).toString();
         }
 
+        private HttpURLConnection openFollowingRedirects(String urlStr) throws IOException {
+            String cur = urlStr;
+            for (int hop = 0; hop < 6; hop++) {
+                HttpURLConnection conn = (HttpURLConnection) new URL(cur).openConnection();
+                conn.setConnectTimeout(15000);
+                conn.setReadTimeout(30000);
+                conn.setInstanceFollowRedirects(false);
+                conn.setRequestProperty("User-Agent", "RezelosEN-Android/1.0");
+                int code = conn.getResponseCode();
+                if (code == HttpURLConnection.HTTP_MOVED_PERM || code == HttpURLConnection.HTTP_MOVED_TEMP
+                        || code == 303 || code == 307 || code == 308) {
+                    String loc = conn.getHeaderField("Location");
+                    conn.disconnect();
+                    if (loc == null || loc.isEmpty()) throw new IOException("Redirect without Location");
+                    cur = new URL(new URL(cur), loc).toString();
+                    continue;
+                }
+                if (code < 200 || code >= 300) {
+                    conn.disconnect();
+                    throw new IOException("HTTP " + code);
+                }
+                return conn;
+            }
+            throw new IOException("Too many redirects");
+        }
+
+        @JavascriptInterface
+        public void fetchText(String urlStr, String cb) {
+            io.execute(() -> {
+                try {
+                    HttpURLConnection conn = openFollowingRedirects(urlStr);
+                    byte[] data;
+                    try (InputStream in = conn.getInputStream()) {
+                        data = in.readAllBytes();
+                    } finally {
+                        conn.disconnect();
+                    }
+                    emitCb(cb, "done", 100, new String(data, StandardCharsets.UTF_8));
+                } catch (Exception e) {
+                    emitCb(cb, "error", 0, e.getMessage());
+                }
+            });
+        }
+
         @JavascriptInterface
         public void downloadPack(String id, String urlStr, String expectedSha256, String cb) {
             io.execute(() -> {
                 File tmp = new File(getCacheDir(), "dl_" + id + ".zip");
                 try {
-                    HttpURLConnection conn = (HttpURLConnection) new URL(urlStr).openConnection();
-                    conn.setConnectTimeout(15000);
-                    conn.setReadTimeout(30000);
-                    conn.setInstanceFollowRedirects(true);
-                    int code = conn.getResponseCode();
-                    if (code < 200 || code >= 300) throw new IOException("HTTP " + code);
+                    emitCb(cb, "progress", 0.0, "Connecting...");
+                    HttpURLConnection conn = openFollowingRedirects(urlStr);
                     long total = conn.getContentLengthLong();
                     MessageDigest md = MessageDigest.getInstance("SHA-256");
                     byte[] buf = new byte[65536];
@@ -389,17 +438,26 @@ public class MainActivity extends AppCompatActivity {
                             md.update(buf, 0, n);
                             got += n;
                             long now = System.currentTimeMillis();
-                            if (total > 0 && now - lastEmit > 150) {
+                            if (now - lastEmit > 150) {
                                 lastEmit = now;
-                                emitCb(cb, "progress", Math.min(50.0, (got * 50.0) / total), "");
+                                double gotMb = got / (1024.0 * 1024.0);
+                                double pct = total > 0 ? Math.min(70.0, (got * 70.0) / total) : 35.0;
+                                String msg = total > 0
+                                    ? String.format(java.util.Locale.US, "Downloading %.1f / %.1f MB", gotMb, total / (1024.0 * 1024.0))
+                                    : String.format(java.util.Locale.US, "Downloading %.1f MB...", gotMb);
+                                emitCb(cb, "progress", pct, msg);
                             }
                         }
+                    } finally {
+                        conn.disconnect();
                     }
                     if (expectedSha256 != null && !expectedSha256.isEmpty()) {
+                        emitCb(cb, "progress", 71.0, "Verifying checksum...");
                         StringBuilder sb = new StringBuilder();
                         for (byte b : md.digest()) sb.append(String.format("%02x", b));
                         if (!sb.toString().equalsIgnoreCase(expectedSha256)) throw new IOException("SHA-256 mismatch");
                     }
+                    emitCb(cb, "progress", 72.0, "Unpacking files...");
                     try (InputStream zin = new FileInputStream(tmp)) {
                         extractZipStream(zin, got, cb);
                     }
