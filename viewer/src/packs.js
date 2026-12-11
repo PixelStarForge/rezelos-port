@@ -69,7 +69,10 @@ export function needsPatchUpdate(status, manifest) {
   const rem = String(manifest.patch.sha256).toLowerCase();
   if (cur && cur === rem) return false;
   // Don't re-download when local build omitted patchSha unless explicit version differs from local placeholder
-  return !!(cur || status.patchVersion !== 'bundled');
+  if (cur) return true;
+  const installed = status.patchVersion === 'bundled' ? status.bundledVersion : status.patchVersion;
+  const available = manifest.patch.version || manifest.version;
+  return !!(installed && available && installed !== available);
 }
 
 export function needsAppUpdate(status, manifest) {
@@ -77,12 +80,46 @@ export function needsAppUpdate(status, manifest) {
   return Number(manifest.apk.versionCode) > Number(status.appVersionCode || 0);
 }
 
-export function chapterHasUpdate(chId, status, manifest) {
-  if (!status || !manifest?.chapters || chId === 0) return false;
-  if (!(status.installed || []).includes(chId)) return false;
-  const localSha = String(status.chapterHashes?.[String(chId)] || '').toLowerCase();
-  const remoteSha = String(manifest.chapters.find(c => c.id === chId)?.sha256 || '').toLowerCase();
-  return !!(localSha && remoteSha && localSha !== remoteSha);
+// Pre-deterministic Chapter 1 installs recorded only the archive SHA. The two
+// published releases and the local v1.0.4 build differ only in ZIP metadata
+// and the formatting of seven .videos.json files. Match full verified hashes.
+const legacyChapterArchives = new Set([
+  '198e6eed5ad7439635dd1966a8660b2162052380a15ff902899d144a6b4545ef',
+  'e0da5cfb0e040d6108c3541772c247c5edd8f3ba9b68338942be27e07113e0e7',
+  'c64eb8d8b9b86a775932d413da7cb2be80f06c668475c86832f573e10172e6a9',
+]);
+const publishedChapterContent = '5951f08458954365d69034a332c27585ac9e8ba87826a7be5d2c7820a1d7851e';
+const localChapterContent = 'f5d1946d67bfe6683301bb378572a41a06387edb456e0cddc87ca2d5db12d081';
+
+function contentHash(sha, content) {
+  const digest = String(content || '').trim().toLowerCase();
+  if (digest === localChapterContent || (!digest && legacyChapterArchives.has(sha))) return publishedChapterContent;
+  return digest;
+}
+
+function packHasUpdate(localSha, localContentSha, entry) {
+  const local = String(localSha || '').trim().toLowerCase();
+  const remote = String(entry?.sha256 || '').trim().toLowerCase();
+  const installed = contentHash(local, localContentSha);
+  const available = contentHash(remote, entry?.contentSha256);
+  if (installed && available) return installed !== available;
+  return !!(local && remote && local !== remote);
+}
+
+export function chapterHasUpdate(id, status, manifest) {
+  if (id === 0 || !status?.installed?.includes(id)) return false;
+  const entry = manifest?.chapters?.find(ch => ch.id === id);
+  return packHasUpdate(status.chapterHashes?.[id], status.chapterContentHashes?.[id], entry);
+}
+
+export function isExtraInstalled(id, status = getPackStatus()) {
+  return status === null || !!(status?.extraInstalled?.includes(id) || status?.extraHashes?.[id]);
+}
+
+export function extraHasUpdate(id, status, manifest) {
+  if (!status || !isExtraInstalled(id, status)) return false;
+  const entry = manifest?.extras?.find(extra => extra.id === id);
+  return packHasUpdate(status.extraHashes?.[id], status.extraContentHashes?.[id], entry);
 }
 
 function callNativeCb(errLabel, invoke, onProgress = null) {

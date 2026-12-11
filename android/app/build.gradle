@@ -11,9 +11,8 @@ android {
         minSdk 24
         targetSdk 34
         def vcFile = rootProject.file("version_code.txt")
-        def defaultVc = vcFile.exists() ? vcFile.text.trim() : "10003"
-        versionCode((System.getenv("ANDROID_VERSION_CODE") ?: defaultVc).toInteger())
-        versionName(System.getenv("ANDROID_VERSION_NAME") ?: "1.0.4-en")
+        versionCode((System.getenv("ANDROID_VERSION_CODE") ?: vcFile.text.trim()).toInteger())
+        versionName(System.getenv("ANDROID_VERSION_NAME") ?: "1.0.5")
     }
 
     signingConfigs {

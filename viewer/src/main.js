@@ -693,7 +693,9 @@ async function main() {
     player.choiceLock = line => shell.prog.choiceLocks(current, line, player.points);
     await shell.show('home');
     shell.warm();
-    setTimeout(() => shell.checkForUpdates?.({ quiet: true }), 1200);
+    const check = () => shell.checkForUpdates({ quiet: true });
+    if (window.requestIdleCallback) window.requestIdleCallback(check, { timeout: 5000 });
+    else setTimeout(check, 1200);
   }
 
   // ---- Ctrl in the story (play mode): a press skips to the next line, holding it skips line after line ----

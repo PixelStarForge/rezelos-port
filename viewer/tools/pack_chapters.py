@@ -4,12 +4,15 @@ Outputs under viewer/packs/:
   base.zip       Core UI, fonts, Live2D runtime/tables, home bgm/emilia01, non-scenario data JSONs
   chXXX.zip      Per-chapter media + translated scenario JSONs (voices, BGM, SE, Live2D, BG, movie untouched)
   patch_en.zip   Lightweight text + UI + dist update bundle (no heavy media)
+  extras_home.zip  Additional Live2D models, home backgrounds, home voices and gallery thumbnails
+  gallery.zip      Full-size gallery card and memory images
   manifest.json  Pack sizes, SHA-256 hashes, and version metadata
 
 Usage:
   python3 viewer/tools/pack_chapters.py [--chapters 0,1] [--out viewer/packs]
 """
-import argparse, glob, hashlib, json, os, re, zipfile
+import argparse, hashlib, json, os, re, zipfile
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..', '..'))
@@ -34,19 +37,37 @@ def sha256_file(path):
     return h.hexdigest()
 
 
-def add_dir(zf, abs_dir, arc_prefix):
-    for root, _, files in os.walk(abs_dir):
-        for fn in sorted(files):
-            fp = os.path.join(root, fn)
-            rel = os.path.relpath(fp, abs_dir)
-            zf.write(fp, os.path.join(arc_prefix, rel).replace('\\', '/'))
+def write_zip_deterministic(zf, abs_path, arc_name):
+    info = zipfile.ZipInfo(arc_name, date_time=(2025, 1, 1, 0, 0, 0))
+    info.compress_type = zipfile.ZIP_DEFLATED
+    info.create_system = 3  # Unix metadata, including on Windows builders
+    info.external_attr = 0o644 << 16
+    digest = hashlib.sha256()
+    with open(abs_path, 'rb') as src, zf.open(info, 'w') as dst:
+        for chunk in iter(lambda: src.read(1 << 20), b''):
+            dst.write(chunk)
+            digest.update(chunk)
+    return digest.hexdigest()
 
 
-def add_file(zf, abs_path, arc_name, added):
-    if arc_name in added or not os.path.isfile(abs_path):
-        return
-    added.add(arc_name)
-    zf.write(abs_path, arc_name)
+def tree_files(root, folder):
+    return {p.relative_to(root).as_posix(): p for p in (root / folder).rglob('*') if p.is_file()}
+
+
+def build_pack(out_dir, filename, entries):
+    path = Path(out_dir) / filename
+    content = hashlib.sha256()
+    with zipfile.ZipFile(path, 'w') as zf:
+        for name in sorted(entries):
+            digest = write_zip_deterministic(zf, entries[name], name)
+            # Content identity is independent of ZIP metadata and compression.
+            content.update(name.encode('utf-8') + b'\0' + digest.encode('ascii') + b'\n')
+    size = path.stat().st_size
+    print(f'  {filename}: {size / (1024 * 1024):.1f} MB ({len(entries)} files)', flush=True)
+    return {
+        'file': filename, 'bytes': size, 'files': len(entries),
+        'sha256': sha256_file(path), 'contentSha256': content.hexdigest(),
+    }
 
 
 def collect_chapter_assets(ch_id, index, movies_list):
@@ -128,46 +149,41 @@ def collect_chapter_assets(ch_id, index, movies_list):
     return files
 
 
-def build_base_zip(out_dir):
-    path = os.path.join(out_dir, 'base.zip')
-    added = set()
-    with zipfile.ZipFile(path, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
-        for d in BASE_DIRS:
-            p = os.path.join(PUBLIC, d)
-            if os.path.isdir(p):
-                add_dir(zf, p, d)
-        for rel in BASE_FILES:
-            add_file(zf, os.path.join(PUBLIC, rel), rel, added)
-        em = os.path.join(PUBLIC, 'live2d', 'emilia01')
-        if os.path.isdir(em):
-            add_dir(zf, em, 'live2d/emilia01')
-        data_dir = os.path.join(PUBLIC, 'data')
-        for root, _, files in os.walk(data_dir):
-            for fn in sorted(files):
-                fp = os.path.join(root, fn)
-                rel = os.path.relpath(fp, data_dir).replace('\\', '/')
-                if rel.startswith('scenario/') or SKIP_DATA.match(rel):
-                    continue
-                add_file(zf, fp, f'data/{rel}', added)
-    return path
+def base_entries(public):
+    entries = {name: public / name for name in BASE_FILES if (public / name).is_file()}
+    for folder in (*BASE_DIRS, 'live2d/emilia01'):
+        entries.update(tree_files(public, folder))
+    for name, path in tree_files(public, 'data').items():
+        rel = name[len('data/'):]
+        if not rel.startswith('scenario/') and not SKIP_DATA.match(rel):
+            entries[name] = path
+    return entries
 
 
-def build_patch_zip(out_dir):
-    path = os.path.join(out_dir, 'patch_en.zip')
-    added = set()
-    with zipfile.ZipFile(path, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
-        if os.path.isdir(DIST):
-            add_dir(zf, DIST, 'dist')
-        add_file(zf, os.path.join(PUBLIC, 'ui', 'text.json'), 'public/ui/text.json', added)
-        for pf in ('adv_appearance_branch.json', 'adv_in_game_ui.json'):
-            add_file(zf, os.path.join(PUBLIC, 'ui', 'prefabs', pf), f'public/ui/prefabs/{pf}', added)
-        for p in sorted(glob.glob(os.path.join(PUBLIC, 'data', '*.json'))):
-            fn = os.path.basename(p)
-            if not SKIP_DATA.match(fn):
-                add_file(zf, p, f'public/data/{fn}', added)
-        for p in sorted(glob.glob(os.path.join(PUBLIC, 'data', 'scenario', '*.json'))):
-            add_file(zf, p, f'public/data/scenario/{os.path.basename(p)}', added)
-    return path
+def patch_entries(public):
+    dist = Path(DIST)
+    entries = {f'dist/{name}': p for name, p in tree_files(dist, '.').items()}
+    for name in ('ui/text.json', 'ui/prefabs/adv_appearance_branch.json', 'ui/prefabs/adv_in_game_ui.json'):
+        if (public / name).is_file():
+            entries[f'public/{name}'] = public / name
+    for pattern in ('data/*.json', 'data/scenario/*.json'):
+        for p in public.glob(pattern):
+            if not SKIP_DATA.match(p.relative_to(public / 'data').as_posix()):
+                entries[f'public/{p.relative_to(public).as_posix()}'] = p
+    return entries
+
+
+def home_entries(public, bundled):
+    entries = {name: p for name, p in tree_files(public, 'live2d').items()
+               if name.count('/') >= 2 and name not in bundled}
+    with (public / 'data/home_bgs.json').open(encoding='utf-8') as f:
+        for item in json.load(f):
+            name = f"bg/{item['bg']}.png"
+            if name not in BASE_FILES:
+                entries[name] = public / name
+    for folder in ('voice/home', 'gallery/thumb'):
+        entries.update(tree_files(public, folder))
+    return entries
 
 
 def add_apk_to_manifest(manifest_path, apk_path, version_code, version_name):
@@ -187,7 +203,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--chapters', help='Comma-separated chapter IDs (default: all playable)')
     ap.add_argument('--out', default=DEFAULT_OUT)
-    ap.add_argument('--version', default='1.0.0-en')
+    ap.add_argument('--version', default='v1.0.5')
     ap.add_argument('--apk-manifest', help='Existing manifest.json to update with APK metadata only')
     ap.add_argument('--apk', help='Built APK path to record into --apk-manifest')
     ap.add_argument('--version-code', type=int, default=2)
@@ -203,39 +219,35 @@ def main():
     movies = json.load(open(os.path.join(PUBLIC, 'data', 'movies.json'), encoding='utf-8'))
     ch_filter = {int(c) for c in args.chapters.split(',')} if args.chapters else None
 
-    print('Building base.zip...', flush=True)
-    base_p = build_base_zip(args.out)
-    print('Building patch_en.zip...', flush=True)
-    patch_p = build_patch_zip(args.out)
-
+    public = Path(PUBLIC)
+    base = base_entries(public)
+    prologue = collect_chapter_assets(0, index, movies)
     manifest = {
         'version': args.version,
-        'base': {'file': 'base.zip', 'bytes': os.path.getsize(base_p), 'sha256': sha256_file(base_p)},
-        'patch': {'file': 'patch_en.zip', 'version': args.version, 'bytes': os.path.getsize(patch_p), 'sha256': sha256_file(patch_p)},
+        'base': build_pack(args.out, 'base.zip', base),
+        'patch': {'version': args.version, **build_pack(args.out, 'patch_en.zip', patch_entries(public))},
         'chapters': [],
+        'extras': [],
     }
     for ch in index:
         cid = ch['id']
         if cid == 99 or (ch_filter is not None and cid not in ch_filter):
             continue
-        files = collect_chapter_assets(cid, index, movies)
-        if not files:
-            continue
-        zname = f'ch{cid:03d}.zip'
-        zpath = os.path.join(args.out, zname)
-        with zipfile.ZipFile(zpath, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
-            for rel in sorted(files):
-                zf.write(os.path.join(PUBLIC, rel), rel)
-        sz = os.path.getsize(zpath)
-        manifest['chapters'].append({
-            'id': cid,
-            'name': ch['name'],
-            'file': zname,
-            'bytes': sz,
-            'files': len(files),
-            'sha256': sha256_file(zpath),
-        })
-        print(f'  {zname}: {sz / (1024 * 1024):.1f} MB ({len(files)} files)', flush=True)
+        files = prologue if cid == 0 else collect_chapter_assets(cid, index, movies)
+        if files:
+            entries = {name: public / name for name in files}
+            pack = build_pack(args.out, f'ch{cid:03d}.zip', entries)
+            manifest['chapters'].append({'id': cid, 'name': ch['name'], **pack})
+
+    extras = home_entries(public, base.keys() | prologue)
+    gallery = tree_files(public, 'gallery/card')
+    gallery.update(tree_files(public, 'gallery/memory'))
+    for pack_id, name, entries in (
+        ('extras_home', 'Extra Skins & Home Assets', extras),
+        ('gallery', 'Gallery Cards & Memories', gallery),
+    ):
+        pack = build_pack(args.out, f'{pack_id}.zip', entries)
+        manifest['extras'].append({'id': pack_id, 'name': name, **pack})
 
     mpath = os.path.join(args.out, 'manifest.json')
     json.dump(manifest, open(mpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)

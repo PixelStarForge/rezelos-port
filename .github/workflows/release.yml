@@ -7,9 +7,8 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Release tag name (e.g. v1.0.0-ch1)'
+        description: 'Release version (e.g. v1.0.5)'
         required: true
-        default: 'v1.0.0-ch1'
       chapters:
         description: 'Comma-separated chapter IDs to pack (leave blank to auto-detect from en_cache)'
         required: false
@@ -27,12 +26,14 @@ jobs:
 
       - name: Determine release tag and translated chapters
         id: meta
+        env:
+          TAG: ${{ inputs.tag || github.ref_name }}
+          CHAPTERS: ${{ inputs.chapters }}
         run: |
-          TAG="${GITHUB_REF_NAME}"
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            TAG="${{ github.event.inputs.tag }}"
+          if [[ ! "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::Use a version tag such as v1.0.5"
+            exit 1
           fi
-          CHAPTERS="${{ github.event.inputs.chapters }}"
           if [ -z "$CHAPTERS" ]; then
             CHAPTERS=$(python3 - <<'EOF'
           import glob, os, re
@@ -100,7 +101,7 @@ jobs:
         run: |
           python3 viewer/tools/pack_chapters.py --chapters "$CHS" --version "$TAG"
           mkdir -p release_out
-          mv viewer/packs/manifest.json viewer/packs/base.zip viewer/packs/patch_en.zip viewer/packs/ch*.zip release_out/
+          mv viewer/packs/{manifest.json,base.zip,patch_en.zip,ch*.zip,extras_home.zip,gallery.zip} release_out/
 
           python3 - <<'EOF'
           import glob, os, zipfile
@@ -151,6 +152,8 @@ jobs:
           "$SDKMGR" "platforms;android-34" "build-tools;34.0.0"
 
           TAG="${{ steps.meta.outputs.tag }}"
+          # Increment android/version_code.txt before tagging each changed APK.
+          # Android and the in-app updater both require a higher integer for upgrades.
           VC=$(tr -d '[:space:]' < android/version_code.txt)
           export ANDROID_VERSION_CODE="$VC"
           export ANDROID_VERSION_NAME="${TAG#v}"
@@ -179,7 +182,7 @@ jobs:
           generate_release_notes: true
           body: |
             ### Downloads
-            - **Android APK (`ReZero-LiM-EN-${{ steps.meta.outputs.tag }}.apk`)**: Includes the app shell + Prologue bundled. Download **Chapter 1 (`ch001.zip`)** and future chapters directly inside the app via **Settings -> Story -> Chapter Packs & Updates**, or sideload manually from the `.zip` files below.
-            - **Chapter Packs (`ch000.zip`, `ch001.zip`, ...)**: Standalone per-chapter asset bundles (`manifest.json` tracks hashes & incremental updates via `patch_en.zip`).
+            - **Android APK** includes the app shell and Prologue. Open **Settings → Story → App & Patch Updates** to check for an APK or English text patch.
+            - **Chapter & Extra Packs** in **Settings → Story** downloads story chapters (`chXXX.zip`), skins and home assets (`extras_home.zip`), and gallery cards and memories (`gallery.zip`). You can also use **Import .zip** to install these archives from your device.
             - **PC English Patch (`ReZero-LiM-EN-PC-Patch-${{ steps.meta.outputs.tag }}.zip`)**: Drop over the base `rezelos` viewer folder and run `play.bat` / `node viewer/serve.mjs`.
           files: release_out/*

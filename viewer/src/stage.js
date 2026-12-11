@@ -421,7 +421,12 @@ export class Stage {
           if (defOpts) await Promise.all(defOpts.map(o => m.animator.playOption(o, 0)));
           return m;
         })
-        .catch(e => { console.warn('live2d', id, e); return null; }));
+        .catch(e => {
+          // A later pack install may supply the missing model.
+          this.models.delete(key);
+          console.warn('live2d', id, e);
+          return null;
+        }));
     }
     return this.models.get(key);
   }

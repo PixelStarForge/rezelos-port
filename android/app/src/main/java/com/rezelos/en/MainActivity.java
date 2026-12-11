@@ -11,6 +11,7 @@ import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
 import android.provider.Settings;
+import android.util.AtomicFile;
 import android.util.Log;
 import android.util.TypedValue;
 import android.view.Gravity;
@@ -38,8 +39,7 @@ import androidx.core.content.FileProvider;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-import java.io.BufferedInputStream;
-import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
@@ -49,7 +49,13 @@ import java.io.RandomAccessFile;
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
+import java.security.DigestInputStream;
 import java.security.MessageDigest;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Enumeration;
+import java.util.List;
+import java.util.TreeMap;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Map;
@@ -59,7 +65,8 @@ import java.util.concurrent.Executors;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.zip.ZipEntry;
-import java.util.zip.ZipInputStream;
+import java.util.zip.CRC32;
+import java.util.zip.ZipFile;
 
 public class MainActivity extends AppCompatActivity {
     private static final String ORIGIN_HOST = "appassets.androidplatform.net";
@@ -73,9 +80,10 @@ public class MainActivity extends AppCompatActivity {
     private boolean pageFinished = false;
     private boolean splashDismissed = false;
     private File packsDir;
-    private File stateFile;
+    private AtomicFile stateFile;
     private final ExecutorService io = Executors.newFixedThreadPool(2);
     private final Handler main = new Handler(Looper.getMainLooper());
+    private final ExecutorService packIo = Executors.newSingleThreadExecutor();
     private String pendingImportCb = null;
     private File pendingInstallApk = null;
     private String pendingInstallCb = null;
@@ -107,14 +115,25 @@ public class MainActivity extends AppCompatActivity {
                 return;
             }
             Uri uri = res.getData().getData();
-            io.execute(() -> {
+            packIo.execute(() -> {
+                File tmp = null;
                 try (InputStream in = getContentResolver().openInputStream(uri)) {
                     if (in == null) throw new IOException("Cannot open file");
-                    extractZipStream(in, -1, cb);
-                    refreshInstalledState(null, null, null, null);
+                    emitCb(cb, "progress", 0, "Reading pack...");
+                    tmp = File.createTempFile("import-", ".zip", getCacheDir());
+                    MessageDigest md = MessageDigest.getInstance("SHA-256");
+                    try (DigestInputStream src = new DigestInputStream(in, md);
+                         FileOutputStream dst = new FileOutputStream(tmp)) {
+                        byte[] buf = new byte[65536];
+                        int n;
+                        while ((n = src.read(buf)) != -1) dst.write(buf, 0, n);
+                    }
+                    installPack(tmp, null, hex(md.digest()), "imported", cb);
                     emitCb(cb, "done", 100, "ok");
                 } catch (Exception e) {
                     emitCb(cb, "error", 0, e.getMessage());
+                } finally {
+                    if (tmp != null) tmp.delete();
                 }
             });
         }
@@ -126,7 +145,7 @@ public class MainActivity extends AppCompatActivity {
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         packsDir = new File(getFilesDir(), "packs");
         packsDir.mkdirs();
-        stateFile = new File(packsDir, ".status.json");
+        stateFile = new AtomicFile(new File(packsDir, ".status.json"));
         syncApkUpgradeIfNeeded();
 
         webView = new WebView(this);
@@ -304,37 +323,123 @@ public class MainActivity extends AppCompatActivity {
         main.post(() -> webView.evaluateJavascript(js, null));
     }
 
-    private void extractZipStream(InputStream in, long totalBytes, String cb) throws IOException {
-        byte[] buf = new byte[65536];
-        long readBytes = 0;
-        long lastEmit = 0;
-        int files = 0;
-        String canonBase = packsDir.getCanonicalPath() + File.separator;
-        try (ZipInputStream zis = new ZipInputStream(new BufferedInputStream(in))) {
-            ZipEntry entry;
-            while ((entry = zis.getNextEntry()) != null) {
-                if (entry.isDirectory()) continue;
-                files++;
-                File out = new File(packsDir, entry.getName());
-                if (!out.getCanonicalPath().startsWith(canonBase)) throw new IOException("Bad zip path");
-                File parent = out.getParentFile();
-                if (parent != null) parent.mkdirs();
-                try (FileOutputStream fos = new FileOutputStream(out)) {
-                    int n;
-                    while ((n = zis.read(buf)) > 0) {
-                        fos.write(buf, 0, n);
-                        readBytes += n;
-                    }
-                }
-                long now = System.currentTimeMillis();
-                if (now - lastEmit > 150) {
-                    lastEmit = now;
-                    double pct = totalBytes > 0 ? Math.min(99.0, 72.0 + (readBytes * 27.0) / totalBytes) : 85.0;
-                    emitCb(cb, "progress", pct, "Unpacking... (" + files + " files)");
+    private static String hex(byte[] bytes) {
+        StringBuilder hex = new StringBuilder(2 * bytes.length);
+        for (byte b : bytes) {
+            hex.append(Character.forDigit((b & 0xff) >>> 4, 16));
+            hex.append(Character.forDigit(b & 0xf, 16));
+        }
+        return hex.toString();
+    }
+
+    // Use archive contents so Android document providers can rename imported downloads.
+    private static String identifyPack(Set<String> paths) throws IOException {
+        boolean patch = false, media = false, home = false, gallery = false;
+        String chapter = null;
+        for (String path : paths) {
+            if (path.startsWith("dist/") || path.startsWith("public/")) patch = true;
+            else media = true;
+            if (path.startsWith("voice/home/") || path.startsWith("gallery/thumb/")) home = true;
+            if (path.startsWith("gallery/card/") || path.startsWith("gallery/memory/")) gallery = true;
+            if (path.startsWith("data/scenario/")) {
+                Matcher m = CH_FILE_RE.matcher(path.substring("data/scenario/".length()));
+                if (m.matches()) {
+                    String id = "ch" + m.group(1);
+                    if (chapter != null && !id.equals(chapter)) throw new IOException("Mixed chapter packs");
+                    chapter = id;
                 }
             }
         }
-        emitCb(cb, "progress", 99.0, "Finalizing (" + files + " files)...");
+        if (paths.isEmpty() || (patch && media)) throw new IOException("Invalid pack contents");
+        if (patch) return "patch";
+        if (chapter != null) return chapter;
+        if (home) return "extras_home";
+        if (gallery) return "gallery";
+        return "base";
+    }
+
+    private void installPack(File archive, String requestedId, String sha, String version, String cb) throws Exception {
+        // Validate and stage the entire archive before changing any installed files.
+        File stage = new File(getCacheDir(), "pack-" + java.util.UUID.randomUUID());
+        File incoming = new File(stage, "incoming");
+        File backup = new File(stage, "backup");
+        try (ZipFile zip = new ZipFile(archive)) {
+            TreeMap<String, ZipEntry> entries = new TreeMap<>();
+            String prefix = packsDir.getCanonicalPath() + File.separator;
+            Enumeration<? extends ZipEntry> all = zip.entries();
+            while (all.hasMoreElements()) {
+                ZipEntry entry = all.nextElement();
+                if (entry.isDirectory()) continue;
+                String path = entry.getName();
+                if (path.startsWith(".") || path.startsWith("/") || path.contains("\\")
+                        || !new File(packsDir, path).getCanonicalPath().equals(prefix + path)
+                        || entries.put(path, entry) != null) throw new IOException("Invalid pack path");
+            }
+            String id = identifyPack(entries.keySet());
+            if (requestedId != null && !requestedId.equals(id)) throw new IOException("Unexpected pack contents");
+            MessageDigest content = MessageDigest.getInstance("SHA-256");
+            MessageDigest fileHash = MessageDigest.getInstance("SHA-256");
+            byte[] buf = new byte[65536];
+            CRC32 crc = new CRC32();
+            long lastEmit = 0;
+            int files = 0;
+            for (Map.Entry<String, ZipEntry> record : entries.entrySet()) {
+                String path = record.getKey();
+                ZipEntry entry = record.getValue();
+                File staged = new File(incoming, path);
+                staged.getParentFile().mkdirs();
+                crc.reset();
+                try (InputStream src = zip.getInputStream(entry); FileOutputStream dst = new FileOutputStream(staged)) {
+                    int n;
+                    while ((n = src.read(buf)) != -1) {
+                        dst.write(buf, 0, n);
+                        crc.update(buf, 0, n);
+                        fileHash.update(buf, 0, n);
+                    }
+                }
+                if (crc.getValue() != entry.getCrc() || staged.length() != entry.getSize())
+                    throw new IOException("Damaged entry: " + path);
+                content.update(path.getBytes(StandardCharsets.UTF_8));
+                content.update((byte) 0);
+                content.update(hex(fileHash.digest()).getBytes(StandardCharsets.US_ASCII));
+                content.update((byte) '\n');
+                files++;
+                long now = System.currentTimeMillis();
+                if (now - lastEmit > 150) {
+                    lastEmit = now;
+                    emitCb(cb, "progress", 72 + 26.0 * files / entries.size(), "Unpacking... (" + files + " files)");
+                }
+            }
+            emitCb(cb, "progress", 99, "Finalizing pack...");
+            synchronized (this) {
+                List<String> moved = new ArrayList<>();
+                try {
+                    for (String path : entries.keySet()) {
+                        File dest = new File(packsDir, path);
+                        File old = new File(backup, path);
+                        dest.getParentFile().mkdirs();
+                        if (dest.exists()) {
+                            old.getParentFile().mkdirs();
+                            if (!dest.isFile() || !dest.renameTo(old)) throw new IOException("Cannot replace " + path);
+                        }
+                        moved.add(path);
+                        if (!new File(incoming, path).renameTo(dest)) throw new IOException("Cannot install " + path);
+                    }
+                    refreshInstalledState(id, sha, hex(content.digest()), version);
+                } catch (Exception e) {
+                    Collections.reverse(moved);
+                    for (String path : moved) {
+                        File dest = new File(packsDir, path);
+                        File old = new File(backup, path);
+                        if (old.exists()) old.renameTo(dest);
+                        else dest.delete();
+                    }
+                    throw e;
+                }
+            }
+        } finally {
+            deleteRecursive(stage);
+        }
     }
 
     private static void deleteRecursive(File f) {
@@ -346,9 +451,17 @@ public class MainActivity extends AppCompatActivity {
         f.delete();
     }
 
+    private static byte[] readBytes(InputStream in) throws IOException {
+        ByteArrayOutputStream out = new ByteArrayOutputStream();
+        byte[] buf = new byte[8192];
+        int n;
+        while ((n = in.read(buf)) != -1) out.write(buf, 0, n);
+        return out.toByteArray();
+    }
+
     private JSONObject readBundledMeta() {
         try (InputStream in = getAssets().open("public/pack_meta.json")) {
-            return new JSONObject(new String(in.readAllBytes(), StandardCharsets.UTF_8));
+            return new JSONObject(new String(readBytes(in), StandardCharsets.UTF_8));
         } catch (Exception ignored) {
             return new JSONObject();
         }
@@ -399,17 +512,30 @@ public class MainActivity extends AppCompatActivity {
 
     private JSONObject readStatusFile() {
         try {
-            if (stateFile.isFile()) {
-                return new JSONObject(new String(java.nio.file.Files.readAllBytes(stateFile.toPath()), StandardCharsets.UTF_8));
-            }
-        } catch (Exception ignored) {}
-        return new JSONObject();
+            return new JSONObject(new String(stateFile.readFully(), StandardCharsets.UTF_8));
+        } catch (Exception ignored) {
+            return new JSONObject();
+        }
     }
 
-    private void writeStatusFile(JSONObject st) {
-        try (FileOutputStream fos = new FileOutputStream(stateFile)) {
-            fos.write(st.toString().getBytes(StandardCharsets.UTF_8));
-        } catch (Exception ignored) {}
+    private void writeStatusFile(JSONObject st) throws IOException {
+        FileOutputStream out = stateFile.startWrite();
+        try {
+            out.write(st.toString().getBytes(StandardCharsets.UTF_8));
+            stateFile.finishWrite(out);
+        } catch (IOException e) {
+            stateFile.failWrite(out);
+            throw e;
+        }
+    }
+
+    private static JSONObject hashMap(JSONObject state, String key) throws org.json.JSONException {
+        JSONObject map = state.optJSONObject(key);
+        if (map == null) {
+            map = new JSONObject();
+            state.put(key, map);
+        }
+        return map;
     }
 
     private void launchApkInstaller(File apk, String cb) {
@@ -434,7 +560,7 @@ public class MainActivity extends AppCompatActivity {
         });
     }
 
-    private synchronized JSONObject refreshInstalledState(String patchVer, String patchSha, Integer updatedCh, String chSha) {
+    private synchronized JSONObject refreshInstalledState(String packId, String sha, String contentSha, String version) throws Exception {
         Set<Integer> chapters = new HashSet<>();
         // Scan bundled APK scenario files
         try {
@@ -460,41 +586,54 @@ public class MainActivity extends AppCompatActivity {
         String bVer = meta.optString("version", "");
         String bSha = meta.optString("patchSha", "");
         JSONObject st = readStatusFile();
-        try {
-            JSONArray arr = new JSONArray();
-            java.util.List<Integer> sorted = new java.util.ArrayList<>(chapters);
-            java.util.Collections.sort(sorted);
-            for (int id : sorted) arr.put(id);
-            st.put("installed", arr);
+        JSONArray arr = new JSONArray();
+        List<Integer> sorted = new ArrayList<>(chapters);
+        Collections.sort(sorted);
+        for (int id : sorted) arr.put(id);
+        st.put("installed", arr);
 
-            JSONObject hashes = st.optJSONObject("chapterHashes");
-            if (hashes == null) hashes = new JSONObject();
-            if (updatedCh != null && chSha != null && !chSha.isEmpty()) {
-                hashes.put(String.valueOf(updatedCh), chSha);
-            }
-            st.put("chapterHashes", hashes);
+        JSONObject hashes = hashMap(st, "chapterHashes");
+        JSONObject contentHashes = hashMap(st, "chapterContentHashes");
+        JSONObject extras = hashMap(st, "extraHashes");
+        JSONObject extraContent = hashMap(st, "extraContentHashes");
+        if (packId != null && packId.startsWith("ch")) {
+            String id = String.valueOf(Integer.parseInt(packId.substring(2)));
+            hashes.put(id, sha);
+            contentHashes.put(id, contentSha);
+        } else if ("extras_home".equals(packId) || "gallery".equals(packId)) {
+            extras.put(packId, sha);
+            extraContent.put(packId, contentSha);
+        }
+        JSONArray extraInstalled = new JSONArray();
+        for (String id : new String[]{"extras_home", "gallery"}) {
+            if (extras.has(id)) extraInstalled.put(id);
+        }
+        st.put("extraInstalled", extraInstalled);
 
-            if (patchVer != null && !patchVer.isEmpty()) st.put("patchVersion", patchVer);
-            else if (!st.has("patchVersion") || st.optString("patchVersion").isEmpty()) {
-                st.put("patchVersion", bVer.isEmpty() ? "bundled" : bVer);
-            }
-            if (patchSha != null && !patchSha.isEmpty()) st.put("patchSha", patchSha);
-            else if ((!st.has("patchSha") || st.optString("patchSha").isEmpty()) && !bSha.isEmpty()) {
-                st.put("patchSha", bSha);
-            }
-            if (!bVer.isEmpty()) st.put("bundledVersion", bVer);
-            if (!bSha.isEmpty()) st.put("bundledPatchSha", bSha);
-            st.put("appVersionCode", getAppVersionCode());
-            st.put("appVersionName", getAppVersionName());
-            writeStatusFile(st);
-        } catch (Exception ignored) {}
+        if ("patch".equals(packId)) {
+            st.put("patchVersion", version == null || version.isEmpty() ? "updated" : version);
+            st.put("patchSha", sha);
+        } else {
+            if (st.optString("patchVersion").isEmpty()) st.put("patchVersion", bVer.isEmpty() ? "bundled" : bVer);
+            if (st.optString("patchSha").isEmpty() && !bSha.isEmpty()) st.put("patchSha", bSha);
+        }
+        if (!bVer.isEmpty()) st.put("bundledVersion", bVer);
+        if (!bSha.isEmpty()) st.put("bundledPatchSha", bSha);
+        st.put("appVersionCode", getAppVersionCode());
+        st.put("appVersionName", getAppVersionName());
+        if (packId != null) writeStatusFile(st);
         return st;
     }
 
     public class NativeBridge {
         @JavascriptInterface
         public String getStatus() {
-            return refreshInstalledState(null, null, null, null).toString();
+            try {
+                return refreshInstalledState(null, null, null, null).toString();
+            } catch (Exception e) {
+                Log.w("RezelosWeb", "Unable to read pack status", e);
+                return "{}";
+            }
         }
 
         private HttpURLConnection openFollowingRedirects(String urlStr) throws IOException {
@@ -554,9 +693,7 @@ public class MainActivity extends AppCompatActivity {
                 conn.disconnect();
             }
             emitCb(cb, "progress", maxPct + 1.0, "Verifying checksum...");
-            StringBuilder sb = new StringBuilder();
-            for (byte b : md.digest()) sb.append(String.format("%02x", b));
-            String actualSha = sb.toString();
+            String actualSha = hex(md.digest());
             if (expectedSha256 != null && !expectedSha256.isEmpty() && !actualSha.equalsIgnoreCase(expectedSha256)) {
                 throw new IOException("SHA-256 mismatch");
             }
@@ -570,7 +707,7 @@ public class MainActivity extends AppCompatActivity {
                     HttpURLConnection conn = openFollowingRedirects(urlStr);
                     byte[] data;
                     try (InputStream in = conn.getInputStream()) {
-                        data = in.readAllBytes();
+                        data = readBytes(in);
                     } finally {
                         conn.disconnect();
                     }
@@ -583,28 +720,18 @@ public class MainActivity extends AppCompatActivity {
 
         @JavascriptInterface
         public void downloadPack(String id, String urlStr, String expectedSha256, String metaVersion, String cb) {
-            io.execute(() -> {
-                File tmp = new File(getCacheDir(), "dl_" + id + ".zip");
+            packIo.execute(() -> {
+                File tmp = null;
                 try {
+                    tmp = File.createTempFile("download-", ".zip", getCacheDir());
                     String actualSha = downloadWithSha(urlStr, tmp, expectedSha256, cb, 70.0);
                     emitCb(cb, "progress", 72.0, "Unpacking files...");
-                    try (InputStream zin = new FileInputStream(tmp)) {
-                        extractZipStream(zin, tmp.length(), cb);
-                    }
-                    if ("patch".equals(id)) {
-                        refreshInstalledState(metaVersion != null && !metaVersion.isEmpty() ? metaVersion : "updated", actualSha, null, null);
-                    } else if (id != null && id.startsWith("ch")) {
-                        Integer chNum = null;
-                        try { chNum = Integer.parseInt(id.substring(2)); } catch (Exception ignored) {}
-                        refreshInstalledState(null, null, chNum, actualSha);
-                    } else {
-                        refreshInstalledState(null, null, null, null);
-                    }
+                    installPack(tmp, id, actualSha, metaVersion, cb);
                     emitCb(cb, "done", 100, "ok");
                 } catch (Exception e) {
                     emitCb(cb, "error", 0, e.getMessage());
                 } finally {
-                    tmp.delete();
+                    if (tmp != null) tmp.delete();
                 }
             });
         }
