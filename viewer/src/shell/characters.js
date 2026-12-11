@@ -527,7 +527,7 @@ export const CHARACTERS = [
     tapLines: ['I hope they suit your taste.', 'Heh, being enveloped in such a sweet scent isn\'t so bad.', 'Have a bite, my friend.'],
     tapMotions: ['act_egao', 'act_hohoemu', 'act_doya'],
   },
-  { id: 'julius_kimono01', card: 12002001, name: 'Julius', outfit: 'Among flowers, the cherry blossom; among men, the knight.', initial: 'ユ', color: 0xa855f7, tapMotions: ['act_egao', 'act_bikkuri', 'act_unazuku'] },
+  { id: 'julius_kimono01', card: 12002001, name: 'Julius', outfit: 'Among flowers, the cherry blossom; among men, the knight.', initial: 'J', color: 0xa855f7, tapMotions: ['act_egao', 'act_bikkuri', 'act_unazuku'] },
 
   // --- Anastasia ---
   {

@@ -128,6 +128,25 @@ def apply_ui_and_meta():
     if os.path.exists(se_p):
         spk.update(json.load(open(se_p, encoding='utf-8')))
     write_json(os.path.join(PUBLIC, 'data', 'speakers.json'), spk, indent=1)
+
+    # 6. home_voices.json (home-screen character balloon dialogue)
+    hv_p = os.path.join(CACHE, 'home_voices.json')
+    if os.path.exists(hv_p) and os.path.isfile(os.path.join(PUBLIC, 'data', 'home_voices.json')):
+        hv = json.load(open(ensure_orig('data/home_voices.json'), encoding='utf-8'))
+        hv_tr = json.load(open(hv_p, encoding='utf-8'))
+        hv_n = 0
+        for mid, cues in hv.get('models', {}).items():
+            fam = mid.split('_')[0].rstrip('0123456789')
+            fmap = hv_tr.get(fam, {})
+            for items in cues.values():
+                for it in items:
+                    for p in (it['parts'] if 'parts' in it else [it]):
+                        if p.get('t') in fmap:
+                            p['t'] = fmap[p['t']]
+                            hv_n += 1
+        hv['text_src'] = 'en'
+        write_json(os.path.join(PUBLIC, 'data', 'home_voices.json'), hv, indent=1)
+        print(f'Applied cached translations to home_voices.json ({hv_n} lines)')
     return idx, spk_map
 
 

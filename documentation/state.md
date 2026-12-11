@@ -18,6 +18,7 @@ Native English localization (official Yen Press/anime naming, Gemini Free Tier A
 - [x] Task 6: Build chapter pack bundler (`pack_chapters.py`) + in-app Pack Manager (`packs.js` + `shell.js`)
 - [x] Task 7: Scaffold Android APK wrapper (`android/`), stage base assets, Wiki Emilia adaptive/legacy icons, persistent release keystore (`~/.android/rezelos-release.jks`), signed `app-release.apk`, & chapter-by-chapter GitHub Actions CI/Release (`.github/workflows/{ci,release}.yml` + `apply_en_ci.py`)
 - [x] Task 8: Full auto-update & Option B Android runtime fixes (`APK` self-update via `FileProvider`, `patch_en.zip` auto-update with `versionCode`/SHA guard, separated `packsDir/data/scenario` from `patch_en` overlay, `200 OK` WebView `.ogg`/`.webm` streaming, `_src.card` & `command` SE packing, 1s native splash logo, single download popup + progress maximize, evict rejected `fetchSection` cache so chapters open immediately without APK restart)
+- [x] Task 9: Translate all 180 home-screen models / 5,283 lines (2,656 unique `(family, line)` items) in `home_voices.json` -> `viewer/tools/en_cache/home_voices.json` + integrate into `apply_en_ci.py` & `qa_translation.py` + fix `julius_kimono01` initial `'J'` in `characters.js`
 
 ## Blockers / Needed From User
 - None for Prologue & Chapter 1 (`ch000`, `ch001`) Android/PC release (`v1.0.3-ch1`)

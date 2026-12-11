@@ -144,6 +144,22 @@ def main():
                         if JP_RE.search(val):
                             issues.append(f'{vfn}#{clip.get("name")}[{ci}].{fld}: leftover JP: {val[:40]!r}')
 
+    hv_p = os.path.join(PUBLIC, 'data', 'home_voices.json')
+    if os.path.isfile(hv_p):
+        hv = json.load(open(hv_p, encoding='utf-8')).get('models', {})
+        for mid, cues in hv.items():
+            for cue, items in cues.items():
+                for idx_it, it in enumerate(items):
+                    for part in (it['parts'] if 'parts' in it else [it]):
+                        t = part.get('t', '')
+                        if not t.strip():
+                            issues.append(f'home_voices:{mid}.{cue}[{idx_it}]: empty translation')
+                        if JP_RE.search(t):
+                            issues.append(f'home_voices:{mid}.{cue}[{idx_it}]: leftover JP: {t[:40]!r}')
+                        m = BAD_SPELLING.search(t)
+                        if m:
+                            issues.append(f'home_voices:{mid}.{cue}[{idx_it}]: non-canon spelling {m.group(0)!r}')
+
     print(f'Checked {len(files)} files ({checked_lines} lines). Issues: {len(issues)}, >3-line dialogue wraps: {wraps}')
     for msg in issues[:40]:
         print(' ', msg)
