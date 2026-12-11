@@ -8,6 +8,7 @@
 import * as PIXI from 'pixi.js';
 import { TMPText, loadClip } from '../unityui.js';
 import { W, H, releaseMedia } from '../stage.js';
+import { SETTINGS_KEY, readStorage, writeStorage } from './storage.js';
 
 export const FW = 1080, FH = 1920;
 export const K = Math.min(W / FW, H / FH);                 // 0.75
@@ -328,8 +329,7 @@ export class ScrollList {
   destroy() { PIXI.Ticker.shared.remove(this.tick); this.view.destroy({ children: true }); }
 }
 
-// ---- settings (persisted per browser) ----
-const SETTINGS_KEY = 'rezelos.settings';
+// ---- settings (persisted per browser + mirrored natively) ----
 export const settings = {
   textSpeed: 0, auto: false, speed: false, bgm: 0.8, se: 0.8, voice: 1, homeBgm: 'bgm_sim_home', homeChara: null,
   homeBg: 'home_bg000', birthday: '',          // birthday: 'MM-DD', the player's (the home character's home_birthday greeting)
@@ -337,7 +337,7 @@ export const settings = {
   // main-quest battle, which the viewer has none of)
   storyLocks: true, chapterLocks: false, autoUpdate: true,
 };
-try { Object.assign(settings, JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}')); } catch { /* private window */ }
-export function saveSettings() {
-  try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings)); } catch { /* full or blocked */ }
+try { Object.assign(settings, readStorage(SETTINGS_KEY, {})); } catch { /* private window */ }
+export function saveSettings(immediate = false) {
+  writeStorage(SETTINGS_KEY, settings, { immediate });
 }

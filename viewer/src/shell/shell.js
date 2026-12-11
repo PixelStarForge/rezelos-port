@@ -28,14 +28,14 @@ import {
   clip, ScrollList, settings, saveSettings, click,
 } from './ui.js';
 
-const SAVE_KEY = 'rezelos.saves', PROGRESS_KEY = 'rezelos.progress';
+import { SAVE_KEY, PROGRESS_KEY, isValidSave, readStorage, writeStorage, flushStorage } from './storage.js';
 // the story select's and the section select's background (the client's memory door, as in its story screens)
 const STORY_BG = 'home_bg002a_memory_door';
 const HOME_PACK_BUTTON = 'Download Skins & Home Assets';
 const SLOTS = 12;
 const store = {
-  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } },
+  get(k, d) { return readStorage(k, d); },
+  set(k, v, immediate = false) { return writeStorage(k, v, { immediate }); },
 };
 
 // a frame-space container (1080 x 1920, scaled into the stage)
@@ -128,7 +128,11 @@ const PREVIEW_TOP = 160, PREVIEW_H = 800, PREVIEW_K = 0.8;
 const PAIR_DX = 200;
 const pairDx = slot => (slot < 0 ? 0 : slot ? PAIR_DX : -PAIR_DX);
 const pad2 = n => String(n).padStart(2, '0');
-const stamp = ms => { const d = new Date(ms); return `${d.getFullYear()}/${pad2(d.getMonth() + 1)}/${pad2(d.getDate())} ${pad2(d.getHours())}:${pad2(d.getMinutes())}`; };
+const stamp = ms => {
+  if (!Number.isFinite(ms) || ms <= 0) return '—';
+  const d = new Date(ms);
+  return `${d.getFullYear()}/${pad2(d.getMonth() + 1)}/${pad2(d.getDate())} ${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+};
 const clean = s => String(s || '').replace(/\[♪\]/g, '').trim();
 
 export class Shell {
@@ -345,7 +349,7 @@ export class Shell {
   async goHome({ autosave = true, to = 'home' } = {}) {
     // セクション選択へ: the flowchart of the section being played (its back button leads on to the section select)
     const sec = to === 'sections' ? this.story.find(x => x.id === this.player.section?.id) : null;
-    if (this.screen === 'game' && autosave) this.autosave(true);
+    if (this.screen === 'game' && autosave) this.autosave(true, true);
     this.closeDialogs();
     this.player.stop();
     this.player.backlog?.close();
@@ -893,13 +897,13 @@ export class Shell {
 
   resumeBanner() {
     const v = new PIXI.Container();
-    const auto = this.saves.auto;
+    const auto = isValidSave(this.saves.auto) ? this.saves.auto : null;
     v.addChild(imgAt('base_main_mission_01', 0, 0, 1039, 246));
     labelAt(v, 'CONTINUE', -70, -74, { size: 30, color: '#eee2ff', w: 456, align: 'left', spacing: 2 });
     if (auto) {
       const s = this.story.find(x => x.id === auto.section);
       labelAt(v, s ? this.sectionLabel(s) : `#${auto.section}`, -76, -35, { size: 40, color: '#ffffff', w: 456, align: 'left', min: 22, ellipsis: true });
-      labelAt(v, `${stamp(auto.time)}　${clean(auto.text).slice(0, 40)}`, -69, 40, { size: 28, color: '#efdfff', w: 467, h: 76, align: 'left', valign: 'top', font: 'DB', wrap: true });
+      labelAt(v, `${stamp(auto.time)}　${clean(auto.text).slice(0, 40) || '—'}`, -69, 40, { size: 28, color: '#efdfff', w: 467, h: 76, align: 'left', valign: 'top', font: 'DB', wrap: true });
     } else {
       labelAt(v, 'No Resume Data', -76, -35, { size: 40, color: '#ffffff', w: 456, align: 'left' });
       labelAt(v, 'Continue from where you left off', -69, 30, { size: 28, color: '#efdfff', w: 467, align: 'left', font: 'DB' });
@@ -1659,7 +1663,7 @@ export class Shell {
     }
 
     // the scene to go on with (NEXT): the autosave's scene in this section, else the first open scene not seen, else the root
-    const auto = this.saves.auto;
+    const auto = isValidSave(this.saves.auto) ? this.saves.auto : null;
     const autoScene = auto?.section === s.id ? lines.find(x => x.scenario_id === auto.line)?._src?.scene : null;
     const order = [...nodes].sort((a, b) => (a.y - b.y) || (a.x - b.x));
     const next = byNum.get(autoScene) || order.find(n => open(n) && !seen.has(n.sc.num)) || order.find(n => n.entry) || order[0];
@@ -2512,7 +2516,8 @@ export class Shell {
       [['Reset', () => {
         P.reset();
         delete this.saves.auto;
-        this.persist();
+        this.persist(true);
+        flushStorage(true);
         status.set(count());
         this.toast('Play progress reset');
       }], ['Cancel', null]]), { w: 560 });
@@ -2533,7 +2538,10 @@ export class Shell {
     close.position.set(0, 1460);
     d.body.addChild(close);
     select(tab);
-    d.onClose = () => document.removeEventListener('fullscreenchange', syncFull);
+    d.onClose = () => {
+      document.removeEventListener('fullscreenchange', syncFull);
+      flushStorage(true);
+    };
   }
 
   // A dropdown in a dialog: the value in a field with ▼; a press opens the list over the dialog (above the field), where the
@@ -2726,26 +2734,29 @@ export class Shell {
     };
   }
 
-  autosave(withThumb = false) {
+  autosave(withThumb = false, immediate = withThumb) {
     const p = this.point();
     if (!p) return;
     if (withThumb || !this.saves.auto?.thumb) p.thumb = withThumb ? this.capture() : null;
     else p.thumb = this.saves.auto.thumb;
     this.saves.auto = p;
-    this.persist();
+    this.persist(immediate);
   }
 
-  persist() {
-    if (store.set(SAVE_KEY, this.saves)) return;
-    // full: drop the thumbnails of the oldest slots and retry
-    const slots = Object.entries(this.saves).filter(([, s]) => s?.thumb).sort((a, b) => a[1].time - b[1].time);
-    for (const [, s] of slots) { s.thumb = null; if (store.set(SAVE_KEY, this.saves)) return; }
+  persist(immediate = false) {
+    store.set(SAVE_KEY, this.saves, immediate);
+  }
+
+  flushSave() {
+    if (this.screen === 'game') this.autosave(false, true);
+    else flushStorage(true);
   }
 
   // a section reached its END (main.js sectionEnd): cleared on the route of the scene it ended in; the keys it earns are
   // announced (prize_name_adv_branch_key)
   markCleared(section, last = null, played = []) {
     const got = this.prog.onClear(section, last, played);
+    flushStorage(true);
     got.forEach((k, i) => setTimeout(() => {
       this.stage.playSe('key_open01');
       this.toast(`Obtained ${k.name}`);
@@ -2781,7 +2792,7 @@ export class Shell {
             if (!p) return;
             p.thumb = this.snapshot || this.capture();
             this.saves[k] = p;
-            this.persist();
+            this.persist(true);
             list.refresh();
             this.toast('Saved');
           };
@@ -2801,7 +2812,8 @@ export class Shell {
   slotName(k) { return k === 'auto' ? 'Autosave' : `No.${pad2(+k.slice(1))}`; }
 
   saveRow(k, mode, onTap) {
-    const s = this.saves[k];
+    const raw = this.saves[k];
+    const s = isValidSave(raw) ? raw : null;
     const v = new PIXI.Container();
     const face = new PIXI.Container();
     v.addChild(face);
@@ -2831,6 +2843,7 @@ export class Shell {
   }
 
   loadSave(s) {
+    if (!isValidSave(s)) { this.toast('Save data is invalid'); return; }
     const sec = this.story.find(x => x.id === s.section);
     if (!sec) { this.toast('Section for this save was not found'); return; }
     if (!isChapterInstalled(sec.chapter.id)) {
@@ -2958,6 +2971,7 @@ export class Shell {
       const url = getPackBaseUrl().replace(/\/+$/, '') + '/' + entry.file;
       try {
         if (kind === 'apk') {
+          this.flushSave();
           await this.runWithProgress('App Update', progress => installApkNative(url, entry.sha256, progress));
         } else {
           await this.runWithProgress('Updating Text Patch', progress =>
@@ -2965,7 +2979,7 @@ export class Shell {
           this.recordUpdates(manifest);
           if (this.dialogs.includes(d)) render();
           this.confirm('Text Patch Installed', 'Reload to use the updated text and interface?',
-            [['Reload Now', () => location.reload()], ['Later', null]]);
+            [['Reload Now', () => { flushStorage(true); location.reload(); }], ['Later', null]]);
         }
       } catch (error) { this.toast(`Update failed: ${error.message}`); }
     };
@@ -3095,7 +3109,7 @@ export class Shell {
       try {
         await this.runWithProgress('Importing Pack', progress => importZipNative(progress));
         installed();
-        this.confirm('Pack Imported', 'Reload to use all imported changes?', [['Reload Now', () => location.reload()], ['Later', null]]);
+        this.confirm('Pack Imported', 'Reload to use all imported changes?', [['Reload Now', () => { flushStorage(true); location.reload(); }], ['Later', null]]);
       } catch (error) { this.toast(`Import failed: ${error.message}`); }
     }, { w: 350 });
     const close = commonButton('Close', () => this.closeDialog(d), { w: 350 });

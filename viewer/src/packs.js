@@ -3,14 +3,15 @@
 // and signed APK updates into app internal storage, served seamlessly over local asset overlay.
 // On PC / full standalone builds where all assets live on disk, reports all playable chapters as installed.
 
-const STORE_URL_KEY = 'rezelos.packBaseUrl';
+import { STORE_URL_KEY, readStorage, writeStorage, flushStorage } from './shell/storage.js';
+
 const DEFAULT_BASE_URL = 'https://github.com/PixelStarForge/rezelos-port/releases/latest/download/';
 
 export const isNativePacks = () => typeof window !== 'undefined' && !!window.RezelosNative;
 
 export function getPackBaseUrl() {
   try {
-    return localStorage.getItem(STORE_URL_KEY) || window.RezelosNative?.getDefaultBaseUrl?.() || DEFAULT_BASE_URL;
+    return readStorage(STORE_URL_KEY, '') || window.RezelosNative?.getDefaultBaseUrl?.() || DEFAULT_BASE_URL;
   } catch {
     return DEFAULT_BASE_URL;
   }
@@ -19,7 +20,7 @@ export function getPackBaseUrl() {
 export function setPackBaseUrl(url) {
   try {
     const clean = String(url || '').trim().replace(/\/+$/, '') + '/';
-    localStorage.setItem(STORE_URL_KEY, clean);
+    writeStorage(STORE_URL_KEY, clean, { immediate: true });
     return clean;
   } catch {
     return DEFAULT_BASE_URL;
@@ -155,6 +156,7 @@ export async function downloadPackNative(id, url, sha256 = '', onProgress = null
 
 export function installApkNative(url, sha256 = '', onProgress = null) {
   if (!window.RezelosNative?.downloadAndInstallApk) return Promise.reject(new Error('APK self-update unavailable'));
+  flushStorage(true);
   return callNativeCb('APK update failed', cb =>
     window.RezelosNative.downloadAndInstallApk(String(url), String(sha256 || ''), cb), onProgress);
 }

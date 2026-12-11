@@ -81,9 +81,15 @@ public class MainActivity extends AppCompatActivity {
     private boolean splashDismissed = false;
     private File packsDir;
     private AtomicFile stateFile;
+    private AtomicFile userDataFile;
     private final ExecutorService io = Executors.newFixedThreadPool(2);
     private final Handler main = new Handler(Looper.getMainLooper());
     private final ExecutorService packIo = Executors.newSingleThreadExecutor();
+    private final ExecutorService userDataIo = Executors.newSingleThreadExecutor();
+    private final Object userDataLock = new Object();
+    private final Object userDataQueueLock = new Object();
+    private String pendingUserDataJson = null;
+    private boolean userDataFlushScheduled = false;
     private String pendingImportCb = null;
     private File pendingInstallApk = null;
     private String pendingInstallCb = null;
@@ -146,6 +152,9 @@ public class MainActivity extends AppCompatActivity {
         packsDir = new File(getFilesDir(), "packs");
         packsDir.mkdirs();
         stateFile = new AtomicFile(new File(packsDir, ".status.json"));
+        File userDataDir = new File(getFilesDir(), "userdata");
+        userDataDir.mkdirs();
+        userDataFile = new AtomicFile(new File(userDataDir, "save_state.json"));
         syncApkUpgradeIfNeeded();
 
         webView = new WebView(this);
@@ -162,6 +171,8 @@ public class MainActivity extends AppCompatActivity {
         LinearLayout box = new LinearLayout(this);
         box.setOrientation(LinearLayout.VERTICAL);
         box.setGravity(Gravity.CENTER);
+        int sideInset = Math.round(16 * getResources().getDisplayMetrics().density);
+        box.setPadding(sideInset, 0, sideInset, 0);
         int dp = (int) (getResources().getDisplayMetrics().density * 140);
         ImageView logo = new ImageView(this);
         logo.setImageResource(R.mipmap.ic_launcher);
@@ -184,7 +195,7 @@ public class MainActivity extends AppCompatActivity {
         box.addView(sub);
 
         FrameLayout.LayoutParams boxLp = new FrameLayout.LayoutParams(
-            ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER);
+            ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER);
         splash.addView(box, boxLp);
         root.addView(splash, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         splashOverlay = splash;
@@ -254,6 +265,21 @@ public class MainActivity extends AppCompatActivity {
             ViewGroup parent = (ViewGroup) sp.getParent();
             if (parent != null) parent.removeView(sp);
         }).start();
+    }
+
+    @Override
+    protected void onPause() {
+        if (webView != null) {
+            webView.evaluateJavascript("window.viewer?.shell?.flushSave?.()", null);
+        }
+        flushPendingUserData();
+        super.onPause();
+    }
+
+    @Override
+    protected void onStop() {
+        flushPendingUserData();
+        super.onStop();
     }
 
     @Override
@@ -518,14 +544,64 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    private void writeStatusFile(JSONObject st) throws IOException {
-        FileOutputStream out = stateFile.startWrite();
+    private void writeAtomicUtf8(AtomicFile target, String content) throws IOException {
+        FileOutputStream out = target.startWrite();
         try {
-            out.write(st.toString().getBytes(StandardCharsets.UTF_8));
-            stateFile.finishWrite(out);
+            out.write(content.getBytes(StandardCharsets.UTF_8));
+            target.finishWrite(out);
         } catch (IOException e) {
-            stateFile.failWrite(out);
+            target.failWrite(out);
             throw e;
+        }
+    }
+
+    private void writeStatusFile(JSONObject st) throws IOException {
+        writeAtomicUtf8(stateFile, st.toString());
+    }
+
+    private void queueUserDataWrite(String json) {
+        if (json == null || json.isEmpty()) return;
+        synchronized (userDataQueueLock) {
+            pendingUserDataJson = json;
+            if (!userDataFlushScheduled) {
+                userDataFlushScheduled = true;
+                userDataIo.execute(this::flushPendingUserData);
+            }
+        }
+    }
+
+    private void flushPendingUserData() {
+        synchronized (userDataLock) {
+            while (true) {
+                String toWrite;
+                synchronized (userDataQueueLock) {
+                    toWrite = pendingUserDataJson;
+                    pendingUserDataJson = null;
+                    if (toWrite == null) {
+                        userDataFlushScheduled = false;
+                        return;
+                    }
+                }
+                if (userDataFile == null) continue;
+                try {
+                    writeAtomicUtf8(userDataFile, toWrite);
+                } catch (IOException e) {
+                    Log.w("RezelosUserData", "Failed saving userdata", e);
+                }
+            }
+        }
+    }
+
+    private String readUserDataFile() {
+        flushPendingUserData();
+        synchronized (userDataLock) {
+            try {
+                if (userDataFile == null || !userDataFile.getBaseFile().isFile()) return "{}";
+                return new String(userDataFile.readFully(), StandardCharsets.UTF_8);
+            } catch (Exception e) {
+                Log.w("RezelosUserData", "Unable to read userdata", e);
+                return "{}";
+            }
         }
     }
 
@@ -626,6 +702,21 @@ public class MainActivity extends AppCompatActivity {
     }
 
     public class NativeBridge {
+        @JavascriptInterface
+        public String readUserData() {
+            return readUserDataFile();
+        }
+
+        @JavascriptInterface
+        public void writeUserData(String json) {
+            queueUserDataWrite(json);
+        }
+
+        @JavascriptInterface
+        public void flushUserData() {
+            flushPendingUserData();
+        }
+
         @JavascriptInterface
         public String getStatus() {
             try {
@@ -743,6 +834,7 @@ public class MainActivity extends AppCompatActivity {
                 try {
                     downloadWithSha(urlStr, apk, expectedSha256, cb, 95.0);
                     emitCb(cb, "progress", 98.0, "Launching installer...");
+                    flushPendingUserData();
                     launchApkInstaller(apk, cb);
                 } catch (Exception e) {
                     apk.delete();
