@@ -2,14 +2,17 @@ package com.rezelos.en;
 
 import android.app.Activity;
 import android.content.Intent;
+import android.content.pm.ApplicationInfo;
 import android.content.res.AssetFileDescriptor;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.util.Log;
 import android.view.View;
 import android.view.WindowManager;
+import android.webkit.ConsoleMessage;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
@@ -94,6 +97,9 @@ public class MainActivity extends AppCompatActivity {
         stateFile = new File(packsDir, ".status.json");
 
         webView = new WebView(this);
+        if ((getApplicationInfo().flags & ApplicationInfo.FLAG_DEBUGGABLE) != 0) {
+            WebView.setWebContentsDebuggingEnabled(true);
+        }
         setContentView(webView);
         hideSystemUI();
 
@@ -107,7 +113,13 @@ public class MainActivity extends AppCompatActivity {
         s.setAllowContentAccess(false);
 
         webView.addJavascriptInterface(new NativeBridge(), "RezelosNative");
-        webView.setWebChromeClient(new WebChromeClient());
+        webView.setWebChromeClient(new WebChromeClient() {
+            @Override
+            public boolean onConsoleMessage(ConsoleMessage cm) {
+                Log.w("RezelosWeb", cm.messageLevel() + " [" + cm.sourceId() + ":" + cm.lineNumber() + "] " + cm.message());
+                return true;
+            }
+        });
         webView.setWebViewClient(new WebViewClient() {
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
@@ -120,6 +132,7 @@ public class MainActivity extends AppCompatActivity {
                 try {
                     return servePath(rel, req.getRequestHeaders());
                 } catch (IOException e) {
+                    Log.w("RezelosWeb", "404 " + rel + ": " + e.getMessage());
                     return new WebResourceResponse("text/plain", "utf-8", 404, "Not Found", null, null);
                 }
             }

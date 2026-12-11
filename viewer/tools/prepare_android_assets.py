@@ -43,11 +43,10 @@ def main():
     # 1. Bundled viewer/dist/
     copy_dir(DIST, ANDROID_PUBLIC)
 
-    # 2. Core base assets (UI, fonts, Live2D runtime, home BGM/emilia01, non-scenario data)
-    for d in ('ui', 'fonts', 'lib', 'clut', 'bgfx', 'cutin', 'bg_thumb'):
+    # 2. Core base assets (UI, fonts, Live2D runtime, home BGM/BG/emilia01, non-scenario data)
+    for d in PC.BASE_DIRS:
         copy_dir(os.path.join(PUBLIC, d), os.path.join(ANDROID_PUBLIC, d))
-    for rel in ('live2d/index.json', 'live2d/placement.json', 'live2d/motion_graph.json',
-                'bgm/loops.json', 'bgm/bgm_sim_home.ogg', 'se/se_adv_paper01.ogg', 'se/key_open01.ogg'):
+    for rel in PC.BASE_FILES:
         copy_file(os.path.join(PUBLIC, rel), os.path.join(ANDROID_PUBLIC, rel))
     copy_dir(os.path.join(PUBLIC, 'live2d', 'emilia01'), os.path.join(ANDROID_PUBLIC, 'live2d', 'emilia01'))
 

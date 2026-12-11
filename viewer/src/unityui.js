@@ -22,22 +22,30 @@ const prefabCache = new Map();
 // about 5 s for the three (an XHR document parse before it even asked for the page, then the page's load); this way they
 // load in parallel in about a quarter of a second each.
 async function loadFont(name) {
-  const [xml, tex] = await Promise.all([
+  const [xml, img] = await Promise.all([
     fetch(`/fonts/${name}.fnt`).then(r => r.text()).then(t => new DOMParser().parseFromString(t, 'text/xml')),
     (async () => {
-      const img = new Image();
-      img.src = `/fonts/${name}.png`;
-      await img.decode();
-      return PIXI.Texture.from(img);
+      const im = new Image();
+      im.src = `/fonts/${name}.png`;
+      try {
+        await im.decode();
+        return im;
+      } catch {
+        const blob = await fetch(`/fonts/${name}.png`).then(r => r.blob());
+        return await createImageBitmap(blob);
+      }
     })(),
   ]);
-  PIXI.BitmapFont.install(xml, tex, true);
+  PIXI.BitmapFont.install(xml, PIXI.Texture.from(img), true);
 }
 
 export async function loadUI() {
+  // Decode 4096x4096 font PNGs sequentially so mobile WebViews never hit concurrent bitmap decode caps
   await Promise.all([
     fetch('/ui/sprites.json').then(r => r.json()).then(s => { SPRITES = s; }),
-    ...Object.values(FONT_MAP).map(loadFont),
+    (async () => {
+      for (const name of Object.values(FONT_MAP)) await loadFont(name);
+    })(),
   ]);
 }
 

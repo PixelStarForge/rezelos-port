@@ -18,6 +18,12 @@ DIST = os.path.join(ROOT, 'viewer', 'dist')
 DEFAULT_OUT = os.path.join(ROOT, 'viewer', 'packs')
 
 SKIP_DATA = re.compile(r'^(reference/|mcache_|mtraj_|xcheck\.json$|motion_calib\.json$|motion_sheet_low\.json$)')
+BASE_DIRS = ('ui', 'fonts', 'lib', 'clut', 'bgfx', 'cutin', 'bg_thumb')
+BASE_FILES = (
+    'live2d/index.json', 'live2d/placement.json', 'live2d/motion_graph.json',
+    'bgm/loops.json', 'bgm/bgm_sim_home.ogg', 'se/se_adv_paper01.ogg', 'se/key_open01.ogg',
+    'bg/home_bg001a_memory.png', 'bg/home_bg002a_memory_door.png', 'bg/home_bg003a_memory_outerrim.png',
+)
 
 
 def sha256_file(path):
@@ -112,12 +118,11 @@ def build_base_zip(out_dir):
     path = os.path.join(out_dir, 'base.zip')
     added = set()
     with zipfile.ZipFile(path, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
-        for d in ('ui', 'fonts', 'lib', 'clut', 'bgfx', 'cutin', 'bg_thumb'):
+        for d in BASE_DIRS:
             p = os.path.join(PUBLIC, d)
             if os.path.isdir(p):
                 add_dir(zf, p, d)
-        for rel in ('live2d/index.json', 'live2d/placement.json', 'live2d/motion_graph.json',
-                    'bgm/loops.json', 'bgm/bgm_sim_home.ogg', 'se/se_adv_paper01.ogg', 'se/key_open01.ogg'):
+        for rel in BASE_FILES:
             add_file(zf, os.path.join(PUBLIC, rel), rel, added)
         em = os.path.join(PUBLIC, 'live2d', 'emilia01')
         if os.path.isdir(em):

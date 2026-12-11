@@ -736,4 +736,4 @@ async function main() {
   });
 }
 
-main().catch(e => { console.error(e); document.body.insertAdjacentHTML('beforeend', `<pre style="color:#f88">${e.stack}</pre>`); });
+main().catch(e => { console.error(e); document.body.insertAdjacentHTML('beforeend', `<pre style="color:#f88">${e.stack || e.message || e}</pre>`); });
