@@ -44,17 +44,21 @@ jobs:
           print(f'Validated {len(files)} en_cache JSON files.')
           EOF
 
-      - name: Setup Java 17 & Android SDK
+      - name: Setup Java 17 & Android SDK 34
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
       - name: Stage viewer/dist into Android assets and compile debug APK
         run: |
+          SDK_ROOT="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          SDKMGR="$(command -v sdkmanager || ls "$SDK_ROOT"/cmdline-tools/*/bin/sdkmanager | head -n1)"
+          echo "ANDROID_HOME=$SDK_ROOT" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK_ROOT" >> "$GITHUB_ENV"
           mkdir -p android/app/src/main/assets/public
           cp -r viewer/dist/. android/app/src/main/assets/public/
-          sdkmanager "platforms;android-34" "build-tools;34.0.0"
+          yes | "$SDKMGR" --licenses >/dev/null || true
+          "$SDKMGR" "platforms;android-34" "build-tools;34.0.0"
           wget -q https://services.gradle.org/distributions/gradle-8.7-bin.zip -O /tmp/gradle.zip
           unzip -q /tmp/gradle.zip -d /tmp/gradle
           cd android && /tmp/gradle/gradle-8.7/bin/gradle assembleDebug --no-daemon

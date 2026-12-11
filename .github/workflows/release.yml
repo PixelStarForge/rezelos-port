@@ -38,7 +38,6 @@ jobs:
           import glob, os, re
           chs = sorted({int(m.group(1)) for p in glob.glob('viewer/tools/en_cache/scenario/ch*.json')
                         if (m := re.match(r'^ch(\d+)_s\d+\.json$', os.path.basename(p)))})
-          # Exclude partially cached future chapters (<10 files unless >=10 or ch000)
           valid = []
           for c in chs:
               cnt = len(glob.glob(f'viewer/tools/en_cache/scenario/ch{c:03d}_s*.json'))
@@ -63,16 +62,27 @@ jobs:
       - name: Build English viewer bundle
         run: cd viewer && npm ci && npm run build
 
-      - name: Fetch and extract base game media (out-of-git upstream archive)
+      - name: Fetch base media from this fork's base-assets release (self-seeds once if missing)
         env:
+          GH_TOKEN: ${{ github.token }}
           ASSETS_PART1_URL: ${{ secrets.ASSETS_PART1_URL }}
           ASSETS_PART2_URL: ${{ secrets.ASSETS_PART2_URL }}
         run: |
-          P1="${ASSETS_PART1_URL:-https://github.com/Kumiko7/rezelos-port/releases/download/v1.1/rezelos.7z.001}"
-          P2="${ASSETS_PART2_URL:-https://github.com/Kumiko7/rezelos-port/releases/download/v1.1/rezelos.7z.002}"
           mkdir -p /tmp/arch /tmp/ext
-          curl -fSL "$P1" -o /tmp/arch/rezelos.7z.001
-          curl -fSL "$P2" -o /tmp/arch/rezelos.7z.002
+          if gh release view base-assets -R "${{ github.repository }}" >/dev/null 2>&1; then
+            echo "Downloading base media from own release base-assets..."
+            gh release download base-assets -R "${{ github.repository }}" -D /tmp/arch -p "rezelos.7z.*"
+          else
+            echo "base-assets release not found on ${{ github.repository }}; seeding once..."
+            P1="${ASSETS_PART1_URL:-https://github.com/Kumiko7/rezelos-port/releases/download/v1.1/rezelos.7z.001}"
+            P2="${ASSETS_PART2_URL:-https://github.com/Kumiko7/rezelos-port/releases/download/v1.1/rezelos.7z.002}"
+            curl -fSL "$P1" -o /tmp/arch/rezelos.7z.001
+            curl -fSL "$P2" -o /tmp/arch/rezelos.7z.002
+            gh release create base-assets -R "${{ github.repository }}" \
+              --prerelease --title "Base Game Media Assets (Original Archive)" \
+              --notes "Self-hosted base game media archive (pre-release so latest always points to translated EN releases)." \
+              /tmp/arch/rezelos.7z.001 /tmp/arch/rezelos.7z.002
+          fi
           7z x -y -o/tmp/ext /tmp/arch/rezelos.7z.001 "viewer/public/*" >/dev/null
           rm -rf viewer/public /tmp/arch
           mv /tmp/ext/viewer/public viewer/public
@@ -84,14 +94,14 @@ jobs:
           python3 viewer/tools/qa_translation.py --chapters "${{ steps.meta.outputs.chapters }}"
 
       - name: Pack chapter-by-chapter Option B zips & PC patch
+        env:
+          TAG: ${{ steps.meta.outputs.tag }}
+          CHS: ${{ steps.meta.outputs.chapters }}
         run: |
-          TAG="${{ steps.meta.outputs.tag }}"
-          CHS="${{ steps.meta.outputs.chapters }}"
           python3 viewer/tools/pack_chapters.py --chapters "$CHS" --version "$TAG"
           mkdir -p release_out
           mv viewer/packs/manifest.json viewer/packs/base.zip viewer/packs/patch_en.zip viewer/packs/ch*.zip release_out/
 
-          # Compact PC English update archive (drop over base viewer/ without re-uploading 3.7 GB)
           python3 - <<'EOF'
           import glob, os, zipfile
           tag = os.environ['TAG']
@@ -116,16 +126,12 @@ jobs:
                       zf.write(p, p)
           print('Built PC patch:', out)
           EOF
-        env:
-          TAG: ${{ steps.meta.outputs.tag }}
-          CHS: ${{ steps.meta.outputs.chapters }}
 
-      - name: Setup Java 17, Android SDK & Gradle 8.7
+      - name: Setup Java 17 & Android SDK 34
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
       - name: Stage Prologue APK assets & build signed Release APK
         env:
           ANDROID_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
@@ -133,8 +139,13 @@ jobs:
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
+          SDK_ROOT="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          SDKMGR="$(command -v sdkmanager || ls "$SDK_ROOT"/cmdline-tools/*/bin/sdkmanager | head -n1)"
+          echo "ANDROID_HOME=$SDK_ROOT" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK_ROOT" >> "$GITHUB_ENV"
           python3 viewer/tools/prepare_android_assets.py --chapters 0
-          sdkmanager "platforms;android-34" "build-tools;34.0.0"
+          yes | "$SDKMGR" --licenses >/dev/null || true
+          "$SDKMGR" "platforms;android-34" "build-tools;34.0.0"
           wget -q https://services.gradle.org/distributions/gradle-8.7-bin.zip -O /tmp/gradle.zip
           unzip -q /tmp/gradle.zip -d /tmp/gradle
           GRADLE=/tmp/gradle/gradle-8.7/bin/gradle
@@ -143,18 +154,18 @@ jobs:
           if [ -n "$ANDROID_KEYSTORE_B64" ]; then
             echo "$ANDROID_KEYSTORE_B64" | base64 -d > /tmp/rezelos-release.jks
             export ANDROID_KEYSTORE_PATH=/tmp/rezelos-release.jks
-            (cd android && "$GRADLE" assembleRelease --no-daemon)
+            (cd android && ANDROID_HOME="$SDK_ROOT" ANDROID_SDK_ROOT="$SDK_ROOT" "$GRADLE" assembleRelease --no-daemon)
             cp android/app/build/outputs/apk/release/app-release.apk "release_out/ReZero-LiM-EN-${TAG}.apk"
-            "$ANDROID_HOME/build-tools/34.0.0/apksigner" verify "release_out/ReZero-LiM-EN-${TAG}.apk"
+            "$SDK_ROOT/build-tools/34.0.0/apksigner" verify "release_out/ReZero-LiM-EN-${TAG}.apk"
           else
             echo "::warning::ANDROID_KEYSTORE_B64 not set — building debug-signed APK fallback"
-            (cd android && "$GRADLE" assembleDebug --no-daemon)
+            (cd android && ANDROID_HOME="$SDK_ROOT" ANDROID_SDK_ROOT="$SDK_ROOT" "$GRADLE" assembleDebug --no-daemon)
             cp android/app/build/outputs/apk/debug/app-debug.apk "release_out/ReZero-LiM-EN-${TAG}-debug.apk"
           fi
 
-      - name: Free space & publish GitHub Release
-        run: |
-          rm -rf viewer/public viewer/packs android/app/src/main/assets/public android/.gradle android/app/build
+      - name: Free workspace space before release upload
+        run: rm -rf viewer/public viewer/packs android/app/src/main/assets/public android/.gradle android/app/build
+
       - name: Upload Release Assets
         uses: softprops/action-gh-release@v2
         with:
