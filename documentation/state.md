@@ -16,11 +16,11 @@ Native English localization (official Yen Press/anime naming, Gemini Free Tier A
 - [x] Task 4: Translate & QA UI + Prologue (`ch000`) + Chapter 1 (`ch001`) + `.videos.json` subtitles + `adv_appearance_branch`/`adv_in_game_ui` prefabs, repair 525 shifted/corrupted lines via Gemini, add `<i>`/`<b>` rendering + right-choice auto-size (76 files, 6,952 lines, 0 QA issues)
 - [ ] Task 5: Translate & QA remaining chapters (`ch002`–`ch920`) — paused per user request after Ch 1 (`ch002` 192 lines cached)
 - [x] Task 6: Build chapter pack bundler (`pack_chapters.py`) + in-app Pack Manager (`packs.js` + `shell.js`)
-- [x] Task 7: Scaffold Android APK wrapper (`android/`), stage base assets, Wiki Emilia adaptive/legacy icons, persistent release keystore (`~/.android/rezelos-release.jks`), signed `app-release.apk` (119 MB), & chapter-by-chapter GitHub Actions CI/Release (`.github/workflows/{ci,release}.yml` + `apply_en_ci.py`)
+- [x] Task 7: Scaffold Android APK wrapper (`android/`), stage base assets, Wiki Emilia adaptive/legacy icons, persistent release keystore (`~/.android/rezelos-release.jks`), signed `app-release.apk`, & chapter-by-chapter GitHub Actions CI/Release (`.github/workflows/{ci,release}.yml` + `apply_en_ci.py`)
+- [x] Task 8: Full auto-update & Option B Android runtime fixes (`APK` self-update via `FileProvider`, `patch_en.zip` auto-update with `versionCode`/SHA guard, separated `packsDir/data/scenario` from `patch_en` overlay, `200 OK` WebView `.ogg`/`.webm` streaming, `_src.card` & `command` SE packing, 1s native splash logo, single download popup + progress maximize, evict rejected `fetchSection` cache so chapters open immediately without APK restart)
 
 ## Blockers / Needed From User
-- `GEMINI_API_KEY` (free from Google AI Studio) to run Gemini translation batches
-- Android SDK command-line tools + Gradle needed later for Task 7 (`java` + `adb` already installed)
+- None for Prologue & Chapter 1 (`ch000`, `ch001`) Android/PC release (`v1.0.3-ch1`)
 
 ## Active Assumptions
 - Official Yen Press / anime spellings for all canon names/terms

@@ -3,15 +3,24 @@ package com.rezelos.en;
 import android.app.Activity;
 import android.content.Intent;
 import android.content.pm.ApplicationInfo;
+import android.content.pm.PackageInfo;
 import android.content.res.AssetFileDescriptor;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.provider.Settings;
 import android.util.Log;
+import android.util.TypedValue;
+import android.view.Gravity;
 import android.view.View;
+import android.view.ViewGroup;
 import android.view.WindowManager;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
 import android.webkit.ConsoleMessage;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebChromeClient;
@@ -24,6 +33,7 @@ import android.webkit.WebViewClient;
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.content.FileProvider;
 
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -58,11 +68,33 @@ public class MainActivity extends AppCompatActivity {
     private static final Pattern CH_FILE_RE = Pattern.compile("^ch(\\d+)_s\\d+\\.json$");
 
     private WebView webView;
+    private View splashOverlay;
+    private boolean splashMinElapsed = false;
+    private boolean pageFinished = false;
+    private boolean splashDismissed = false;
     private File packsDir;
     private File stateFile;
-    private final ExecutorService io = Executors.newSingleThreadExecutor();
+    private final ExecutorService io = Executors.newFixedThreadPool(2);
     private final Handler main = new Handler(Looper.getMainLooper());
     private String pendingImportCb = null;
+    private File pendingInstallApk = null;
+    private String pendingInstallCb = null;
+
+    private final ActivityResultLauncher<Intent> installPermLauncher = registerForActivityResult(
+        new ActivityResultContracts.StartActivityForResult(),
+        res -> {
+            File apk = pendingInstallApk;
+            String cb = pendingInstallCb;
+            pendingInstallApk = null;
+            pendingInstallCb = null;
+            if (apk == null || !apk.isFile()) return;
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !getPackageManager().canRequestPackageInstalls()) {
+                if (cb != null) emitCb(cb, "error", 0, "Install permission denied");
+                return;
+            }
+            launchApkInstaller(apk, cb);
+        }
+    );
 
     private final ActivityResultLauncher<Intent> pickZipLauncher = registerForActivityResult(
         new ActivityResultContracts.StartActivityForResult(),
@@ -79,7 +111,7 @@ public class MainActivity extends AppCompatActivity {
                 try (InputStream in = getContentResolver().openInputStream(uri)) {
                     if (in == null) throw new IOException("Cannot open file");
                     extractZipStream(in, -1, cb);
-                    refreshInstalledState(null);
+                    refreshInstalledState(null, null, null, null);
                     emitCb(cb, "done", 100, "ok");
                 } catch (Exception e) {
                     emitCb(cb, "error", 0, e.getMessage());
@@ -95,13 +127,57 @@ public class MainActivity extends AppCompatActivity {
         packsDir = new File(getFilesDir(), "packs");
         packsDir.mkdirs();
         stateFile = new File(packsDir, ".status.json");
+        syncApkUpgradeIfNeeded();
 
         webView = new WebView(this);
         if ((getApplicationInfo().flags & ApplicationInfo.FLAG_DEBUGGABLE) != 0) {
             WebView.setWebContentsDebuggingEnabled(true);
         }
-        setContentView(webView);
+        FrameLayout root = new FrameLayout(this);
+        root.setBackgroundColor(0xFF181326);
+        root.addView(webView, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+
+        // Native 1-second launch splash with app icon & title until WebView settles
+        FrameLayout splash = new FrameLayout(this);
+        splash.setBackgroundColor(0xFF181326);
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setGravity(Gravity.CENTER);
+        int dp = (int) (getResources().getDisplayMetrics().density * 140);
+        ImageView logo = new ImageView(this);
+        logo.setImageResource(R.mipmap.ic_launcher);
+        LinearLayout.LayoutParams imgLp = new LinearLayout.LayoutParams(dp, dp);
+        imgLp.bottomMargin = (int) (getResources().getDisplayMetrics().density * 18);
+        box.addView(logo, imgLp);
+
+        TextView title = new TextView(this);
+        title.setText("Re:Zero Lost in Memories");
+        title.setTextColor(0xFFFFFFFF);
+        title.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20);
+        title.setGravity(Gravity.CENTER);
+        box.addView(title);
+
+        TextView sub = new TextView(this);
+        sub.setText("English Edition");
+        sub.setTextColor(0xFFC6B8E8);
+        sub.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        sub.setGravity(Gravity.CENTER);
+        box.addView(sub);
+
+        FrameLayout.LayoutParams boxLp = new FrameLayout.LayoutParams(
+            ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER);
+        splash.addView(box, boxLp);
+        root.addView(splash, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        splashOverlay = splash;
+
+        setContentView(root);
         hideSystemUI();
+
+        main.postDelayed(() -> {
+            splashMinElapsed = true;
+            maybeDismissSplash();
+        }, 1000);
+        main.postDelayed(this::dismissSplashNow, 3000);
 
         WebSettings s = webView.getSettings();
         s.setJavaScriptEnabled(true);
@@ -122,6 +198,12 @@ public class MainActivity extends AppCompatActivity {
         });
         webView.setWebViewClient(new WebViewClient() {
             @Override
+            public void onPageFinished(WebView view, String url) {
+                pageFinished = true;
+                maybeDismissSplash();
+            }
+
+            @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
                 Uri u = req.getUrl();
                 if (u == null || !ORIGIN_HOST.equals(u.getHost())) return null;
@@ -138,6 +220,21 @@ public class MainActivity extends AppCompatActivity {
             }
         });
         webView.loadUrl(ORIGIN_URL);
+    }
+
+    private void maybeDismissSplash() {
+        if (splashMinElapsed && pageFinished) dismissSplashNow();
+    }
+
+    private void dismissSplashNow() {
+        if (splashDismissed || splashOverlay == null) return;
+        splashDismissed = true;
+        View sp = splashOverlay;
+        splashOverlay = null;
+        sp.animate().alpha(0f).setDuration(250).withEndAction(() -> {
+            ViewGroup parent = (ViewGroup) sp.getParent();
+            if (parent != null) parent.removeView(sp);
+        }).start();
     }
 
     @Override
@@ -169,103 +266,12 @@ public class MainActivity extends AppCompatActivity {
         if (!f.isFile()) f = new File(packsDir, rel);
 
         String mime = guessMime(rel);
-        String rangeHeader = null;
-        if (reqHeaders != null) {
-            for (Map.Entry<String, String> e : reqHeaders.entrySet()) {
-                if ("range".equalsIgnoreCase(e.getKey())) { rangeHeader = e.getValue(); break; }
-            }
-        }
-
         if (f.isFile()) {
-            return buildFileResponse(f, mime, rangeHeader);
+            return new WebResourceResponse(mime, null, 200, "OK", null, new FileInputStream(f));
         }
 
         // Priority 2: APK assets/public/<rel>
-        String assetPath = "public/" + rel;
-        try {
-            AssetFileDescriptor afd = getAssets().openFd(assetPath);
-            long size = afd.getLength();
-            if (rangeHeader != null) {
-                long[] se = parseRange(rangeHeader, size);
-                if (se == null) {
-                    afd.close();
-                    Map<String, String> h = Map.of("Content-Range", "bytes */" + size);
-                    return new WebResourceResponse(mime, null, 416, "Range Not Satisfiable", h, null);
-                }
-                InputStream in = afd.createInputStream();
-                skipFully(in, se[0]);
-                return partialResp(mime, se[0], se[1], size, new BoundedInputStream(in, se[1] - se[0] + 1));
-            }
-            Map<String, String> h = Map.of("Accept-Ranges", "bytes", "Content-Length", String.valueOf(size));
-            return new WebResourceResponse(mime, null, 200, "OK", h, afd.createInputStream());
-        } catch (IOException compressedAsset) {
-            InputStream in = getAssets().open(assetPath);
-            if (rangeHeader != null) {
-                byte[] all = in.readAllBytes();
-                in.close();
-                long[] se = parseRange(rangeHeader, all.length);
-                if (se == null) {
-                    return new WebResourceResponse(mime, null, 416, "Range Not Satisfiable", Map.of("Content-Range", "bytes */" + all.length), null);
-                }
-                int len = (int) (se[1] - se[0] + 1);
-                return partialResp(mime, se[0], se[1], all.length, new ByteArrayInputStream(all, (int) se[0], len));
-            }
-            return new WebResourceResponse(mime, null, 200, "OK", Map.of("Accept-Ranges", "bytes"), in);
-        }
-    }
-
-    private WebResourceResponse buildFileResponse(File f, String mime, String rangeHeader) throws IOException {
-        long size = f.length();
-        if (rangeHeader != null) {
-            long[] se = parseRange(rangeHeader, size);
-            if (se == null) {
-                return new WebResourceResponse(mime, null, 416, "Range Not Satisfiable", Map.of("Content-Range", "bytes */" + size), null);
-            }
-            RandomAccessFile raf = new RandomAccessFile(f, "r");
-            raf.seek(se[0]);
-            InputStream sub = new BoundedInputStream(new FileInputStream(raf.getFD()) {
-                @Override public void close() throws IOException { super.close(); raf.close(); }
-            }, se[1] - se[0] + 1);
-            return partialResp(mime, se[0], se[1], size, sub);
-        }
-        Map<String, String> h = Map.of("Accept-Ranges", "bytes", "Content-Length", String.valueOf(size));
-        return new WebResourceResponse(mime, null, 200, "OK", h, new FileInputStream(f));
-    }
-
-    private WebResourceResponse partialResp(String mime, long start, long end, long size, InputStream data) {
-        Map<String, String> h = new HashMap<>();
-        h.put("Accept-Ranges", "bytes");
-        h.put("Content-Range", "bytes " + start + "-" + end + "/" + size);
-        h.put("Content-Length", String.valueOf(end - start + 1));
-        return new WebResourceResponse(mime, null, 206, "Partial Content", h, data);
-    }
-
-    private static long[] parseRange(String header, long size) {
-        Matcher m = RANGE_RE.matcher(header);
-        if (!m.find() || size <= 0) return null;
-        long start, end;
-        String g1 = m.group(1), g2 = m.group(2);
-        if (!g1.isEmpty()) {
-            start = Long.parseLong(g1);
-            end = !g2.isEmpty() ? Math.min(Long.parseLong(g2), size - 1) : size - 1;
-        } else if (!g2.isEmpty()) {
-            start = Math.max(0, size - Long.parseLong(g2));
-            end = size - 1;
-        } else {
-            return null;
-        }
-        if (start >= size || start > end) return null;
-        return new long[]{start, end};
-    }
-
-    private static void skipFully(InputStream in, long n) throws IOException {
-        while (n > 0) {
-            long s = in.skip(n);
-            if (s <= 0) {
-                if (in.read() < 0) break;
-                n--;
-            } else n -= s;
-        }
+        return new WebResourceResponse(mime, null, 200, "OK", null, getAssets().open("public/" + rel));
     }
 
     private static String guessMime(String rel) {
@@ -331,7 +337,104 @@ public class MainActivity extends AppCompatActivity {
         emitCb(cb, "progress", 99.0, "Finalizing (" + files + " files)...");
     }
 
-    private JSONObject refreshInstalledState(String patchVer) {
+    private static void deleteRecursive(File f) {
+        if (f == null || !f.exists()) return;
+        File[] children = f.listFiles();
+        if (children != null) {
+            for (File c : children) deleteRecursive(c);
+        }
+        f.delete();
+    }
+
+    private JSONObject readBundledMeta() {
+        try (InputStream in = getAssets().open("public/pack_meta.json")) {
+            return new JSONObject(new String(in.readAllBytes(), StandardCharsets.UTF_8));
+        } catch (Exception ignored) {
+            return new JSONObject();
+        }
+    }
+
+    private long getAppVersionCode() {
+        try {
+            PackageInfo pi = getPackageManager().getPackageInfo(getPackageName(), 0);
+            return Build.VERSION.SDK_INT >= Build.VERSION_CODES.P ? pi.getLongVersionCode() : pi.versionCode;
+        } catch (Exception ignored) {
+            return 1L;
+        }
+    }
+
+    private String getAppVersionName() {
+        try {
+            PackageInfo pi = getPackageManager().getPackageInfo(getPackageName(), 0);
+            return pi.versionName != null ? pi.versionName : "1.0.0-en";
+        } catch (Exception ignored) {
+            return "1.0.0-en";
+        }
+    }
+
+    // Clear stale patch_en overlay files when APK itself is upgraded so newer bundled assets/JS take effect.
+    private void syncApkUpgradeIfNeeded() {
+        try {
+            JSONObject st = readStatusFile();
+            long curCode = getAppVersionCode();
+            String curSha = readBundledMeta().optString("patchSha", "");
+            long syncedCode = st.optLong("syncedApkVersion", 0);
+            String syncedSha = st.optString("syncedBundledSha", "");
+            boolean legacyV1Patch = !st.has("syncedApkVersion") && curCode > 1 && "patch".equals(st.optString("patchVersion", ""));
+            if ((syncedCode > 0 && (curCode > syncedCode || (!curSha.isEmpty() && !curSha.equals(syncedSha)))) || legacyV1Patch) {
+                deleteRecursive(new File(packsDir, "dist"));
+                deleteRecursive(new File(packsDir, "public"));
+                st.remove("patchVersion");
+                st.remove("patchSha");
+                st.put("syncedApkVersion", curCode);
+                if (!curSha.isEmpty()) st.put("syncedBundledSha", curSha);
+                writeStatusFile(st);
+            } else if (!st.has("syncedApkVersion")) {
+                st.put("syncedApkVersion", curCode);
+                if (!curSha.isEmpty()) st.put("syncedBundledSha", curSha);
+                writeStatusFile(st);
+            }
+        } catch (Exception ignored) {}
+    }
+
+    private JSONObject readStatusFile() {
+        try {
+            if (stateFile.isFile()) {
+                return new JSONObject(new String(java.nio.file.Files.readAllBytes(stateFile.toPath()), StandardCharsets.UTF_8));
+            }
+        } catch (Exception ignored) {}
+        return new JSONObject();
+    }
+
+    private void writeStatusFile(JSONObject st) {
+        try (FileOutputStream fos = new FileOutputStream(stateFile)) {
+            fos.write(st.toString().getBytes(StandardCharsets.UTF_8));
+        } catch (Exception ignored) {}
+    }
+
+    private void launchApkInstaller(File apk, String cb) {
+        main.post(() -> {
+            try {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !getPackageManager().canRequestPackageInstalls()) {
+                    pendingInstallApk = apk;
+                    pendingInstallCb = cb;
+                    Intent perm = new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:" + getPackageName()));
+                    installPermLauncher.launch(perm);
+                    return;
+                }
+                Uri uri = FileProvider.getUriForFile(MainActivity.this, getPackageName() + ".fileprovider", apk);
+                Intent intent = new Intent(Intent.ACTION_VIEW);
+                intent.setDataAndType(uri, "application/vnd.android.package-archive");
+                intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
+                startActivity(intent);
+                if (cb != null) emitCb(cb, "done", 100, "ok");
+            } catch (Exception e) {
+                if (cb != null) emitCb(cb, "error", 0, e.getMessage());
+            }
+        });
+    }
+
+    private synchronized JSONObject refreshInstalledState(String patchVer, String patchSha, Integer updatedCh, String chSha) {
         Set<Integer> chapters = new HashSet<>();
         // Scan bundled APK scenario files
         try {
@@ -343,28 +446,47 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
         } catch (IOException ignored) {}
-        // Scan downloaded packs scenario files
-        for (File dir : new File[]{new File(packsDir, "data/scenario"), new File(packsDir, "public/data/scenario")}) {
-            File[] files = dir.listFiles();
-            if (files != null) {
-                for (File f : files) {
-                    Matcher m = CH_FILE_RE.matcher(f.getName());
-                    if (m.matches()) chapters.add(Integer.parseInt(m.group(1)));
-                }
+        // Scan ONLY chapter-pack media directories (packsDir/data/scenario); never packsDir/public/data/scenario
+        // because patch_en.zip extracts scenario JSONs for all translated chapters without their audio/CG media.
+        File chScenarioDir = new File(packsDir, "data/scenario");
+        File[] files = chScenarioDir.listFiles();
+        if (files != null) {
+            for (File f : files) {
+                Matcher m = CH_FILE_RE.matcher(f.getName());
+                if (m.matches()) chapters.add(Integer.parseInt(m.group(1)));
             }
         }
-        JSONObject st = new JSONObject();
-        try {
-            if (stateFile.isFile()) st = new JSONObject(new String(java.nio.file.Files.readAllBytes(stateFile.toPath()), StandardCharsets.UTF_8));
-        } catch (Exception ignored) {}
+        JSONObject meta = readBundledMeta();
+        String bVer = meta.optString("version", "");
+        String bSha = meta.optString("patchSha", "");
+        JSONObject st = readStatusFile();
         try {
             JSONArray arr = new JSONArray();
-            for (int id : chapters) arr.put(id);
+            java.util.List<Integer> sorted = new java.util.ArrayList<>(chapters);
+            java.util.Collections.sort(sorted);
+            for (int id : sorted) arr.put(id);
             st.put("installed", arr);
-            if (patchVer != null) st.put("patchVersion", patchVer);
-            try (FileOutputStream fos = new FileOutputStream(stateFile)) {
-                fos.write(st.toString().getBytes(StandardCharsets.UTF_8));
+
+            JSONObject hashes = st.optJSONObject("chapterHashes");
+            if (hashes == null) hashes = new JSONObject();
+            if (updatedCh != null && chSha != null && !chSha.isEmpty()) {
+                hashes.put(String.valueOf(updatedCh), chSha);
             }
+            st.put("chapterHashes", hashes);
+
+            if (patchVer != null && !patchVer.isEmpty()) st.put("patchVersion", patchVer);
+            else if (!st.has("patchVersion") || st.optString("patchVersion").isEmpty()) {
+                st.put("patchVersion", bVer.isEmpty() ? "bundled" : bVer);
+            }
+            if (patchSha != null && !patchSha.isEmpty()) st.put("patchSha", patchSha);
+            else if ((!st.has("patchSha") || st.optString("patchSha").isEmpty()) && !bSha.isEmpty()) {
+                st.put("patchSha", bSha);
+            }
+            if (!bVer.isEmpty()) st.put("bundledVersion", bVer);
+            if (!bSha.isEmpty()) st.put("bundledPatchSha", bSha);
+            st.put("appVersionCode", getAppVersionCode());
+            st.put("appVersionName", getAppVersionName());
+            writeStatusFile(st);
         } catch (Exception ignored) {}
         return st;
     }
@@ -372,7 +494,7 @@ public class MainActivity extends AppCompatActivity {
     public class NativeBridge {
         @JavascriptInterface
         public String getStatus() {
-            return refreshInstalledState(null).toString();
+            return refreshInstalledState(null, null, null, null).toString();
         }
 
         private HttpURLConnection openFollowingRedirects(String urlStr) throws IOException {
@@ -382,7 +504,7 @@ public class MainActivity extends AppCompatActivity {
                 conn.setConnectTimeout(15000);
                 conn.setReadTimeout(30000);
                 conn.setInstanceFollowRedirects(false);
-                conn.setRequestProperty("User-Agent", "RezelosEN-Android/1.0");
+                conn.setRequestProperty("User-Agent", "RezelosEN-Android/" + getAppVersionName());
                 int code = conn.getResponseCode();
                 if (code == HttpURLConnection.HTTP_MOVED_PERM || code == HttpURLConnection.HTTP_MOVED_TEMP
                         || code == 303 || code == 307 || code == 308) {
@@ -399,6 +521,46 @@ public class MainActivity extends AppCompatActivity {
                 return conn;
             }
             throw new IOException("Too many redirects");
+        }
+
+        private String downloadWithSha(String urlStr, File dest, String expectedSha256, String cb, double maxPct) throws Exception {
+            emitCb(cb, "progress", 0.0, "Connecting...");
+            File parent = dest.getParentFile();
+            if (parent != null) parent.mkdirs();
+            HttpURLConnection conn = openFollowingRedirects(urlStr);
+            long total = conn.getContentLengthLong();
+            MessageDigest md = MessageDigest.getInstance("SHA-256");
+            byte[] buf = new byte[65536];
+            long got = 0;
+            try (InputStream in = conn.getInputStream(); FileOutputStream fos = new FileOutputStream(dest)) {
+                int n;
+                long lastEmit = 0;
+                while ((n = in.read(buf)) > 0) {
+                    fos.write(buf, 0, n);
+                    md.update(buf, 0, n);
+                    got += n;
+                    long now = System.currentTimeMillis();
+                    if (now - lastEmit > 150) {
+                        lastEmit = now;
+                        double gotMb = got / (1024.0 * 1024.0);
+                        double pct = total > 0 ? Math.min(maxPct, (got * maxPct) / total) : maxPct * 0.5;
+                        String msg = total > 0
+                            ? String.format(java.util.Locale.US, "Downloading %.1f / %.1f MB", gotMb, total / (1024.0 * 1024.0))
+                            : String.format(java.util.Locale.US, "Downloading %.1f MB...", gotMb);
+                        emitCb(cb, "progress", pct, msg);
+                    }
+                }
+            } finally {
+                conn.disconnect();
+            }
+            emitCb(cb, "progress", maxPct + 1.0, "Verifying checksum...");
+            StringBuilder sb = new StringBuilder();
+            for (byte b : md.digest()) sb.append(String.format("%02x", b));
+            String actualSha = sb.toString();
+            if (expectedSha256 != null && !expectedSha256.isEmpty() && !actualSha.equalsIgnoreCase(expectedSha256)) {
+                throw new IOException("SHA-256 mismatch");
+            }
+            return actualSha;
         }
 
         @JavascriptInterface
@@ -420,53 +582,44 @@ public class MainActivity extends AppCompatActivity {
         }
 
         @JavascriptInterface
-        public void downloadPack(String id, String urlStr, String expectedSha256, String cb) {
+        public void downloadPack(String id, String urlStr, String expectedSha256, String metaVersion, String cb) {
             io.execute(() -> {
                 File tmp = new File(getCacheDir(), "dl_" + id + ".zip");
                 try {
-                    emitCb(cb, "progress", 0.0, "Connecting...");
-                    HttpURLConnection conn = openFollowingRedirects(urlStr);
-                    long total = conn.getContentLengthLong();
-                    MessageDigest md = MessageDigest.getInstance("SHA-256");
-                    byte[] buf = new byte[65536];
-                    long got = 0;
-                    try (InputStream in = conn.getInputStream(); FileOutputStream fos = new FileOutputStream(tmp)) {
-                        int n;
-                        long lastEmit = 0;
-                        while ((n = in.read(buf)) > 0) {
-                            fos.write(buf, 0, n);
-                            md.update(buf, 0, n);
-                            got += n;
-                            long now = System.currentTimeMillis();
-                            if (now - lastEmit > 150) {
-                                lastEmit = now;
-                                double gotMb = got / (1024.0 * 1024.0);
-                                double pct = total > 0 ? Math.min(70.0, (got * 70.0) / total) : 35.0;
-                                String msg = total > 0
-                                    ? String.format(java.util.Locale.US, "Downloading %.1f / %.1f MB", gotMb, total / (1024.0 * 1024.0))
-                                    : String.format(java.util.Locale.US, "Downloading %.1f MB...", gotMb);
-                                emitCb(cb, "progress", pct, msg);
-                            }
-                        }
-                    } finally {
-                        conn.disconnect();
-                    }
-                    if (expectedSha256 != null && !expectedSha256.isEmpty()) {
-                        emitCb(cb, "progress", 71.0, "Verifying checksum...");
-                        StringBuilder sb = new StringBuilder();
-                        for (byte b : md.digest()) sb.append(String.format("%02x", b));
-                        if (!sb.toString().equalsIgnoreCase(expectedSha256)) throw new IOException("SHA-256 mismatch");
-                    }
+                    String actualSha = downloadWithSha(urlStr, tmp, expectedSha256, cb, 70.0);
                     emitCb(cb, "progress", 72.0, "Unpacking files...");
                     try (InputStream zin = new FileInputStream(tmp)) {
-                        extractZipStream(zin, got, cb);
+                        extractZipStream(zin, tmp.length(), cb);
                     }
-                    refreshInstalledState("patch".equals(id) ? id : null);
+                    if ("patch".equals(id)) {
+                        refreshInstalledState(metaVersion != null && !metaVersion.isEmpty() ? metaVersion : "updated", actualSha, null, null);
+                    } else if (id != null && id.startsWith("ch")) {
+                        Integer chNum = null;
+                        try { chNum = Integer.parseInt(id.substring(2)); } catch (Exception ignored) {}
+                        refreshInstalledState(null, null, chNum, actualSha);
+                    } else {
+                        refreshInstalledState(null, null, null, null);
+                    }
                     emitCb(cb, "done", 100, "ok");
                 } catch (Exception e) {
                     emitCb(cb, "error", 0, e.getMessage());
                 } finally {
                     tmp.delete();
+                }
+            });
+        }
+
+        @JavascriptInterface
+        public void downloadAndInstallApk(String urlStr, String expectedSha256, String cb) {
+            io.execute(() -> {
+                File apk = new File(getCacheDir(), "apk_updates/update.apk");
+                try {
+                    downloadWithSha(urlStr, apk, expectedSha256, cb, 95.0);
+                    emitCb(cb, "progress", 98.0, "Launching installer...");
+                    launchApkInstaller(apk, cb);
+                } catch (Exception e) {
+                    apk.delete();
+                    emitCb(cb, "error", 0, e.getMessage());
                 }
             });
         }

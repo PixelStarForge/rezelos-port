@@ -10,8 +10,8 @@ android {
         applicationId "com.rezelos.en"
         minSdk 24
         targetSdk 34
-        versionCode 1
-        versionName "1.0.0-en"
+        versionCode((System.getenv("ANDROID_VERSION_CODE") ?: "2").toInteger())
+        versionName(System.getenv("ANDROID_VERSION_NAME") ?: "1.0.3-en")
     }
 
     signingConfigs {

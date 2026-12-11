@@ -131,11 +131,21 @@ async function main() {
 
   function fetchSection(section) {
     if (!cache.has(section.file)) {
-      cache.set(section.file, (async () => {
-        const lines = await (await fetch(`/data/scenario/${section.file}`)).json();
-        const videos = section.videos ? await (await fetch(`/data/scenario/${section.file.replace('.json', '.videos.json')}`)).json() : [];
+      const p = (async () => {
+        const res = await fetch(`/data/scenario/${section.file}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status} loading ${section.file}`);
+        const lines = await res.json();
+        let videos = [];
+        if (section.videos) {
+          const vr = await fetch(`/data/scenario/${section.file.replace('.json', '.videos.json')}`);
+          if (vr.ok) videos = await vr.json();
+        }
         return { lines, videos };
-      })());
+      })().catch(e => {
+        cache.delete(section.file);
+        throw e;
+      });
+      cache.set(section.file, p);
     }
     return cache.get(section.file);
   }
@@ -659,6 +669,16 @@ async function main() {
     await shell.init();
     shell.history = lineHistory;
     window.viewer.shell = shell;
+    window.__clearPackCaches = () => {
+      cache.clear();
+      shell.bgCache?.clear();
+      for (const [k, tex] of Object.entries(PIXI.utils.TextureCache)) {
+        if (!tex?.valid) delete PIXI.utils.TextureCache[k];
+      }
+      for (const [k, bt] of Object.entries(PIXI.utils.BaseTextureCache)) {
+        if (!bt?.valid) delete PIXI.utils.BaseTextureCache[k];
+      }
+    };
     player.menuAlways = true;                          // the in-game MENU button, prologue included
     player.openMenu = () => shell.openMenu();
     player.blockInput = () => shell.active;            // taps on the shell never reach the story
@@ -673,6 +693,7 @@ async function main() {
     player.choiceLock = line => shell.prog.choiceLocks(current, line, player.points);
     await shell.show('home');
     shell.warm();
+    setTimeout(() => shell.checkForUpdates?.({ quiet: true }), 1200);
   }
 
   // ---- Ctrl in the story (play mode): a press skips to the next line, holding it skips line after line ----

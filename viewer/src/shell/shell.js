@@ -19,8 +19,9 @@ import { W, H, family, talkTime, releaseMedia } from '../stage.js';
 import { nextState } from '../live2d_motion.js';
 import { routeLabel } from '../lang.js';
 import {
-  isNativePacks, getPackBaseUrl, getInstalledSet, getPatchVersion,
-  isChapterInstalled, fetchManifest, downloadPackNative, importZipNative,
+  isNativePacks, getPackBaseUrl, getPackStatus, getInstalledSet, getPatchVersion,
+  needsPatchUpdate, needsAppUpdate, chapterHasUpdate,
+  isChapterInstalled, fetchManifest, downloadPackNative, installApkNative, importZipNative,
 } from '../packs.js';
 import {
   FW, FH, K, VIS_X0, VIS_W, initUI, t, img, imgAt, fill, label, labelAt, button, commonButton, roundButton, tween, ease,
@@ -209,12 +210,13 @@ export class Shell {
   async warmStory() {
     const chapters = this.chapters.filter(c => c.id !== 99);
     const focus = chapters.find(c => c.id === (this.progress.last?.chapter ?? 1)) || chapters[0];
-    const thumbs = await Promise.all(chapters.map(ch => this.chapterPic(ch) || this.chapterBg(ch).then(n => this.thumbUrl(n))));
+    const thumbs = await Promise.all(chapters.map(ch =>
+      this.chapterPic(ch) || (isNativePacks() && !isChapterInstalled(ch.id) ? Promise.resolve(null) : this.chapterBg(ch).then(n => this.thumbUrl(n)))));
     const ui = ['img_adv_quest_caption_base', 'img_adv_quest_base_01', 'img_adv_quest_base_02', 'img_adv_quest_base_03',
       'img_adv_quest_label', 'ic_lock_01', 'ic_back', 'ic_home', 'img_section_base_01', 'img_section_base_02', 'ic_anim_tag',
       'ic_chart', 'img_end_line', 'img_base_title_02', 'menu_home_chara_selecting'].map(n => `/ui/${n}.png`);
     const bg = focus ? `/bg/${STORY_BG}.png` : null;
-    const load = u => PIXI.Texture.fromURL(u).then(tx => tx.baseTexture).catch(() => null);
+    const load = u => (u ? PIXI.Texture.fromURL(u).then(tx => tx.baseTexture).catch(() => null) : Promise.resolve(null));
     const bts = (await Promise.all([...thumbs, ...ui].map(load))).filter(Boolean);
     const bgBt = bg && await load(bg);
     if (this.pinnedBg && this.pinnedBg !== bgBt) this.pinned.delete(this.pinnedBg);     // one big background held, not 13
@@ -912,7 +914,7 @@ export class Shell {
       const c = this.chapterCell(ch, () => {
         if (i !== focus) { setFocus(i); return; }
         if (!this.playable(ch)) { this.toast(t('adv_select_root_locked')); return; }
-        if (!isChapterInstalled(ch.id)) { this.promptDownloadChapter(ch, () => this.show('story', ch.id)); return; }
+        if (!isChapterInstalled(ch.id)) { this.promptDownloadChapter(ch, () => { if (this.screen === 'story') this.show('story', ch.id); }); return; }
         if (!this.prog.chapterOpen(ch)) { this.openCondition(null, { chapter: ch }); return; }
         if (this.progress.last?.chapter !== ch.id) this.remember(null, ch.id);
         this.show('sections', ch);
@@ -2282,11 +2284,13 @@ export class Shell {
     const h = 190 + textH + buttons.length * 120 + 60;
     const d = this.dialog(title, { height: h });
     labelAt(d.body, text, 0, textH / 2 + 10, { size: 40, color: '#51505a', w: 760, h: textH, font: 'DB', wrap: true });
+    let acted = false;
     buttons.forEach(([txt, fn, kind], i) => {
-      const b = commonButton(txt, () => { this.closeDialog(d); fn?.(); }, { kind: kind || (i === 0 ? 'purple' : 'white'), w: 560 });
+      const fire = () => { if (acted) return; acted = true; this.closeDialog(d); fn?.(); };
+      const b = commonButton(txt, fire, { kind: kind || (i === 0 ? 'purple' : 'white'), w: 560 });
       b.position.set(0, textH + 70 + i * 120);
       d.body.addChild(b);
-      if (i === 0) d.primary = () => { this.closeDialog(d); fn?.(); };
+      if (i === 0) d.primary = fire;
     });
     if (autoMs) setTimeout(() => { if (this.dialogs.includes(d)) d.primary?.(); }, autoMs);
     return d;
@@ -2418,7 +2422,8 @@ export class Shell {
     if (isNativePacks()) {
       const packsBtn = commonButton('Chapter Packs & Updates', () => this.openPacksManager(), { w: 560 });
       packsBtn.position.set(0, y + 250);
-      story.addChild(packsBtn);
+      const autoCheck = this.check('Auto-Check Updates', settings.autoUpdate, v => { settings.autoUpdate = v; saveSettings(); }, y + 360);
+      story.addChild(packsBtn, autoCheck);
     }
 
     const close = commonButton('Close', () => this.closeDialog(d), { w: 546 });
@@ -2758,18 +2763,20 @@ export class Shell {
     let dlg = null;
     let stLbl = null;
     let dFill = null;
+    let lastPct = 0;
+    let lastLine = 'Connecting...';
     const openDlg = () => {
       if (dlg) return;
       dlg = this.dialog(title, { height: 520 });
-      stLbl = labelAt(dlg.body, 'Connecting...', 0, 80, { size: 30, color: '#51505a', w: 720, font: 'DB' });
+      stLbl = labelAt(dlg.body, lastLine, 0, 80, { size: 30, color: '#51505a', w: 720, font: 'DB' });
       const track = new PIXI.Graphics().beginFill(0xe6e0f0).drawRoundedRect(-BAR_W / 2, 145, BAR_W, BAR_H, 13).endFill();
       dFill = new PIXI.Graphics().beginFill(0x7c5cc4).drawRoundedRect(0, 0, BAR_W, BAR_H, 13).endFill();
       dFill.position.set(-BAR_W / 2, 145);
-      dFill.scale.x = 0.02;
+      dFill.scale.x = Math.max(0.02, lastPct / 100);
       dlg.body.addChild(track, dFill);
+      dlg.onClose = () => { dlg = null; stLbl = null; dFill = null; };
       const minBtn = commonButton('Minimize', () => {
         const d = dlg;
-        dlg = null;
         if (d) this.closeDialog(d);
       }, { w: 360 });
       minBtn.position.set(0, 275);
@@ -2781,10 +2788,12 @@ export class Shell {
     const onProgress = (pct, msg) => {
       const clamped = Math.max(0, Math.min(100, Number(pct) || 0));
       const frac = Math.max(0.02, clamped / 100);
-      pFill.scale.x = frac;
-      if (dFill && !dFill.destroyed) dFill.scale.x = frac;
       const pctInt = Math.round(clamped);
       const line = msg ? `${msg} (${pctInt}%)` : `${title}: ${pctInt}%`;
+      lastPct = clamped;
+      lastLine = line;
+      pFill.scale.x = frac;
+      if (dFill && !dFill.destroyed) dFill.scale.x = frac;
       if (stLbl && !stLbl.view?.destroyed) stLbl.set(line);
       pTxt.set(`${title} · ${pctInt}%`);
     };
@@ -2800,42 +2809,104 @@ export class Shell {
     }
   }
 
-  async promptDownloadChapter(ch, onDone) {
+  async checkForUpdates({ quiet = true } = {}) {
+    if (!isNativePacks() || this._checkingUpdates) return;
+    if (quiet && !settings.autoUpdate) return;
+    this._checkingUpdates = true;
+    try {
+      const manifest = await fetchManifest();
+      const st = getPackStatus() || {};
+      const base = getPackBaseUrl().replace(/\/+$/, '');
+
+      if (needsAppUpdate(st, manifest)) {
+        const mb = ((manifest.apk.bytes || 0) / (1024 * 1024)).toFixed(1);
+        this.confirm('App Update Available',
+          `New app version v${manifest.apk.versionName} (${mb} MB) is available.\nIncludes updated app shell, Prologue & translations.`,
+          [
+            ['Update App', async () => {
+              try {
+                await this.runWithProgress('App Update', onProg =>
+                  installApkNative(`${base}/${manifest.apk.file}`, manifest.apk.sha256, onProg));
+              } catch (e) { this.toast(`Update failed: ${e.message}`); }
+            }],
+            ['Later', null],
+          ]);
+        return;
+      }
+
+      if (needsPatchUpdate(st, manifest)) {
+        await this.runWithProgress('Auto-Updating Patch', onProg =>
+          downloadPackNative('patch', `${base}/${manifest.patch.file}`, manifest.patch.sha256, onProg,
+            manifest.patch.version || manifest.version || 'updated'));
+        this.toast('Patch updated! Reloading...');
+        setTimeout(() => location.reload(), 700);
+        return;
+      }
+
+      const chUpdates = (st.installed || []).filter(id => chapterHasUpdate(id, st, manifest));
+      if (chUpdates.length) {
+        this.toast('Chapter pack updates available in Packs & Updates');
+      } else if (!quiet) {
+        this.toast('Everything is up to date');
+      }
+    } catch (e) {
+      if (!quiet) this.toast(`Update check failed: ${e.message}`);
+    } finally {
+      this._checkingUpdates = false;
+    }
+  }
+
+  async promptDownloadChapter(ch, onDone, { isUpdate = false } = {}) {
+    if (this._activePackTask) {
+      this._activePackTask.restore?.();
+      return;
+    }
+    if (this._confirmDlBusy) return;
+    this._confirmDlBusy = true;
     try {
       const m = await fetchManifest();
       const entry = m.chapters?.find(c => c.id === ch.id);
-      if (!entry) { this.toast('Chapter pack not found in manifest'); return; }
+      if (!entry) { this.toast('Chapter pack not found in manifest'); this._confirmDlBusy = false; return; }
       const mb = (entry.bytes / (1024 * 1024)).toFixed(1);
-      this.confirm('Download Chapter', `${this.chapterTitle(ch)}\nSize: ${mb} MB\nDownload now?`, [
-        ['Download', async () => {
+      const verb = isUpdate ? 'Update' : 'Download';
+      const cd = this.confirm(`${verb} Chapter`, `${this.chapterTitle(ch)}\nSize: ${mb} MB\n${verb} now?`, [
+        [verb, async () => {
+          this._confirmDlBusy = false;
           try {
             const url = `${getPackBaseUrl().replace(/\/+$/, '')}/${entry.file}`;
             await this.runWithProgress(this.chapterLabel(ch), onProg =>
               downloadPackNative(`ch${String(ch.id).padStart(3, '0')}`, url, entry.sha256, onProg));
-            this.toast('Chapter downloaded');
+            this.toast(isUpdate ? 'Chapter updated' : 'Chapter downloaded');
             onDone?.();
           } catch (e) {
-            this.toast(`Download failed: ${e.message}`);
+            this.toast(`${verb} failed: ${e.message}`);
           }
         }],
-        ['Cancel', null],
+        ['Cancel', () => { this._confirmDlBusy = false; }],
       ]);
+      cd.onClose = () => { this._confirmDlBusy = false; };
     } catch (e) {
+      this._confirmDlBusy = false;
       this.toast(`Could not reach pack server (${e.message})`);
     }
   }
 
   async openPacksManager() {
     const d = this.dialog('Chapter Packs & Updates', { height: 1700 });
-    const status = labelAt(d.body, `Patch: ${getPatchVersion()}  ·  Loading manifest...`, 0, 40, { size: 28, color: '#51505a', w: 760, font: 'DB' });
+    let st = getPackStatus() || {};
+    const appLabel = st.appVersionName ? `App v${st.appVersionName}  ·  ` : '';
+    const status = labelAt(d.body, `${appLabel}Patch: ${getPatchVersion()}  ·  Checking updates...`, 0, 40, { size: 26, color: '#51505a', w: 760, font: 'DB' });
     let manifest = null;
     try {
       manifest = await fetchManifest();
+      st = getPackStatus() || {};
       const inst = getInstalledSet();
-      const cnt = inst ? `${inst.size} chapters installed` : 'All local';
-      status.set(`Patch: ${getPatchVersion()}  ·  Remote: ${manifest.version}  ·  ${cnt}`);
+      const cnt = inst ? `${inst.size} ch installed` : 'All local';
+      const flag = needsAppUpdate(st, manifest) ? '  ·  App Update!'
+        : needsPatchUpdate(st, manifest) ? '  ·  Patch Update!' : '';
+      status.set(`${appLabel}Patch: ${getPatchVersion()}  ·  Remote: ${manifest.version}  ·  ${cnt}${flag}`);
     } catch (e) {
-      status.set(`Patch: ${getPatchVersion()}  ·  Offline (${e.message})`);
+      status.set(`${appLabel}Patch: ${getPatchVersion()}  ·  Offline (${e.message})`);
     }
     const items = manifest?.chapters || this.chapters.filter(c => c.id !== 99 && this.playable(c)).map(c => ({ id: c.id, name: this.chapterTitle(c), bytes: 0 }));
     const list = new ScrollList({
@@ -2846,26 +2917,51 @@ export class Shell {
         const face = new PIXI.Container();
         face.addChild(imgAt('menu_home_chara_base', 410, 62, 810, 118));
         const inst = isChapterInstalled(it.id);
+        const updAvail = chapterHasUpdate(it.id, st, manifest);
         const mb = it.bytes ? ` (${(it.bytes / (1024 * 1024)).toFixed(0)} MB)` : '';
-        labelAt(face, it.name, 260, 44, { size: 28, color: '#51505a', w: 460, align: 'left', font: 'B', min: 18, ellipsis: true });
-        labelAt(face, inst ? 'Installed' : `Tap to download${mb}`, 260, 86, { size: 24, color: inst ? '#3f8f60' : '#8a8794', w: 460, align: 'left', font: 'DB' });
+        const subTxt = updAvail ? `Update available — tap to update${mb}`
+          : inst ? 'Installed' : `Tap to download${mb}`;
+        const subCol = updAvail ? '#c86d28' : inst ? '#3f8f60' : '#8a8794';
+        const chObj = this.chapters.find(c => c.id === it.id);
+        const title = chObj ? this.chapterTitle(chObj) : (it.id === 0 ? 'Prologue' : it.name);
+        labelAt(face, title, 260, 44, { size: 28, color: '#51505a', w: 460, align: 'left', font: 'B', min: 18, ellipsis: true });
+        labelAt(face, subTxt, 260, 86, { size: 24, color: subCol, w: 460, align: 'left', font: 'DB' });
         row.addChild(face);
         button(row, () => {
-          if (inst) { this.toast('Already installed'); return; }
+          if (inst && !updAvail) { this.toast('Already installed'); return; }
           const ch = this.chapters.find(c => c.id === it.id);
-          if (ch) this.promptDownloadChapter(ch, () => { this.closeDialog(d); this.openPacksManager(); });
+          if (ch) this.promptDownloadChapter(ch, () => {
+            if (this.dialogs.includes(d)) { this.closeDialog(d); this.openPacksManager(); }
+          }, { isUpdate: updAvail });
         }, { hit: new PIXI.Rectangle(5, 3, 810, 118), press: face });
         return row;
       },
     });
     d.body.addChild(list.view);
     d.list = list;
-    const upd = commonButton('Update Text Patch', async () => {
-      if (!manifest?.patch) { this.toast('Manifest unavailable'); return; }
-      const url = `${getPackBaseUrl().replace(/\/+$/, '')}/${manifest.patch.file}`;
+    const hasAppUpd = needsAppUpdate(st, manifest);
+    const hasPatchUpd = needsPatchUpdate(st, manifest);
+    const leftLabel = hasAppUpd ? `Update App (v${manifest.apk.versionName})`
+      : hasPatchUpd ? 'Update Text Patch' : 'Check Updates';
+    const upd = commonButton(leftLabel, async () => {
+      if (!manifest) { await this.checkForUpdates({ quiet: false }); return; }
+      const base = getPackBaseUrl().replace(/\/+$/, '');
+      if (hasAppUpd) {
+        try {
+          await this.runWithProgress('App Update', onProg =>
+            installApkNative(`${base}/${manifest.apk.file}`, manifest.apk.sha256, onProg));
+        } catch (e) { this.toast(`App update failed: ${e.message}`); }
+        return;
+      }
+      if (!hasPatchUpd && manifest.patch) {
+        await this.checkForUpdates({ quiet: false });
+        return;
+      }
+      if (!manifest.patch) { this.toast('Manifest unavailable'); return; }
       try {
         await this.runWithProgress('Updating Patch', onProg =>
-          downloadPackNative('patch', url, manifest.patch.sha256, onProg));
+          downloadPackNative('patch', `${base}/${manifest.patch.file}`, manifest.patch.sha256, onProg,
+            manifest.patch.version || manifest.version || 'updated'));
         this.toast('Updated! Reloading...');
         setTimeout(() => location.reload(), 600);
       } catch (e) { this.toast(`Update failed: ${e.message}`); }

@@ -335,7 +335,7 @@ export const settings = {
   homeBg: 'home_bg000', birthday: '',          // birthday: 'MM-DD', the player's (the home character's home_birthday greeting)
   // progression locks (shell/progress.js): sections and choice options as in the game; chapters off (their condition was a
   // main-quest battle, which the viewer has none of)
-  storyLocks: true, chapterLocks: false,
+  storyLocks: true, chapterLocks: false, autoUpdate: true,
 };
 try { Object.assign(settings, JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}')); } catch { /* private window */ }
 export function saveSettings() {

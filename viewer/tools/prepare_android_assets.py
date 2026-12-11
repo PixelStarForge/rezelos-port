@@ -34,6 +34,8 @@ def copy_dir(src, dst):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--chapters', default='0', help='Comma-separated chapter IDs to bundle inside APK (default: 0)')
+    ap.add_argument('--manifest', default='', help='Optional manifest.json path to embed bundled version & patchSha')
+    ap.add_argument('--version', default='', help='Override bundled version label when --manifest is omitted')
     args = ap.parse_args()
 
     if os.path.exists(ANDROID_PUBLIC):
@@ -67,8 +69,21 @@ def main():
             for rel in PC.collect_chapter_assets(cid, index, movies):
                 copy_file(os.path.join(PUBLIC, rel), os.path.join(ANDROID_PUBLIC, rel))
 
+    meta = {'version': args.version or 'local'}
+    mpath = args.manifest or os.path.join(ROOT, 'viewer', 'packs', 'manifest.json')
+    if mpath and os.path.isfile(mpath):
+        try:
+            mf = json.load(open(mpath, encoding='utf-8'))
+            meta['version'] = args.version or mf.get('version') or 'local'
+            if mf.get('patch', {}).get('sha256'):
+                meta['patchSha'] = mf['patch']['sha256']
+        except Exception:
+            pass
+    with open(os.path.join(ANDROID_PUBLIC, 'pack_meta.json'), 'w', encoding='utf-8') as f:
+        json.dump(meta, f, ensure_ascii=False)
+
     total_bytes = sum(os.path.getsize(os.path.join(r, f)) for r, _, fs in os.walk(ANDROID_PUBLIC) for f in fs)
-    print(f'Prepared {ANDROID_PUBLIC} ({total_bytes / (1024 * 1024):.1f} MB)')
+    print(f'Prepared {ANDROID_PUBLIC} ({total_bytes / (1024 * 1024):.1f} MB, meta={meta})')
 
 
 if __name__ == '__main__':

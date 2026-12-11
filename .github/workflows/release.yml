@@ -146,17 +146,27 @@ jobs:
           SDKMGR="$(command -v sdkmanager || ls "$SDK_ROOT"/cmdline-tools/*/bin/sdkmanager | head -n1)"
           echo "ANDROID_HOME=$SDK_ROOT" >> "$GITHUB_ENV"
           echo "ANDROID_SDK_ROOT=$SDK_ROOT" >> "$GITHUB_ENV"
-          python3 viewer/tools/prepare_android_assets.py --chapters 0
+          python3 viewer/tools/prepare_android_assets.py --chapters 0 --manifest release_out/manifest.json
           yes | "$SDKMGR" --licenses >/dev/null || true
           "$SDKMGR" "platforms;android-34" "build-tools;34.0.0"
 
           TAG="${{ steps.meta.outputs.tag }}"
+          VC=$(python3 - "$TAG" "${{ github.run_number }}" <<'EOF'
+          import re, sys
+          m = re.match(r'^v?(\d+)\.(\d+)\.(\d+)', sys.argv[1])
+          print(int(m.group(1))*10000 + int(m.group(2))*100 + int(m.group(3)) if m else int(sys.argv[2]) + 100)
+          EOF
+          )
+          export ANDROID_VERSION_CODE="$VC"
+          export ANDROID_VERSION_NAME="${TAG#v}"
           if [ -n "$ANDROID_KEYSTORE_B64" ]; then
             echo "$ANDROID_KEYSTORE_B64" | base64 -d > /tmp/rezelos-release.jks
             export ANDROID_KEYSTORE_PATH=/tmp/rezelos-release.jks
             (cd android && ANDROID_HOME="$SDK_ROOT" ANDROID_SDK_ROOT="$SDK_ROOT" gradle assembleRelease --no-daemon)
             cp android/app/build/outputs/apk/release/app-release.apk "release_out/ReZero-LiM-EN-${TAG}.apk"
             "$SDK_ROOT/build-tools/34.0.0/apksigner" verify "release_out/ReZero-LiM-EN-${TAG}.apk"
+            python3 viewer/tools/pack_chapters.py --apk-manifest release_out/manifest.json \
+              --apk "release_out/ReZero-LiM-EN-${TAG}.apk" --version-code "$VC" --version-name "$ANDROID_VERSION_NAME"
           else
             echo "::warning::ANDROID_KEYSTORE_B64 not set — building debug-signed APK fallback"
             (cd android && ANDROID_HOME="$SDK_ROOT" ANDROID_SDK_ROOT="$SDK_ROOT" gradle assembleDebug --no-daemon)

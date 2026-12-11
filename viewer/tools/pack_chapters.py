@@ -21,7 +21,7 @@ SKIP_DATA = re.compile(r'^(reference/|mcache_|mtraj_|xcheck\.json$|motion_calib\
 BASE_DIRS = ('ui', 'fonts', 'lib', 'clut', 'bgfx', 'cutin', 'bg_thumb')
 BASE_FILES = (
     'live2d/index.json', 'live2d/placement.json', 'live2d/motion_graph.json',
-    'bgm/loops.json', 'bgm/bgm_sim_home.ogg', 'se/se_adv_paper01.ogg', 'se/key_open01.ogg',
+    'bgm/loops.json', 'bgm/bgm_sim_home.ogg', 'se/se_adv_paper01.ogg', 'se/key_open01.ogg', 'se/scene_title.ogg',
     'bg/home_bg001a_memory.png', 'bg/home_bg002a_memory_door.png', 'bg/home_bg003a_memory_outerrim.png',
 )
 
@@ -64,6 +64,13 @@ def collect_chapter_assets(ch_id, index, movies_list):
         vfn = fn.replace('.json', '.videos.json')
         if os.path.exists(os.path.join(PUBLIC, 'data', 'scenario', vfn)):
             files.add(f'data/scenario/{vfn}')
+            for cue in json.load(open(os.path.join(PUBLIC, 'data', 'scenario', vfn), encoding='utf-8')):
+                for cmd in cue.get('command_list') or []:
+                    s_cmd = str(cmd)
+                    for m in re.findall(r'\bse,([\w]+)', s_cmd):
+                        ses.add(m)
+                    for m in re.findall(r'\bbgm,([\w]+)', s_cmd):
+                        bgms.add(m)
         for x in json.load(open(sc_p, encoding='utf-8')):
             if x.get('bg_picture'):
                 bgs.add(x['bg_picture'])
@@ -72,17 +79,24 @@ def collect_chapter_assets(ch_id, index, movies_list):
             for se in (x.get('se') or '').split('\n'):
                 if se.strip():
                     ses.add(se.strip().split(',')[0])
-            for c in (x.get('character') or '').split('\n'):
-                if c.strip():
-                    chars.add(c.strip())
+            for c in (x.get('character') or '').split('\n') + [x.get('card'), (x.get('_src') or {}).get('card')]:
+                cid = (c or '').split(':')[0].strip().lower()
+                if cid:
+                    chars.add(cid)
             for v in (x.get('voice') or '').split('\n'):
                 if v.strip():
                     voices.add(v.strip().split(',')[-1].strip())
             if x.get('video'):
                 movies.add(x['video'])
             for cmd in x.get('command') or []:
-                for m in re.findall(r'(adv_(?:bg|pic|still)[\w]+)', cmd or ''):
+                if not cmd:
+                    continue
+                for m in re.findall(r'(adv_(?:bg|pic|still)[\w]+)', cmd):
                     bgs.add(m)
+                for m in re.findall(r'\bse,([\w]+)', cmd):
+                    ses.add(m)
+                for m in re.findall(r'\bbgm,([\w]+)', cmd):
+                    bgms.add(m)
 
     for bg in bgs:
         folder = 'pic' if bg.startswith('adv_pic_') else 'bg'
@@ -156,12 +170,33 @@ def build_patch_zip(out_dir):
     return path
 
 
+def add_apk_to_manifest(manifest_path, apk_path, version_code, version_name):
+    manifest = json.load(open(manifest_path, encoding='utf-8'))
+    manifest['apk'] = {
+        'file': os.path.basename(apk_path),
+        'versionCode': int(version_code),
+        'versionName': str(version_name),
+        'bytes': os.path.getsize(apk_path),
+        'sha256': sha256_file(apk_path),
+    }
+    json.dump(manifest, open(manifest_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+    print(f'Added APK metadata to {manifest_path}: {manifest["apk"]["file"]} (code {version_code})')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--chapters', help='Comma-separated chapter IDs (default: all playable)')
     ap.add_argument('--out', default=DEFAULT_OUT)
     ap.add_argument('--version', default='1.0.0-en')
+    ap.add_argument('--apk-manifest', help='Existing manifest.json to update with APK metadata only')
+    ap.add_argument('--apk', help='Built APK path to record into --apk-manifest')
+    ap.add_argument('--version-code', type=int, default=2)
+    ap.add_argument('--version-name', default='')
     args = ap.parse_args()
+
+    if args.apk_manifest and args.apk:
+        add_apk_to_manifest(args.apk_manifest, args.apk, args.version_code, args.version_name or args.version)
+        return
 
     os.makedirs(args.out, exist_ok=True)
     index = json.load(open(os.path.join(PUBLIC, 'data', 'index.json'), encoding='utf-8'))
@@ -176,7 +211,7 @@ def main():
     manifest = {
         'version': args.version,
         'base': {'file': 'base.zip', 'bytes': os.path.getsize(base_p), 'sha256': sha256_file(base_p)},
-        'patch': {'file': 'patch_en.zip', 'bytes': os.path.getsize(patch_p), 'sha256': sha256_file(patch_p)},
+        'patch': {'file': 'patch_en.zip', 'version': args.version, 'bytes': os.path.getsize(patch_p), 'sha256': sha256_file(patch_p)},
         'chapters': [],
     }
     for ch in index:
