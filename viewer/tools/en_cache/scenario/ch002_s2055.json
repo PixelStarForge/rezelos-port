@@ -1,0 +1,605 @@
+{
+  "1": {
+    "text": "—Subaru and Rem reach Arlam Village. Just as they feared, the village is in an uproar over missing children..."
+  },
+  "2": {
+    "text": "—Outside Roswaal Manor — Night"
+  },
+  "3": {
+    "text": "All right, I'm off!"
+  },
+  "4": {
+    "text": "Come home safely."
+  },
+  "5": {
+    "text": "Excuse me."
+  },
+  "6": {
+    "text": "—Road Between Arlam Village and the Manor, Night"
+  },
+  "7": {
+    "text": "Now, if you could explain in a little more detail..."
+  },
+  "8": {
+    "text": "A curse user in the village wants to disrupt the Royal Selection. Beatrice lifted their curse from me."
+  },
+  "9": {
+    "text": "...If it goes badly, the whole village could be wiped out."
+  },
+  "10": {
+    "text": "...Are you serious?"
+  },
+  "11": {
+    "text": "—Arlam Village Entrance, Night"
+  },
+  "12": {
+    "text": "Dine! Cain! Maina! Lucas!"
+  },
+  "13": {
+    "text": "Mild! Petra! Answer me, please!"
+  },
+  "14": {
+    "text": "Has something happened?"
+  },
+  "15": {
+    "text": "Y-Yes. Some of the children are missing. All the grown-ups are out looking for them."
+  },
+  "16": {
+    "text": "We're too late...!"
+  },
+  "17": {
+    "text": "There!"
+  },
+  "18": {
+    "text": "Subaru?!"
+  },
+  "19": {
+    "text": "—Arlam Village Outskirts, Night"
+  },
+  "20": {
+    "text": "This is... The ward is broken..."
+  },
+  "21": {
+    "text": "?!"
+  },
+  "22": {
+    "text": "What happens if the ward is gone?"
+  },
+  "23": {
+    "text": "Mabeasts will be able to cross the boundary."
+  },
+  "24": {
+    "text": "Mabeasts?"
+  },
+  "25": {
+    "text": "The Witch made them. They wield magic and prey on humans. The forest is full of them."
+  },
+  "26": {
+    "text": "Hmm? Footprints...!"
+  },
+  "27": {
+    "text": "The kids are in the forest! Tell everyone!"
+  },
+  "28": {
+    "text": "Huh?! Yes, sir!"
+  },
+  "29": {
+    "text": "—! Subaru, what are you doing?!"
+  },
+  "30": {
+    "text": "I've gotta go save those kids."
+  },
+  "31": {
+    "text": "Wait. You can't just decide to do that on your own..."
+  },
+  "32": {
+    "text": "Master Roswaal is away. Can you be sure this isn't a diversion to leave the manor exposed?"
+  },
+  "33": {
+    "text": "Then what do we do? Give up on the kids while they're in danger and go back to reinforce the manor?"
+  },
+  "34": {
+    "text": "If you're fine with finding everyone in the village dead tomorrow, sure, that's an option."
+  },
+  "35": {
+    "text": "—!"
+  },
+  "36": {
+    "text": "Come on, Rem. If anything's going to be done, it'll have to be us."
+  },
+  "37": {
+    "text": "Why go that far? How much can this village mean to you, Subaru?"
+  },
+  "38": {
+    "text": "Petra wants to go to the capital and make clothes when she grows up."
+  },
+  "39": {
+    "text": "...What?"
+  },
+  "40": {
+    "text": "Lucas says he'll take after his dad. He's the best woodcutter in the village."
+  },
+  "41": {
+    "text": "Mild wants to weave a crown from the flowers in the meadow and give it to his mom."
+  },
+  "42": {
+    "text": "Maina was excited because she's about to get a baby brother or sister."
+  },
+  "43": {
+    "text": "And Dine and Cain are brothers. They're fighting over who's going to marry Petra."
+  },
+  "44": {
+    "text": "Of course I care. I know their faces, their names, what they want to do tomorrow."
+  },
+  "45": {
+    "text": "And I promised we'd do radio calisthenics again tomorrow."
+  },
+  "46": {
+    "text": "I keep my promises. I make people keep theirs, too."
+  },
+  "47": {
+    "text": "...I'm going to do radio calisthenics with those kids again. No matter what."
+  },
+  "48": {
+    "text": "So I'm going in."
+  },
+  "49": {
+    "text": "...I suppose I don't have much choice."
+  },
+  "50": {
+    "text": "I've been ordered to keep watch over you, Subaru."
+  },
+  "51": {
+    "text": "Yeah, that's right. Keep a close eye on me to make sure I don't do anything suspicious."
+  },
+  "52": {
+    "text": "I will."
+  },
+  "53": {
+    "text": "Uh, Rem? Is that...?"
+  },
+  "54": {
+    "text": "It's for self-defense."
+  },
+  "55": {
+    "text": "Yeah, but that thing is..."
+  },
+  "56": {
+    "text": "It's for self-defense."
+  },
+  "57": {
+    "text": "—Forest, Night"
+  },
+  "58": {
+    "text": "Sniff... Something alive is close by."
+  },
+  "59": {
+    "text": "The kids?"
+  },
+  "60": {
+    "text": "I don't know, but it doesn't smell like a beast. This way."
+  },
+  "61": {
+    "text": "All right!"
+  },
+  "62": {
+    "text": "—Hill in the Forest, Night"
+  },
+  "63": {
+    "text": "The kids!"
+  },
+  "64": {
+    "text": "U-Ugh..."
+  },
+  "65": {
+    "text": "She's alive. They're alive!"
+  },
+  "66": {
+    "text": "They're still breathing, but they're terribly weak. At this rate..."
+  },
+  "67": {
+    "text": "Weak...? It's the curse!"
+  },
+  "68": {
+    "text": "We just found them... Rem, can you lift the curse?"
+  },
+  "69": {
+    "text": "I'm not nearly skilled enough for that. If only Sister could see what's happening here..."
+  },
+  "70": {
+    "text": "I'll cast a healing spell. It might help a little. Once they're stable, we can move them."
+  },
+  "71": {
+    "text": "Got it. I'll... damn it, I'm useless. I'll keep a lookout—"
+  },
+  "72": {
+    "text": "Su... baru...?"
+  },
+  "73": {
+    "text": "You're awake, Petra. Good girl. You're strong, but don't push it."
+  },
+  "74": {
+    "text": "We'll get you back in no time and make the pain go away. For now, get some rest..."
+  },
+  "75": {
+    "text": "One... deeper in. Still... in there..."
+  },
+  "76": {
+    "text": "What'd you say, Petra?"
+  },
+  "77": {
+    "text": "Ah, damn it. She's right. The girl with pigtails isn't here."
+  },
+  "78": {
+    "text": "W-Wait, it's too dangerous. If the mabeasts took her, then she's probably already..."
+  },
+  "79": {
+    "text": "I know what you're saying. I get it."
+  },
+  "80": {
+    "text": "But, Rem, Petra just told us one more kid was taken."
+  },
+  "81": {
+    "text": "She worried about her friend before asking us to help her. She put her friend ahead of herself."
+  },
+  "82": {
+    "text": "I want to honor that. If we're going to save them, we've got to try to save every single one."
+  },
+  "83": {
+    "text": "If you reach for too much, you may lose what you could have brought home safely."
+  },
+  "84": {
+    "text": "And I've got you to make sure that doesn't happen, right?"
+  },
+  "85": {
+    "text": "What does that have to do with me...?"
+  },
+  "86": {
+    "text": "These kids need you now. When the villagers come, leave the children with them and follow me."
+  },
+  "87": {
+    "text": "We don't know what we're up against, or when the villagers will get here."
+  },
+  "88": {
+    "text": "Worst of all, I may not even be able to find you."
+  },
+  "89": {
+    "text": "It'll be fine. You won't lose me."
+  },
+  "90": {
+    "text": "How can you know that...?"
+  },
+  "91": {
+    "text": "Even if nobody else notices, you'll pick up my scent."
+  },
+  "92": {
+    "text": "The stench that clings to me. The Witch's miasma. You can smell it, right?"
+  },
+  "93": {
+    "text": "...! Just how much do you know, Subaru...?"
+  },
+  "94": {
+    "text": "Who knows? There's a whole lot I don't understand."
+  },
+  "95": {
+    "text": "So much I don't know. No matter how many times I try, I can never quite get the answers I want."
+  },
+  "96": {
+    "text": "You've got questions for me. I've got plenty for you too."
+  },
+  "97": {
+    "text": "So let's talk when this is all over. Till our voices give out. Promise?"
+  },
+  "98": {
+    "text": "I believe in you, Rem."
+  },
+  "99": {
+    "text": "Now I want to do something to earn your trust. Let's promise each other right here."
+  },
+  "100": {
+    "text": "...All right."
+  },
+  "101": {
+    "text": "It's a promise. I really do have a lot I want you to tell me."
+  },
+  "102": {
+    "text": "You got it."
+  },
+  "103": {
+    "text": "I'll join you once the children are safe. Please don't do anything reckless."
+  },
+  "104": {
+    "text": "Don't worry."
+  },
+  "105": {
+    "text": "I'm pretty much oni-tier tonight, after all!"
+  },
+  "106": {
+    "text": "Oni... tier?"
+  },
+  "107": {
+    "text": "Like divinely inspired, but with an oni! My new favorite phrase!"
+  },
+  "108": {
+    "text": "Please be careful, Subaru!"
+  },
+  "109": {
+    "text": "Subaru goes deeper into the forest alone to find the missing girl. A pack of mabeasts stands in his way."
+  },
+  "110": {
+    "text": "—Forest, Night"
+  },
+  "111": {
+    "text": "If the thing that cursed the kids is still that little puppy from earlier, I can take it. ...Right?"
+  },
+  "112": {
+    "text": "—! Is that... an animal smell?"
+  },
+  "113": {
+    "text": "Ah?!"
+  },
+  "114": {
+    "text": "——Is she bait...?"
+  },
+  "115": {
+    "text": "What if this is my one chance, though?"
+  },
+  "116": {
+    "text": "...Emilia wouldn't hesitate."
+  },
+  "117": {
+    "text": "Come on, make up your mind. This is what you came here for."
+  },
+  "118": {
+    "text": "...Mm... ugh..."
+  },
+  "119": {
+    "text": "Thank goodness. She's still..."
+  },
+  "120": {
+    "text": "Grrrr..."
+  },
+  "121": {
+    "text": "...That isn't what I signed up for. Why are you so freaking big?"
+  },
+  "122": {
+    "text": "Wait, were you lying in wait for me to take the bait after all...?"
+  },
+  "123": {
+    "text": "No way out, huh..."
+  },
+  "124": {
+    "text": "Grrrr..."
+  },
+  "125": {
+    "text": "...Damn it. If you're coming, then come on!"
+  },
+  "126": {
+    "text": "Subaru slipped off his jacket and wound it tightly around his left arm."
+  },
+  "128": {
+    "text": "That's right, bite down, you big moron!"
+  },
+  "129": {
+    "text": "The mabeast sinks its teeth into Subaru's left arm. He slams it against a fallen branch."
+  },
+  "130": {
+    "text": "Awoooo..."
+  },
+  "131": {
+    "text": "Hah... hah... Did I... win?"
+  },
+  "132": {
+    "text": "Oh, come on. You've got to be kidding me..."
+  },
+  "133": {
+    "text": "U-Ugh..."
+  },
+  "134": {
+    "text": "Come and get me!"
+  },
+  "135": {
+    "text": "Rrraaaaooow!"
+  },
+  "136": {
+    "text": "?!"
+  },
+  "137": {
+    "text": "Huh—?"
+  },
+  "138": {
+    "text": "The children are safely back in the village. Thank you for buying us time."
+  },
+  "139": {
+    "text": "Y-Yeah... Rem, look out—!"
+  },
+  "140": {
+    "text": "—Hah!"
+  },
+  "141": {
+    "text": "Two beasts closed in from behind. Rem took one out with the iron ball and the other with her left fist."
+  },
+  "142": {
+    "text": "Y-You're strong!"
+  },
+  "143": {
+    "text": "I don't think that's how you're supposed to talk to a girl, Subaru."
+  },
+  "144": {
+    "text": "I'm out of words, okay?! You're freaking incredible!"
+  },
+  "145": {
+    "text": "Grrrrrr..."
+  },
+  "146": {
+    "text": "But there's still a lot of them."
+  },
+  "147": {
+    "text": "...By any chance, Rem, could you take them all out by yourself?"
+  },
+  "148": {
+    "text": "We're badly outnumbered. If they rush us, we'll be in real trouble."
+  },
+  "149": {
+    "text": "Yeah, I thought so. In that case..."
+  },
+  "150": {
+    "text": "There!"
+  },
+  "151": {
+    "text": "Rem's iron ball hit a gap in their ranks. A spray of dirt made the mabeasts flinch, clearing a way out."
+  },
+  "152": {
+    "text": "Now!"
+  },
+  "153": {
+    "text": "All right!"
+  },
+  "154": {
+    "text": "Grrrrrr... Raaaugh!"
+  },
+  "155": {
+    "text": "Out of the way!"
+  },
+  "156": {
+    "text": "Yaaawr!"
+  },
+  "157": {
+    "text": "Hah... Hah... Hah...!"
+  },
+  "158": {
+    "text": "Rem, I don't know which way to go!"
+  },
+  "159": {
+    "text": "Straight ahead. They'll stop at the ward. Aim for the village bonfire!"
+  },
+  "160": {
+    "text": "Got it!"
+  },
+  "161": {
+    "text": "Subaru runs with the girl in his arms. Behind him, he hears Rem's iron ball smash into mabeast after mabeast."
+  },
+  "162": {
+    "text": "—?! Rem! I see lights! We're almost at the barrier!"
+  },
+  "163": {
+    "text": "Ah...!"
+  },
+  "164": {
+    "text": "Subaru turns to Rem in delight. The sight of her leaves him speechless."
+  },
+  "165": {
+    "text": "Her maid dress is torn, her skin gashed, and her hair dark with blood."
+  },
+  "166": {
+    "text": "Grrrrrr..."
+  },
+  "168": {
+    "text": "—R-Rem?!"
+  },
+  "169": {
+    "text": "The puppy mabeast conjures a flood of earth. Rem pushes Subaru out of the way."
+  },
+  "170": {
+    "text": "The spell strikes Rem and sends her flying like a leaf, scattering blood in the air."
+  },
+  "171": {
+    "text": "Grrrrrr..."
+  },
+  "173": {
+    "text": "—An oni."
+  },
+  "174": {
+    "text": "Grrraaaagh!"
+  },
+  "175": {
+    "text": "...Ahahahaha!"
+  },
+  "176": {
+    "text": "Yaaaw!"
+  },
+  "177": {
+    "text": "Yelp!"
+  },
+  "178": {
+    "text": "Yelp...!"
+  },
+  "179": {
+    "text": "Hehe, ahaha! Ahahahahaha!"
+  },
+  "180": {
+    "text": "Rem scatters the mabeasts with sheer force. A short distance away, the puppy mabeast forms a magic circle."
+  },
+  "181": {
+    "text": "Hehehe—"
+  },
+  "182": {
+    "text": "Rem senses the puppy gathering magic and raises her iron ball to strike. The pack lunges at her from behind."
+  },
+  "183": {
+    "text": "Grrraaaagh!"
+  },
+  "184": {
+    "text": "Rem!"
+  },
+  "185": {
+    "text": "Subaru spots the mabeasts closing in. He sets the girl down and shoves Rem out of their path."
+  },
+  "186": {
+    "text": "—Gasp!"
+  },
+  "187": {
+    "text": "—Gaaaaah!"
+  },
+  "188": {
+    "text": "Subaru—!!"
+  },
+  "189": {
+    "text": "Yelp!!"
+  },
+  "190": {
+    "text": "Ngh... Ah..."
+  },
+  "191": {
+    "text": "Subaru... Subaru...!"
+  },
+  "192": {
+    "text": "Don't die! Please don't die!"
+  },
+  "193": {
+    "text": "Don't die—!!"
+  },
+  "62925": {
+    "text": "..."
+  },
+  "38122": {
+    "text": "..."
+  },
+  "73062": {
+    "text": "..."
+  },
+  "81680": {
+    "text": "..."
+  },
+  "77334": {
+    "text": "..."
+  },
+  "11264": {
+    "text": "...!!"
+  },
+  "86647": {
+    "text": "——"
+  },
+  "52433": {
+    "text": "——"
+  },
+  "53005": {
+    "text": "! ...Damn it!"
+  },
+  "31578": {
+    "text": "—!"
+  },
+  "18920": {
+    "text": "..."
+  }
+}

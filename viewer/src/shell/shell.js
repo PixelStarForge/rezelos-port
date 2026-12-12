@@ -1309,7 +1309,7 @@ export class Shell {
         e.position.set(p.x, p.y + END_Y);
         e.addChild(imgAt('img_end_line', 0, -3.6, 362, 22));
         labelAt(e, t('adv_section_chart_txt_chapter_end_route'), 0, -27, { size: 28, color: '#ffffff', w: 330 });
-        labelAt(e, s.route, 0, 24, { size: 28, color: '#ffffff', w: 450 });
+        labelAt(e, routeLabel(s.route), 0, 24, { size: 28, color: '#ffffff', w: 450 });
         cells.addChild(e);
       }
     }

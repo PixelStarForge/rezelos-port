@@ -1,250 +1,656 @@
 {
   "1": {
-    "text": "—Subaru was called to the dining hall, where he met the residents of the huge estate."
+    "text": "—Called to the dining room, Subaru comes face to face with the other residents of the enormous manor."
   },
   "2": {
-    "text": "—Roswaal Manor dining hall, morning"
+    "text": "—Roswaal Manor, Dining Room — Morning"
   },
   "3": {
-    "text": "It feels like looking down on a little girl.\nYou must have a pretty disappointing head, don't you?",
-    "speaker_en": "Young blonde girl"
+    "text": "From what I saw upstairs, you're rather lacking in the brains department, I suppose."
   },
   "4": {
-    "text": "What the hell are you saying, this little girl!",
-    "speaker_en": "Subaru"
+    "text": "Who opens with that, you little brat?!"
   },
   "5": {
-    "text": "Some word. I've never heard it before, but it gives me an unpleasant feeling.",
-    "speaker_en": "Young blonde girl"
+    "text": "What's that word, I suppose? I've never heard it, but I can already tell I don't like it."
   },
   "6": {
-    "text": "Nee-chan!",
-    "speaker_en": "Young blonde girl"
+    "text": "Hey, Betty. It's been four days. Have you been well? On your best behavior and everything?"
   },
   "7": {
-    "text": "I've been waiting for your return today.\nAre you going to stay with me today?",
-    "speaker_en": "Young blonde girl"
+    "text": "Bubby!"
   },
   "8": {
-    "text": "Yay, I get to!",
-    "speaker_en": "Young blonde girl"
+    "text": "I've been waiting for you to come back, in fact. Can you stay with me today, I suppose?"
   },
   "9": {
-    "text": "Yeah, it's fine.\nWhy don't we spend some quiet time together?",
-    "speaker_en": "Puck"
+    "text": "Of course. It's been a while. Let's just take it easy together today."
   },
   "10": {
-    "text": "Yay!",
-    "speaker_en": "Young blonde girl"
+    "text": "Hooray, in fact!"
   },
   "11": {
-    "text": "Haha, you're surprised, aren't you.\nBecause Beatrice is sticking to Puck.",
-    "speaker_en": "Emilia"
+    "text": "Hehe, that flabbergasted you, didn't it? Beatrice always clings to Puck like that."
   },
   "12": {
-    "text": "I'm surprised, but I didn't hear about it…",
-    "speaker_en": "Subaru"
+    "text": "Who says \"flabbergasted\" these days...?"
   },
   "13": {
-    "text": "Oh, hey there?\nIt's rare to see Beatrice here.",
-    "speaker_en": "Clown-faced man"
+    "text": "Well, well! What a rare sight, Beatrice at the table."
   },
   "14": {
-    "text": "It's nice to have the chance to eat with me again after such a long time, isn't it?",
-    "speaker_en": "Clown-faced man"
+    "text": "You've decided to dine with me for the first time in ages? I'm sooo pleased."
   },
   "15": {
-    "text": "It's enough for one person to be happy, isn't it.\nBeatrice was just waiting for Nee-chan.",
-    "speaker_en": "Beatrice"
+    "text": "One fool at this table is quite enough, I suppose. Betty was only waiting for Bubby, in fact."
   },
   "16": {
-    "text": "Are you hiring clowns for dinner entertainment every time?\nI can't understand the thinking of the rich.",
-    "speaker_en": "Subaru"
+    "text": "Do rich people hire a clown before every meal? I'll never get how they think."
   },
   "17": {
-    "text": "Um, SUBLAR, that person is…",
-    "speaker_en": "Emilia"
+    "text": "Um, Subaru? That's..."
   },
   "18": {
-    "text": "No, no, it's fine, Emilia-sama.",
-    "speaker_en": "Clown-faced man"
+    "text": "No, no, nooo. It's quite all right, Lady Emilia."
   },
   "19": {
-    "text": "W-What's that…?",
-    "speaker_en": "Subaru"
+    "text": "Huh? What's going on...?"
   },
   "20": {
-    "text": "I'm the lord of this estate, Roswaal L. Melters.",
-    "speaker_en": "Clown-faced man"
+    "text": "I am the master of this manor. Roswaal L Mathers, at your service."
   },
   "21": {
-    "text": "I'm glad you're able to relax here safely.\nNatsuki Subaru-kun.",
-    "speaker_en": "Roswaal"
+    "text": "I'm sooo glad to see you've made yourself at home, Natsuki Subaru."
   },
   "22": {
-    "text": "N-…Eh…?",
-    "speaker_en": "Subaru"
+    "text": "Wh... Huh...?"
   },
   "23": {
-    "text": "M-…It's really bad.",
-    "speaker_en": "Subaru"
+    "text": "Mm... This is actually really good."
   },
   "24": {
-    "text": "Haha, of course. In reality, Rem's cooking is just okay, right?",
-    "speaker_en": "Roswaal"
+    "text": "Why, yes, yes it is. Rem is quiiite the cook, you know."
   },
   "25": {
-    "text": "This dish was made by the blue-haired… uh, is Rem okay to call you Rem-chan?",
-    "speaker_en": "Emilia"
+    "text": "The blue-haired girl made this? Uh, it's okay if I call you Rem, right?"
   },
   "26": {
-    "text": "Yes, sir.\nI'm in charge of the dining table here."
+    "text": "Yes, sir. I'm in charge of the meals in this household."
   },
   "27": {
-    "text": "Lady Emilia isn't very skilled in cooking."
+    "text": "Cooking isn't one of my sister's strengths."
   },
   "28": {
-    "text": "Hah, that's the twin pattern where their specialties differ."
+    "text": "Ah, I get it. The twins have different specialties.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask about Ram",
+        "quote": "So your sister's the one who's good at cleaning?"
+      },
+      {
+        "i": 1,
+        "subject": "Praise Rem",
+        "quote": "No, seriously, this is delicious!"
+      }
+    ]
   },
   "29": {
-    "text": "Yes, that's right."
+    "text": "Yes, that's correct."
   },
   "30": {
-    "text": "Lady Emilia is more skilled in cleaning and laundry among household chores."
+    "text": "Of all the household chores, cleaning and laundry are my sister's specialties."
   },
   "31": {
-    "text": "Then, Rem, you're good at cooking but not cleaning and laundry, right?"
+    "text": "So you're the cooking wiz, Remmy, but you stink at cleaning and laundry."
   },
   "32": {
-    "text": "No, Rem is generally skilled at all household chores.\nCleaning and laundry are also her strengths, more so than Lady Emilia."
+    "text": "Oh, I excel at all household chores. I'm very good at cleaning and laundry, too. Better than my sister."
   },
   "33": {
-    "text": "So, Lady Emilia's existence is redundant now!?"
+    "text": "Then what is her sister even here for?!"
   },
   "34": {
-    "text": "You know, Subaru. It's not polite to talk during meals.\nIt's unfair to Rem and Ram who prepared for just the two of us, ne?"
+    "text": "No chatter at the table, Subaru. Rem and Ram went to all this trouble, and there are only two of them."
   },
   "35": {
-    "text": "Table manners. But since I moved to sit closer to Emilia-tan, and Roswaal-san tacitly agreed, it's too late now, isn't it?"
+    "text": "Table manners, huh? Ros and I already agreed I could move closer to Emilia-tan. Well, he didn't stop me."
   },
   "36": {
-    "text": "If you don't mind, you can throw disliked vegetables into my plate."
+    "text": "Feel free to throw any vegetables you don't like onto my plate."
   },
   "37": {
-    "text": "Then, I'll throw pepper… no, that's not what I meant. It's already done."
+    "text": "Well, those peppers, then... Wait, that's beside the point! Honestly."
   },
   "38": {
-    "text": "By the way, Roswaal. I heard you say something about only two servants in the mansion when Emilia-tan mentioned it."
+    "text": "By the way, Ros. Did Emilia-tan just say there are only two servants in this whole manor?"
   },
   "39": {
-    "text": "It's truly mysterious, isn't it, my dear. You came all the way to the Mansion of the Margrave of Meysa in the Kingdom of Lugunica,"
+    "text": "You're a curious one, aren't you? You made it all the way to Margrave Mathers's manor in Lugunica..."
   },
   "40": {
-    "text": "without knowing anything about the situation."
+    "text": "...and you know nooothing about the state of the kingdom."
   },
   "41": {
-    "text": "The state of the country… Is something bad happening?"
+    "text": "The state of the kingdom? Is something wrong?"
   },
   "42": {
-    "text": "It's not in a stable state. You see, currently in Lugunica, the king is absent…"
+    "text": "Things are far from settled. You see, Lugunica has no king on its throne at present."
   },
   "43": {
-    "text": "You don't have to worry about it, as it's already a well-known fact in the city and beyond."
+    "text": "No need to look sooo worried. It's common knowledge by now. Everybody knows."
   },
   "44": {
-    "text": "I thought I'd be put to good use if my secret was revealed…"
+    "text": "Oh, good. I thought we were heading for \"You know too much, so we can't let you leave alive.\""
   },
   "45": {
-    "text": "At the same time the king went into hiding, a plague spread throughout the castle, and the king and his descendants were wiped out…"
+    "text": "A plague swept through the castle when the king passed away. He and all his descendants were wiped out."
   },
   "46": {
-    "text": "Currently, the country is being run by the Council of Wise Men, and they are actively working towards selecting a new king."
+    "text": "The Council of Elders is running the country while we see about choosing a new king, you see."
   },
   "47": {
-    "text": "That's right. I'm starting to understand. The kingdom is in chaos due to the king's absence and the turmoil of the royal selection process. And there I am, a mysterious foreigner—"
+    "text": "No king, chaos over who'll take the throne, and in walks a mysterious foreigner. That's me."
   },
   "48": {
-    "text": "I'm really suspicious!"
+    "text": "I'm suspicious as hell!"
   },
   "49": {
-    "text": "To add to that, you've made contact with Lady Emilia and established a relationship with my Meysa family."
+    "text": "And on top of aaall that, you came into contact with Lady Emilia, and through her, the Mathers family."
   },
   "50": {
-    "text": "Why… why does the master of the mansion call Emilia-tan 'Lady'?"
+    "text": "Wait. Why does the master of the manor call Emilia-tan \"Lady\"?"
   },
   "51": {
-    "text": "Of course, that's the proper thing to do? When you address someone of higher status, you use honorifics."
+    "text": "It's only naaatural to address someone of higher rank with respect."
   },
   "52": {
-    "text": "Subaru, ...um, Emilia-tan means"
+    "text": "...Um, so that makes you what, Emilia-tan?"
   },
   "53": {
-    "text": "Emilia, My current title is a Royal Selection candidate for the 42nd generation of the Kingdom of Lugunica. I have the backing of the Margrave of this border region, Roswaal."
+    "text": "I'm a candidate to become Lugunica's forty-second ruler. Margrave Roswaal is backing me."
   },
   "54": {
-    "text": "S-So!?"
+    "text": "Wha...?!"
   },
   "55": {
-    "text": "I'm sorry for startling you. I didn't mean to be so quiet."
+    "text": "Sorry to spring it on you. I didn't mean to keep it from you for so long."
   },
   "56": {
-    "text": "This is a symbol of my eligibility for the Royal Selection. It's a test to see if I'm fit to sit on the throne of the Kingdom of Lugunica."
+    "text": "This is proof of eligibility for the Royal Selection. It shows whether you're fit to sit on Lugunica's throne."
   },
   "57": {
-    "text": "So, Emilia-tan, you lost the royal selection badge!?"
+    "text": "So, Emilia-tan, you lost the insignia that lets you enter the Royal Selection?!"
   },
   "58": {
-    "text": "It's not like I lost it. A naughty kid stole it from me!"
+    "text": "Don't say I lost it! It was stolen by a girl with sticky fingers!"
   },
   "59": {
-    "text": "It's the same!"
+    "text": "Same difference!"
   },
   "60": {
-    "text": "Actually, losing that badge would really screw things up! Can't get a replacement from the government office!"
+    "text": "Seriously, what happens if you lose it?! Can you get a replacement from some government office?!"
   },
   "61": {
-    "text": "Well, you can't just brush it off as losing it."
+    "text": "Weeell, I doubt you could get away with a simple \"I lost it.\""
   },
   "62": {
-    "text": "If they think someone can't even keep a small badge safe, they won't entrust the country to them, and that's that."
+    "text": "If they decide they can't entrust the kingdom to someone who can't protect a little insignia, it's aaall over."
   },
   "63": {
-    "text": "Thinking about it again, I'm really doing a great job! This is making me look forward to a reward more and more!"
+    "text": "Now that I think about it, I did a hell of a job! The reward's gotta be good!"
   },
   "64": {
-    "text": "Yes, that's right. Subaru is a great benefactor to me. So, I can tell you anything."
+    "text": "That's right. You did me a tremendous favor, Subaru. So ask me for anything."
   },
   "65": {
-    "text": "Rewards are at my discretion. So, tell me what you desire."
+    "text": "Name your reward. Goo on, tell us anything your heart desires.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask for work",
+        "quote": "In that case, there's just one thing I want! Give me a job here at the manor!"
+      },
+      {
+        "i": 1,
+        "subject": "Give in to temptation",
+        "quote": "Anything my heart desires, huh? Don't tempt me. My mind's already going places it shouldn't..."
+      }
+    ]
   },
   "66": {
-    "text": "Currently, I can't refuse your wishes. If hiding the fact of losing the badge is necessary, I'll pay anything. So, what do you want?"
+    "text": "I can hardly refuse you. I'd pay anything to keep the lost insignia quiet. Go on, what do you want?"
   },
   "67": {
-    "text": "——Subaru became a servant at Roswaal Manor. His new life begins here."
+    "text": "—Subaru takes a job as a servant at Roswaal Manor. His new life is about to begin."
   },
   "68": {
-    "text": "——In the dressing room of Roswaal Manor, early morning."
+    "text": "—Roswaal Manor, Dressing Room — Morning"
   },
   "69": {
-    "text": "Emilia, That's a bit too much, isn't it… Was there nothing else that suited you, Subaru?"
+    "text": "Oh, Subaru, that won't do... Wasn't there anything else that fit?"
   },
   "70": {
-    "text": "For women's clothing, there was something, but"
+    "text": "For some reason, there were plenty of women's clothes."
   },
   "71": {
-    "text": "Rem, I'm sorry, customer… I mean, Subaru-kun"
+    "text": "My apologies, sir... I mean, Subaru."
   },
   "72": {
-    "text": "Ram, You look terrible, customer… I mean, Barusu"
+    "text": "You look a mess, sir... I mean, Barusu."
   },
   "73": {
-    "text": "Hey, Lady.\nMy name is a curse word for you, isn't it?"
+    "text": "Hey, big sis, you made my name sound like a spell that blinds people."
   },
   "74": {
-    "text": "Ram, What does Rem notice about the terrible-looking Barusu?"
+    "text": "Rem, what do you notice about how ridiculous Barusu looks?"
   },
   "75": {
-    "text": "Rem, Is it the odd posture of the shoulders, the short legs, and the scary gaze?"
+    "text": "The shoulders fit poorly, his legs are too short, and his eyes are frightening?"
+  },
+  "76": {
+    "text": "Two of those are very much beyond my control!"
+  },
+  "77": {
+    "text": "We can't have you working here looking that shabby."
+  },
+  "78": {
+    "text": "It reflects poorly on the manor, and on Master Roswaal himself."
+  },
+  "79": {
+    "text": "We can at least fix the jacket. Rem, if you would."
+  },
+  "80": {
+    "text": "I'd better get back to studying for the Royal Selection. Good luck with your work, Subaru."
+  },
+  "81": {
+    "text": "Now that's what I wanted to hear. I'm all fired up!"
+  },
+  "82": {
+    "text": "I'll take your measurements. Stand over there with your back straight, please."
+  },
+  "83": {
+    "text": "Hold both arms out at shoulder height...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Make a sound",
+        "quote": "Eep!"
+      },
+      {
+        "i": 1,
+        "subject": "Keep quiet",
+        "quote": "…………"
+      }
+    ]
+  },
+  "84": {
+    "text": "Please refrain from making peculiar noises. It's quite unpleasant."
+  },
+  "85": {
+    "text": "I couldn't help it! That tickled in all sorts of places. It's hard being a guy!"
+  },
+  "86": {
+    "text": "I'll show you around when that's done. Follow me, Barusu."
+  },
+  "87": {
+    "text": "This is the reception room..."
+  },
+  "88": {
+    "text": "This is the bath..."
+  },
+  "89": {
+    "text": "This is the kitchen..."
+  },
+  "90": {
+    "text": "—Roswaal Manor, Hallway — Morning"
+  },
+  "91": {
+    "text": "...And this is the restroom."
+  },
+  "92": {
+    "text": "In a mansion this big, I bet even the bathroom's enormous..."
+  },
+  "93": {
+    "text": "Let's have a look. Excuse me!"
+  },
+  "94": {
+    "text": "Subaru opens the door. Beyond it lies the library he stumbled into that morning, instead of the restroom."
+  },
+  "95": {
+    "text": "—Roswaal Manor, Forbidden Library — Morning"
+  },
+  "96": {
+    "text": "Bubby, you're wonderful! You have the best fur in the world, in fact!"
+  },
+  "97": {
+    "text": "Hee hee, ahaha..."
+  },
+  "98": {
+    "text": "Beatrice was playing with Puck like a child her apparent age. She catches Subaru looking and freezes."
+  },
+  "99": {
+    "text": "Gah?!"
+  },
+  "100": {
+    "text": "—Relax, I won't tell anyone. No one can resist that much fluff..."
+  },
+  "101": {
+    "text": "Gwagh!"
+  },
+  "102": {
+    "text": "Ow! At least let me finish!"
+  },
+  "103": {
+    "text": "Beatrice's magic sends Subaru flying. The door closes by itself. He opens it again to find a spotless restroom."
+  },
+  "104": {
+    "text": "Huh? It's a restroom now...?"
+  },
+  "105": {
+    "text": "That's Lady Beatrice's Door Crossing."
+  },
+  "106": {
+    "text": "So she can connect her room to any door in the manor?"
+  },
+  "107": {
+    "text": "Yes. Once she hides her presence, you'd have to try every door in the manor to find her."
+  },
+  "108": {
+    "text": "You say that and suddenly I have to find her, even if there's no point. It's a guy thing."
+  },
+  "109": {
+    "text": "—Here!"
+  },
+  "110": {
+    "text": "—Eek?!"
+  },
+  "111": {
+    "text": "Wow, Subaru. Nice going."
+  },
+  "112": {
+    "text": "He got it on the first try again, in fact!"
+  },
+  "113": {
+    "text": "I told you! I break event flags and make game masters cry!"
+  },
+  "114": {
+    "text": "I have no idea what you're saying, in fact!"
+  },
+  "115": {
+    "text": "I have no idea who you are, either. Are you Ros's little sister?"
+  },
+  "116": {
+    "text": "I'd rather die than be related to that man, in fact. Are you trying to make Betty angry, I suppose?"
+  },
+  "117": {
+    "text": "Betty's the librarian here at Roswaal Manor. She looks after the Forbidden Library."
+  },
+  "118": {
+    "text": "Master Roswaal is the kingdom's greatest mage. He has many books that must be kept from prying eyes."
+  },
+  "119": {
+    "text": "Lady Beatrice guards them under contract."
+  },
+  "120": {
+    "text": "Now that you know, make yourself scarce, in fact!"
+  },
+  "121": {
+    "text": "—Roswaal Manor, Garden — Day"
+  },
+  "122": {
+    "text": "That concludes the tour of the manor. Any questions so far?"
+  },
+  "123": {
+    "text": "I know the tour's over, but isn't this the kind of event Emilia-tan should be in charge of?"
+  },
+  "124": {
+    "text": "No questions, then. Let's get to work. Barusu can help me with my duties."
+  },
+  "125": {
+    "text": "This is where my hidden butler skills awaken!"
+  },
+  "126": {
+    "text": "Today we tend the grounds, help with lunch, polish the silver, and air out the bedding."
+  },
+  "127": {
+    "text": "Then laundry, cleaning the bath, and the monthly dusting of the entire manor..."
+  },
+  "128": {
+    "text": "...R-Right..."
+  },
+  "129": {
+    "text": "Well, go on. Tell me what you want.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Emilia-tan",
+        "quote": "Okay, then... My reward is Emilia-tan... Kidding!"
+      },
+      {
+        "i": 1,
+        "subject": "Ram and Rem",
+        "quote": "Say I asked for those twins over there. Would you make that happen?"
+      }
+    ]
+  },
+  "130": {
+    "text": "Of course. If I give the order, they'll do aaanything you say."
+  },
+  "131": {
+    "text": "—Roswaal urges Subaru to be honest about what he wants. The reward Subaru asks for is..."
+  },
+  "132": {
+    "text": "—Roswaal Manor, Dining Room — Morning"
+  },
+  "133": {
+    "text": "I don't like that kind of joke."
+  },
+  "134": {
+    "text": "I-I'm sorry! Please let me work here!"
+  },
+  "135": {
+    "text": "—Asked what he wants in exchange for recovering the insignia, Subaru jokingly asks for Ram and Rem..."
+  },
+  "136": {
+    "text": "—Roswaal Manor, Dining Room — Morning"
+  },
+  "137": {
+    "text": "Of course. If I give the order, they'll do aaanything you say."
+  },
+  "138": {
+    "text": "D-Did you say anything...?!"
+  },
+  "139": {
+    "text": "Our guest is having filthy thoughts again. About my sister."
+  },
+  "140": {
+    "text": "Our guest is dragging Rem into his fantasies again, I see."
+  },
+  "141": {
+    "text": "Whoa, I was joking. I'm not into throwing my weight around to make people do things."
+  },
+  "142": {
+    "text": "Okay, I've got it. How about a smile from each of you?"
+  },
+  "143": {
+    "text": "A smil-hound?"
+  },
+  "144": {
+    "text": "A little striped dog? That does sound cute."
+  },
+  "145": {
+    "text": "Wait, that's not it!"
+  },
+  "146": {
+    "text": "A smile, a smile! I'm just asking you to smile for me."
+  },
+  "147": {
+    "text": "Huh? That's all you want?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "That's plenty",
+        "quote": "That's more than enough of a reward!"
+      },
+      {
+        "i": 1,
+        "subject": "Stay humble",
+        "quote": "I don't feel like I did anything that deserves a big reward."
+      }
+    ]
+  },
+  "148": {
+    "text": "Forcing people to smile just because you can. You've got quite the sadistic streak, sir."
+  },
+  "149": {
+    "text": "When you put it like that, I sound like a grade-A villain!"
+  },
+  "150": {
+    "text": "Very well... Burn Ram's smile into your memory."
+  },
+  "151": {
+    "text": "Oooooh!"
+  },
+  "152": {
+    "text": "—Hah!"
+  },
+  "153": {
+    "text": "You got my hopes up just to crush 'em?!"
+  },
+  "154": {
+    "text": "Hehe... A-And you, Rem?"
+  },
+  "155": {
+    "text": "My sincere apologies."
+  },
+  "156": {
+    "text": "An apology?!"
+  },
+  "157": {
+    "text": "Satisfied, I take it. Very well, sir. Kindly take your leave."
+  },
+  "158": {
+    "text": "And she segues effortlessly into throwing me out!"
+  },
+  "159": {
+    "text": "Honestly, you two, that's enough teasing."
+  },
+  "160": {
+    "text": "Yes, Lady Emilia. We'll take your words to heart."
+  },
+  "161": {
+    "text": "Subaru went through an awful lot for a girl whose name he didn't even know..."
+  },
+  "162": {
+    "text": "Hey, I'm not holding it over you or anything. Don't worry about it."
+  },
+  "163": {
+    "text": "You were a victim too, Emilia-tan. It was rough on both of us."
+  },
+  "164": {
+    "text": "I was only doing what I had to. But you, Subaru—"
+  },
+  "165": {
+    "text": "Hold on. We got attacked by an assassin together, and we looked for that lost girl's parents together..."
+  },
+  "166": {
+    "text": "The bond between me and Emilia-tan is already as strong as steel. I'd say I came out way ahead, okay?"
+  },
+  "167": {
+    "text": "Honestly, there you go saying things that make no sense again... Wait."
+  },
+  "168": {
+    "text": "The lost girl... How did you know about her? You weren't with me then."
+  },
+  "169": {
+    "text": "Ah, well, you see, Emilia-tan is so kind, I just knew she'd have done something like that!"
+  },
+  "170": {
+    "text": "Which proves my heart is always with Emilia-tan—"
+  },
+  "171": {
+    "text": "—Hmm."
+  },
+  "172": {
+    "text": "You're a little... No, no. You're veeeery interesting."
+  },
+  "173": {
+    "text": "Huh? Y-You think so? I guess I can't hide my talents as a comedian..."
+  },
+  "174": {
+    "text": "Subaru, was it? Just what do you plaaaan to do from here on out?"
+  },
+  "175": {
+    "text": "—Honestly? I've got no plans at all. I'm kind of a drifter who doesn't know where he'll be tomorrow."
+  },
+  "176": {
+    "text": "I see, I see. In that case, assuming you're so incliiined..."
+  },
+  "177": {
+    "text": "Would you care to work as a servant in my manor?"
+  },
+  "178": {
+    "text": "What?!"
+  },
+  "179": {
+    "text": "The Royal Selection's about to begin, and I'll be running all over the kingdom for introductions."
+  },
+  "180": {
+    "text": "I was just thinking I'd like someone to carry my bags, you see."
+  },
+  "181": {
+    "text": "Carry your bags? It's everything I've ever wanted! Please let me do it!"
+  },
+  "182": {
+    "text": "That's the kind of answer I like to hear. It's settled, then."
+  },
+  "183": {
+    "text": "Master Roswaal... Shouldn't you give this a little more thought?"
+  },
+  "184": {
+    "text": "I agree with my sister."
+  },
+  "185": {
+    "text": "Hey, don't underestimate me! I'm an ace stay-at-home guard. Housework, valet duty, I've got it covered!"
+  },
+  "186": {
+    "text": "A guard at your own home...? So that's what you did, Subaru."
+  },
+  "187": {
+    "text": "That makes you the perfect servant for us, I'd say."
+  },
+  "188": {
+    "text": "Somehow those high expectations still sting a little. But I'll show you what I can do!"
+  },
+  "189": {
+    "text": "You mean to say the smiles of the likes of us are hardly worth anything, sir?"
+  },
+  "190": {
+    "text": "Please stop twitching. It's disturbing."
+  },
+  "191": {
+    "text": "I'm honored by the compliment."
+  },
+  "192": {
+    "text": "And what about your sister?"
+  },
+  "82129": {
+    "text": "..."
+  },
+  "39083": {
+    "text": "——"
+  },
+  "47278": {
+    "text": "—"
+  },
+  "87391": {
+    "text": "——"
+  },
+  "24626": {
+    "text": "Ah—"
+  },
+  "20722": {
+    "text": "—?"
   }
 }

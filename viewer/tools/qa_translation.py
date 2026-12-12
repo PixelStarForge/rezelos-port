@@ -14,6 +14,8 @@ Usage:
 """
 import argparse, glob, json, os, re, xml.etree.ElementTree as ET
 
+from translate_gemini import SECTION_END_SPEAKERS
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..', '..'))
 PUBLIC = os.path.join(ROOT, 'viewer', 'public')
@@ -112,8 +114,8 @@ def main():
                 issues.append(f'{fn}#{sid}: leftover JP in text: {txt[:40]!r}')
             if JP_RE.search(spk):
                 issues.append(f'{fn}#{sid}: leftover JP in speaker: {spk!r}')
-            if spk == 'Complete':
-                issues.append(f'{fn}#{sid}: OCR speaker artifact "Complete"')
+            if spk in SECTION_END_SPEAKERS:
+                issues.append(f'{fn}#{sid}: OCR speaker artifact {spk!r}')
             if ARTIFACT_RE.search(txt) or SPK_PFX_RE.match(txt.strip()):
                 issues.append(f'{fn}#{sid}: artifact/speaker prefix in text: {txt[:40]!r}')
             if orig and JP_RE.search(ox.get('msg_text', '') or '') and ((spk and txt.strip().rstrip(':：') == spk) or (len((ox.get('msg_text') or '').strip()) > 6 and len(txt.strip()) <= 3 and not re.match(r'^[…—!?.\-]+$', txt.strip()))):

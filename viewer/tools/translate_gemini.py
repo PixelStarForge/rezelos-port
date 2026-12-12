@@ -41,6 +41,7 @@ FALLBACK_MODELS = [
     'gemini-3.5-flash',
 ]
 JP_RE = re.compile(r'[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]')
+SECTION_END_SPEAKERS = {'Complete', 'Complte'}
 
 
 def load_key():
@@ -622,7 +623,7 @@ def translate_section_file(client, fname, unknown_speakers, chunk_size=70):
         sid = str(x['scenario_id'])
         res = cached.get(sid, {})
         orig_spk = x.get('msg_character', '')
-        if orig_spk == 'Complete':
+        if orig_spk in SECTION_END_SPEAKERS:
             x['msg_character'] = ''
         elif orig_spk:
             en_spk = spk_map.get(orig_spk) or res.get('speaker_en') or unknown_speakers.get(orig_spk) or orig_spk

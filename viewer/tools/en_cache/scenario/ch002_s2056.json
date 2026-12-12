@@ -1,0 +1,401 @@
+{
+  "1": {
+    "text": "—Subaru, Emilia, and Rem find Arlam Village in an uproar. The children have gone missing, just as they feared..."
+  },
+  "2": {
+    "text": "—Arlam Village Entrance, Night"
+  },
+  "3": {
+    "text": "Dine! Cain! Maina! Lucas!"
+  },
+  "4": {
+    "text": "Mild! Petra! Answer me, please!"
+  },
+  "5": {
+    "text": "Has something happened?"
+  },
+  "6": {
+    "text": "You're from the manor...! Yes, some children are missing. All the adults are out looking for them."
+  },
+  "7": {
+    "text": "We're too late...!"
+  },
+  "8": {
+    "text": "There!"
+  },
+  "9": {
+    "text": "Subaru?"
+  },
+  "10": {
+    "text": "—Arlam Village Outskirts, Night"
+  },
+  "11": {
+    "text": "This is... Lady Emilia!"
+  },
+  "12": {
+    "text": "Yes, it looks as though someone has cut the barrier..."
+  },
+  "13": {
+    "text": "What?!"
+  },
+  "14": {
+    "text": "What happens if the ward is gone?"
+  },
+  "15": {
+    "text": "Mabeasts can cross the boundary and get through to this side."
+  },
+  "16": {
+    "text": "Mabeasts?"
+  },
+  "17": {
+    "text": "The Witch created mabeasts. They have magical power and prey on humans. This forest is full of them."
+  },
+  "18": {
+    "text": "That's why there are so many barriers here to keep mabeasts out."
+  },
+  "19": {
+    "text": "Right, so that's why... Wait. Footprints!"
+  },
+  "20": {
+    "text": "That settles it. The kids are in the forest! Tell everyone!"
+  },
+  "21": {
+    "text": "—?! Y-Yes, sir! Of course!"
+  },
+  "22": {
+    "text": "—! Subaru, what are you doing?!"
+  },
+  "23": {
+    "text": "I've gotta go save those kids."
+  },
+  "24": {
+    "text": "Wait. You can't just decide to do that on your own..."
+  },
+  "25": {
+    "text": "—No. We're going in."
+  },
+  "26": {
+    "text": "Lady Emilia?!"
+  },
+  "27": {
+    "text": "If someone laid a trap to catch us with Roswaal away, I'm probably their target."
+  },
+  "28": {
+    "text": "But at least I'm already here. I won't let them have their way."
+  },
+  "29": {
+    "text": "And there is no way I'm leaving those children behind!"
+  },
+  "30": {
+    "text": "Emilia-tan's right."
+  },
+  "31": {
+    "text": "Besides, it's bigger than just the kids. The whole village is in danger now."
+  },
+  "32": {
+    "text": "Let's go, Rem. This is what we came here for."
+  },
+  "33": {
+    "text": "I understand why Lady Emilia would do this. But why are you willing to risk so much, Subaru?"
+  },
+  "34": {
+    "text": "What could this village possibly mean to you...?"
+  },
+  "35": {
+    "text": "—Petra wants to go to the capital and make clothes when she grows up."
+  },
+  "36": {
+    "text": "...What?"
+  },
+  "37": {
+    "text": "Lucas says he'll take after his dad. He's the best woodcutter in the village."
+  },
+  "38": {
+    "text": "Mild wants to weave a crown from the flowers in the meadow and give it to his mom."
+  },
+  "39": {
+    "text": "Maina was excited because she's about to get a baby brother or sister."
+  },
+  "40": {
+    "text": "And Dine and Cain are brothers. They're fighting over who's going to marry Petra."
+  },
+  "41": {
+    "text": "Why wouldn't it mean something to me? I know their faces, their names, and what they wanted to do tomorrow."
+  },
+  "42": {
+    "text": "Subaru..."
+  },
+  "43": {
+    "text": "And I promised we'd do radio calisthenics again tomorrow."
+  },
+  "44": {
+    "text": "I keep my promises. I make people keep theirs, too."
+  },
+  "45": {
+    "text": "—I'm going to do radio calisthenics with those kids again. That's why I'm going deeper into the forest."
+  },
+  "46": {
+    "text": "...I suppose it can't be helped."
+  },
+  "47": {
+    "text": "My orders were to protect you, Lady Emilia..."
+  },
+  "48": {
+    "text": "But doing as you wish is every bit as much my duty."
+  },
+  "49": {
+    "text": "Rem... Thank you."
+  },
+  "50": {
+    "text": "Yeah! And for what it's worth, I'll protect Emilia-tan too!"
+  },
+  "51": {
+    "text": "No, Subaru. You needn't exert yourself."
+  },
+  "52": {
+    "text": "Wow, that's a seriously nasty-looking weapon!"
+  },
+  "53": {
+    "text": "It's for self-defense."
+  },
+  "54": {
+    "text": "Yes, and it's reeeally reassuring! Let's go!"
+  },
+  "55": {
+    "text": "—Forest, Night"
+  },
+  "56": {
+    "text": "You really know those children well, Subaru.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Part of the job",
+        "quote": "A servant's job includes getting to know the people in the domain."
+      },
+      {
+        "i": 1,
+        "subject": "Kids like me",
+        "quote": "For some reason, kids have always liked me way more than you'd expect..."
+      }
+    ]
+  },
+  "57": {
+    "text": "Hehe... If that's how you really felt, I think they'd see right through you."
+  },
+  "58": {
+    "text": "I could learn something from you, too."
+  },
+  "59": {
+    "text": "Hearing that from you is kind of embarrassing, Emilia-tan..."
+  },
+  "60": {
+    "text": "Please stay alert, both of you. A mabeast could appear at any moment."
+  },
+  "61": {
+    "text": "Sniff... Something alive is close by."
+  },
+  "62": {
+    "text": "The kids?"
+  },
+  "63": {
+    "text": "I don't know, but it doesn't smell like a beast. This way."
+  },
+  "64": {
+    "text": "All right!"
+  },
+  "65": {
+    "text": "Wait, Subaru! I know you're worried, but you can't run ahead on your own!"
+  },
+  "66": {
+    "text": "—Hill in the Forest, Night"
+  },
+  "67": {
+    "text": "I found them! The kids are here!"
+  },
+  "68": {
+    "text": "U-Ugh..."
+  },
+  "69": {
+    "text": "She's alive. They're alive!"
+  },
+  "70": {
+    "text": "No, they're still breathing. But they're badly weakened. If this keeps up..."
+  },
+  "71": {
+    "text": "Weak...? It's the curse!"
+  },
+  "72": {
+    "text": "I figured that could happen, but already?!"
+  },
+  "73": {
+    "text": "Can you help them, Emilia-tan?"
+  },
+  "74": {
+    "text": "Yes, leave it to me!"
+  },
+  "75": {
+    "text": "Puck, please!"
+  },
+  "76": {
+    "text": "Coming, coming! That was sooner than I expected."
+  },
+  "77": {
+    "text": "How'd you find time for a dramatic entrance...?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Puck's hours",
+        "quote": "Oh! Puck's working hours! It's too late to call him now, isn't it?"
+      },
+      {
+        "i": 1,
+        "subject": "Emilia",
+        "quote": "Wait. Wouldn't calling Puck out at this hour put a strain on Emilia-tan?"
+      }
+    ]
+  },
+  "78": {
+    "text": "Nothing to worry about."
+  },
+  "79": {
+    "text": "Huh? Wait, I thought you had set working hours?"
+  },
+  "80": {
+    "text": "Those are only a guideline. I keep some energy in reserve for emergencies."
+  },
+  "81": {
+    "text": "Well, Puck? Can you do anything?"
+  },
+  "82": {
+    "text": "Hmm, let's see. I get it, this kind of curse. Not hard on its own, but there are an awful lot of them."
+  },
+  "83": {
+    "text": "This'll take a little while."
+  },
+  "84": {
+    "text": "Do whatever you have to! Just save them!"
+  },
+  "85": {
+    "text": "Leave it to me!"
+  },
+  "86": {
+    "text": "Okay, that should take care of it..."
+  },
+  "87": {
+    "text": "Su... baru...?"
+  },
+  "88": {
+    "text": "As the magic goes to work, Petra cracks open her eyes."
+  },
+  "89": {
+    "text": "Are you awake, Petra? That's it, you're a brave girl. But don't push yourself."
+  },
+  "90": {
+    "text": "You'll feel better soon, okay? Just rest for now."
+  },
+  "91": {
+    "text": "One... deeper in. Still... in there..."
+  },
+  "92": {
+    "text": "What'd you say, Petra?"
+  },
+  "93": {
+    "text": "At Petra's words, Subaru scans the area in a panic."
+  },
+  "94": {
+    "text": "Damn it... She's right. The girl with the braids isn't here."
+  },
+  "95": {
+    "text": "Farther in, she said... I've gotta go find her."
+  },
+  "96": {
+    "text": "W-Wait, it's too dangerous. If the mabeasts took her, then she's probably already..."
+  },
+  "97": {
+    "text": "I know what you're saying. I get it."
+  },
+  "98": {
+    "text": "But, Rem, Petra just told us one more kid was taken."
+  },
+  "99": {
+    "text": "She worried about her friend before she asked for help. She put her friend ahead of herself."
+  },
+  "100": {
+    "text": "I want to honor that. If we're going to save them, we've got to try to save every single one."
+  },
+  "101": {
+    "text": "If you reach for too much, you may lose what you could have brought home safely."
+  },
+  "102": {
+    "text": "That won't happen."
+  },
+  "103": {
+    "text": "Lady Emilia?"
+  },
+  "104": {
+    "text": "Leave the children with me, Rem. Go with Subaru and find the girl who's still missing."
+  },
+  "105": {
+    "text": "That's..."
+  },
+  "106": {
+    "text": "I'm here, so she'll be fine. No mabeast, no matter how big, is laying a finger on Lia."
+  },
+  "107": {
+    "text": "I'm counting on you, Puck."
+  },
+  "108": {
+    "text": "Ahem! As well you should!"
+  },
+  "109": {
+    "text": "...Understood. I'll go and look for her with Subaru."
+  },
+  "110": {
+    "text": "Yes. Please look after him, Rem."
+  },
+  "111": {
+    "text": "I will."
+  },
+  "112": {
+    "text": "All right. I'm glad you're coming with me, Rem."
+  },
+  "113": {
+    "text": "I almost think you'd be better off staying here, Subaru..."
+  },
+  "114": {
+    "text": "Then again, you'd probably get in Lady Emilia's way. On second thought, please come with me."
+  },
+  "115": {
+    "text": "The confidence you have in me! Wait, when did we switch who was following whom?!"
+  },
+  "116": {
+    "text": "What can you do? It's Subaru."
+  },
+  "117": {
+    "text": "As soon as their condition settles, we'll catch up with you!"
+  },
+  "118": {
+    "text": "Right! ...Hang on, kid. I swear I'm coming for you!"
+  },
+  "119": {
+    "text": "Wow, you remembered. I'm willing to be flexible about it, though."
+  },
+  "120": {
+    "text": "Don't call it a waste. I'm sure the children saw what a good person you are, Subaru."
+  },
+  "121": {
+    "text": "I hope they'll think of me that way someday, too."
+  },
+  "21864": {
+    "text": "—!!"
+  },
+  "43731": {
+    "text": "——"
+  },
+  "57451": {
+    "text": "——"
+  },
+  "72976": {
+    "text": "——"
+  }
+}

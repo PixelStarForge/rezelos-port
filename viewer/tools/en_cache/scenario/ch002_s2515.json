@@ -1,0 +1,440 @@
+{
+  "1": {
+    "text": "Subaru throws himself into his duties to earn everyone's trust. A fight no one understands wears him down..."
+  },
+  "2": {
+    "text": "—Roswaal Manor Garden, Morning"
+  },
+  "3": {
+    "text": "Good morning! The sun's out, the laundry's loving it, and today's gonna be awesome!"
+  },
+  "4": {
+    "text": "And that's a win!"
+  },
+  "5": {
+    "text": "...You're certainly full of energy again this morning."
+  },
+  "6": {
+    "text": "Yeah! The maid sisters can boss me around all they want. I'm living the servant dream!"
+  },
+  "7": {
+    "text": "But when it all gets to me, I'm diving straight into Emilia-tan's lap. Keep it free for me, okay?"
+  },
+  "8": {
+    "text": "Mrrrow... mm..."
+  },
+  "9": {
+    "text": "Now that's a real cat sound! Do spirits get tired too?! Do you oversleep?!"
+  },
+  "10": {
+    "text": "You get sleepy when you're worn out, right? For spirits, running low on mana does about the same thing."
+  },
+  "11": {
+    "text": "You two were up late, huh? I bet you were talking about your crushes all night!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Volunteer an Answer",
+        "quote": "Count me in! Huh, who do I like? Well, I'm a little embarrassed to say, but—"
+      },
+      {
+        "i": 1,
+        "subject": "Press for an Answer",
+        "quote": "Hey, hey, who is it? Come on, who do you like?"
+      }
+    ]
+  },
+  "12": {
+    "text": "I love Puck, and Puck loves me. There. End of story."
+  },
+  "13": {
+    "text": "The feeling's mutual?! Where am I supposed to fit in?!"
+  },
+  "14": {
+    "text": "Meowhere. Lia can't resist my charms."
+  },
+  "15": {
+    "text": "You're not a bad guy, Subaru. But next to me, you've got no chance. You might as well give up on Lia—"
+  },
+  "16": {
+    "text": "Don't get carried away, either of you."
+  },
+  "17": {
+    "text": "Meow, meow!"
+  },
+  "18": {
+    "text": "Ow, ow?!"
+  },
+  "19": {
+    "text": "Keep it up, and I really will get mad."
+  },
+  "20": {
+    "text": "Ow, ow! She's mad, she's mad!"
+  },
+  "21": {
+    "text": "Oops! I'd better run before the maid sisters get mad, too! See ya!"
+  },
+  "22": {
+    "text": "Oh, all right. Good luck."
+  },
+  "23": {
+    "text": "What's wrong? You look a little down."
+  },
+  "24": {
+    "text": "Something feels off. I can't quite put it into words."
+  },
+  "25": {
+    "text": "I can see why you're confused, Lia. He's in a bit of trouble."
+  },
+  "26": {
+    "text": "Trouble?"
+  },
+  "27": {
+    "text": "Subaru's heart is a mess. How he acts and how he feels are all tangled up."
+  },
+  "28": {
+    "text": "If he keeps it up, he'll wear himself out before long..."
+  },
+  "29": {
+    "text": "—Roswaal Manor Hallway, Day"
+  },
+  "30": {
+    "text": "Subaru accidentally knocked over a vase in the hallway while cleaning."
+  },
+  "31": {
+    "text": "(Oh, crap—!)"
+  },
+  "32": {
+    "text": "(I broke it! No, I can bounce back from a little slip like this...)"
+  },
+  "33": {
+    "text": "No worries! No worries at all! It's fine!"
+  },
+  "34": {
+    "text": "I'll have this cleaned up in a flash. No casualties on my watch!"
+  },
+  "35": {
+    "text": "That's admirable, but you dropped it in the first place, Subaru. I'll fetch another vase..."
+  },
+  "36": {
+    "text": "It's fine! I'll replace the vase and do the flowers. You've got your own work, boss!"
+  },
+  "37": {
+    "text": "A vase from the storeroom, a lovely flower from the garden, and... mission accomplished!"
+  },
+  "38": {
+    "text": "Phew. Feels good to finish a job, doesn't it, Remmy?"
+  },
+  "39": {
+    "text": "You did make the job for yourself in the first place."
+  },
+  "40": {
+    "text": "...When did you find out where we keep the vases, Subaru? Did Sister tell you?"
+  },
+  "41": {
+    "text": "Uh, ah... Yep, Sister told me!"
+  },
+  "42": {
+    "text": "“Knowing you, I'm sure you'll find a way to break a vase at some point."
+  },
+  "43": {
+    "text": "“So I'll at least tell you where the spares are.” That's what she said!"
+  },
+  "44": {
+    "text": "Subaru—"
+  },
+  "45": {
+    "text": "Oh, shoot! I forgot Rammy asked me to do something!"
+  },
+  "46": {
+    "text": "I'd better go take care of it. Sorry! See you in a bit! I'll catch up with you!"
+  },
+  "47": {
+    "text": "—Roswaal Manor Kitchen, Day"
+  },
+  "48": {
+    "text": "(I feel sick...)"
+  },
+  "49": {
+    "text": "Barusu—"
+  },
+  "50": {
+    "text": "Oh, Rammy! Did you see that? My knife skills are looking pretty sharp after just one day, huh?"
+  },
+  "51": {
+    "text": "Could this be a talent awakening?!"
+  },
+  "52": {
+    "text": "—Roswaal Manor Dressing Room, Day"
+  },
+  "53": {
+    "text": "Remmy, look, look!"
+  },
+  "54": {
+    "text": "Behold, the delicate handiwork! A miracle dwells at the tips of my fingers! It's an illusion!"
+  },
+  "55": {
+    "text": "(I feel sick. I feel sick...)"
+  },
+  "56": {
+    "text": "—Roswaal Manor Entrance Hall, Day"
+  },
+  "57": {
+    "text": "Oh, Subaru—"
+  },
+  "58": {
+    "text": "Emilia-tan, you throw my heart into chaos every time I see you!"
+  },
+  "59": {
+    "text": "You're seriously guilty of breaking too many hearts!"
+  },
+  "60": {
+    "text": "—Roswaal Manor Dressing Room, Day"
+  },
+  "61": {
+    "text": "(I can smile better than that. I can make them laugh more. I can't mess this up again.)"
+  },
+  "62": {
+    "text": "(I can't waste a second. I've got to give everything I have to the next job and get results...)"
+  },
+  "63": {
+    "text": "Oh, hey, Rammy. I'm not slacking, okay? I'll get the job done."
+  },
+  "64": {
+    "text": "You can just put your feet up and take a siesta in your room, boss—"
+  },
+  "65": {
+    "text": "—Roswaal Manor Drawing Room, Day"
+  },
+  "66": {
+    "text": "Urgh... Bleeegh!"
+  },
+  "67": {
+    "text": "Hah... hah, hah..."
+  },
+  "68": {
+    "text": "Damn it... This is pathetic..."
+  },
+  "69": {
+    "text": "The lonely fight wears Subaru down. Seeing him so low, Emilia tries to cheer him up..."
+  },
+  "70": {
+    "text": "—Roswaal Manor Hallway, Evening"
+  },
+  "71": {
+    "text": "Do you have time to feel sorry for yourself, you idiot...?"
+  },
+  "72": {
+    "text": "There's still so much you've got to do—"
+  },
+  "73": {
+    "text": "Subaru."
+  },
+  "74": {
+    "text": "Emilia-tan!"
+  },
+  "75": {
+    "text": "Subaru, come with me for a moment."
+  },
+  "76": {
+    "text": "Whoa, a personal summons from Emilia-tan! I'm flattered! This never happens. Your wish is my command!"
+  },
+  "77": {
+    "text": "I'd dive into fire, water, even the loot house for you!"
+  },
+  "78": {
+    "text": "Subaru..."
+  },
+  "79": {
+    "text": "Hold on. The Emilia-tan I know would usually... Gasp! Could you be an impostor?!"
+  },
+  "80": {
+    "text": "But who could possibly copy such a huggably adorable beauty?!"
+  },
+  "81": {
+    "text": "...Okay. Subaru, come here."
+  },
+  "82": {
+    "text": "Just come here!"
+  },
+  "83": {
+    "text": "Now sit down, Subaru."
+  },
+  "84": {
+    "text": "Wouldn't the bed or a chair work? Why make me sit on the floor...?"
+  },
+  "85": {
+    "text": "Just sit down!"
+  },
+  "86": {
+    "text": "—?! Happily!"
+  },
+  "87": {
+    "text": "Good..."
+  },
+  "88": {
+    "text": "(...Emilia's ears are turning red...)"
+  },
+  "89": {
+    "text": "This is a special exception, okay?"
+  },
+  "90": {
+    "text": "...Huh?"
+  },
+  "91": {
+    "text": "You're a little out of place. And that tickles...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask Directly",
+        "quote": "A... lap pillow?"
+      },
+      {
+        "i": 1,
+        "subject": "Hint at It",
+        "quote": "Huh? Wait, is this what I think it is...?"
+      }
+    ]
+  },
+  "92": {
+    "text": "I'm embarrassed, so don't say it out loud."
+  },
+  "93": {
+    "text": "And no looking at me. Close your eyes."
+  },
+  "94": {
+    "text": "Bashful Emilia-tan is a treasure, but... what exactly is going on?"
+  },
+  "95": {
+    "text": "Did I do something to earn a reward without realizing it?"
+  },
+  "96": {
+    "text": "You don't have to put on that silly brave face right now."
+  },
+  "97": {
+    "text": "You asked for it yourself, Subaru. You said you wanted a lap pillow when you were worn out."
+  },
+  "98": {
+    "text": "I can't do this all the time. But today is an exception."
+  },
+  "99": {
+    "text": "An exception? It's only my second day. Being this exhausted already would make me pretty frail..."
+  },
+  "100": {
+    "text": "I can see how much you're hurting. You probably won't tell me why, will you?"
+  },
+  "101": {
+    "text": "I don't expect something like this to fix it, but... it's all I can do."
+  },
+  "102": {
+    "text": "Ha ha... Emilia-tan, you're... I'm..."
+  },
+  "103": {
+    "text": "Are you tired?"
+  },
+  "104": {
+    "text": "I-I can keep going. I'm completely fine..."
+  },
+  "105": {
+    "text": "Are you in trouble?"
+  },
+  "106": {
+    "text": "If you're this nice to me, I'll fall for you, you know? There you go again... Ha ha..."
+  },
+  "107": {
+    "text": "...It's been hard, hasn't it?"
+  },
+  "109": {
+    "text": "It hurt so much. I was so scared and so sad. It hurt like I was going to die...!"
+  },
+  "110": {
+    "text": "I know."
+  },
+  "111": {
+    "text": "I worked so hard. I tried everything. I was desperate to make it all right...!"
+  },
+  "112": {
+    "text": "I mean it. I swear. I've never tried so hard at anything in my life!"
+  },
+  "113": {
+    "text": "I know. I understand."
+  },
+  "114": {
+    "text": "I loved it here. This place meant so much to me...!"
+  },
+  "115": {
+    "text": "I was desperate to get it back...! I was scared. So, so scared."
+  },
+  "116": {
+    "text": "I kept wondering what I'd do if she looked at me like that again..."
+  },
+  "117": {
+    "text": "And I hated myself for thinking it...!"
+  },
+  "118": {
+    "text": "—Roswaal Manor Drawing Room, Evening"
+  },
+  "119": {
+    "text": "Subaru..."
+  },
+  "120": {
+    "text": "Is Subaru just asleep?"
+  },
+  "121": {
+    "text": "He is. He looks like a child, doesn't he? Hee hee."
+  },
+  "122": {
+    "text": "I don't think Subaru will be getting any more work done today."
+  },
+  "123": {
+    "text": "No, he's taking the day off. Taking a day off after only two days? What a naughty boy."
+  },
+  "124": {
+    "text": "You'll have to punish him when he feels better."
+  },
+  "125": {
+    "text": "Seeing him asleep like this, I don't really want to."
+  },
+  "126": {
+    "text": "I'll let Sister know Subaru is useless for the rest of the day."
+  },
+  "127": {
+    "text": "Rem."
+  },
+  "128": {
+    "text": "Subaru's a good boy, you know?"
+  },
+  "129": {
+    "text": "This is embarrassing enough already. Don't say any more."
+  },
+  "130": {
+    "text": "—Roswaal Manor Guest Room, Evening"
+  },
+  "43126": {
+    "text": "..."
+  },
+  "87167": {
+    "text": "—?!"
+  },
+  "51328": {
+    "text": "..."
+  },
+  "47357": {
+    "text": "..."
+  },
+  "45584": {
+    "text": "—"
+  },
+  "47682": {
+    "text": "—"
+  },
+  "49345": {
+    "text": "—!"
+  },
+  "85395": {
+    "text": "Shh."
+  },
+  "29518": {
+    "text": "?"
+  }
+}

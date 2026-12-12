@@ -1,0 +1,383 @@
+{
+  "1": {
+    "text": "—It's the fourth day. Subaru remembers the attack and takes up a position outside to watch for intruders."
+  },
+  "2": {
+    "text": "—Roswaal Manor Entrance Hall, Morning"
+  },
+  "3": {
+    "text": "Well, I wasn't here for long, but thanks for taking care of me."
+  },
+  "4": {
+    "text": "Are you sure you'll be all right? We could call a dragon carriage to take you to the capital..."
+  },
+  "5": {
+    "text": "It's fine. I want to take my time getting there."
+  },
+  "6": {
+    "text": "Someday, when I'm strong and smart and rich enough to be worthy of Emilia-tan...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "White horse",
+        "quote": "I'll ride up on a white horse and sweep you away!"
+      },
+      {
+        "i": 1,
+        "subject": "Pumpkin carriage",
+        "quote": "I'll come pick you up in a pumpkin carriage!"
+      }
+    ]
+  },
+  "7": {
+    "text": "Have you got a handkerchief? Water, Lagmite ore, and... Will you get lonely sleeping by yourself?"
+  },
+  "8": {
+    "text": "Wow, I'm getting the full mom treatment here!"
+  },
+  "9": {
+    "text": "Well then, Subaru, be well. And do try not to lose your little parting gift."
+  },
+  "10": {
+    "text": "I've added a liiittle something in memory of these three days together."
+  },
+  "11": {
+    "text": "It's hush money. I get it. I swear to the Dragon I won't say anything I shouldn't."
+  },
+  "12": {
+    "text": "Dealing with you makes me wonder why I ever bother being devious."
+  },
+  "13": {
+    "text": "And swearing to the Dragon is the highest oath one can make in this country. Doo remember that."
+  },
+  "14": {
+    "text": "Got it."
+  },
+  "15": {
+    "text": "You two took great care of me, too. Thanks for all the delicious meals, Remmy."
+  },
+  "16": {
+    "text": "And Rammy, you're... uh, really good at cleaning the bathroom, right?"
+  },
+  "17": {
+    "text": "Sister, Sister. Our guest is hopeless at flattery."
+  },
+  "18": {
+    "text": "Rem, Rem. Our guest is utterly insincere when he tries flattery."
+  },
+  "19": {
+    "text": "Pipe down. I really couldn't think of anything! But thanks."
+  },
+  "20": {
+    "text": "\"Of course.\" \"You're welcome, sir.\""
+  },
+  "21": {
+    "text": "Subaru."
+  },
+  "22": {
+    "text": "Thank you for everything. If you need something, you're always welcome here."
+  },
+  "23": {
+    "text": "Yeah! Thanks, Emilia-tan!"
+  },
+  "24": {
+    "text": "—In the Forest — Day"
+  },
+  "25": {
+    "text": "—Hill in the Mountains — Day"
+  },
+  "26": {
+    "text": "All right. This is the spot."
+  },
+  "27": {
+    "text": "I've got a clear view of Emilia's room. Now I wait for something to happen..."
+  },
+  "28": {
+    "text": "And stop it."
+  },
+  "29": {
+    "text": "I bet I'd get chewed out for using a kitchen knife like this."
+  },
+  "30": {
+    "text": "...I wish they were here to chew me out."
+  },
+  "31": {
+    "text": "I don't want to die."
+  },
+  "32": {
+    "text": "—I don't want them to die."
+  },
+  "33": {
+    "text": "He has chosen to watch Roswaal Manor from a distance to identify the enemy."
+  },
+  "34": {
+    "text": "Even if he identifies the attacker, everyone in the manor will be in danger. In the worst case..."
+  },
+  "35": {
+    "text": "You said it yourself, Natsuki Subaru."
+  },
+  "36": {
+    "text": "After things loop back, even if everyone else forgets..."
+  },
+  "37": {
+    "text": "You'll remember."
+  },
+  "38": {
+    "text": "—Hill in the Mountains — Evening"
+  },
+  "39": {
+    "text": "Come to think of it, Rem didn't go shopping this time. Did my absence really save that much food?"
+  },
+  "40": {
+    "text": "No, this isn't the time to be thinking about that."
+  },
+  "41": {
+    "text": "There's still a while until sunset, but... Focus. Focus."
+  },
+  "42": {
+    "text": "Is the lifeline around my waist still tight—?"
+  },
+  "44": {
+    "text": "—In the Forest — Evening"
+  },
+  "45": {
+    "text": "I saw it! Yeah... I saw what's making that chain noise!"
+  },
+  "46": {
+    "text": "But... it's headed this way! I've gotta run...!"
+  },
+  "47": {
+    "text": "Hah, hah, hah...!"
+  },
+  "48": {
+    "text": "A dead end?!"
+  },
+  "49": {
+    "text": "They chased me exactly where they wanted me. I was playing right into their hands."
+  },
+  "50": {
+    "text": "No choice...! If you're coming, then come get me!"
+  },
+  "51": {
+    "text": "Subaru takes off his tracksuit jacket and holds it open in both hands."
+  },
+  "52": {
+    "text": "An iron ball cuts through the twilight."
+  },
+  "53": {
+    "text": "Come on... Show some guts!"
+  },
+  "54": {
+    "text": "With miraculous speed, Subaru catches the iron ball in his open jacket and deflects it."
+  },
+  "55": {
+    "text": "The blow sends him into the rock wall. Still able to move, he springs up and grabs the outstretched chain."
+  },
+  "56": {
+    "text": "Come on, show yourself, you bastard! I went through hell just to see your face!"
+  },
+  "57": {
+    "text": "...I suppose there's no helping it."
+  },
+  "58": {
+    "text": "!!!!"
+  },
+  "59": {
+    "text": "It would have been better to let it end with you none the wiser."
+  },
+  "60": {
+    "text": "...No way, Rem."
+  },
+  "61": {
+    "text": "—Subaru finally discovers who's behind the sound of the chain. The answer sends him into despair."
+  },
+  "62": {
+    "text": "—In the Forest — Evening"
+  },
+  "63": {
+    "text": "If you don't resist, I can make this quick and painless for you."
+  },
+  "64": {
+    "text": "Why are you doing this...?"
+  },
+  "65": {
+    "text": "I know it's a cliché. Can I ask it anyway?"
+  },
+  "66": {
+    "text": "Punish anyone who gives you reason for suspicion. That's a maid's duty."
+  },
+  "67": {
+    "text": "—Does Ram know?"
+  },
+  "68": {
+    "text": "I intend to finish before my sister sees anything."
+  },
+  "69": {
+    "text": "Did you really trust me that little?"
+  },
+  "70": {
+    "text": "Yes."
+  },
+  "71": {
+    "text": "I'm pathetic. I went and convinced myself we were getting along..."
+  },
+  "72": {
+    "text": "...My sister..."
+  },
+  "73": {
+    "text": "I don't want to hear it! Take this!"
+  },
+  "74": {
+    "text": "—Hyaah!"
+  },
+  "75": {
+    "text": "Ngh!"
+  },
+  "76": {
+    "text": "Hah, hah, hah...!"
+  },
+  "77": {
+    "text": "Damn it...! Why is this happening...?"
+  },
+  "78": {
+    "text": "—Huh?"
+  },
+  "79": {
+    "text": "A-Aaaaaah!"
+  },
+  "80": {
+    "text": "M-My leg?!"
+  },
+  "81": {
+    "text": "—! Aaaaagh...!"
+  },
+  "82": {
+    "text": "Mana of water, bring this man healing."
+  },
+  "83": {
+    "text": "—?!"
+  },
+  "84": {
+    "text": "Rem..."
+  },
+  "85": {
+    "text": "If you die quite so easily, you won't be able to answer my questions."
+  },
+  "86": {
+    "text": "If you'd stabbed me with this earlier, you might have gotten a little farther."
+  },
+  "87": {
+    "text": "I have a question. Do you work for a candidate who's opposed to Lady Emilia?"
+  },
+  "88": {
+    "text": "Gah...!"
+  },
+  "89": {
+    "text": "...My heart has always belonged to Emilia-tan..."
+  },
+  "90": {
+    "text": "Aaaaaah?!"
+  },
+  "91": {
+    "text": "Who hired you, and on what terms?"
+  },
+  "92": {
+    "text": "E-Emilia-tan's smile... It's priceless."
+  },
+  "93": {
+    "text": "Gwagh... Aaah..."
+  },
+  "94": {
+    "text": "—Are you associated with the Witch's Cult?"
+  },
+  "95": {
+    "text": "Witch's... Cult? I don't know. My family's been... nonreligious for generations..."
+  },
+  "96": {
+    "text": "Don't play dumb!"
+  },
+  "97": {
+    "text": "You reek of the Witch. There's only so far you can go pretending you have nothing to do with her."
+  },
+  "98": {
+    "text": "...!"
+  },
+  "99": {
+    "text": "I thought I would lose my mind with fear and anger every time I saw you speaking with my sister."
+  },
+  "100": {
+    "text": "Those people who made my sister suffer... One of them, walking freely into the place we call home...!"
+  },
+  "101": {
+    "text": "I can't take it anymore."
+  },
+  "102": {
+    "text": "Even knowing my sister only pretended to be kind to you by offering to help you!"
+  },
+  "103": {
+    "text": "I can peel vegetables now without cutting myself."
+  },
+  "104": {
+    "text": "And I can read and write... the easy stuff, anyway. I kept my promise. I studied."
+  },
+  "105": {
+    "text": "I read a fairy tale, you know. Thanks to the two of you..."
+  },
+  "106": {
+    "text": "What... are you talking about?"
+  },
+  "107": {
+    "text": "The things you gave me..."
+  },
+  "108": {
+    "text": "...I don't remember any of that."
+  },
+  "109": {
+    "text": "Why don't you remember?!"
+  },
+  "110": {
+    "text": "Why does everyone just keep leaving me behind...?!"
+  },
+  "111": {
+    "text": "What did I do to make you all hate me so much...?"
+  },
+  "112": {
+    "text": "You promised to cut my hair... I've been waiting all this time...!"
+  },
+  "113": {
+    "text": "—I..."
+  },
+  "114": {
+    "text": "I... I really cared about you g—"
+  },
+  "115": {
+    "text": "—My sister is too kind."
+  },
+  "52258": {
+    "text": "..."
+  },
+  "61709": {
+    "text": "—!"
+  },
+  "27994": {
+    "text": "Ngh...!"
+  },
+  "35325": {
+    "text": "...?!"
+  },
+  "19221": {
+    "text": "?!"
+  },
+  "26915": {
+    "text": "—!"
+  },
+  "26886": {
+    "text": "..."
+  },
+  "60711": {
+    "text": "...Ngh..."
+  },
+  "20424": {
+    "text": "..."
+  }
+}

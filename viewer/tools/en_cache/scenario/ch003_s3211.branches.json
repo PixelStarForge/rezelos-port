@@ -1,0 +1,22 @@
+{
+  "13:b0:subject": "Mumble a reply",
+  "13:b0:quote": "Y-Yeah...",
+  "13:b1:subject": "Fake a compliment",
+  "13:b1:quote": "Y-Yeah, you nailed it! You got my eyes just right!",
+  "73:b0:subject": "Report a fight",
+  "73:b0:quote": "Sir! There's trouble! A fight's broken out over there...",
+  "73:b1:subject": "Report the Appas",
+  "73:b1:quote": "Sir! There's trouble! Someone over there has a whole bunch of Appas...!",
+  "135:b0:subject": "Solve the case",
+  "135:b0:quote": "Find the mastermind for me.",
+  "135:b1:subject": "Get me out",
+  "135:b1:quote": "Get me out of here!",
+  "157:b0:subject": "Reassure yourself",
+  "157:b0:quote": "I made the right choice...",
+  "157:b1:subject": "Stop thinking",
+  "157:b1:quote": "I'm fine. This'll get me out of here.",
+  "174:b0:subject": "That was fast",
+  "174:b0:quote": "Whoa, that was fast... That's Reinhard for you.",
+  "174:b1:subject": "I knew he'd come",
+  "174:b1:quote": "That's Reinhard for you. I knew you'd come."
+}

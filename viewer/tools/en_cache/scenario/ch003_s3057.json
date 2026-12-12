@@ -1,0 +1,893 @@
+{
+  "1": {
+    "text": "—The sixth night of their imprisonment. The preparations are in place. It's time to break out."
+  },
+  "2": {
+    "text": "—Subaru's cell, night."
+  },
+  "3": {
+    "text": "Mr. Natsuki, sorry for the wait! The rats found the key just in time!"
+  },
+  "4": {
+    "text": "Seriously?! I was starting to sweat. None of this would've worked without it."
+  },
+  "5": {
+    "text": "Thanks, Otto. Or should I be thanking the rats?"
+  },
+  "6": {
+    "text": "Squeak!"
+  },
+  "7": {
+    "text": "Ha! I can't understand a word of what you're saying."
+  },
+  "8": {
+    "text": "Squeak, squeak!"
+  },
+  "9": {
+    "text": "Squeak!"
+  },
+  "10": {
+    "text": "Hee hee. They said, \"You're welcome.\""
+  },
+  "11": {
+    "text": "Is this any time for a nice little chat?"
+  },
+  "12": {
+    "text": "Right. Otto..."
+  },
+  "13": {
+    "text": "Yes, Mr. Natsuki?"
+  },
+  "14": {
+    "text": "Which of these jangly keys opens the young water dragon's cage?"
+  },
+  "15": {
+    "text": "I'm afraid I haven't the faintest idea."
+  },
+  "16": {
+    "text": "Whoa, whoa, whoa! That's kind of the most important part!"
+  },
+  "17": {
+    "text": "Don't tell me you're expecting me to try them one at a time."
+  },
+  "18": {
+    "text": "Well, to put it plainly, yes."
+  },
+  "19": {
+    "text": "Seriously?! How many are on here?"
+  },
+  "20": {
+    "text": "I'm sorry. Getting hold of the whole ring was the best the rats could manage."
+  },
+  "21": {
+    "text": "Might take us a while, but I guess we'll have to try them when we get there."
+  },
+  "22": {
+    "text": "And you're sure this is going to work?"
+  },
+  "23": {
+    "text": "We'll manage. Thanks for setting things up on your end, old man."
+  },
+  "24": {
+    "text": "I didn't do much."
+  },
+  "25": {
+    "text": "Um, are you coming with us, sir?"
+  },
+  "26": {
+    "text": "Don't worry about me. Look after the others, will you?"
+  },
+  "27": {
+    "text": "Yeah, of course I will."
+  },
+  "28": {
+    "text": "Still won't change your mind, huh?"
+  },
+  "29": {
+    "text": "No. I'll stay here and pray you make it out."
+  },
+  "30": {
+    "text": "You picked a hell of a time to start praying. Puts a lot of pressure on me, you know."
+  },
+  "31": {
+    "text": "Mr. Natsuki... we'd better go soon."
+  },
+  "32": {
+    "text": "Yeah, I know. See you, old man."
+  },
+  "33": {
+    "text": "Take care of yourself."
+  },
+  "34": {
+    "text": "—Gilmore Prison watchtower, morning."
+  },
+  "35": {
+    "text": "The rain's stopped..."
+  },
+  "36": {
+    "text": "It's cleared right up. Might be warm today."
+  },
+  "37": {
+    "text": "North, all clear. West, all clear. South, all clea—huh?!"
+  },
+  "38": {
+    "text": "Wh-what in the world...?! An ice bridge across the lake?!"
+  },
+  "39": {
+    "text": "I-I have to tell the warden!"
+  },
+  "40": {
+    "text": "—Gilmore Prison perimeter, morning."
+  },
+  "41": {
+    "text": "An ice bridge? Is that why they sent for me? Did the prisoners find a mage on the outside?"
+  },
+  "42": {
+    "text": "What do we do? If we keep watch here, they'll probably come this way sooner or later."
+  },
+  "43": {
+    "text": "Wait. Doesn't it strike you as a bit too obvious?"
+  },
+  "44": {
+    "text": "You mean it's a decoy?"
+  },
+  "45": {
+    "text": "It could be..."
+  },
+  "46": {
+    "text": "Then again, they could be counting on us to think that."
+  },
+  "47": {
+    "text": "No choice, then. We'll split up."
+  },
+  "48": {
+    "text": "Go check the bridge over there. I'll keep watch here."
+  },
+  "49": {
+    "text": "Understood!"
+  },
+  "50": {
+    "text": "Backup should be here soon. Whatever it takes, we stop them here!"
+  },
+  "51": {
+    "text": "Hey! Why are we going away from the bridges?"
+  },
+  "52": {
+    "text": "Yeah! Aren't we breaking out of here?!"
+  },
+  "53": {
+    "text": "The guards will have both bridges covered by now."
+  },
+  "54": {
+    "text": "If we head straight for them, we'll just get caught."
+  },
+  "55": {
+    "text": "I-is that right?"
+  },
+  "56": {
+    "text": "Now he mentions it, I guess so?"
+  },
+  "57": {
+    "text": "We had the ice bridges made to draw their attention in the first place."
+  },
+  "58": {
+    "text": "Our real way out is—"
+  },
+  "59": {
+    "text": "I see. The bridge was just a decoy after all."
+  },
+  "60": {
+    "text": "H-how did you find us here?"
+  },
+  "61": {
+    "text": "You don't need to know that!"
+  },
+  "62": {
+    "text": "Hmph. What are you gonna do all by yourself?"
+  },
+  "63": {
+    "text": "What are you going to do just because you've got a gang together?"
+  },
+  "64": {
+    "text": "Gagagagagh!!"
+  },
+  "65": {
+    "text": "Damn it! I forgot about those collars!"
+  },
+  "66": {
+    "text": "What now, lad?"
+  },
+  "67": {
+    "text": "(We're done for... Wait. That guard...)"
+  },
+  "68": {
+    "text": "Otto, I need you to do something."
+  },
+  "69": {
+    "text": "M-me? If it's a fight you're after, wouldn't Ricardo be a better choice?"
+  },
+  "70": {
+    "text": "No. You're the guy who can get us out of this. That guard..."
+  },
+  "71": {
+    "text": "Eh? Really?"
+  },
+  "72": {
+    "text": "Yeah. I'm counting on you."
+  },
+  "73": {
+    "text": "In that case, leave it to me."
+  },
+  "74": {
+    "text": "What are you whispering about? Take one more step and I'll shock you till your neck is charred black."
+  },
+  "75": {
+    "text": "We just have to stay still, right?"
+  },
+  "76": {
+    "text": "What?"
+  },
+  "77": {
+    "text": "You heard him. Go get him, my little rat friends!"
+  },
+  "78": {
+    "text": "Squeak!"
+  },
+  "79": {
+    "text": "Squeak, squeak!"
+  },
+  "80": {
+    "text": "Huh?"
+  },
+  "81": {
+    "text": "R-rats?! Get away! D-don't come near me! Aaaah!"
+  },
+  "82": {
+    "text": "Now, Ricardo!"
+  },
+  "83": {
+    "text": "I'm on it! We'll see who's laughing when you can't use your stupid toy!"
+  },
+  "84": {
+    "text": "Gahh!"
+  },
+  "85": {
+    "text": "Where'd all those rats come from...? Wait. Are we s-safe?"
+  },
+  "86": {
+    "text": "A-amazing. Ricardo really is something else!"
+  },
+  "87": {
+    "text": "Hang on, it wasn't me. You ought to thank the lads—"
+  },
+  "88": {
+    "text": "Never mind about me, Ricardo. More importantly..."
+  },
+  "89": {
+    "text": "H-here it is! This guard had the key to the collars!"
+  },
+  "90": {
+    "text": "He did?!"
+  },
+  "91": {
+    "text": "Nice one, Otto! You've got eyes like a hawk!"
+  },
+  "92": {
+    "text": "You make it sound like I go picking pockets. Hold still and I'll take it off."
+  },
+  "93": {
+    "text": "Ahh, what a relief! Now I can look the young miss in the eye again!"
+  },
+  "94": {
+    "text": "Still, Mr. Natsuki, how did you know that guard was afraid of rats?"
+  },
+  "95": {
+    "text": "At least I can tell myself all those tries weren't for nothing..."
+  },
+  "96": {
+    "text": "It's nothing. Don't worry about it! We don't have time to stand around."
+  },
+  "97": {
+    "text": "Right!"
+  },
+  "98": {
+    "text": "—Gilmore Prison perimeter, morning."
+  },
+  "99": {
+    "text": "Found it! Over there!"
+  },
+  "100": {
+    "text": "The cage at the edge of the lake was hidden almost entirely underwater."
+  },
+  "101": {
+    "text": "Subaru and his friends peered in. The little water dragon looked back at them, frightened."
+  },
+  "102": {
+    "text": "H-how could they lock a baby water dragon up in a place like that?"
+  },
+  "103": {
+    "text": "It's vile, that's what it is."
+  },
+  "104": {
+    "text": "Otto, the keys—"
+  },
+  "105": {
+    "text": "Here you go, Mr. Natsuki!"
+  },
+  "106": {
+    "text": "Oh, right. I've got to find the one key that actually fits."
+  },
+  "107": {
+    "text": "Damn it, staring at them won't help. I'll try them one by one!"
+  },
+  "108": {
+    "text": "Let's start with this one... Nope!"
+  },
+  "109": {
+    "text": "Okay, next..."
+  },
+  "110": {
+    "text": "Hey! Do you really have time to do this the slow way?!"
+  },
+  "111": {
+    "text": "Yeah! Didn't we come this way to get out?"
+  },
+  "112": {
+    "text": "I know you're in a hurry, but if you try swimming across, the water dragon will have you for breakfast."
+  },
+  "113": {
+    "text": "Y-yeah, you said that, but..."
+  },
+  "114": {
+    "text": "Is there really a water dragon in the lake?"
+  },
+  "115": {
+    "text": "The little one in here proves it. If you insist on swimming across anyway, I won't stop you, but—"
+  },
+  "116": {
+    "text": "It's dark, it stinks of fish, and it's scary as hell. Wouldn't recommend it. Tch, wrong key again!"
+  },
+  "117": {
+    "text": "A-all right, we get it. Just hurry up, will you?"
+  },
+  "118": {
+    "text": "Quit rushing me! How many keys do you think I've got here? Argh!"
+  },
+  "119": {
+    "text": "Ah!"
+  },
+  "120": {
+    "text": "We've got trouble, Mr. Natsuki."
+  },
+  "121": {
+    "text": "What's wrong?"
+  },
+  "122": {
+    "text": "The water dragon's coming, and she's furious!"
+  },
+  "123": {
+    "text": "What for?! We're trying to help her baby!"
+  },
+  "124": {
+    "text": "We know that, but she doesn't. To her it may look like someone else is trying to steal her baby."
+  },
+  "125": {
+    "text": "Hold on. You don't mean..."
+  },
+  "126": {
+    "text": "ROOOOOOOAR!!"
+  },
+  "127": {
+    "text": "A giant water dragon lifted her head out of the lake and glared down at Subaru and the others."
+  },
+  "128": {
+    "text": "Subaru and the prisoners swallowed hard at the sight of her."
+  },
+  "129": {
+    "text": "Y-yes, that's what I mean..."
+  },
+  "130": {
+    "text": "Sh-she's huge... We don't stand a chance against that thing!"
+  },
+  "131": {
+    "text": "Good thing we didn't try to swim across..."
+  },
+  "132": {
+    "text": "We could still walk away, lad. The way things stand, we could fight our way across a bridge."
+  },
+  "133": {
+    "text": "Yeah, you're right... But..."
+  },
+  "134": {
+    "text": "How the hell are we supposed to walk away from this and live with ourselves?"
+  },
+  "135": {
+    "text": "Fair point. Ha! That's what I like about you, lad!"
+  },
+  "136": {
+    "text": "W-we're almost there. Let's help each other get through this."
+  },
+  "137": {
+    "text": "Mr. Natsuki, I'll do what I can from here!"
+  },
+  "138": {
+    "text": "Please listen! We just want to help your baby!"
+  },
+  "139": {
+    "text": "We'll get her out of the cage right away. Could you give us a little more time?"
+  },
+  "140": {
+    "text": "Otto called to the dragon with his Divine Protection of the Soul of Language. She roared in answer."
+  },
+  "141": {
+    "text": "Doesn't look like she's buying it!"
+  },
+  "142": {
+    "text": "She's agitated. I'll keep trying, but I don't know if she'll listen."
+  },
+  "143": {
+    "text": "Come on, do something!"
+  },
+  "144": {
+    "text": "The prisoners yelled to Subaru as he wrestled with the lock on the cage."
+  },
+  "145": {
+    "text": "I know! Damn it, how many keys can this thing have?!"
+  },
+  "146": {
+    "text": "GRAAAAAAAAH!!"
+  },
+  "147": {
+    "text": "Aaah, Mr. Natsuki! I can't hold her much longer!"
+  },
+  "148": {
+    "text": "Damn it! I'm not gonna make it!"
+  },
+  "149": {
+    "text": "—Subaru and his friends try to free the young dragon. Can they stop its mother in time to escape?"
+  },
+  "150": {
+    "text": "Ah, to hell with this! Out of the way, lad!"
+  },
+  "151": {
+    "text": "Out of the way? What are you gonna do?"
+  },
+  "152": {
+    "text": "With a thing like this, there's only one answer. Smash it!"
+  },
+  "153": {
+    "text": "HYAAAAH!!"
+  },
+  "154": {
+    "text": "Tch! That's a proper sturdy cage. Still, a few dozen more hits ought to do it—"
+  },
+  "155": {
+    "text": "GRAAAAAAAH!!"
+  },
+  "156": {
+    "text": "Oh, stop, Ricardo! She's even angrier now! She thinks you're trying to kill her baby!"
+  },
+  "157": {
+    "text": "What?! I'm trying to save it!"
+  },
+  "158": {
+    "text": "Uh, well, with what you just did..."
+  },
+  "159": {
+    "text": "Can't blame its mother for being worried."
+  },
+  "160": {
+    "text": "Damn it. Is this it...?!"
+  },
+  "161": {
+    "text": "Don't give up, Mr. Natsuki!"
+  },
+  "162": {
+    "text": "I'll buy you time somehow. Keep trying! We've got the key here!"
+  },
+  "163": {
+    "text": "You're right! It's the only chance we've got!"
+  },
+  "164": {
+    "text": "Please, listen to me! We're not your enemies!"
+  },
+  "165": {
+    "text": "We're only trying to save your baby!"
+  },
+  "166": {
+    "text": "ROOOOOOOAR!!"
+  },
+  "167": {
+    "text": "Aaah!"
+  },
+  "168": {
+    "text": "Look out!"
+  },
+  "169": {
+    "text": "Ricardo?! Y-you saved me."
+  },
+  "170": {
+    "text": "You're a reckless one, you know that?"
+  },
+  "171": {
+    "text": "Ha ha, well, how else am I supposed to show her we mean it?"
+  },
+  "172": {
+    "text": "Now's your chance, Mr. Natsuki!"
+  },
+  "173": {
+    "text": "Otto bought me time and I'm not wasting it!"
+  },
+  "174": {
+    "text": "Come on. Let's try this one!"
+  },
+  "175": {
+    "text": "Ngh...! Then how about this one?!"
+  },
+  "176": {
+    "text": "It opened?!"
+  },
+  "177": {
+    "text": "Kyuu?"
+  },
+  "178": {
+    "text": "Easy, little one. There you go. You're free."
+  },
+  "179": {
+    "text": "Kyuu!"
+  },
+  "180": {
+    "text": "Otto! The little one's free! Talk to the mother!"
+  },
+  "181": {
+    "text": "Right!"
+  },
+  "182": {
+    "text": "See? We've freed your baby. You can both go now!"
+  },
+  "183": {
+    "text": "Kyuu!"
+  },
+  "184": {
+    "text": "Grrrrrr..."
+  },
+  "185": {
+    "text": "The little one's going back to its mother..."
+  },
+  "186": {
+    "text": "Well, that settles it..."
+  },
+  "187": {
+    "text": "It doesn't settle a thing! We still have our own problems to deal with!"
+  },
+  "188": {
+    "text": "W-would you mind helping us now? We want to be free, too."
+  },
+  "189": {
+    "text": "Roooooar..."
+  },
+  "190": {
+    "text": "Really?! That's great!"
+  },
+  "191": {
+    "text": "Otto, mind filling in those of us who don't speak dragon?"
+  },
+  "192": {
+    "text": "Oh, of course! She says, \"Climb on my back!\""
+  },
+  "193": {
+    "text": "All right! Everybody aboard!"
+  },
+  "194": {
+    "text": "Woooo!"
+  },
+  "195": {
+    "text": "ROOOOOOOAR!!"
+  },
+  "196": {
+    "text": "—Bridge to Gilmore Prison, morning."
+  },
+  "197": {
+    "text": "Damn those fugitives. Where are they...? Hm? Is that...?"
+  },
+  "198": {
+    "text": "ROOOOOOOAR!"
+  },
+  "199": {
+    "text": "Françoise, what are you doing?! The prisoners might try to swim away! You're meant to watch for—?!"
+  },
+  "200": {
+    "text": "Thanks for everything, Warden!"
+  },
+  "201": {
+    "text": "Come out and get us if it bothers you that much!"
+  },
+  "202": {
+    "text": "Wh-why are the prisoners on your back?! Wh-what is going on?"
+  },
+  "203": {
+    "text": "It's just what it looks like."
+  },
+  "204": {
+    "text": "Kyuu!"
+  },
+  "205": {
+    "text": "What...?! Little Françoise!"
+  },
+  "206": {
+    "text": "We let the baby dragon you were holding go free."
+  },
+  "207": {
+    "text": "So this water dragon has no reason to obey you anymore."
+  },
+  "208": {
+    "text": "N-no! You're lying! Françoise owes me!"
+  },
+  "209": {
+    "text": "Grrrrrr..."
+  },
+  "210": {
+    "text": "RAAAARGH!!"
+  },
+  "211": {
+    "text": "Aaaaaaaaagh!!"
+  },
+  "212": {
+    "text": "She says that's a thank-you for everything you've done for her."
+  },
+  "213": {
+    "text": "Hey, Otto. You did tell her to go easy enough on him that he lives, right?"
+  },
+  "214": {
+    "text": "Of course. If she meant to kill him, it'd be over in an instant."
+  },
+  "215": {
+    "text": "Ugh... Ahh... Th-this can't be happening..."
+  },
+  "216": {
+    "text": "Hey, Otto. Come here a second."
+  },
+  "217": {
+    "text": "Hm? What is it?"
+  },
+  "218": {
+    "text": "Wow. That's downright nasty. I'd never have thought of it."
+  },
+  "219": {
+    "text": "Come on. Do it for me."
+  },
+  "220": {
+    "text": "All right, all right. Ma'am, would you mind?"
+  },
+  "221": {
+    "text": "ROOOOOAR!"
+  },
+  "222": {
+    "text": "Huh? Wh-what is it?"
+  },
+  "223": {
+    "text": "The water dragon opened her jaws wide and loomed over Godoloph."
+  },
+  "224": {
+    "text": "W-wait, don't do anything rash! What are you telling her to do? Wait! S-stop! Aaaagh!!"
+  },
+  "225": {
+    "text": "GRAAAAAAAAH!!"
+  },
+  "226": {
+    "text": "—Woods near Gilmore Prison, day."
+  },
+  "227": {
+    "text": "All right, the far shore. We made it. We're free."
+  },
+  "228": {
+    "text": "We did it! We broke out!"
+  },
+  "229": {
+    "text": "Yeeee-haw!"
+  },
+  "230": {
+    "text": "Subaru!"
+  },
+  "231": {
+    "text": "Emilia!"
+  },
+  "232": {
+    "text": "Thanks for the ice bridges! I'm so glad you came!"
+  },
+  "233": {
+    "text": "I told you I'd help. I'm glad I could be of use."
+  },
+  "234": {
+    "text": "Emilia...!"
+  },
+  "235": {
+    "text": "Emilia-tan really is the Goddess of Liberty! My Statue of Liberty! My favorite heroine!"
+  },
+  "236": {
+    "text": "Sorry. I'm not quite sure what you're talking about."
+  },
+  "237": {
+    "text": "Subaru...! Thank goodness you're all right!"
+  },
+  "238": {
+    "text": "Sorry I made you worry. Your encouragement helped me a ton, too."
+  },
+  "239": {
+    "text": "By the way, Subaru... who's that?"
+  },
+  "240": {
+    "text": "Huh? Oh, this guy?"
+  },
+  "241": {
+    "text": "Uhh... please, stop... Don't..."
+  },
+  "242": {
+    "text": "That's the great and mighty warden of Gilmore Prison, where they locked us up."
+  },
+  "243": {
+    "text": "Without him, we can't expose Duke Iglesia or clear our names."
+  },
+  "244": {
+    "text": "Though I do wonder whether the water dragon needed to carry him in her mouth."
+  },
+  "245": {
+    "text": "Ah, my blood'd still be boiling if we hadn't done at least that much! Right, Warden?!"
+  },
+  "246": {
+    "text": "E-eek!"
+  },
+  "247": {
+    "text": "I'm so glad everyone looks all right..."
+  },
+  "248": {
+    "text": "We should get out of here, yes we should."
+  },
+  "249": {
+    "text": "N-now that we've escaped, they might've called out the knights from the capital..."
+  },
+  "250": {
+    "text": "That'd be a pain. We need him to tell us everything so we can clear our names quick."
+  },
+  "251": {
+    "text": "How do we go about that, anyway?"
+  },
+  "252": {
+    "text": "Let's go back to the manor. Master Roswaal asked a knight there to reopen Count Keol's murder case."
+  },
+  "253": {
+    "text": "This time it's someone we can trust, with no ties to Duke Iglesia."
+  },
+  "254": {
+    "text": "That helps! All right, let's take him there!"
+  },
+  "255": {
+    "text": "We'll be on our way here, then."
+  },
+  "256": {
+    "text": "Huh? You sure? You've helped us so much. I could at least offer you tea—"
+  },
+  "257": {
+    "text": "We did belong in prison. If we show our faces around a knight, they'll send us right back."
+  },
+  "258": {
+    "text": "Ha, fair enough. All right, then. Try not to get caught again, okay?"
+  },
+  "259": {
+    "text": "We'll lie low for a while."
+  },
+  "260": {
+    "text": "Sounds like we'd better take our leave here too, then."
+  },
+  "261": {
+    "text": "But you helped Subaru. At least let me thank you..."
+  },
+  "262": {
+    "text": "We all helped each other! This is where the three of us split off and go back to the young miss."
+  },
+  "263": {
+    "text": "Thanks, Ricardo. You too, Hetaro and Tivey."
+  },
+  "264": {
+    "text": "You saved us too, Mr. Natsuki. Yes, you did."
+  },
+  "265": {
+    "text": "We'll thank you properly another time."
+  },
+  "266": {
+    "text": "See you!"
+  },
+  "267": {
+    "text": "All right, I guess we're off to the manor."
+  },
+  "268": {
+    "text": "Right!"
+  },
+  "269": {
+    "text": "A few days later..."
+  },
+  "270": {
+    "text": "—Roswaal Manor garden, day."
+  },
+  "271": {
+    "text": "Ahh... peace at last..."
+  },
+  "272": {
+    "text": "It is peaceful, isn't it?"
+  },
+  "273": {
+    "text": "A cup of afternoon tea, a gentle breeze, a clear blue sky..."
+  },
+  "274": {
+    "text": "It makes those days at Gilmore feel like a dream."
+  },
+  "275": {
+    "text": "Or maybe this is the dream. Any second now, we'll wake up back in our cells...!"
+  },
+  "276": {
+    "text": "Please don't joke about that. That would be a truly dreadful nightmare."
+  },
+  "277": {
+    "text": "Well, there are still things to sort out, but this is most definitely real."
+  },
+  "278": {
+    "text": "I can't believe Duke Iglesia ditched Godoloph and ran."
+  },
+  "279": {
+    "text": "Apparently he's vanished without a trace. Nobody knows where he went."
+  },
+  "280": {
+    "text": "His political ambitions are done for. I suppose all he can do now is lie low."
+  },
+  "281": {
+    "text": "For now, let's just be glad we've cleared our names."
+  },
+  "282": {
+    "text": "Still looking on the bright side, huh, Otto?"
+  },
+  "283": {
+    "text": "You were terrified you'd lose your stock and your deals if nobody pinned it on Duke Iglesia."
+  },
+  "284": {
+    "text": "It's still a headache, but thanks to Margrave Mathers putting in a word, I've landed a new job."
+  },
+  "285": {
+    "text": "Really? What kind of job?"
+  },
+  "286": {
+    "text": "Moving the water dragon and her baby someplace quiet. It's a little outside my usual line of work."
+  },
+  "287": {
+    "text": "It's an official job for the kingdom. They'll pay for transport and give me a decent reward as well."
+  },
+  "288": {
+    "text": "Even when you trip and fall, you come back with something."
+  },
+  "289": {
+    "text": "The first rule of business is grit. So is the second! It'll take more than this to keep me down!"
+  },
+  "290": {
+    "text": "Subaru, Mr. Otto! There's trouble!"
+  },
+  "291": {
+    "text": "What's wrong, Rem?"
+  },
+  "292": {
+    "text": "The giant tank for the water dragons fell over and broke on its way here!"
+  },
+  "293": {
+    "text": "What?! Oh, no!"
+  },
+  "294": {
+    "text": "I went to all that trouble to arrange passage along the road! There's no time to have another tank made!"
+  },
+  "295": {
+    "text": "Aaaah! I'm in the red again?!"
+  },
+  "296": {
+    "text": "Sigh... Maybe I'd better go with you when you move the dragons."
+  },
+  "297": {
+    "text": "Hee hee. I think that might be a good idea..."
+  }
+}

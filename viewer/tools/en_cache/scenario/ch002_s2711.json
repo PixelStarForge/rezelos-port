@@ -1,0 +1,341 @@
+{
+  "1": {
+    "text": "—Subaru begins his new life as a servant at Roswaal Manor. His prospects are less than promising..."
+  },
+  "2": {
+    "text": "—Roswaal Manor, Hallway — Day"
+  },
+  "3": {
+    "text": "He's utterly useless."
+  },
+  "4": {
+    "text": "He's utterly useless, isn't he?"
+  },
+  "5": {
+    "text": "It's his third day on the job. Sewing is the only thing he can do well, and both maids are glaring daggers at him."
+  },
+  "6": {
+    "text": "Oof..."
+  },
+  "7": {
+    "text": "Weeell, I thought it might come to this."
+  },
+  "8": {
+    "text": "If you're only going to get in their way, Subaru, you might as well carry my bags, as we originally discussed."
+  },
+  "9": {
+    "text": "Master Roswaal, I would ask you to reconsider..."
+  },
+  "10": {
+    "text": "Oh, there's no need to worry. Besides..."
+  },
+  "11": {
+    "text": "I, for one, find Subaru rather intriguing."
+  },
+  "12": {
+    "text": "—Very well. If you have a reason, Master Roswaal, I won't say another word."
+  },
+  "13": {
+    "text": "Well, I was about to go and make my introductions. I suppose you'll be coming alooong."
+  },
+  "14": {
+    "text": "Oh, right now?!"
+  },
+  "15": {
+    "text": "Subaru, this is important work for the Royal Selection. Please make sure you take it seriously."
+  },
+  "16": {
+    "text": "Y-Yeah, I got it. Thanks for taking me, Ros!"
+  },
+  "17": {
+    "text": "I mean, please leave it to me, M-Master Roswaal..."
+  },
+  "18": {
+    "text": "At Rem's glare, Subaru corrects himself and bows. He moves as stiffly as if his joints had rusted."
+  },
+  "19": {
+    "text": "Hmmm. I see being formal makes you tense up."
+  },
+  "20": {
+    "text": "Call me Ros or whatever you like. Why not speak to me the way you'd speak to a good friend?"
+  },
+  "21": {
+    "text": "Huh? But..."
+  },
+  "22": {
+    "text": "Rem's icy stare still hasn't let him go."
+  },
+  "23": {
+    "text": "Don't worry about anyone else. Come now. Call me Roswaal and leave it at that."
+  },
+  "24": {
+    "text": "R-Roswaal..."
+  },
+  "25": {
+    "text": "Good, that's the spirit. Now, once more."
+  },
+  "26": {
+    "text": "Roswaal..."
+  },
+  "27": {
+    "text": "Relax your shoulders. Like you're seeing an old friend of ten years!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Roswaal!",
+        "quote": "Roswaal!"
+      },
+      {
+        "i": 1,
+        "subject": "Rozzie!",
+        "quote": "Rozzie!"
+      }
+    ]
+  },
+  "28": {
+    "text": "Gooood. You seem much more relaxed now."
+  },
+  "29": {
+    "text": "Personally, I had been hoping for a little more exuberance from you, Subaru."
+  },
+  "30": {
+    "text": "I'm sure you'll grow into it in tiiime."
+  },
+  "31": {
+    "text": "Well, it's about time. Let's get ready and be on our waaay."
+  },
+  "32": {
+    "text": "I'll help you prepare, Master Roswaal."
+  },
+  "33": {
+    "text": "—As Roswaal's attendant, Subaru joins him on a round of visits ahead of the Royal Selection."
+  },
+  "34": {
+    "text": "—Roswaal Manor Entrance Hall, Day"
+  },
+  "35": {
+    "text": "Safe travels, Master Roswaal."
+  },
+  "36": {
+    "text": "And Barusu, remember your manners."
+  },
+  "37": {
+    "text": "Yeah, I've got it. I'll be myself without getting carried away. It'll be perfect!"
+  },
+  "38": {
+    "text": "How are we getting there? I saw dragons pulling wagons in the capital. Are we taking one of those?"
+  },
+  "39": {
+    "text": "A leisurely ride in a dragon carriage has its charms, but we're a little behind schedule."
+  },
+  "40": {
+    "text": "Why don't we take the quick way?"
+  },
+  "41": {
+    "text": "Roswaal lifts Subaru in his arms. He's carrying him like a bride."
+  },
+  "42": {
+    "text": "Well, off we go. Do try not to bite your tongue."
+  },
+  "43": {
+    "text": "Huh, wait, wh—"
+  },
+  "44": {
+    "text": "Leaving Subaru's confused protest behind, Roswaal takes to the air with him still in his arms."
+  },
+  "45": {
+    "text": "Yaaaaaaaaaah!"
+  },
+  "46": {
+    "text": "—I'm worried."
+  },
+  "47": {
+    "text": "As am I."
+  },
+  "48": {
+    "text": "Mmmngaaahhh... Waaaaaaaaah!"
+  },
+  "49": {
+    "text": "We're flying, flying, FLYING! Too fast, too fast, TOO FAST!"
+  },
+  "50": {
+    "text": "Nghghghgh! WIND TOO STRONG! TOO STRONG—"
+  },
+  "51": {
+    "text": "Whatever's the matter, Subaru? Try to calm down a liiittle."
+  },
+  "52": {
+    "text": "Wh-Wh-What's the matter?! Are you k-k-kidding?!"
+  },
+  "53": {
+    "text": "P-P-Put me down! P-Put me dooown, Rooooos!"
+  },
+  "54": {
+    "text": "I've been holding back... or perhaps I should say my magic has. At least, I thought I waaas."
+  },
+  "55": {
+    "text": "—I'M DONE FOR."
+  },
+  "56": {
+    "text": "GONNA BE SICK. GONNA PUKE."
+  },
+  "57": {
+    "text": "PUT ME... DOWN..."
+  },
+  "58": {
+    "text": "—In the Forest — Day"
+  },
+  "59": {
+    "text": "Urp..."
+  },
+  "60": {
+    "text": "Sorry, Ros. Give me a second..."
+  },
+  "61": {
+    "text": "If I move now... Urp... It's gonna be a disaster... Hrk!"
+  },
+  "62": {
+    "text": "Dear me. This doesn't bode well for the rest of our trip."
+  },
+  "63": {
+    "text": "I thought I was holding you quite gently, you know."
+  },
+  "64": {
+    "text": "The safety bar can be fine and a roller coaster will still make some people sick..."
+  },
+  "65": {
+    "text": "A safety bar... a roller coaster... You do use the most peculiar words sometimes."
+  },
+  "66": {
+    "text": "Oh, sorry. Of course none of that makes sense to you."
+  },
+  "67": {
+    "text": "You mean someone can get seasick even if they know the ship won't sink?"
+  },
+  "68": {
+    "text": "Yeah, exactly like that. You catch on quick, Lord Margrave!"
+  },
+  "69": {
+    "text": "Impressed, Subaru sips water from the skin Ram gave him before they left and catches his breath."
+  },
+  "70": {
+    "text": "Your color looks a little better. Are you ready to carry ooon?"
+  },
+  "71": {
+    "text": "Yeah, sorry. I'm supposed to carry your bags, and here I am turning into baggage."
+  },
+  "72": {
+    "text": "I'm fine now. Though it'd help if you could fly a little more gently this time—"
+  },
+  "73": {
+    "text": "As if to cut him off, a huge silhouette emerges from the undergrowth."
+  },
+  "74": {
+    "text": "Grrrr...!"
+  },
+  "75": {
+    "text": "Whoa, that's a big dog! And it looks like it wants us dead!"
+  },
+  "76": {
+    "text": "It's an Ulgarm. A perfectly ordinary mabeast around heeere."
+  },
+  "77": {
+    "text": "Nobody said there'd be random monster encounters! Damn it, in that case...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Find a weapon",
+        "quote": "I need a weapon, fast! If there's no pot lid, there's gotta be a stick around here somewhere!"
+      },
+      {
+        "i": 1,
+        "subject": "Protect Roswaal",
+        "quote": "Rozzie! Get behind me!"
+      }
+    ]
+  },
+  "78": {
+    "text": "Got it! All right, come at me, mutt!"
+  },
+  "79": {
+    "text": "Raaaargh!"
+  },
+  "80": {
+    "text": "Waaah, no, don't come any closer!"
+  },
+  "81": {
+    "text": "Subaru, would you be so kind as to step baaack?"
+  },
+  "82": {
+    "text": "—Goa."
+  },
+  "83": {
+    "text": "Yelp!"
+  },
+  "84": {
+    "text": "A fireball shoots from Roswaal's palm and blasts the Ulgarm away in a single blow."
+  },
+  "85": {
+    "text": "Fire magic?! Ros, you can do that, too?!"
+  },
+  "86": {
+    "text": "The kingdom has bestowed a title on me, you know."
+  },
+  "87": {
+    "text": "You needn't worry about anything as ordinary as an Ulgarm, Subaru."
+  },
+  "88": {
+    "text": "That was close. Still, pretty pathetic for a servant to get saved by his own master..."
+  },
+  "89": {
+    "text": "Everyone has their strengths and weaknesses. You did everything you could. I saw that clearly."
+  },
+  "90": {
+    "text": "Roswaal..."
+  },
+  "91": {
+    "text": "Now then, shall we resume our delightful journey through the skies?"
+  },
+  "92": {
+    "text": "Yeah! This time I'm gonna tough it out without getting sick!"
+  },
+  "93": {
+    "text": "Roswaal gathers Subaru in his arms once again and leaps into the air—"
+  },
+  "94": {
+    "text": "Oh? Do you have something in miiind?"
+  },
+  "95": {
+    "text": "No, but I'm a servant! I can't abandon my master and run off with my tail between my legs!"
+  },
+  "96": {
+    "text": "Raaaargh!"
+  },
+  "97": {
+    "text": "Whoa, that's terrifying!"
+  },
+  "98": {
+    "text": "What is it, Subaruuu?"
+  },
+  "99": {
+    "text": "Roooos!"
+  },
+  "100": {
+    "text": "Stop that. It's revolting, I suppose!"
+  },
+  "101": {
+    "text": "Oh, Beako! You're here to join us?"
+  },
+  "102": {
+    "text": "Of course I'm not, in fact! The moment I stepped out of my room, I walked into this ridiculous sight!"
+  },
+  "28562": {
+    "text": "—?"
+  },
+  "13535": {
+    "text": "—"
+  },
+  "22247": {
+    "text": "—"
+  }
+}

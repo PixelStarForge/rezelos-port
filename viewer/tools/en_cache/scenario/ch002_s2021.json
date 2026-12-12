@@ -1,0 +1,794 @@
+{
+  "1": {
+    "text": "—Without realizing it, Subaru has Returned by Death in his sleep. His confusion only deepens."
+  },
+  "2": {
+    "text": "—Roswaal Manor, Guest Room — Morning"
+  },
+  "3": {
+    "text": "Why?"
+  },
+  "4": {
+    "text": "Why did I go back...?"
+  },
+  "5": {
+    "text": "Sir? Sir? You seem unwell. Are you all right?"
+  },
+  "6": {
+    "text": "Sir? Sir? You look like your stomach hurts. Did you have an accident?"
+  },
+  "7": {
+    "text": "You don't remember me... Did none of it happen? Ngh..."
+  },
+  "8": {
+    "text": "Sir...?"
+  },
+  "9": {
+    "text": "Sir, you shouldn't get up so suddenly..."
+  },
+  "10": {
+    "text": "Ngh!"
+  },
+  "11": {
+    "text": "Sir!"
+  },
+  "12": {
+    "text": "—Roswaal Manor, Hallway — Morning"
+  },
+  "13": {
+    "text": "Hah... Hah... Hah...!"
+  },
+  "14": {
+    "text": "Why, damn it?! Why did everything reset again?!"
+  },
+  "15": {
+    "text": "Even my promise to Emilia...!"
+  },
+  "16": {
+    "text": "—Roswaal Manor, Forbidden Library — Morning"
+  },
+  "17": {
+    "text": "Barging in without knocking? You're an awfully rude one, in fact."
+  },
+  "18": {
+    "text": "Sorry. Just let me stay a minute."
+  },
+  "19": {
+    "text": "Earlier and now, too. How did you get past my Door Crossing, I suppose?"
+  },
+  "20": {
+    "text": "Beatrice..."
+  },
+  "21": {
+    "text": "It's Lady Beatrice, I suppose."
+  },
+  "22": {
+    "text": "You said I got past your Door Crossing twice, right? Just now and earlier?"
+  },
+  "23": {
+    "text": "I only finished putting your rude self in its place three or four hours ago, in fact."
+  },
+  "24": {
+    "text": "So this is the second time I woke up at the manor. And you remember me?"
+  },
+  "25": {
+    "text": "If I had my way, I'd wipe you from my memory entirely, I suppose."
+  },
+  "26": {
+    "text": "So I'm starting from a different point this time?"
+  },
+  "27": {
+    "text": "My save point moved from the old guy's Appa stand to two maids who look like angels."
+  },
+  "28": {
+    "text": "But how did I die? Everything was normal when I went to bed."
+  },
+  "29": {
+    "text": "Even after I fell asleep, I'm sure nothing happened that felt like dying."
+  },
+  "30": {
+    "text": "Muttering about life and death by your tiresome human standards, I suppose."
+  },
+  "31": {
+    "text": "All that to come out with such drivel. You're impossible to talk to, in fact."
+  },
+  "32": {
+    "text": "Thanks. You helped me out."
+  },
+  "33": {
+    "text": "I did nothing, in fact."
+  },
+  "34": {
+    "text": "Seeing you act exactly the same as always calmed me down a little."
+  },
+  "35": {
+    "text": "If insults are what calm you down, you're a first-rate pervert, I suppose."
+  },
+  "36": {
+    "text": "Are you leaving, I suppose?"
+  },
+  "37": {
+    "text": "Yeah. I've got something to check. I'll fall apart after that."
+  },
+  "38": {
+    "text": "—Somewhat steadied by his visit to Beatrice, Subaru sets out to learn what triggered Return by Death."
+  },
+  "39": {
+    "text": "—Roswaal Manor, Garden — Morning"
+  },
+  "40": {
+    "text": "Subaru!"
+  },
+  "41": {
+    "text": "Honestly, you had me worried."
+  },
+  "42": {
+    "text": "Ram and Rem said you disappeared as soon as you woke up. They were racing all over the manor looking for you!"
+  },
+  "43": {
+    "text": "(Yeah... She's still dazzling.)"
+  },
+  "44": {
+    "text": "Sorry, sorry. Beatrice held me up a bit."
+  },
+  "45": {
+    "text": "Again? I heard she'd already played a trick on you before you woke up..."
+  },
+  "46": {
+    "text": "What's wrong? Is there something on my face?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Say it plainly",
+        "quote": "I was just thinking how cute you look today, too."
+      },
+      {
+        "i": 1,
+        "subject": "Hint at it",
+        "quote": "You've got cute eyes, a cute nose, cute ears, and a cute mouth."
+      }
+    ]
+  },
+  "47": {
+    "text": "There you go saying something silly again."
+  },
+  "48": {
+    "text": "Anyway... I'm just glad you're safe."
+  },
+  "49": {
+    "text": "I'm fine. You protected me, after all. How are you feeling, Subaru?"
+  },
+  "50": {
+    "text": "Great, great. Lost a bit of blood, got a whole lot of mana drained, and I'm still reeling from waking up."
+  },
+  "51": {
+    "text": "Emotionally, I feel like I've been hit with a baseball bat. But I'm fine!"
+  },
+  "52": {
+    "text": "Oh, good... Wait. Doesn't that add up to a terrible state?"
+  },
+  "53": {
+    "text": "Morning, Subaru. Nice day, isn't it? I can't thank you enough for yesterday. I've gotta do something for you."
+  },
+  "54": {
+    "text": "Then let me pet that fur whenever I want."
+  },
+  "55": {
+    "text": "Huh? That's all you want?"
+  },
+  "56": {
+    "text": "Let's get going. Time is short, the world's huge, and the story of Emilia-tan and me is only just starting!"
+  },
+  "57": {
+    "text": "It is... Wait, what did you just say? Where did \"tan\" come from?"
+  },
+  "58": {
+    "text": "Don't worry about it—"
+  },
+  "59": {
+    "text": "—Roswaal Manor, Dining Room — Morning"
+  },
+  "60": {
+    "text": "(I don't know who's behind this, but I'll take back everything I lost and wipe the grin off their face.)"
+  },
+  "61": {
+    "text": "(I'll keep my promise to Emilia. I've just got to get past that night...)"
+  },
+  "62": {
+    "text": "Goo on, tell us anything your heart desires..."
+  },
+  "63": {
+    "text": "—In that case, there's just one thing I want.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask for work",
+        "quote": "Give me a job here at the manor!"
+      },
+      {
+        "i": 1,
+        "subject": "Emilia-tan",
+        "quote": "My reward is Emilia-tan... Kidding!"
+      }
+    ]
+  },
+  "64": {
+    "text": "...Hic!"
+  },
+  "65": {
+    "text": "Morning Mayhem!"
+  },
+  "66": {
+    "text": "—Subaru becomes a servant again to find out what triggered Return by Death. Things fail to go as planned..."
+  },
+  "67": {
+    "text": "—Roswaal Manor, Dressing Room — Morning"
+  },
+  "68": {
+    "text": "(It's a rule of time loops. Take the same route, and the story ends up in the same place.)"
+  },
+  "69": {
+    "text": "If I'm going to be a servant, I need a butler's uniform. It was this one, right?"
+  },
+  "70": {
+    "text": "That's too large for you, Barusu."
+  },
+  "71": {
+    "text": "Huh...?"
+  },
+  "72": {
+    "text": "It looks like only the women's clothes will fit you, Barusu. Rem, please alter them."
+  },
+  "73": {
+    "text": "Yes, Sister."
+  },
+  "74": {
+    "text": "Then measure me up. It might tickle in all sorts of places, but this guy can take it!"
+  },
+  "75": {
+    "text": "We can measure you later."
+  },
+  "76": {
+    "text": "Huh?!"
+  },
+  "77": {
+    "text": "Follow me, Barusu."
+  },
+  "78": {
+    "text": "Are you showing me around the manor?"
+  },
+  "79": {
+    "text": "That can wait as well. You're going to help me with my work first."
+  },
+  "80": {
+    "text": "Uh, no, wait—"
+  },
+  "81": {
+    "text": "—Roswaal Manor, Bath — Night"
+  },
+  "82": {
+    "text": "(The plan was to stick as closely as I could to what happened before...)"
+  },
+  "83": {
+    "text": "It's nothing like last time. I made the perfect cheat sheet..."
+  },
+  "84": {
+    "text": "...then sat down to find it was the wrong damn exam. What's the point of a do-over?"
+  },
+  "85": {
+    "text": "Well, hello. Might I joooin you?"
+  },
+  "86": {
+    "text": "No, thank you."
+  },
+  "87": {
+    "text": "It's my manor, and this is my bath. I think I'll do as I pleeease."
+  },
+  "88": {
+    "text": "Then why ask? Get in if you want."
+  },
+  "89": {
+    "text": "Oh, how haaarsh. And you're missing my point. This bath is indeed mine..."
+  },
+  "90": {
+    "text": "But you're my servant. Couldn't we say you also belong to me?"
+  },
+  "91": {
+    "text": "Chomp."
+  },
+  "92": {
+    "text": "Didn't hesitate, did you?"
+  },
+  "93": {
+    "text": "This isn't how I thought this would go, either..."
+  },
+  "94": {
+    "text": "I don't know what's eating at you, but things rarely go to plan, you knooow."
+  },
+  "95": {
+    "text": "By the way, how do you think you'll get on with Ram and Rem?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Answer honestly",
+        "quote": "I don't know Rem that well yet, but Ram and I get along."
+      },
+      {
+        "i": 1,
+        "subject": "Keep it vague",
+        "quote": "Oh, you know. All right, I guess?"
+      }
+    ]
+  },
+  "96": {
+    "text": "Is that so?"
+  },
+  "97": {
+    "text": "If anything, Ram's a bit too familiar with me. How does she get away with that as a maid?"
+  },
+  "98": {
+    "text": "Oh, Rem makes up for anything Ram lacks. Sisters look out for each other."
+  },
+  "99": {
+    "text": "And those two are veeery good at that, I'd say."
+  },
+  "100": {
+    "text": "Rem keeps picking up the slack. Ram's basically a downgrade from her sister."
+  },
+  "101": {
+    "text": "Then she says she's better because she's older. I can't believe the nerve on her."
+  },
+  "102": {
+    "text": "As for nerve, I'd say you've got quiiite a lot yourself."
+  },
+  "103": {
+    "text": "—Roswaal Manor, Bath — Night"
+  },
+  "104": {
+    "text": "Damn, I got lightheaded in there. That Roswaal..."
+  },
+  "105": {
+    "text": "Whoa! Waaaah?!"
+  },
+  "106": {
+    "text": "Put that little thing away."
+  },
+  "107": {
+    "text": "What are you doing here?!"
+  },
+  "108": {
+    "text": "I'm only waiting to help Master Roswaal get dressed."
+  },
+  "109": {
+    "text": "Unfortunately for you, I've already bathed, so I won't be changing."
+  },
+  "110": {
+    "text": "I wasn't thinking about that! You're spoiling him, anyway. He can dress himself."
+  },
+  "111": {
+    "text": "I won't have you insulting Master Roswaal in front of me. Next time, I'll make you stop."
+  },
+  "112": {
+    "text": "Better quit before I make this worse..."
+  },
+  "113": {
+    "text": "By the way, Barusu, do you have plans after this?"
+  },
+  "114": {
+    "text": "What plans? I'm going to bed."
+  },
+  "115": {
+    "text": "I'll come by later, then. Wait in your room."
+  },
+  "116": {
+    "text": "—Huh?"
+  },
+  "117": {
+    "text": "Hmm."
+  },
+  "118": {
+    "text": "I don't like that kind of joke."
+  },
+  "119": {
+    "text": "(There he is. Right on cue, Puck...! Now's my chance!)"
+  },
+  "120": {
+    "text": "I-I'm sorry! Please let me work here!"
+  },
+  "121": {
+    "text": "Well, in that case, how about being Lady Emilia's personal butler?"
+  },
+  "122": {
+    "text": "—Subaru tries to make events play out as they did before. For some reason, they take a different turn..."
+  },
+  "123": {
+    "text": "—Roswaal Manor, Dining Room — Morning"
+  },
+  "124": {
+    "text": "E-Emilia-tan's personal butler...?!"
+  },
+  "125": {
+    "text": "I'm thrilled, obviously, but... What is happening? It's different right from the start this time..."
+  },
+  "126": {
+    "text": "Puck showed up and they brushed me off last time."
+  },
+  "127": {
+    "text": "I'm looking forward to working with you, Subaru."
+  },
+  "128": {
+    "text": "Y-Yeah! Me, too!"
+  },
+  "129": {
+    "text": "I asked for Emilia-tan to get the same result as last time. Why did it go like this...?"
+  },
+  "130": {
+    "text": "What are you muttering about? It's... Barusu, was it?"
+  },
+  "131": {
+    "text": "You weren't even sure what my name was, and you still managed to mess it up so creatively!"
+  },
+  "132": {
+    "text": "Flattery will only earn you more work, you know."
+  },
+  "133": {
+    "text": "That wasn't flattery! Ugh, even arguing with you wears me out..."
+  },
+  "134": {
+    "text": "So where do I start?"
+  },
+  "135": {
+    "text": "Well. There's one issue we really ought to take care of first."
+  },
+  "136": {
+    "text": "If you're going to be Lady Emilia's butler, we have to do something about those shabby clothes."
+  },
+  "137": {
+    "text": "Oh, yeah! That event happened before! Are we getting back on track?"
+  },
+  "138": {
+    "text": "Stop talking nonsense and come here."
+  },
+  "139": {
+    "text": "Ow, ow, ow! Don't pull my ear!"
+  },
+  "140": {
+    "text": "Lady Emilia, if you would excuse us for a moment."
+  },
+  "141": {
+    "text": "Of course. Please take care of Subaru for me."
+  },
+  "142": {
+    "text": "Grabbing me by the cheek instead doesn't make it okay!"
+  },
+  "143": {
+    "text": "—Roswaal Manor, Dressing Room — Morning"
+  },
+  "144": {
+    "text": "(It's a rule of time loops. Take the same route, and the story ends up in the same place.)"
+  },
+  "145": {
+    "text": "(Okay, there've been a few changes, but there's still time to get back on track... I think.)"
+  },
+  "146": {
+    "text": "If I'm going to be a personal butler, I need a butler's uniform. It was this one, right?"
+  },
+  "147": {
+    "text": "That's too large for you, Barusu."
+  },
+  "148": {
+    "text": "Huh...? You haven't even checked yet..."
+  },
+  "149": {
+    "text": "It looks like only the women's clothes will fit you, Barusu. Rem, please alter them."
+  },
+  "150": {
+    "text": "Yes, Sister."
+  },
+  "151": {
+    "text": "Th-Then measure me up. It might tickle in all sorts of places, but this guy can take it!"
+  },
+  "152": {
+    "text": "We can measure you later."
+  },
+  "153": {
+    "text": "Huh?!"
+  },
+  "154": {
+    "text": "Follow me, Barusu."
+  },
+  "155": {
+    "text": "Are you showing me around the manor?"
+  },
+  "156": {
+    "text": "That can wait as well. You're going to help me with my work first."
+  },
+  "157": {
+    "text": "Uh, no, wait—"
+  },
+  "158": {
+    "text": "—Though things are going differently than expected, Subaru gives his all as Emilia's personal butler."
+  },
+  "159": {
+    "text": "—Roswaal Manor, Kitchen — Day"
+  },
+  "160": {
+    "text": "It's almost time for Lady Emilia's break. Barusu, prepare her tea."
+  },
+  "161": {
+    "text": "Huh? It's okay if I do it?"
+  },
+  "162": {
+    "text": "You're Lady Emilia's personal butler. If you don't do it, who will?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Sound confident",
+        "quote": "Of course! Time for Natsuki Subaru, Emilia-tan's personal butler, to show what he can do!"
+      },
+      {
+        "i": 1,
+        "subject": "Sound hesitant",
+        "quote": "Huh? Oh, r-right. Okay, I-I'll get right on it."
+      }
+    ]
+  },
+  "163": {
+    "text": "I'm glad he's eager, but where in the world does he get all that confidence?"
+  },
+  "164": {
+    "text": "...Sister, have you shown Subaru how to make tea?"
+  },
+  "165": {
+    "text": "...Surely he can figure out that much on his own."
+  },
+  "166": {
+    "text": "—Emilia's Room — Day"
+  },
+  "167": {
+    "text": "Hellooo, there! Emilia-tan's personal butler has arrived!"
+  },
+  "168": {
+    "text": "Time for your break, so I've brought you tea!"
+  },
+  "169": {
+    "text": "Thanks, Subaru. Is it that late already?"
+  },
+  "170": {
+    "text": "Yep! Breaks are important. You can't keep working that hard all day."
+  },
+  "171": {
+    "text": "You're right. Shall we take a breather, then?"
+  },
+  "172": {
+    "text": "Oh, are you making the tea yourself, Subaru?"
+  },
+  "173": {
+    "text": "Naturally! Inevitably! I am Emilia-tan's personal butler!"
+  },
+  "174": {
+    "text": "I'll brew a fresh cup right now. It'll be juuust a moment..."
+  },
+  "175": {
+    "text": "I'm rather looking forward to it now."
+  },
+  "176": {
+    "text": "Your humble tea, my lady..."
+  },
+  "177": {
+    "text": "Hehe. Thank you."
+  },
+  "178": {
+    "text": "Heh, it's my first time, but I think I've got a winner. I put my own spin on it."
+  },
+  "179": {
+    "text": "A spin?"
+  },
+  "180": {
+    "text": "It means I got creative! Go on, give it a try!"
+  },
+  "181": {
+    "text": "Well, if you insist... Mmph?!"
+  },
+  "182": {
+    "text": "H-How is it?!"
+  },
+  "183": {
+    "text": "W-Well, um... How do I put this...?"
+  },
+  "184": {
+    "text": "It's r-reeeally good."
+  },
+  "185": {
+    "text": "Hmmm?"
+  },
+  "186": {
+    "text": "I know I'm only a servant, but could I have a cup too?"
+  },
+  "187": {
+    "text": "Huh? Wait, Subaru!"
+  },
+  "188": {
+    "text": "...Slurp... Pfft!!"
+  },
+  "189": {
+    "text": "Gah! Ugh! What the hell is this foul excuse for tea?!"
+  },
+  "190": {
+    "text": "I made Emilia-tan drink this?!"
+  },
+  "191": {
+    "text": "B-But this was your first time, right? Nobody gets everything right on their first try..."
+  },
+  "192": {
+    "text": "This is way past getting it a little wrong!"
+  },
+  "193": {
+    "text": "I can't believe I polluted Emilia-tan's mouth with something worse than muddy water!"
+  },
+  "194": {
+    "text": "I-It wasn't that bad at all! It's way better than the muddy water I drank by accident once!"
+  },
+  "195": {
+    "text": "She compared it to actual muddy water!"
+  },
+  "196": {
+    "text": "Th-That's beside the point! Please listen!"
+  },
+  "197": {
+    "text": "You worked really hard to make this tea for me, Subaru."
+  },
+  "198": {
+    "text": "Gulp... Mmm. See? It's good."
+  },
+  "199": {
+    "text": "Emilia-tan... Even when you force a smile, you're truly an angel...!"
+  },
+  "200": {
+    "text": "I'll practice and practice until I can make a cup of tea that puts a real smile on your face!"
+  },
+  "201": {
+    "text": "In that case, we'll work hard together."
+  },
+  "202": {
+    "text": "Huh?"
+  },
+  "203": {
+    "text": "You have your work and I have the Royal Selection. It's easier to keep going when someone else is trying too."
+  },
+  "204": {
+    "text": "Emilia-tan..."
+  },
+  "205": {
+    "text": "You're right. With you beside me, Emilia-tan, I feel like I could get through anything!"
+  },
+  "206": {
+    "text": "Then it's a promise. You and I are making a pact to do our best together."
+  },
+  "207": {
+    "text": "Y-Yeah! If a guy like me can make studying easier for you, Emilia-tan, that's all I could ask for."
+  },
+  "208": {
+    "text": "Being able to help someone is all you could ask for? That's very noble, Subaru..."
+  },
+  "209": {
+    "text": "If I'm going to be king, I should follow your example."
+  },
+  "210": {
+    "text": "It's more of an Emilia-tan exclusive, actually..."
+  },
+  "211": {
+    "text": "An exclusive?"
+  },
+  "212": {
+    "text": "I figured that wouldn't get through..."
+  },
+  "213": {
+    "text": "By the way, just out of curiosity, what are you studying for the Royal Selection?"
+  },
+  "214": {
+    "text": "A bit of everything. Lugunica's history and culture, politics... There's a lot to learn.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Sympathize",
+        "quote": "I can only imagine, but it sounds like a lot of work."
+      },
+      {
+        "i": 1,
+        "subject": "Marvel at her",
+        "quote": "Emilia-tan, working so hard for her people...! You're too much of an angel!"
+      }
+    ]
+  },
+  "215": {
+    "text": "It's certainly hard work. But I'm trying to become king. I can handle this much."
+  },
+  "216": {
+    "text": "I understand that, Emilia-tan. But what made you want to become king?"
+  },
+  "217": {
+    "text": "Well..."
+  },
+  "218": {
+    "text": "Yes?"
+  },
+  "219": {
+    "text": "I suppose... I want to build a fair country where everyone can smile together."
+  },
+  "220": {
+    "text": "Fair?"
+  },
+  "221": {
+    "text": "Yes. I want this to be a country that treats everyone fairly, so we can all live with a smile on our faces."
+  },
+  "222": {
+    "text": "Um... Is that strange?"
+  },
+  "223": {
+    "text": "No... I don't think so."
+  },
+  "224": {
+    "text": "It surprised me a little. I didn't expect that answer. There's nothing strange about it, though."
+  },
+  "225": {
+    "text": "If you could make that happen, I bet everyone in this country would be happy!"
+  },
+  "226": {
+    "text": "D-Do you think so?"
+  },
+  "227": {
+    "text": "I do! Now I want to see you become king more than ever, Emilia-tan!"
+  },
+  "228": {
+    "text": "Subaru... Thank you. I was a little afraid you'd laugh at me."
+  },
+  "229": {
+    "text": "As if! If anyone laughs, I'll go straight over and knock some sense into them about Emilia-tan's kingdom!"
+  },
+  "230": {
+    "text": "You're more fit to be king than anyone in this whole world, Emilia-tan!"
+  },
+  "231": {
+    "text": "I think you're exaggerating a little..."
+  },
+  "232": {
+    "text": "But I really will have to work hard to live up to what you just said."
+  },
+  "233": {
+    "text": "Natsuki Subaru, your partner in this pact, is rooting for you!"
+  },
+  "234": {
+    "text": "I know!"
+  },
+  "235": {
+    "text": "Hmm... I have no idea what you're talking about, Subaru..."
+  },
+  "236": {
+    "text": "Maybe it was too much for Barusu after all."
+  },
+  "237": {
+    "text": "Oh, there you go saying silly things again."
+  },
+  "78081": {
+    "text": "—"
+  },
+  "51795": {
+    "text": "—"
+  },
+  "45293": {
+    "text": "..."
+  },
+  "28136": {
+    "text": "..."
+  },
+  "82397": {
+    "text": "——"
+  },
+  "13208": {
+    "text": "——."
+  },
+  "80429": {
+    "text": "——"
+  }
+}

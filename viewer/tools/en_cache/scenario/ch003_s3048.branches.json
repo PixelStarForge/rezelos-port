@@ -1,0 +1,14 @@
+{
+  "80:b0:subject": "Ask Ricardo",
+  "80:b0:quote": "Ricardo, got any bright ideas?",
+  "80:b1:subject": "Ask Otto",
+  "80:b1:quote": "Otto, got any bright ideas?",
+  "193:b0:subject": "Show surprise",
+  "193:b0:quote": "Whoa! You're the only guy who could pull that off!",
+  "193:b1:subject": "Spell it out",
+  "193:b1:quote": "It's just a warm-up! You don't have to go all out!",
+  "215:b0:subject": "Sound exasperated",
+  "215:b0:quote": "We're just trying to get their attention. Why go all out?",
+  "215:b1:subject": "Ask for ideas",
+  "215:b1:quote": "Well, what do you think we should do?"
+}

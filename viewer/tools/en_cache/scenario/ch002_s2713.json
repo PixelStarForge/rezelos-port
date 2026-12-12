@@ -1,0 +1,488 @@
+{
+  "1": {
+    "text": "After a night at the inn, Subaru and Roswaal return to the manor, then set off to meet the villagers."
+  },
+  "2": {
+    "text": "Wooooaaaaaaaah!"
+  },
+  "3": {
+    "text": "—Roswaal Manor Dining Hall, Morning"
+  },
+  "4": {
+    "text": "Welcome home, Master Roswaal."
+  },
+  "5": {
+    "text": "I'm baaack. Did anything happen while I was away?"
+  },
+  "6": {
+    "text": "No, my lord. Everything's fine."
+  },
+  "7": {
+    "text": "Hah... I-I'm back, you two."
+  },
+  "8": {
+    "text": "No matter how many times we do it, I'll never get used to taking a roller coaster everywhere..."
+  },
+  "9": {
+    "text": "Sister, Sister. Subaru ought to have been fired by now, and he's already a wreck."
+  },
+  "10": {
+    "text": "Rem, Rem. It would set a bad example not to fire Barusu by now, and he's trying to wriggle out of it."
+  },
+  "11": {
+    "text": "Aaagh, that's not what's happening!"
+  },
+  "12": {
+    "text": "Now, now. Subaru's sorry. Let's be generous and let him off this tiiime."
+  },
+  "13": {
+    "text": "Yes, Master Roswaal."
+  },
+  "14": {
+    "text": "Subaru!"
+  },
+  "15": {
+    "text": "Emilia-tan!"
+  },
+  "16": {
+    "text": "What an ordeal... Ram told me you got hurt. Were you all right?"
+  },
+  "17": {
+    "text": "Huh?"
+  },
+  "18": {
+    "text": "Oh, my head! It's fine now. Roswaal healed me."
+  },
+  "19": {
+    "text": "Thank goodness."
+  },
+  "20": {
+    "text": "But however much you enjoyed the bath, dancing naked while you're still dripping wet was bound to end badly."
+  },
+  "21": {
+    "text": "Excuse me?"
+  },
+  "22": {
+    "text": "Put your clothes on straight after a bath and get into bed before you catch a chill. All right?"
+  },
+  "23": {
+    "text": "Huh? Wait, who was dancing naked?"
+  },
+  "24": {
+    "text": "Ha!"
+  },
+  "25": {
+    "text": "Oh, you! So that's what's going on!"
+  },
+  "26": {
+    "text": "Don't you “so that's what's going on” me! You're always messing around. You need to think about what you did."
+  },
+  "27": {
+    "text": "Aaaah! I've been framed!"
+  },
+  "28": {
+    "text": "Your behavior speaks for itself."
+  },
+  "29": {
+    "text": "Your behavior speaks for itself."
+  },
+  "30": {
+    "text": "Ha ha ha. It's so lively heeere."
+  },
+  "31": {
+    "text": "By the way, Ram, do you have any reason to visit the village soooon?"
+  },
+  "32": {
+    "text": "Hm? I was planning to go shopping today, actually."
+  },
+  "33": {
+    "text": "We've gone through rather more ingredients than expected these past few days.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "My fault",
+        "quote": "Urk... I-I'm sorry. That was me."
+      },
+      {
+        "i": 1,
+        "subject": "Shift the blame",
+        "quote": "What's that? Did a mouse get in here or something?"
+      }
+    ]
+  },
+  "34": {
+    "text": "I was going to have Barusu come along to carry the bags."
+  },
+  "35": {
+    "text": "Is that sooo? Perfect timing, then."
+  },
+  "36": {
+    "text": "I think I'll go with Subaru myseeelf."
+  },
+  "37": {
+    "text": "...What do you mean?"
+  },
+  "38": {
+    "text": "Just what I saaay. Subaru and I are going to the village to shop."
+  },
+  "39": {
+    "text": "There's no need to trouble you, Master Roswaal. We can do the shopping..."
+  },
+  "40": {
+    "text": "Oh, it's all riiight. Subaru and I talked a great deal last night, man to man."
+  },
+  "41": {
+    "text": "We decided we'd like to have more to do with the people here."
+  },
+  "42": {
+    "text": "But... Barusu hasn't said something rude, has he?"
+  },
+  "43": {
+    "text": "Nothing of the sooort. We're quite close now. Aren't we, Subaru?"
+  },
+  "44": {
+    "text": "You bet! Talking all night at the inn forged a bond even deeper than friendship!"
+  },
+  "45": {
+    "text": "Hee hee. Boys really do become friends fast."
+  },
+  "46": {
+    "text": "...If you say so, Master Roswaal, I have no objections. I leave Barusu in your care."
+  },
+  "47": {
+    "text": "That's settleeed, then. Subaru, shall we set out as soon as you're ready?"
+  },
+  "48": {
+    "text": "Yeah! Let's show the whole village how well we get along!"
+  },
+  "49": {
+    "text": "A lord who makes friends with the new hire? That's an instant popularity boost with the villagers!"
+  },
+  "50": {
+    "text": "I seee! That's one way of looking at it."
+  },
+  "51": {
+    "text": "...I'm worried."
+  },
+  "52": {
+    "text": "Roswaal and Subaru head to Arlam Village to shop and hear the locals out. Can they win their support?"
+  },
+  "53": {
+    "text": "—Arlam Village Square, Day"
+  },
+  "54": {
+    "text": "Oh, it's Lord Roswaal!"
+  },
+  "55": {
+    "text": "Hello, Lord Roswaal."
+  },
+  "56": {
+    "text": "Good daaay. Lovely weather, isn't it?"
+  },
+  "57": {
+    "text": "Shopping yourself, my lord?! You only had to ask, and we'd have brought it to the manor!"
+  },
+  "58": {
+    "text": "Seeing how the people live with my own eyes is part of a lord's jooob."
+  },
+  "59": {
+    "text": "Why, Lord Roswaal. It's been a while."
+  },
+  "60": {
+    "text": "This is Natsuki Subaru. He started working at the manor a few days ago."
+  },
+  "61": {
+    "text": "He'll be doing errands for me, so I hope you'll treat him weeell."
+  },
+  "62": {
+    "text": "Natsuki Subaru, servant extraordinaire! Nice to meet you!"
+  },
+  "63": {
+    "text": "Well, hello there!"
+  },
+  "64": {
+    "text": "Villagers of all ages welcomed Roswaal. The two finished their shopping and introduced Subaru to the chief."
+  },
+  "65": {
+    "text": "You've got quite a following here, Roswaal. A lot bigger than I expected."
+  },
+  "66": {
+    "text": "I came ready to bridge the gap between you and the villagers. They didn't need me at all."
+  },
+  "67": {
+    "text": "Ha ha ha. I owe it all to my magnetic personalitiiity."
+  },
+  "68": {
+    "text": "Honestly, I'm impressed. And here I was preaching to the choir about paying attention to the people."
+  },
+  "69": {
+    "text": "I don't know this business about choirs, but you needn't be discouraged."
+  },
+  "70": {
+    "text": "The main reason they give me such a warm welcome is that I'm their lord."
+  },
+  "71": {
+    "text": "That business about my personality was a joooke."
+  },
+  "72": {
+    "text": "If something disturbs the peace, those smiles will disappear, of course."
+  },
+  "73": {
+    "text": "That's when my conduct, and how well I understand the people, will really be put to the test."
+  },
+  "74": {
+    "text": "I get it. Still, things are fine now. That means you've been doing what a lord should do all along."
+  },
+  "75": {
+    "text": "If you're doing all that, nobody's going to object to you calling yourself a good lord."
+  },
+  "76": {
+    "text": "I'm proud to serve someone like that."
+  },
+  "77": {
+    "text": "That's quite enough praise for meee."
+  },
+  "78": {
+    "text": "My lord! Show us magic again!"
+  },
+  "79": {
+    "text": "The village children ran up to Subaru and Roswaal as they talked in the square."
+  },
+  "80": {
+    "text": "Oh, I don't think this crowd cares who's a lord and who isn't."
+  },
+  "81": {
+    "text": "True. This might be a tougher crowd than the ones we've met so faaaar."
+  },
+  "82": {
+    "text": "Magic! Magic!"
+  },
+  "83": {
+    "text": "Make the fireballs go round and round again!"
+  },
+  "84": {
+    "text": "I wanna fly!"
+  },
+  "85": {
+    "text": "Trust me, kid, don't ask to fly!"
+  },
+  "86": {
+    "text": "It's all right, Subaru. I tailor my magic to the person I'm using it ooon."
+  },
+  "87": {
+    "text": "You mean you could've made my flight gentler the whole time?!"
+  },
+  "88": {
+    "text": "We were in a hurry back then, you knooow."
+  },
+  "89": {
+    "text": "Now then, a little fireball juggling for you."
+  },
+  "90": {
+    "text": "Awesome!"
+  },
+  "91": {
+    "text": "Pretty!"
+  },
+  "92": {
+    "text": "Next, we'll fly! Up, up you gooo!"
+  },
+  "93": {
+    "text": "The children cheered as Roswaal lifted them into the air with wind magic."
+  },
+  "94": {
+    "text": "Damn, he won them over in one move! Being a mage is cheating!"
+  },
+  "95": {
+    "text": "Ha ha ha. Didn't you say you were good with children and old foooolks?"
+  },
+  "96": {
+    "text": "Damn it... That's one of the few things I've got going for me!"
+  },
+  "97": {
+    "text": "Look over here, kids! I take this ridged ten-yen coin and close my hand around it, like so..."
+  },
+  "98": {
+    "text": "Yeah, yeah, later!"
+  },
+  "99": {
+    "text": "We'll watch you later, promise!"
+  },
+  "100": {
+    "text": "My lord, you're amazing!"
+  },
+  "101": {
+    "text": "Oh, the humiliation...!"
+  },
+  "102": {
+    "text": "I'll give you credit for having the nerve to challenge the court's chief mage."
+  },
+  "103": {
+    "text": "I-I don't need a consolation prize!"
+  },
+  "104": {
+    "text": "All right, all right! We'll watch for a bit."
+  },
+  "105": {
+    "text": "Just a little bit."
+  },
+  "106": {
+    "text": "We'll give you credit for trying!"
+  },
+  "107": {
+    "text": "You're awfully cheeky with a grown-up you just met!"
+  },
+  "108": {
+    "text": "They were perfectly well behaved with meee."
+  },
+  "109": {
+    "text": "I saw that, thanks!"
+  },
+  "110": {
+    "text": "Just then, a girl with braids approached, carrying a puppy."
+  },
+  "111": {
+    "text": "Oh, what's up?"
+  },
+  "112": {
+    "text": "You want me, an expert in all things fluffy, to tell you how soft that puppy is, don't you?"
+  },
+  "113": {
+    "text": "The girl offered the puppy to Roswaal instead of Subaru."
+  },
+  "114": {
+    "text": "Well, well. You'd rather let me pet it than Subaruuu?"
+  },
+  "115": {
+    "text": "How could you—?!"
+  },
+  "116": {
+    "text": "Cheer up, Subaru!"
+  },
+  "117": {
+    "text": "We'll play with you!"
+  },
+  "118": {
+    "text": "It'd be too sad to leave you like this."
+  },
+  "119": {
+    "text": "You guys... Are you nice after all?!"
+  },
+  "120": {
+    "text": "Subaru got the children laughing and playing. Meanwhile, Roswaal stroked the puppy the girl held out."
+  },
+  "121": {
+    "text": "Whiiine..."
+  },
+  "122": {
+    "text": "What soft fur. She's used to people, too. How very aaadorable."
+  },
+  "123": {
+    "text": "Grrarf!"
+  },
+  "124": {
+    "text": "Without warning, the puppy bit Roswaal's hand."
+  },
+  "125": {
+    "text": "Oh, I-I'm so sorry...!"
+  },
+  "126": {
+    "text": "Hm? Something happen, Roswaal?"
+  },
+  "127": {
+    "text": "Oh, nothing for you to worry about, Subaru. Stay here and play with the children."
+  },
+  "128": {
+    "text": "...You there."
+  },
+  "129": {
+    "text": "You really shouldn't get up to such mischief where I can see youuu."
+  },
+  "130": {
+    "text": "Eek?!"
+  },
+  "131": {
+    "text": "The girl let go of the puppy and ran off with a little scream. The puppy bolted into the forest."
+  },
+  "132": {
+    "text": "...Hmm."
+  },
+  "133": {
+    "text": "Subaru, I have a little business in the forest. Would you watch the children until I get back?"
+  },
+  "134": {
+    "text": "Sure! I don't mind. Will you be long?"
+  },
+  "135": {
+    "text": "Nooo. I doubt it will take long at aaall."
+  },
+  "136": {
+    "text": "By Subaru's reckoning, Roswaal returned from the forest five minutes later."
+  },
+  "137": {
+    "text": "Sorry to keep you waaaiting, Subaru."
+  },
+  "138": {
+    "text": "Barely noticed. Playing with these kids made the time fly."
+  },
+  "139": {
+    "text": "Got you, Subaru!"
+  },
+  "140": {
+    "text": "Now you're it, Subaru!"
+  },
+  "141": {
+    "text": "Count to a hundred a hundred times!"
+  },
+  "142": {
+    "text": "Yeah, got it. Go on, scatter! So, all done with your errand, Roswaal?"
+  },
+  "143": {
+    "text": "Yes. No trouble at aaall."
+  },
+  "144": {
+    "text": "Cool. Can you wait while I play one more round of tag with them?"
+  },
+  "145": {
+    "text": "I'll catch them in no time."
+  },
+  "146": {
+    "text": "Subaru! Hurry up and count!"
+  },
+  "147": {
+    "text": "All right, all right! Oooone, twooo, threee, fooour..."
+  },
+  "148": {
+    "text": "...You didn't bring me here because you knew this would happen, did youuu?"
+  },
+  "149": {
+    "text": "Eleven, twelve... Hm? Did you say something?"
+  },
+  "150": {
+    "text": "Heh. Nothing at aaall."
+  },
+  "151": {
+    "text": "Roswaal looked up. Above Arlam Village, the sky was clear blue as far as he could see."
+  },
+  "152": {
+    "text": "I can't quite tell whether you're joking or being serious."
+  },
+  "153": {
+    "text": "Sorry. I was joking. It was my fault we wasted those ingredients."
+  },
+  "48550": {
+    "text": "E.M.T...!"
+  },
+  "12930": {
+    "text": "—"
+  },
+  "25347": {
+    "text": "—"
+  },
+  "16217": {
+    "text": "...Mm."
+  },
+  "64675": {
+    "text": "—"
+  }
+}

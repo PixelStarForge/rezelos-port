@@ -6,7 +6,7 @@ Usage:
 """
 import argparse, glob, json, os, re
 
-from translate_gemini import CACHE, GLOSSARY_PATH, PUBLIC, ensure_orig, write_json, JP_RE
+from translate_gemini import CACHE, GLOSSARY_PATH, PUBLIC, SECTION_END_SPEAKERS, ensure_orig, write_json, JP_RE
 
 
 def patch_prefabs():
@@ -171,7 +171,7 @@ def apply_scenarios(idx, spk_map, ch_filter):
                 sid = str(x['scenario_id'])
                 res = cached.get(sid, {})
                 ospk = x.get('msg_character', '')
-                if ospk == 'Complete':
+                if ospk in SECTION_END_SPEAKERS:
                     x['msg_character'] = ''
                 elif ospk:
                     x['msg_character'] = res.get('speaker_en') or spk_map.get(ospk) or ospk

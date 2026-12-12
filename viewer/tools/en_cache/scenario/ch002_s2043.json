@@ -1,0 +1,356 @@
+{
+  "1": {
+    "text": "—Fear gets the better of Subaru. When he comes down with a high fever, Ram and Rem nurse him..."
+  },
+  "2": {
+    "text": "—Emilia's Room — Day"
+  },
+  "3": {
+    "text": "Mm... Ah... Huh?"
+  },
+  "4": {
+    "text": "Oh, Subaru! You're awake!"
+  },
+  "5": {
+    "text": "Emilia? Where are we...?"
+  },
+  "6": {
+    "text": "No, that's right... Emilia was hiding me in her room, and then..."
+  },
+  "7": {
+    "text": "My whole body felt heavy, and I got chills..."
+  },
+  "8": {
+    "text": "That's right. You came down with a fever, Subaru."
+  },
+  "9": {
+    "text": "Is that what happened...? I think I remember a little."
+  },
+  "10": {
+    "text": "What's wrong? Why are you staring at your hands?"
+  },
+  "11": {
+    "text": "Oh, just..."
+  },
+  "12": {
+    "text": "(It felt like someone was holding my hand when I was having that nightmare...)",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask straight out",
+        "quote": "Emilia-tan, were you holding my hand just now?"
+      },
+      {
+        "i": 1,
+        "subject": "Beat around the bush",
+        "quote": "Uh, my hand feels a little odd. Like there's still some warmth there or something?"
+      }
+    ]
+  },
+  "13": {
+    "text": "Your hand? No, I didn't hold it..."
+  },
+  "14": {
+    "text": "What made you think I did?"
+  },
+  "15": {
+    "text": "It might've just been my imagination. It just felt that way..."
+  },
+  "16": {
+    "text": "Oh! Um, well, I'm pretty sure nothing like that happened."
+  },
+  "17": {
+    "text": "—? Are you hiding something, Emilia-tan?"
+  },
+  "18": {
+    "text": "Well, I'm not hiding anything, but it's hard to say this to you, Subaru..."
+  },
+  "19": {
+    "text": "Hard to say to me? You mean... Oh."
+  },
+  "20": {
+    "text": "(If I was down with a fever and having nightmares, someone was looking after me. And if it wasn't Emilia...)"
+  },
+  "21": {
+    "text": "Emilia... Were Ram and Rem here, by any chance?"
+  },
+  "22": {
+    "text": "They were, weren't they?"
+  },
+  "23": {
+    "text": "O-Of course they weren't. I was the one nursing you. I did everything I could..."
+  },
+  "24": {
+    "text": "Sensing Subaru's fear, Emilia does her best to cover it up for him."
+  },
+  "25": {
+    "text": "It's a terrible lie. She's so honest it's hard to imagine her running for the throne."
+  },
+  "26": {
+    "text": "And yet—"
+  },
+  "27": {
+    "text": "N-Ngh...!"
+  },
+  "28": {
+    "text": "At the thought of Ram and Rem being here, Subaru's heart seizes. He goes pale and breaks into a cold sweat."
+  },
+  "29": {
+    "text": "S-Subaru... I'm sorry. I shouldn't have let them..."
+  },
+  "30": {
+    "text": "N-No. You didn't do anything wrong. I got sick. You've already done so much for me."
+  },
+  "31": {
+    "text": "(At least I'm alive. They didn't just strike me down...)"
+  },
+  "32": {
+    "text": "(Emilia may have asked them to nurse me, but even if that's what happened...)"
+  },
+  "33": {
+    "text": "That feeling of a hand in mine... Was it just a fever dream I wanted to believe?"
+  },
+  "34": {
+    "text": "Subaru, are you all right?"
+  },
+  "35": {
+    "text": "Hmm... More or less, I think."
+  },
+  "36": {
+    "text": "I see... Oh, are you hungry, Subaru? I'll ask for something easy to digest."
+  },
+  "37": {
+    "text": "Huh? Oh, come to think of it, I might be a little hungry."
+  },
+  "38": {
+    "text": "All right, wait here."
+  },
+  "39": {
+    "text": "Thanks for waiting, Subaru."
+  },
+  "40": {
+    "text": "Oh, thank you. ...Wait, huh?"
+  },
+  "41": {
+    "text": "What's the matter?"
+  },
+  "42": {
+    "text": "Well, I can't get the spoon to..."
+  },
+  "43": {
+    "text": "Damn it... Come on, go!"
+  },
+  "44": {
+    "text": "That's odd. My hand's got no strength..."
+  },
+  "45": {
+    "text": "You're just getting over a fever. Don't push yourself."
+  },
+  "46": {
+    "text": "Ugh, how embarrassing."
+  },
+  "47": {
+    "text": "Here, let me. Now, say ahh."
+  },
+  "48": {
+    "text": "Huh?"
+  },
+  "49": {
+    "text": "Is something wrong? You're making a funny face."
+  },
+  "50": {
+    "text": "I was born with a funny face... Wait, wait, wait! What are you doing, Emilia-tan?"
+  },
+  "51": {
+    "text": "What am I doing? I'm trying to feed you."
+  },
+  "52": {
+    "text": "I can see that!"
+  },
+  "53": {
+    "text": "It's the way you're doing it that's a problem."
+  },
+  "54": {
+    "text": "Here, say ahh."
+  },
+  "55": {
+    "text": "You don't even hesitate! Shouldn't you be blushing first or something? Isn't that part of how this works?"
+  },
+  "56": {
+    "text": "I don't know what you're getting at. You're sick, so try not to think about silly things."
+  },
+  "57": {
+    "text": "There you go. Open wide now, okay? Say ahh."
+  },
+  "58": {
+    "text": "A-All right...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Open wide",
+        "quote": "Aah!"
+      },
+      {
+        "i": 1,
+        "subject": "Hesitate",
+        "quote": "A-Aah..."
+      }
+    ]
+  },
+  "59": {
+    "text": "Here you go."
+  },
+  "60": {
+    "text": "Ahh."
+  },
+  "61": {
+    "text": "Oh, come on. Open your mouth!"
+  },
+  "62": {
+    "text": "Ahh."
+  },
+  "63": {
+    "text": "Mmph... Munch, munch..."
+  },
+  "64": {
+    "text": "Is it good?"
+  },
+  "65": {
+    "text": "...I-It's good."
+  },
+  "66": {
+    "text": "Oh, I'm glad! There's lots more, so eat up, all right?"
+  },
+  "67": {
+    "text": "Then again, you've been sick. Eating too much at once might be hard on your stomach."
+  },
+  "68": {
+    "text": "Oh, sorry. Here, say ahh."
+  },
+  "69": {
+    "text": "Emilia-tan, can I ask you something?"
+  },
+  "70": {
+    "text": "Oh? What is it?"
+  },
+  "71": {
+    "text": "Why are you doing all this for me?"
+  },
+  "72": {
+    "text": "I mean, anyone could tell I'm suspicious. It doesn't take much thought."
+  },
+  "73": {
+    "text": "So why would you go so far for a guy like me, Emilia-tan?"
+  },
+  "74": {
+    "text": "Hmm... I don't know what to say when you ask me why."
+  },
+  "75": {
+    "text": "You saved me, Subaru, and now you're in reeeally big trouble..."
+  },
+  "76": {
+    "text": "No, that's not quite it. I don't know how to put it."
+  },
+  "77": {
+    "text": "You're hurting, Subaru. If there's something I can do to help, I want to do it."
+  },
+  "78": {
+    "text": "Is that... strange?"
+  },
+  "79": {
+    "text": "Subaru?"
+  },
+  "80": {
+    "text": "...Uh, y-yeah. Sorry, it's nothing. No, it's not nothing. It's the opposite."
+  },
+  "81": {
+    "text": "Honestly, which is it?"
+  },
+  "82": {
+    "text": "Haha, sorry. Sorry."
+  },
+  "83": {
+    "text": "(...Yeah. That's right.)"
+  },
+  "84": {
+    "text": "(That's just how she is. No matter how many times I start over...)"
+  },
+  "85": {
+    "text": "Emilia-tan... Thank you."
+  },
+  "86": {
+    "text": "You're welcome... Huh? What was that thanks for?"
+  },
+  "87": {
+    "text": "For feeding me, for starters?"
+  },
+  "88": {
+    "text": "Hehe, it wasn't much. But hearing someone say thank you makes me reeeally happy."
+  },
+  "89": {
+    "text": "I said it because I meant it."
+  },
+  "90": {
+    "text": "Yaaawn... Getting a little sleepy..."
+  },
+  "91": {
+    "text": "Then take your time and get some rest. You ought to stay in bed a little longer."
+  },
+  "92": {
+    "text": "Y-Yeah. Though I feel like talking a little longer."
+  },
+  "93": {
+    "text": "We can always talk later, as soon as you're feeling better."
+  },
+  "94": {
+    "text": "You're right."
+  },
+  "95": {
+    "text": "Yes. So get some rest. When you wake up, I'd like to see you feeling better again, all right?"
+  },
+  "96": {
+    "text": "All... right."
+  },
+  "97": {
+    "text": "Goodnight, Subaru."
+  },
+  "98": {
+    "text": "(Yeah... Just a little longer. If we can get through that long without anything happening...)"
+  },
+  "99": {
+    "text": "(That's all I ask. Please, if there's a god out there somewhere...)"
+  },
+  "100": {
+    "text": "(Let Emilia and me...)"
+  },
+  "101": {
+    "text": "...Stay like this, in peace."
+  },
+  "102": {
+    "text": "Are your hands going numb? Oh no! Let me see!"
+  },
+  "103": {
+    "text": "No, no, no! That's not what I meant!"
+  },
+  "104": {
+    "text": "I thought somebody had been holding my hand. I wondered if it was you, Emilia-tan."
+  },
+  "105": {
+    "text": "Oh, that's all it was. I got a reeeally big fright, you know."
+  },
+  "106": {
+    "text": "But it wasn't me... Ah! Um, I didn't mean that..."
+  },
+  "32544": {
+    "text": "——"
+  },
+  "23479": {
+    "text": "—!"
+  },
+  "79659": {
+    "text": "——"
+  },
+  "79973": {
+    "text": "——."
+  }
+}

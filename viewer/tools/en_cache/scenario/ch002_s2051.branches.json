@@ -1,0 +1,22 @@
+{
+  "8:b0:subject": "Hesitate",
+  "8:b0:quote": "Ah, um...",
+  "8:b1:subject": "Go for it",
+  "8:b1:quote": "Mind if I borrow this...?",
+  "18:b0:subject": "Be sincere",
+  "18:b0:quote": "My head was a mess a minute ago, but one look at you blew it all away, Emilia-tan.",
+  "18:b1:subject": "Goof around",
+  "18:b1:quote": "My energy's back at full! Turns out Emilia-tan's the miracle cure for my heart!",
+  "48:b0:subject": "Be amazed",
+  "48:b0:quote": "Seriously?! You mean I can use magic too?!",
+  "48:b1:subject": "Get hyped",
+  "48:b1:quote": "It's finally happening! This is what I've been waiting for!",
+  "65:b0:subject": "See the downside",
+  "65:b0:quote": "A smokescreen...? That's kind of underwhelming.",
+  "65:b1:subject": "See the upside",
+  "65:b1:quote": "A smokescreen... So it all depends on how I use it.",
+  "128:b0:subject": "Research it yourself",
+  "128:b0:quote": "Should I look into it myself? There were all kinds of books in the Forbidden Library.",
+  "128:b1:subject": "Ask someone",
+  "128:b1:quote": "Maybe I'll just have to ask somebody. The question is who."
+}

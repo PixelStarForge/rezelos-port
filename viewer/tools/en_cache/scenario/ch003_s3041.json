@@ -1,0 +1,578 @@
+{
+  "1": {
+    "text": "The massacre comes without warning. Before Subaru can make sense of it, his fourth loop begins."
+  },
+  "2": {
+    "text": "—Gilmore Prison Visiting Room, Day"
+  },
+  "3": {
+    "text": "—I was so, so surprised when I heard you'd been arrested out of nowhere."
+  },
+  "4": {
+    "text": "I don't care what anyone says. I know you'd never do something like this!"
+  },
+  "5": {
+    "text": "He's back. The thought hits him. His mind goes blank, then memories snap back: who he is, how he died."
+  },
+  "6": {
+    "text": "The bolt struck between his eyebrows. He was dead before the pain even registered. He knows that now, too."
+  },
+  "7": {
+    "text": "Subaru...?"
+  },
+  "8": {
+    "text": "What's wrong? Does your head hurt?"
+  },
+  "9": {
+    "text": "Their voices don't reach him. It's as if everything's spilling out through the hole between his eyes."
+  },
+  "10": {
+    "text": "Only the anger keeps rising, until it takes hold of Natsuki Subaru."
+  },
+  "11": {
+    "text": "Damn... it! What the hell was that?! Those bastards...!"
+  },
+  "12": {
+    "text": "His anger spills out as he remembers. Only then does he notice the worry on the two faces across from him."
+  },
+  "13": {
+    "text": "I'm sorry, Subaru. Did I say something wrong?"
+  },
+  "14": {
+    "text": "Ah..."
+  },
+  "15": {
+    "text": "No, no, that's not it... I'm not angry with you, Emilia-tan. It's somebody else..."
+  },
+  "16": {
+    "text": "Somebody else? Something has happened in here, hasn't it?"
+  },
+  "17": {
+    "text": "—Sorry. Give me a minute. I need to get my thoughts straight..."
+  },
+  "18": {
+    "text": "He keeps them waiting while he thinks. His death is all he can see, and the awful night that led up to it."
+  },
+  "19": {
+    "text": "Gyaaaaaaagh!"
+  },
+  "20": {
+    "text": "S-Stop! Stop it—!"
+  },
+  "21": {
+    "text": "(I thought I was their target. I wasn't completely wrong. The warden and the guard did come for me.)"
+  },
+  "22": {
+    "text": "(But that wasn't all. Those screams I heard weren't an act. They weren't just meant to scare me.)"
+  },
+  "23": {
+    "text": "(They were killing the inmates. Every last one of them!)"
+  },
+  "24": {
+    "text": "(Why the hell did that happen?! I don't understand any of it. Any of it!)"
+  },
+  "25": {
+    "text": "(One thing I do know. I can't fix this from inside these walls!)"
+  },
+  "26": {
+    "text": "—Sorry to keep you waiting. There's something I need to ask you both. Will you hear me out?"
+  },
+  "27": {
+    "text": "—So that's what happened. Whoever wanted that moderate noble out of the way framed Otto and me."
+  },
+  "28": {
+    "text": "That's awful..."
+  },
+  "29": {
+    "text": "And they know someone at the prison, so they're cheating to try to stomp you and Otto flat..."
+  },
+  "30": {
+    "text": "You make it sound a little cuter than it is, but yeah, that's about it."
+  },
+  "31": {
+    "text": "Count Keol was a major conservative figure. His death must benefit a lot of people. We could find a lead..."
+  },
+  "32": {
+    "text": "Right! Please look into it. If Roswaal can stop whoever's willing to pull something this crazy..."
+  },
+  "33": {
+    "text": "Then you'll get out, and everyone will be happy!"
+  },
+  "34": {
+    "text": "Exactly."
+  },
+  "35": {
+    "text": "It's a grave responsibility, but... I'll do my very best."
+  },
+  "36": {
+    "text": "Yeah, I'm counting on you both. I'll do everything I can in here to stay alive."
+  },
+  "37": {
+    "text": "Subaru asks Emilia and Rem to find the real killer. He gathers every piece of information that might keep him alive."
+  },
+  "38": {
+    "text": "—Gilmore Prison Hallway, Day"
+  },
+  "39": {
+    "text": "All right. I've asked them to look for the real killer, but..."
+  },
+  "40": {
+    "text": "How far can they narrow it down on that alone?"
+  },
+  "41": {
+    "text": "Even if they find the right person, someone with that kind of power won't be easy to catch..."
+  },
+  "42": {
+    "text": "If we take too long, the massacre's gonna start all over again..."
+  },
+  "43": {
+    "text": "If things go the same way, I've got six days, including today. What can I do in six days...?"
+  },
+  "44": {
+    "text": "—Break out, huh?"
+  },
+  "45": {
+    "text": "...That's all I've got. If I stay here, they'll kill me. I've gotta get out."
+  },
+  "46": {
+    "text": "I never thought I'd land in prison in another world and have to plan my own jailbreak..."
+  },
+  "47": {
+    "text": "Life sure throws you some curveballs. Great, I'm planning a jailbreak. How the hell do I actually do it...?"
+  },
+  "48": {
+    "text": "I'd better talk it over with somebody.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask friends",
+        "quote": "It's gotta be Otto or Ricardo and his crew."
+      },
+      {
+        "i": 1,
+        "subject": "Ask the Cell Boss",
+        "quote": "What about the old guy? He stood up for me last time, right at the end..."
+      }
+    ]
+  },
+  "49": {
+    "text": "Yeah. The first person I'd ask would be..."
+  },
+  "50": {
+    "text": "Who will Subaru talk to first about escaping, Otto or Ricardo's group?"
+  },
+  "51": {
+    "text": "—Gilmore Prison Hallway, Day"
+  },
+  "52": {
+    "text": "Okay, which one of them should I bring up the escape with first?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Otto",
+        "quote": "Otto's probably the guy to ask if I need a crafty plan."
+      },
+      {
+        "i": 1,
+        "subject": "Ricardo's group",
+        "quote": "Ricardo and his crew are the ones I'd want at my back for this."
+      }
+    ]
+  },
+  "53": {
+    "text": "All right, I'll start with Otto."
+  },
+  "54": {
+    "text": "Subaru goes to find Otto and tell him about the escape."
+  },
+  "55": {
+    "text": "—Gilmore Prison Yard, Day"
+  },
+  "56": {
+    "text": "Otto, got a minute? I've got something important to tell you."
+  },
+  "57": {
+    "text": "Oh, Mr. Natsuki? Yes, but we're supposed to be working."
+  },
+  "58": {
+    "text": "I know. We'll talk while we work."
+  },
+  "59": {
+    "text": "All right. What is it? What's so important?"
+  },
+  "60": {
+    "text": "I'll get right to the point. Otto, let's break out."
+  },
+  "61": {
+    "text": "A jailbreak. We're getting out of here."
+  },
+  "62": {
+    "text": "A-A jailbreak?!"
+  },
+  "63": {
+    "text": "Idiot, not so loud! Keep your voice down!"
+  },
+  "64": {
+    "text": "S-Sorry! Anyone would raise their voice if you sprang that on them!"
+  },
+  "65": {
+    "text": "You said we'd wait for Margrave Mathers to do something. Why the sudden change?"
+  },
+  "66": {
+    "text": "Well, that body we found? Apparently it was a nobleman, Count Keol."
+  },
+  "67": {
+    "text": "Apparently? Mr. Natsuki, they told us the victim's name at that appalling excuse for a hearing.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Explain yourself",
+        "quote": "It all happened so fast, I barely had time to take any of it in..."
+      },
+      {
+        "i": 1,
+        "subject": "Praise Otto",
+        "quote": "That's Otto for you... You were actually paying attention."
+      }
+    ]
+  },
+  "68": {
+    "text": "I understand why you might've missed it, though."
+  },
+  "69": {
+    "text": "Can we get back to the point?"
+  },
+  "70": {
+    "text": "You strike me as the type to sign a contract without reading it, Mr. Natsuki..."
+  },
+  "71": {
+    "text": "Can we get back to the point?"
+  },
+  "72": {
+    "text": "Ah, yes. We were talking about Count Keol, weren't we?"
+  },
+  "73": {
+    "text": "He had a reputation for being decent, but he had a lot of enemies..."
+  },
+  "74": {
+    "text": "We've been dragged right into a political fight, haven't we?"
+  },
+  "75": {
+    "text": "You'd figured that out already...? Maybe I'm just really out of the loop..."
+  },
+  "76": {
+    "text": "Anyway, we're dealing with somebody powerful. We're stuck in prison, so there's barely anything we can do!"
+  },
+  "77": {
+    "text": "And it looks like they're getting the guards to shut us up for good..."
+  },
+  "78": {
+    "text": "Sh-Shut us up for good?!"
+  },
+  "79": {
+    "text": "Come on, you don't have to scream every time! Keep your voice down!"
+  },
+  "80": {
+    "text": "S-Sorry. I'm having trouble staying calm."
+  },
+  "81": {
+    "text": "Still, permanently silencing us? Surely they wouldn't..."
+  },
+  "82": {
+    "text": "I heard it from one of the maids at the manor. Something's going on."
+  },
+  "83": {
+    "text": "I see. Then you've got a reliable source."
+  },
+  "84": {
+    "text": "...In that case, we can't afford to sit back. This is no laughing matter."
+  },
+  "85": {
+    "text": "Yeah, nothing funny about it. I think breaking out is our only chance of staying alive..."
+  },
+  "86": {
+    "text": "And that's why you came to me?"
+  },
+  "87": {
+    "text": "You talked to a rat before, right, Otto?"
+  },
+  "88": {
+    "text": "I thought maybe you could ask it if there's a place we could break out."
+  },
+  "89": {
+    "text": "Well... It might be possible."
+  },
+  "90": {
+    "text": "If there's a chance, please do it. We don't have much time. We need to move as soon as we can."
+  },
+  "91": {
+    "text": "...It's a big request, but it's coming from you, Mr. Natsuki."
+  },
+  "92": {
+    "text": "And we're certainly in a tight spot."
+  },
+  "93": {
+    "text": "All right. Leave it to me."
+  },
+  "94": {
+    "text": "Otto... I knew you'd say that!"
+  },
+  "95": {
+    "text": "Honestly, there's never a dull moment with you, Mr. Natsuki."
+  },
+  "96": {
+    "text": "Whoa, you sound like one of the big players. I'm starting to think you're a pretty reliable guy."
+  },
+  "97": {
+    "text": "Couldn't you at least just call me reliable? What's with the \"starting to think\"?!"
+  },
+  "98": {
+    "text": "All right, I'd better start with Ricardo and his crew."
+  },
+  "99": {
+    "text": "Subaru goes to find Ricardo and tell him about the escape."
+  },
+  "100": {
+    "text": "—Gilmore Prison Yard, Day"
+  },
+  "101": {
+    "text": "Ricardo, there's something I need you to hear. It's really important."
+  },
+  "102": {
+    "text": "Oh, it's you, lad. Go on. Keep your hands moving, though. No sense attracting trouble."
+  },
+  "103": {
+    "text": "I know. I can't look at you while we do this, but listen close."
+  },
+  "104": {
+    "text": "So? What've you got to say?"
+  },
+  "105": {
+    "text": "At this rate, we're in serious trouble."
+  },
+  "106": {
+    "text": "And we're almost out of time."
+  },
+  "107": {
+    "text": "Sounds pretty serious, lad. Go on."
+  },
+  "108": {
+    "text": "I want your help breaking out."
+  },
+  "109": {
+    "text": "Oh, a jailbreak, eh?"
+  },
+  "110": {
+    "text": "You're not surprised... I kinda braced myself for you to yell loud enough for the whole yard to hear."
+  },
+  "111": {
+    "text": "Gah ha ha! I could tell something like that was coming just from looking at you, lad!"
+  },
+  "112": {
+    "text": "Too loud, too loud!"
+  },
+  "113": {
+    "text": "Oh, sorry, sorry! Anyway, tell me the whole story."
+  },
+  "114": {
+    "text": "I can't help if I don't know what's going on."
+  },
+  "115": {
+    "text": "Ricardo... You're a lifesaver."
+  },
+  "116": {
+    "text": "Where do I start...? Right. Have you heard of somebody called Count Keol?"
+  },
+  "117": {
+    "text": "Count Keol? Hmm. Sounds familiar, but I can't quite place it..."
+  },
+  "118": {
+    "text": "He's the nobleman Otto and I were supposed to have killed."
+  },
+  "119": {
+    "text": "Oh, that's right! I think the young miss said something about that."
+  },
+  "120": {
+    "text": "Anastasia's looking into it for us? That's good to hear..."
+  },
+  "121": {
+    "text": "So do you have any idea who really framed you lads?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Give the gist",
+        "quote": "Well, I've got a decent idea of what happened."
+      },
+      {
+        "i": 1,
+        "subject": "Stick to facts",
+        "quote": "No, I can't say anything for sure yet."
+      }
+    ]
+  },
+  "122": {
+    "text": "But as long as we're stuck in this prison, we can barely do a thing."
+  },
+  "123": {
+    "text": "I see. You wouldn't be talking about breaking out if that were all, though."
+  },
+  "124": {
+    "text": "The one who put you lads in here isn't going to let you sit out your sentence in peace, right?"
+  },
+  "125": {
+    "text": "So getting out is your only way to get away from them, am I right?"
+  },
+  "126": {
+    "text": "Yeah, exactly! Thanks for catching on so quick!"
+  },
+  "127": {
+    "text": "Right then. If that's how it is, count me in!"
+  },
+  "128": {
+    "text": "I owe you one. We can't do a thing until we get some people on our side!"
+  },
+  "129": {
+    "text": "Any thoughts on who killed Count Keol while we're at it? I think there might be a link to the prison."
+  },
+  "130": {
+    "text": "I figured you might've heard something while you were with Anastasia..."
+  },
+  "131": {
+    "text": "Sorry, lad. Ears this big, and somehow none of that political talk makes it to my brain!"
+  },
+  "132": {
+    "text": "I see... Well, I'm one to talk..."
+  },
+  "133": {
+    "text": "So ask the young miss about it."
+  },
+  "134": {
+    "text": "Well, yeah, having Anastasia herself tell me would be great. But how am I supposed to do that?"
+  },
+  "135": {
+    "text": "I'll bring it up when she visits tomorrow."
+  },
+  "136": {
+    "text": "She smelled a rat and was looking into it herself. She might know something."
+  },
+  "137": {
+    "text": "Really? That'd be a huge help. Please ask her!"
+  },
+  "138": {
+    "text": "Sure, sure. I'll leave the thinking to you lads, though."
+  },
+  "139": {
+    "text": "Any time you need muscle, just say the word!"
+  },
+  "140": {
+    "text": "Yeah, I'm counting on you, Ricardo!"
+  },
+  "142": {
+    "text": "He's no villain, that's for sure. Sounds like he's been inside a while, so he might know something useful."
+  },
+  "143": {
+    "text": "I wish I knew a little more. It's hard to find anything out stuck inside this place."
+  },
+  "144": {
+    "text": "Subaru decides to speak to the Cell Boss first about escaping and looks for a chance to ask him."
+  },
+  "145": {
+    "text": "—Gilmore Prison Yard, Day"
+  },
+  "146": {
+    "text": "And the look on his face when it happened..."
+  },
+  "147": {
+    "text": "H-Hey, watch what you're telling the boss!"
+  },
+  "148": {
+    "text": "It's fine. So, how'd it go when you told her how you felt?"
+  },
+  "149": {
+    "text": "W-Well, I—"
+  },
+  "150": {
+    "text": "...No good. He's always surrounded. I can't bring up breaking out with all those people there."
+  },
+  "151": {
+    "text": "I'll wait till tonight, then feel him out when it's just the two of us."
+  },
+  "152": {
+    "text": "—Subaru's Cell, Night"
+  },
+  "153": {
+    "text": "An escape?"
+  },
+  "154": {
+    "text": "Yeah. Has anyone tried it before? It's a prison, so you'd think there'd be an escape or two, right?"
+  },
+  "155": {
+    "text": "...What're you planning to do with that information?"
+  },
+  "156": {
+    "text": "Just curious. A little small talk about the prison we've been thrown in. Nothing wrong with that."
+  },
+  "157": {
+    "text": "(That sounds pretty weak. But I can't just come out and say, \"Let's break out!\")"
+  },
+  "158": {
+    "text": "(If I get on his bad side and he tells the guards, I'm in trouble. Better be careful with him too...)"
+  },
+  "159": {
+    "text": "...People have planned escapes before. Nobody's made it."
+  },
+  "160": {
+    "text": "—! Really?"
+  },
+  "161": {
+    "text": "This is Gilmore Prison, the choicest piece of hell a criminal can land in. Getting out is wishful thinking."
+  },
+  "162": {
+    "text": "Now forget that stupid idea. I'm the Cell Boss. I don't go easy on anyone who disturbs the order in here."
+  },
+  "163": {
+    "text": "Urgh..."
+  },
+  "164": {
+    "text": "Understood?"
+  },
+  "165": {
+    "text": "...I don't know what you're on about. I just wanted something to talk about."
+  },
+  "166": {
+    "text": "Hmph... Get some sleep already. We've got work tomorrow."
+  },
+  "167": {
+    "text": "(He saw right through me... But he didn't run straight to the guards. He's not on their side, then.)"
+  },
+  "168": {
+    "text": "He said something strange to the warden right before he died last time. I want to know what he meant, but..."
+  },
+  "169": {
+    "text": "I'm not ready yet. In that case..."
+  },
+  "170": {
+    "text": "Bring back something I can use. I'm counting on you, Sister..."
+  },
+  "25594": {
+    "text": "—Ah."
+  },
+  "57031": {
+    "text": "—!"
+  },
+  "27198": {
+    "text": "——."
+  },
+  "84070": {
+    "text": "...What?"
+  },
+  "86938": {
+    "text": "—Hm?"
+  },
+  "38268": {
+    "text": "——."
+  },
+  "68145": {
+    "text": "——."
+  }
+}

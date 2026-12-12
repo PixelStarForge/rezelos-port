@@ -1,0 +1,740 @@
+{
+  "1": {
+    "text": "Subaru dies in solitary on the seventh night. When he comes to, he's back in the visiting room."
+  },
+  "2": {
+    "text": "—Gilmore Prison Visiting Room, Day"
+  },
+  "3": {
+    "text": "—I was so, so surprised when I heard you'd been arrested out of nowhere."
+  },
+  "4": {
+    "text": "I don't care what anyone says. I know you'd never do something like this!"
+  },
+  "5": {
+    "text": "—Ah."
+  },
+  "6": {
+    "text": "...Subaru?"
+  },
+  "7": {
+    "text": "He pats his face and touches his neck. The collar is there, cold against his fingers."
+  },
+  "8": {
+    "text": "The pain comes back to him. The terrible numbness, the fear of feeling his life crushed out of him."
+  },
+  "9": {
+    "text": "Urgh...! Bleurgh...!"
+  },
+  "10": {
+    "text": "Subaru?! S-Something's wrong!"
+  },
+  "11": {
+    "text": "Subaru! Somebody, please! Come help Subaru!"
+  },
+  "12": {
+    "text": "For goodness' sake! If you make a mess of the visiting room again, you're banned from visits!"
+  },
+  "13": {
+    "text": "H-Hmph! Do you hear me? There won't be a next time!"
+  },
+  "14": {
+    "text": "...Y-Yeah, I understand. Sorry for the trouble..."
+  },
+  "15": {
+    "text": "You say that, but are you really all right, Subaru?"
+  },
+  "16": {
+    "text": "...Yeah, I'm fine. I'm fine. Just got a little dizzy when I stood up."
+  },
+  "17": {
+    "text": "But you were sitting down..."
+  },
+  "18": {
+    "text": "It's a figure of speech, you know? Ha ha, ha ha ha..."
+  },
+  "19": {
+    "text": "As he keeps talking, it slowly sinks in. He's used Return by Death."
+  },
+  "20": {
+    "text": "(This is how the conversation went when Emilia and Rem first came to visit...)"
+  },
+  "21": {
+    "text": "(I died again... And now I'm back here...)"
+  },
+  "22": {
+    "text": "(I was in solitary. I heard a commotion in the middle of the night, then the collar went off...)"
+  },
+  "23": {
+    "text": "(Was somebody watching me through the window in the door?)"
+  },
+  "24": {
+    "text": "Who was that...?"
+  },
+  "25": {
+    "text": "(There's no way it was an accident. Someone used the collar to kill me...)"
+  },
+  "26": {
+    "text": "(Who'd do that? What could I have done to make someone hate me that much?)"
+  },
+  "27": {
+    "text": "Damn it, I can't think straight..."
+  },
+  "28": {
+    "text": "You're having a really rough time, aren't you? Subaru, is there anything we can do?"
+  },
+  "29": {
+    "text": "Rem will visit every day! But that doesn't feel like enough..."
+  },
+  "30": {
+    "text": "Yeah, it means a lot that you both care. ...Right now, I just want to get out of here."
+  },
+  "31": {
+    "text": "I'm innocent. Someone framed me, and I want to prove it!"
+  },
+  "32": {
+    "text": "Please, get me out of here as soon as you can!"
+  },
+  "33": {
+    "text": "Subaru... Yes, I know. You would never do something like that."
+  },
+  "34": {
+    "text": "Master Roswaal is already working to get the case reopened. Please give us just a little longer."
+  },
+  "35": {
+    "text": "Yeah, I'm counting on you! I can't let it end in a place like this!"
+  },
+  "36": {
+    "text": "After using Return by Death, Subaru starts looking into what killed him."
+  },
+  "37": {
+    "text": "—Gilmore Prison Hallway, Day"
+  },
+  "38": {
+    "text": "Okay, I've got two problems to deal with right now.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Why kill me?",
+        "quote": "Why did they kill me...?"
+      },
+      {
+        "i": 1,
+        "subject": "Who's the killer?",
+        "quote": "Who even killed me in the first place...?"
+      }
+    ]
+  },
+  "39": {
+    "text": "For one, I can't figure out why anyone would wanna kill me when I'm already in prison."
+  },
+  "40": {
+    "text": "Then there's who killed me. Does anyone even gain anything from my death?"
+  },
+  "41": {
+    "text": "It's gotta be a huge risk either way. Killing someone in a place with nowhere to run..."
+  },
+  "42": {
+    "text": "Hmm..."
+  },
+  "43": {
+    "text": "Time for work, huh? I'm really not feeling it right now, but I can't exactly skip it..."
+  },
+  "44": {
+    "text": "—Gilmore Prison Yard, Day"
+  },
+  "45": {
+    "text": "Not long till your break! Keep at it right to the end!"
+  },
+  "46": {
+    "text": "The good old paint-the-wall routine...!"
+  },
+  "47": {
+    "text": "All that work got reset, and now I have to start over. This sucks...!"
+  },
+  "48": {
+    "text": "Feels like I'm stacking stones in hell just to watch them get knocked down again."
+  },
+  "49": {
+    "text": "Seriously, how did it come to this...?!"
+  },
+  "50": {
+    "text": "Come to think of it, I was framed in the first place..."
+  },
+  "51": {
+    "text": "I shouldn't even be here. Someone's already getting something out of having me locked up..."
+  },
+  "52": {
+    "text": "So there is a reason someone might want me dead..."
+  },
+  "53": {
+    "text": "Then the one who wants me dead is..."
+  },
+  "54": {
+    "text": "Prisoner No. 459! What are you daydreaming for? Do you want to work through your break?!"
+  },
+  "55": {
+    "text": "Crap! Back to work, sir!"
+  },
+  "56": {
+    "text": "Phew... Finally, break time. Man, I'm beat..."
+  },
+  "57": {
+    "text": "I'd love to rest, but I've got too much on my mind..."
+  },
+  "58": {
+    "text": "There's only so much time before break ends. How do I make it count?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Find a friend",
+        "quote": "I'm getting nowhere on my own. Maybe I should talk to Otto or Ricardo and the others."
+      },
+      {
+        "i": 1,
+        "subject": "Stay put",
+        "quote": "No, I need to sit tight and get my thoughts in order."
+      }
+    ]
+  },
+  "59": {
+    "text": "Right... Nothing's gonna happen if I just sit here. Get moving, Natsuki Subaru!"
+  },
+  "60": {
+    "text": "Subaru decides to gather information. Where will he go?"
+  },
+  "61": {
+    "text": "—Gilmore Prison Yard, Day"
+  },
+  "62": {
+    "text": "Okay, so who do I talk to? Otto and Ricardo's group are working pretty far apart today."
+  },
+  "63": {
+    "text": "I've only got time to see one of them. Who'd be the best person to turn to right now...?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Otto",
+        "quote": "Otto, I guess... He got dragged into this too. Maybe he noticed something."
+      },
+      {
+        "i": 1,
+        "subject": "Ricardo's group",
+        "quote": "Ricardo and his crew, I guess... When push comes to shove, I could use some muscle."
+      }
+    ]
+  },
+  "64": {
+    "text": "A merchant's quick thinking could come in handy. I think he said he was painting the west wall today."
+  },
+  "65": {
+    "text": "Subaru heads to the west wall to ask Otto for help."
+  },
+  "66": {
+    "text": "—Gilmore Prison Yard, Day"
+  },
+  "67": {
+    "text": "Um, Otto should be somewhere around here..."
+  },
+  "68": {
+    "text": "Hey! What are you doing? This isn't where you're assigned!"
+  },
+  "69": {
+    "text": "Crap!"
+  },
+  "70": {
+    "text": "You're Prisoner No. 459... What are you doing here?"
+  },
+  "71": {
+    "text": "Well, uh... I had something to take care of over here."
+  },
+  "72": {
+    "text": "(Crap. I just came to find Otto, and now this guard's got it in for me.)"
+  },
+  "73": {
+    "text": "Slacking off? Must be nice. If you've got that much time, I'll find you more work."
+  },
+  "74": {
+    "text": "I-I wasn't slacking off... It's supposed to be our break anyway."
+  },
+  "75": {
+    "text": "Don't talk back! You're slacking if I say you are!"
+  },
+  "76": {
+    "text": "Th-That's abuse of—"
+  },
+  "77": {
+    "text": "(No. If I talk back, I'll be singled out. And then I'll get killed again—)"
+  },
+  "78": {
+    "text": "Squeak, squeak!"
+  },
+  "79": {
+    "text": "Hmm?"
+  },
+  "80": {
+    "text": "Eek! A rat! Shoo! Get away!"
+  },
+  "81": {
+    "text": "Squeak, squeak, squeak!"
+  },
+  "82": {
+    "text": "Aah! D-Don't come near me!"
+  },
+  "83": {
+    "text": "Wh-What was that?"
+  },
+  "84": {
+    "text": "Wait, was that guard scared of rats?"
+  },
+  "85": {
+    "text": "Well, hamsters are one thing, but not many people actually like rats."
+  },
+  "86": {
+    "text": "Squeak?"
+  },
+  "87": {
+    "text": "Either way, you saved me, little guy. Thanks."
+  },
+  "88": {
+    "text": "Yes. That worked better than I'd hoped."
+  },
+  "89": {
+    "text": "Wait, Otto? You said it worked... So this rat was...?"
+  },
+  "90": {
+    "text": "Yes, I asked him to scurry around the guard's feet."
+  },
+  "91": {
+    "text": "Oh, so that's why he showed up at the perfect moment."
+  },
+  "92": {
+    "text": "You really saved me. Thanks. I don't know what would've happened otherwise..."
+  },
+  "93": {
+    "text": "No need to make such a fuss. We help each other when we're in trouble."
+  },
+  "94": {
+    "text": "We help each other when we're in trouble, huh? Sniff... That's good to hear."
+  },
+  "95": {
+    "text": "A-Are you crying?! What's wrong, Mr. Natsuki? This isn't like you at all."
+  },
+  "96": {
+    "text": "Nah... Ha ha... Getting locked up in a place like this'll do that to you, right?"
+  },
+  "97": {
+    "text": "I suppose so. When both the guards and the prisoners are giving you trouble, it wears you down."
+  },
+  "98": {
+    "text": "But we can't let this place get the better of us! Right, Mr. Natsuki?"
+  },
+  "99": {
+    "text": "Y-Yeah... You're absolutely right!"
+  },
+  "100": {
+    "text": "We didn't do a damn thing! We're innocent!"
+  },
+  "101": {
+    "text": "Exactly! Let's work together and get through this!"
+  },
+  "102": {
+    "text": "Yeah! ...By the way, has there been a time since you got here when you felt like your life was in danger?"
+  },
+  "103": {
+    "text": "Your life in danger? I hardly think that's the sort of question you tack on as an afterthought..."
+  },
+  "104": {
+    "text": "Honestly, the way the guards and inmates look at me, I never feel safe here."
+  },
+  "105": {
+    "text": "No, I mean something more like... Actually, I'm not even sure if there's a difference."
+  },
+  "106": {
+    "text": "Has something happened to you?"
+  },
+  "107": {
+    "text": "No, I just can't quite put it into words..."
+  },
+  "108": {
+    "text": "And there goes our break..."
+  },
+  "109": {
+    "text": "Let's be model prisoners and keep our heads down until Margrave Mathers can do something."
+  },
+  "110": {
+    "text": "Yeah, good call. I'm still gonna keep saying I'm innocent, though."
+  },
+  "111": {
+    "text": "Of course! So am I!"
+  },
+  "112": {
+    "text": "Otto doesn't know anything in particular... Then again, it's only day two."
+  },
+  "113": {
+    "text": "I asked Emilia and the others to get the case reopened, but things aren't much different from last time."
+  },
+  "114": {
+    "text": "I got killed in solitary. I probably got sent there because I fought with that old guy, the Cell Boss."
+  },
+  "115": {
+    "text": "Could the old guy be mixed up in it...?"
+  },
+  "116": {
+    "text": "No, I'm jumping to conclusions."
+  },
+  "117": {
+    "text": "One thing's for sure. Solitary makes it easy to kill me..."
+  },
+  "118": {
+    "text": "I'd better stay out of trouble with the old guy."
+  },
+  "119": {
+    "text": "I don't have enough to tell anyone at this point, anyway..."
+  },
+  "120": {
+    "text": "Subaru decides to sort through his thoughts. Then something catches his eye..."
+  },
+  "121": {
+    "text": "—Gilmore Prison Yard, Day"
+  },
+  "122": {
+    "text": "Good work, boss! Want me to rub your shoulders?"
+  },
+  "123": {
+    "text": "No need. I can take care of myself. Use your break to rest."
+  },
+  "124": {
+    "text": "It's the Cell Boss... With his lackeys again. What do they see in a guy like him, anyway?"
+  },
+  "125": {
+    "text": "Hey, Prisoner No. 231. Prisoner No. 408's missing. Know where he is?"
+  },
+  "126": {
+    "text": "He collapsed with a fever this morning. He should be in the infirmary. You should've got a report."
+  },
+  "127": {
+    "text": "Right, I see. I'll check."
+  },
+  "128": {
+    "text": "Even the guard talks to him like normal... Like he's actually a person."
+  },
+  "129": {
+    "text": "Guess being the Cell Boss earns you some respect."
+  },
+  "130": {
+    "text": "...The collar killed me last time. But it was my fight with him that got me put in solitary."
+  },
+  "131": {
+    "text": "Should I count that as part of what led to my murder?"
+  },
+  "132": {
+    "text": "I don't think he was the one watching me from outside the cell..."
+  },
+  "133": {
+    "text": "But he could be involved. Whoever electrocuted me had to be able to operate the collar."
+  },
+  "134": {
+    "text": "That makes prison staff suspect. Anyone close enough to get at the controls could be mixed up in it too..."
+  },
+  "135": {
+    "text": "...Am I getting ahead of myself?"
+  },
+  "136": {
+    "text": "One thing's for sure. Solitary makes it easy to kill me."
+  },
+  "137": {
+    "text": "I'd better stay out of trouble with the old guy..."
+  },
+  "138": {
+    "text": "—Subaru's Cell, Night"
+  },
+  "139": {
+    "text": "(Fourth night... Everything's gone just like last time so far. Nothing's changed...)"
+  },
+  "140": {
+    "text": "(I'm behaving and trying to stay out of trouble. But that alone can't be enough...)"
+  },
+  "141": {
+    "text": "(After what happened last time, I have to stay out of solitary. To do that...)"
+  },
+  "142": {
+    "text": "...What is it?"
+  },
+  "143": {
+    "text": "Huh?"
+  },
+  "144": {
+    "text": "Your staring's distracting me. If you've got something to say, say it."
+  },
+  "145": {
+    "text": "Uh, sorry. We share a cell and barely even talk. The silence was starting to get to me."
+  },
+  "146": {
+    "text": "Mind if I ask you something, then?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "How long inside?",
+        "quote": "How long have you been in here?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask about work",
+        "quote": "What did you do before they put you in here?"
+      }
+    ]
+  },
+  "147": {
+    "text": "I'm not about to tell you my life story. Everyone in here has their own reasons for ending up inside."
+  },
+  "148": {
+    "text": "Though I suppose somebody's old stories can help kill time in prison."
+  },
+  "149": {
+    "text": "I'm not digging for dirt or anything. I'm just curious."
+  },
+  "150": {
+    "text": "The others look up to you and the guards treat you decent. I figured there must be a reason for that..."
+  },
+  "151": {
+    "text": "I'm Prisoner No. 231. That's all I am now."
+  },
+  "152": {
+    "text": "I'm here. That's all that matters."
+  },
+  "153": {
+    "text": "...You've made your peace with it. I can't bring myself to think like that."
+  },
+  "154": {
+    "text": "So I hear. The guards gripe that you tell the maid who visits every day that you were framed."
+  },
+  "155": {
+    "text": "It's the truth. Neither I nor Otto did it. Somebody set us up."
+  },
+  "156": {
+    "text": "Then it's your responsibility for falling for it. Don't ask the world to explain why it's unfair. Own your life."
+  },
+  "157": {
+    "text": "What'd you say...?!"
+  },
+  "158": {
+    "text": "What? You want to fight?"
+  },
+  "159": {
+    "text": "(Whoa, easy... If I snap at him here, I'm just doing the same thing as last time...)"
+  },
+  "160": {
+    "text": "—Okay. We each see it our own way. Let's leave it at that."
+  },
+  "161": {
+    "text": "First thing we've agreed on."
+  },
+  "162": {
+    "text": "(He doesn't seem all that evil. He's definitely got a story, though...)"
+  },
+  "163": {
+    "text": "(He's right that everybody's got their reasons. Still, most people'll at least tell you their name...)"
+  },
+  "164": {
+    "text": "(Whether he's got anything to do with me or not, I need to keep an eye on him.)"
+  },
+  "165": {
+    "text": "I've got nothing... What's anyone stand to gain by killing me?"
+  },
+  "166": {
+    "text": "Why go out of your way to kill somebody who's already in prison, anyway?"
+  },
+  "167": {
+    "text": "We're on opposite sides in the Royal Selection, but they're good guys. They'll help me out...!"
+  },
+  "168": {
+    "text": "Subaru heads to the south wall to ask Ricardo for help."
+  },
+  "169": {
+    "text": "—Gilmore Prison Yard, Day"
+  },
+  "170": {
+    "text": "Hmm. This is a problem..."
+  },
+  "171": {
+    "text": "I heard he was working around here today. Of course I can't find him when I need him."
+  },
+  "172": {
+    "text": "Hey, you. What're you looking around for?"
+  },
+  "173": {
+    "text": "This ain't your patch, is it?"
+  },
+  "174": {
+    "text": "Yeah, I know. I'm looking for somebody."
+  },
+  "175": {
+    "text": "You seen Ricardo around? I think he's assigned here."
+  },
+  "176": {
+    "text": "Huh? How the hell should I know? Who's that?"
+  },
+  "177": {
+    "text": "Ain't that the demi-human who got here the other day?"
+  },
+  "178": {
+    "text": "Yeah, that's him! The really loud guy!"
+  },
+  "179": {
+    "text": "Oh. Him? I think he went..."
+  },
+  "180": {
+    "text": "As if we'd tell you."
+  },
+  "181": {
+    "text": "Huh? Come on, don't be like that."
+  },
+  "182": {
+    "text": "Don't be like that? Don't make me laugh! Why should we lift a finger to help you?"
+  },
+  "183": {
+    "text": "What's this guy's deal? Sounds like he's got a problem with what we're saying."
+  },
+  "184": {
+    "text": "Sure sounds that way."
+  },
+  "185": {
+    "text": "Wait, wait, take it easy! Why are you so determined to pick a fight?!"
+  },
+  "186": {
+    "text": "You don't have a clue where you stand, do you?"
+  },
+  "187": {
+    "text": "Best to learn early. We'll teach you."
+  },
+  "188": {
+    "text": "Screw you! Quit making up reasons to start something!"
+  },
+  "189": {
+    "text": "Sorry, newbie. In here, strength is all that matters."
+  },
+  "190": {
+    "text": "That's right. Blame yourself for being weak."
+  },
+  "191": {
+    "text": "Well, well. Strength is all that matters, eh? Now that's good to know."
+  },
+  "192": {
+    "text": "Then you won't mind if I settle this by force, will you?"
+  },
+  "193": {
+    "text": "Urk! Y-You!"
+  },
+  "194": {
+    "text": "Ricardo! You showed up! I've been looking everywhere for you!"
+  },
+  "195": {
+    "text": "Hey, lad. Looks like you've got yourself in a spot of trouble."
+  },
+  "196": {
+    "text": "—Need a hand?"
+  },
+  "197": {
+    "text": "Damn, I can't stand that guy. Just you wait, mutt!"
+  },
+  "198": {
+    "text": "Tch!"
+  },
+  "199": {
+    "text": "Y-You saved me, Ricardo... Big guys really do come through when it counts."
+  },
+  "200": {
+    "text": "Gah ha ha ha! You call me reliable for that? That's hardly worth bragging about!"
+  },
+  "201": {
+    "text": "Anyway, lad, what're you doing all the way over here?"
+  },
+  "202": {
+    "text": "Oh, right! I was looking for you."
+  },
+  "203": {
+    "text": "There's something I wanted to talk to you about. If you've got a minute..."
+  },
+  "204": {
+    "text": "Hang on, lad."
+  },
+  "205": {
+    "text": "I'd like to hear what you've got to say, but we'd best leave it for another time."
+  },
+  "206": {
+    "text": "Huh? Why's that...?"
+  },
+  "207": {
+    "text": "Look over there. After that fuss, the guards have their eyes on us."
+  },
+  "208": {
+    "text": "Stay here any longer and who knows what they'll say."
+  },
+  "209": {
+    "text": "Urgh, you've got a point."
+  },
+  "210": {
+    "text": "Some other time, then. Thanks for helping me out, Ricardo."
+  },
+  "211": {
+    "text": "Oh, never mind that. I didn't do anything worth thanking me for."
+  },
+  "212": {
+    "text": "See you around, then!"
+  },
+  "213": {
+    "text": "Damn. Did I just waste my whole break?"
+  },
+  "214": {
+    "text": "—Can't be helped. Think it through."
+  },
+  "215": {
+    "text": "I asked Emilia and the others to get the case reopened, but things aren't much different from last time."
+  },
+  "216": {
+    "text": "I got killed in solitary. I probably got sent there because I fought with that old guy, the Cell Boss."
+  },
+  "217": {
+    "text": "Could the old guy be mixed up in it...?"
+  },
+  "218": {
+    "text": "No, I'm jumping to conclusions."
+  },
+  "219": {
+    "text": "One thing's for sure. Solitary makes it easy to kill me..."
+  },
+  "220": {
+    "text": "I'd better stay out of trouble with the old guy..."
+  },
+  "89552": {
+    "text": "——"
+  },
+  "62867": {
+    "text": "——"
+  },
+  "55779": {
+    "text": "——"
+  },
+  "40262": {
+    "text": "——."
+  },
+  "37585": {
+    "text": "——."
+  },
+  "47296": {
+    "text": "—!"
+  },
+  "55452": {
+    "text": "Otto..."
+  },
+  "72214": {
+    "text": "——."
+  },
+  "61304": {
+    "text": "——."
+  },
+  "10417": {
+    "text": "Guh..."
+  }
+}

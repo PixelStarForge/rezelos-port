@@ -1,0 +1,515 @@
+{
+  "1": {
+    "text": "After shopping and looking for the curse user, Subaru returns to the manor. This time he has a lead..."
+  },
+  "2": {
+    "text": "—Outside Roswaal Manor, Evening"
+  },
+  "3": {
+    "text": "Finally made it... Damn, that barrel was heavy!"
+  },
+  "4": {
+    "text": "At last, Subaru set down the shopping. He was out of breath, but still found time to praise himself."
+  },
+  "5": {
+    "text": "Great job, me! Seriously, great job!"
+  },
+  "6": {
+    "text": "Yes, yes. Well done."
+  },
+  "7": {
+    "text": "Yes, yes. You did your job."
+  },
+  "8": {
+    "text": "Ooh, you're all together. That certainly saaaves me some trouble."
+  },
+  "9": {
+    "text": "Master Roswaal."
+  },
+  "10": {
+    "text": "Those going-out clothes?"
+  },
+  "11": {
+    "text": "Very perceptive."
+  },
+  "12": {
+    "text": "Certain people get veeery particular about what I wear. So I do put on formal clothes now and then."
+  },
+  "13": {
+    "text": "Are we expecting company?"
+  },
+  "14": {
+    "text": "Are you going out?"
+  },
+  "15": {
+    "text": "Ram is right. I'm going out."
+  },
+  "16": {
+    "text": "I've received a rather troooublesome message. I'll be making a few stops outside."
+  },
+  "17": {
+    "text": "I don't expect to be back tonight. Ram, Rem, I'm leaving things in your hands."
+  },
+  "18": {
+    "text": "Yes, as you command."
+  },
+  "19": {
+    "text": "Yes. Even at the cost of my life."
+  },
+  "20": {
+    "text": "(Roswaal going out is new. That didn't happen before.)"
+  },
+  "21": {
+    "text": "I'm counting on you as well, Subaru."
+  },
+  "22": {
+    "text": "Keep an especially gooood eye on Lady Emilia for me, would you?"
+  },
+  "23": {
+    "text": "...You can absolutely count on me for that."
+  },
+  "24": {
+    "text": "Then I leave the manor in your hands—"
+  },
+  "25": {
+    "text": "! H-He can fly...?"
+  },
+  "26": {
+    "text": "Magic is wild."
+  },
+  "27": {
+    "text": "(...Things definitely changed because we went to the village today.)"
+  },
+  "28": {
+    "text": "(Which means my little bait plan is going exactly as I hoped.)"
+  },
+  "29": {
+    "text": "—Roswaal Manor, Forbidden Library, Night"
+  },
+  "30": {
+    "text": "And now, the moment you've all been waiting for. It's Beako time."
+  },
+  "31": {
+    "text": "...You look different again from how you did half a day ago. What a busy little man, I suppose."
+  },
+  "32": {
+    "text": "I'd like a break too. But there's something I need you to check.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask casually",
+        "quote": "So I think I might be cursed. Could you check?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask seriously",
+        "quote": "I'm pretty sure I'm cursed, and I need you to check."
+      }
+    ]
+  },
+  "33": {
+    "text": "...What are you talking about, I suppose?"
+  },
+  "34": {
+    "text": "I think I might be cursed or something. Could you check?"
+  },
+  "35": {
+    "text": "Who said you should repeat yourself, I suppose?!"
+  },
+  "36": {
+    "text": "It's only been half a day since I told you about curse users, in fact! There's a limit to how suggestible you can be—"
+  },
+  "37": {
+    "text": "—!!"
+  },
+  "38": {
+    "text": "I sense a spell formula... You really are cursed, I suppose."
+  },
+  "39": {
+    "text": "So there really was a curse user among the villagers..."
+  },
+  "40": {
+    "text": "Can you tell what kind of curse it is?"
+  },
+  "41": {
+    "text": "The formula alone tells me little. But as I said before, once it takes effect it will probably kill you, in fact."
+  },
+  "42": {
+    "text": "...You look as if you aren't afraid of dying, in fact."
+  },
+  "43": {
+    "text": "Huh? Are you nuts? I'm terrified of dying. There's almost nothing scarier in the world."
+  },
+  "44": {
+    "text": "If anyone says they'd rather die, I'd love to hear them say it after they've actually died."
+  },
+  "45": {
+    "text": "So I'm making it through this time, fate. Just watch me."
+  },
+  "46": {
+    "text": "Okay. Please undo the curse, and hurry. We're short on time."
+  },
+  "47": {
+    "text": "...And why should Betty have to save your life, I suppose?"
+  },
+  "48": {
+    "text": "I knew you'd say something like that, so I came prepared. If I die, Puck will be sad."
+  },
+  "49": {
+    "text": "...My dear brother wouldn't be that upset if you died, in fact."
+  },
+  "50": {
+    "text": "Sure, but if I die, Emilia's going to take it hard."
+  },
+  "51": {
+    "text": "And if Emilia takes it hard, it's going to hurt Puck too."
+  },
+  "52": {
+    "text": "And where does that leave you, when you could've prevented the whole thing?!"
+  },
+  "53": {
+    "text": "Ngh... I'll let you talk me into it this once, I suppose."
+  },
+  "54": {
+    "text": "But after this, Betty wants absolutely nothing to do with it!"
+  },
+  "55": {
+    "text": "Oh! Well, next time I'm in trouble, I'll be sure to come to you anyway."
+  },
+  "56": {
+    "text": "I shall break the curse formula now, I suppose. It was placed where they touched you—use that to find them."
+  },
+  "57": {
+    "text": "I've already laid the groundwork. Don't worry."
+  },
+  "58": {
+    "text": "(The crew-cut youth leader and that suddenly spry old lady who touched my butt.)"
+  },
+  "59": {
+    "text": "(Then Muraosa, the fake village chief, patted me on the shoulder...)"
+  },
+  "60": {
+    "text": "(I made sure the suspects all touched me in different places...)"
+  },
+  "61": {
+    "text": "A black... mist?"
+  },
+  "62": {
+    "text": "How utterly foul, I suppose."
+  },
+  "63": {
+    "text": "It's gone now. You're safe, in fact."
+  },
+  "64": {
+    "text": "...That mist came out of the spot the curse caster touched, right?"
+  },
+  "65": {
+    "text": "That's right, I suppose."
+  },
+  "66": {
+    "text": "It was the puppy all along—"
+  },
+  "67": {
+    "text": "I've got to get to the village...! That thing just won't let up, will it?!"
+  },
+  "68": {
+    "text": "Beatrice helps Subaru find the curse user. He warns Ram and the others that Arlam Village is in danger."
+  },
+  "69": {
+    "text": "—Roswaal Manor Entrance Hall, Night"
+  },
+  "70": {
+    "text": "To the village...? What for...?"
+  },
+  "71": {
+    "text": "Beatrice says whoever left this bite mark is the one who put the curse on me."
+  },
+  "72": {
+    "text": "It's the dog the kids were playing with."
+  },
+  "73": {
+    "text": "That dog thing cursed everyone it bit. If we don't do something, the kids are in danger."
+  },
+  "74": {
+    "text": "Come with me if you don't trust me. But one of you has to stay with Emilia. She can't be left alone."
+  },
+  "75": {
+    "text": "Taking charge without asking..."
+  },
+  "76": {
+    "text": "If we're to follow Master Roswaal's orders, neither my sister nor I has any reason to go with you, Subaru..."
+  },
+  "77": {
+    "text": "Right, you don't. But was that the only order Roswaal gave you about me?"
+  },
+  "78": {
+    "text": "Very well, Barusu. I'll let you act on your own judgment."
+  },
+  "79": {
+    "text": "Sister?!"
+  },
+  "80": {
+    "text": "But I'm sending Rem with you."
+  },
+  "81": {
+    "text": "I couldn't have asked for more."
+  },
+  "82": {
+    "text": "Please go, Rem. I'll check with Lady Beatrice and look after Lady Emilia."
+  },
+  "83": {
+    "text": "...I'll keep an eye on you over there as well."
+  },
+  "84": {
+    "text": "Sister, please don't use that eye too—"
+  },
+  "85": {
+    "text": "...Subaru, are you going somewhere?"
+  },
+  "86": {
+    "text": "I heard shouting and came down to check. Did something happen?"
+  },
+  "87": {
+    "text": "Something might happen. Don't worry, though."
+  },
+  "88": {
+    "text": "You've got that look again. The one you get when you're about to do something dangerous.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "We settled that",
+        "quote": "We only just put that whole argument to rest..."
+      },
+      {
+        "i": 1,
+        "subject": "Actually...",
+        "quote": "Actually..."
+      }
+    ]
+  },
+  "89": {
+    "text": "There's no point trying to stop you, is there?"
+  },
+  "90": {
+    "text": "I guess that makes sense. If you stopped me, that'd get in the way of quite a few things..."
+  },
+  "91": {
+    "text": "All right, all right. I understand. I won't stop you."
+  },
+  "92": {
+    "text": "And I suppose asking you not to do anything reckless or push too hard won't help either."
+  },
+  "93": {
+    "text": "Depends what happens. Believe me, I don't want to do any of that."
+  },
+  "94": {
+    "text": "...May the spirits bless you."
+  },
+  "95": {
+    "text": "What did you say?"
+  },
+  "96": {
+    "text": "It's something you say when you see someone off."
+  },
+  "97": {
+    "text": "It means I want you to come home safely."
+  },
+  "98": {
+    "text": "...I understand, Emilia-tan."
+  },
+  "99": {
+    "text": "Oh...! The people in the village are in danger?!"
+  },
+  "100": {
+    "text": "Yeah, so I need you to stay at the manor, Emilia-tan."
+  },
+  "101": {
+    "text": "In that case, I should—"
+  },
+  "102": {
+    "text": "No, I'm sorry. Never mind."
+  },
+  "103": {
+    "text": "Do you want to come with us, Emilia?"
+  },
+  "104": {
+    "text": "—Knowing how Emilia feels about the village, Subaru explains what's happening there..."
+  },
+  "105": {
+    "text": "—Roswaal Manor Entrance Hall, Night"
+  },
+  "106": {
+    "text": "Huh?"
+  },
+  "107": {
+    "text": "You're worried about the villagers, aren't you?"
+  },
+  "108": {
+    "text": "I don't want you getting hurt. But I think it'd be hard for you to wait here, too. So..."
+  },
+  "109": {
+    "text": "—Yes! Take me with you."
+  },
+  "110": {
+    "text": "Wait, Lady Emilia. If this is a trap meant to harm you, going with us would play into their hands."
+  },
+  "111": {
+    "text": "My sister is right. Please leave this to me."
+  },
+  "112": {
+    "text": "But the village needs help, doesn't it? I think with Roswaal gone, we all need to work together."
+  },
+  "113": {
+    "text": "Precisely because Master Roswaal is away, Lady Emilia. We might be unable to protect you in an emergency."
+  },
+  "114": {
+    "text": "Please, Ram, Rem!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Make a general case",
+        "quote": "I'm asking too! Depending on what happens, having Emilia there could really help, right?"
+      },
+      {
+        "i": 1,
+        "subject": "Give an example",
+        "quote": "What if, say... Oh, right, the curse! Wouldn't it help to have Emilia around to break it?"
+      }
+    ]
+  },
+  "115": {
+    "text": "So there are circumstances in which we'd be better off with Lady Emilia there...?"
+  },
+  "116": {
+    "text": "Right. For example, what if... what if we need to break a curse?"
+  },
+  "117": {
+    "text": "A curse?"
+  },
+  "118": {
+    "text": "Exactly, a curse! There's one causing trouble in the village..."
+  },
+  "119": {
+    "text": "Oh, I see. That's why the people in the village are in danger?"
+  },
+  "120": {
+    "text": "Yeah. That's why we'd be better off with you there!"
+  },
+  "121": {
+    "text": "Well, you two? How's that for a reason?"
+  },
+  "122": {
+    "text": "You've gotten yourself quite excited, but there's a problem with that argument."
+  },
+  "123": {
+    "text": "Huh?"
+  },
+  "124": {
+    "text": "Sorry, Subaru. I'm glad you think so highly of me, but I don't know how to break a curse."
+  },
+  "125": {
+    "text": "What?!"
+  },
+  "126": {
+    "text": "So what do we do if we need to break one?"
+  },
+  "127": {
+    "text": "Well..."
+  },
+  "128": {
+    "text": "That shouldn't be a problem if I lend a paw, should it?"
+  },
+  "129": {
+    "text": "Puck, are you sure?"
+  },
+  "130": {
+    "text": "Of course. If that's what you want, Lia."
+  },
+  "131": {
+    "text": "Yes, please, Puck!"
+  },
+  "132": {
+    "text": "Whoa! With Puck helping us, it's like having a hundred people at our back!"
+  },
+  "133": {
+    "text": "See? Now you don't need to worry about Emilia-tan, right?"
+  },
+  "134": {
+    "text": "What should we do, Sister?"
+  },
+  "135": {
+    "text": "Very well. Great Spirit, please take good care of Lady Emilia."
+  },
+  "136": {
+    "text": "You don't have to ask me twice. Call me if you need me."
+  },
+  "137": {
+    "text": "Thank you, Puck."
+  },
+  "138": {
+    "text": "On one condition, Lady Emilia."
+  },
+  "139": {
+    "text": "Promise you won't push yourself too far."
+  },
+  "140": {
+    "text": "All right. I promise I won't take any unnecessary risks."
+  },
+  "141": {
+    "text": "Rem, go with them as well."
+  },
+  "142": {
+    "text": "Sister! Are you really sure?"
+  },
+  "143": {
+    "text": "I'm sending you with them precisely so you can put your fears to rest."
+  },
+  "144": {
+    "text": "Well... Yes, I suppose so."
+  },
+  "145": {
+    "text": "Uh, so we're all agreed?"
+  },
+  "146": {
+    "text": "Yes, though I'm hardly pleased. In any case, I'll let Master Roswaal know what's happening."
+  },
+  "147": {
+    "text": "I'll also check with Lady Beatrice and see what can be done."
+  },
+  "148": {
+    "text": "Thank you, Ram."
+  },
+  "149": {
+    "text": "All right, then let's go!"
+  },
+  "150": {
+    "text": "Yes!"
+  },
+  "151": {
+    "text": "...That's quite enough nonsense, I suppose."
+  },
+  "152": {
+    "text": "If I'm right, I have to be cursed now. Please, Beako."
+  },
+  "61264": {
+    "text": "..."
+  },
+  "83979": {
+    "text": "...Hm?"
+  },
+  "54389": {
+    "text": "..."
+  },
+  "63820": {
+    "text": "..."
+  },
+  "59665": {
+    "text": "——"
+  },
+  "50332": {
+    "text": "..."
+  },
+  "25400": {
+    "text": "——"
+  }
+}

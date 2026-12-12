@@ -1,0 +1,14 @@
+{
+  "32:b0:subject": "Ask casually",
+  "32:b0:quote": "So I think I might be cursed. Could you check?",
+  "32:b1:subject": "Ask seriously",
+  "32:b1:quote": "I'm pretty sure I'm cursed, and I need you to check.",
+  "88:b0:subject": "We settled that",
+  "88:b0:quote": "We only just put that whole argument to rest...",
+  "88:b1:subject": "Actually...",
+  "88:b1:quote": "Actually...",
+  "114:b0:subject": "Make a general case",
+  "114:b0:quote": "I'm asking too! Depending on what happens, having Emilia there could really help, right?",
+  "114:b1:subject": "Give an example",
+  "114:b1:quote": "What if, say... Oh, right, the curse! Wouldn't it help to have Emilia around to break it?"
+}

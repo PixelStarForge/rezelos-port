@@ -1,0 +1,449 @@
+{
+  "1": {
+    "text": "—Subaru visits Arlam Village with Rem, eager to scout out spots for his date with Emilia..."
+  },
+  "2": {
+    "text": "—Arlam Village, Market — Day"
+  },
+  "3": {
+    "text": "...It's nice to scout out date spots before I've even asked her."
+  },
+  "4": {
+    "text": "A place with a great view, a flower field. Check and check! All that's left is..."
+  },
+  "5": {
+    "text": "Subaruuu!"
+  },
+  "6": {
+    "text": "There he is again!"
+  },
+  "7": {
+    "text": "With his weird face again!"
+  },
+  "8": {
+    "text": "...Making sure these kids can't find me."
+  },
+  "9": {
+    "text": "What d'you mean, \"can't find me\"?"
+  },
+  "10": {
+    "text": "Are we playing hide-and-seek?"
+  },
+  "11": {
+    "text": "Did you pee your pants?"
+  },
+  "12": {
+    "text": "Argh! Settle down, you brats! I just played with you!"
+  },
+  "13": {
+    "text": "Let's play some more!"
+  },
+  "14": {
+    "text": "Play with us, play with us!"
+  },
+  "15": {
+    "text": "Put on clean pants!"
+  },
+  "16": {
+    "text": "Listen up, guys. Next time I come here, I'll be on a date. So take the hint, okay?"
+  },
+  "17": {
+    "text": "Oh, but that little critter has special permission to play with Emilia-tan."
+  },
+  "18": {
+    "text": "Chomp!"
+  },
+  "19": {
+    "text": "Yaaagh! Not again!!"
+  },
+  "20": {
+    "text": "Sorry to keep you waiting, Subaru. Are you all right?"
+  },
+  "21": {
+    "text": "Yeah, I'm fine. You finished shopping too, Remmy?"
+  },
+  "22": {
+    "text": "Yes. Everything went smoothly."
+  },
+  "23": {
+    "text": "See you later, you guys!"
+  },
+  "24": {
+    "text": "Aww, you're leaving?"
+  },
+  "25": {
+    "text": "Don't go!"
+  },
+  "26": {
+    "text": "You got anywhere to go?"
+  },
+  "27": {
+    "text": "You were quite popular with them, Subaru."
+  },
+  "28": {
+    "text": "For some reason, little kids have always liked me."
+  },
+  "29": {
+    "text": "Children are like animals. They sort people into ranks. They know by instinct who they can look down on.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Get indignant",
+        "quote": "Those little brats... They could stand to show a little respect."
+      },
+      {
+        "i": 1,
+        "subject": "Defend myself",
+        "quote": "No, no, they really like me! They're all helpless before my irresistible sincerity!"
+      }
+    ]
+  },
+  "30": {
+    "text": "Have you shown the children that you're someone they ought to respect, Subaru?"
+  },
+  "31": {
+    "text": "Fair enough! Still seems a little unfair to get written off from the start, though."
+  },
+  "32": {
+    "text": "I bet Ram would know what to do with them."
+  },
+  "33": {
+    "text": "My sister is wonderful, isn't she?"
+  },
+  "34": {
+    "text": "Forgive me, but I have no idea what you're saying."
+  },
+  "35": {
+    "text": "Straight to the point, huh?!"
+  },
+  "36": {
+    "text": "Well, I know I can be a bit much. I bet Ram would do a better job with them."
+  },
+  "37": {
+    "text": "My sister is wonderful, isn't she?"
+  },
+  "38": {
+    "text": "Honestly, with Ram's personality, I bet she'd rub a lot of people the wrong way."
+  },
+  "39": {
+    "text": "My sister's fearlessness is part of what makes her so wonderful."
+  },
+  "40": {
+    "text": "I could never do that myself."
+  },
+  "41": {
+    "text": "Speaking of which, how have your studies been coming along, Subaru?"
+  },
+  "42": {
+    "text": "Let's say steadily. Ram's actually a pretty good teacher."
+  },
+  "43": {
+    "text": "I'd rather she didn't climb into my bed and fall asleep halfway through, though. It's hard to stay motivated."
+  },
+  "44": {
+    "text": "My sister is doing that on purpose, to spur you on."
+  },
+  "45": {
+    "text": "Wow, you have absolute faith in her. That's way beyond normal."
+  },
+  "46": {
+    "text": "That loyalty is seriously oni-tier."
+  },
+  "47": {
+    "text": "Oni... tier?"
+  },
+  "48": {
+    "text": "Like god-tier, but with oni. Great word, right?"
+  },
+  "49": {
+    "text": "Do you like oni?"
+  },
+  "50": {
+    "text": "Maybe more than gods. Gods don't do much for you, generally speaking."
+  },
+  "51": {
+    "text": "But oni will laugh along with you when you talk about the future, or so they say."
+  },
+  "52": {
+    "text": "Talk about next year and they'll really crack up..."
+  },
+  "53": {
+    "text": "Hehe.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "A million dollars",
+        "quote": "That smile beats a million-dollar view."
+      },
+      {
+        "i": 1,
+        "subject": "A million volts",
+        "quote": "That smile packs a million volts!"
+      }
+    ]
+  },
+  "54": {
+    "text": "I'll tell Lady Emilia on you."
+  },
+  "55": {
+    "text": "That wasn't a pickup line!"
+  },
+  "56": {
+    "text": "—On Subaru's fourth night as a servant, an unexpected visitor helps him study..."
+  },
+  "57": {
+    "text": "—Subaru's Room — Night"
+  },
+  "58": {
+    "text": "Calm down, calm down, you stupid heart...!"
+  },
+  "59": {
+    "text": "—So Ram and Rem said they couldn't stop by to see you tonight..."
+  },
+  "60": {
+    "text": "I'm here to supervise your studies instead. Though I can't do much to help."
+  },
+  "61": {
+    "text": "R-Right now I'm copying out the b-basic I script to m-memorize it...!"
+  },
+  "62": {
+    "text": "Oh. You take studying more seriously than I expected."
+  },
+  "63": {
+    "text": "Th-This book of stories is for kids, so they said it's mostly written in I script."
+  },
+  "64": {
+    "text": "For now, my goal is to be able to read it."
+  },
+  "65": {
+    "text": "B-But more importantly, um...!"
+  },
+  "66": {
+    "text": "Hmm?"
+  },
+  "67": {
+    "text": "...Th-The moon's beautiful tonight, isn't it?"
+  },
+  "68": {
+    "text": "Huh?"
+  },
+  "69": {
+    "text": "—Wait, no!"
+  },
+  "70": {
+    "text": "Um, I've got a favor to ask you, Emilia-tan. Will you hear me out?"
+  },
+  "71": {
+    "text": "I've been working hard, and I'll work hard tomorrow, so I was hoping for a reward. How about..."
+  },
+  "72": {
+    "text": "Let's go on a date!"
+  },
+  "73": {
+    "text": "...A date? What do you do on one of those?"
+  },
+  "74": {
+    "text": "Heh. When a guy and a girl go out together, just the two of them, that's a date already."
+  },
+  "75": {
+    "text": "As for what happens while they're out, only the goddess of love knows."
+  },
+  "76": {
+    "text": "So you and Rem went on a date today?"
+  },
+  "77": {
+    "text": "Whoa, did not see that coming! Doesn't count! Please, let's agree it doesn't count!"
+  },
+  "78": {
+    "text": "I understand you want to go somewhere together. But where?"
+  },
+  "79": {
+    "text": "There's this ridiculously cute dog in the village nearby. Oh, and there's a flower field."
+  },
+  "80": {
+    "text": "I want to capture the sight of Emilia-tan among all those flowers forever with my Metia."
+  },
+  "81": {
+    "text": "Hmm... The village, huh?"
+  },
+  "82": {
+    "text": "That little mutt's adorable. Let's go!"
+  },
+  "83": {
+    "text": "I might cause trouble for you, though. And the people in the village...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "The kids",
+        "quote": "The kids are so innocent. It's like an army of angels! Come on, let's go!"
+      },
+      {
+        "i": 1,
+        "subject": "The flower field",
+        "quote": "The flower field's colorful and wonderful. You'll love it!"
+      }
+    ]
+  },
+  "84": {
+    "text": "...All right, I get it. I suppose I can't talk you out of it, so I'll go with you."
+  },
+  "85": {
+    "text": "—Seriously?!"
+  },
+  "86": {
+    "text": "I didn't quite follow that, but all right. I suppose I can't talk you out of it, so I'll go with you."
+  },
+  "87": {
+    "text": "—Seriously?!"
+  },
+  "88": {
+    "text": "If that's all it takes to get you fired up for tomorrow, I'll come along."
+  },
+  "89": {
+    "text": "...Yessss!"
+  },
+  "90": {
+    "text": "I bet the weather will be lovely tomorrow."
+  },
+  "91": {
+    "text": "Yeah. It'll be a day we'll never forget."
+  },
+  "92": {
+    "text": "There you go saying that again..."
+  },
+  "93": {
+    "text": "Hmm?"
+  },
+  "94": {
+    "text": "Just then, you..."
+  },
+  "95": {
+    "text": "...No, it's nothing."
+  },
+  "96": {
+    "text": "You can't start saying something like that and stop. How's a guy supposed to stay calm?"
+  },
+  "97": {
+    "text": "Well then, Subaru the butler. Be sure to work hard."
+  },
+  "98": {
+    "text": "It's only a reward if it's given to someone who earns it, after all."
+  },
+  "99": {
+    "text": "—Subaru's Room — Late Night"
+  },
+  "100": {
+    "text": "All right, fate. Let's do this. I'm not sleeping tonight."
+  },
+  "101": {
+    "text": "I'm staying awake till the morning of our date—"
+  },
+  "102": {
+    "text": "(Who could sleep with their heart pounding like this? I must really be looking forward to my date with Emilia.)"
+  },
+  "103": {
+    "text": "I'm like a kid who's too excited to sleep before a field trip. I overslept for one of those once..."
+  },
+  "104": {
+    "text": "In the end, I barely followed the last loop at all."
+  },
+  "105": {
+    "text": "But I got along with Ram and Rem. I'd say I did even better this time..."
+  },
+  "106": {
+    "text": "...If I have one regret, it's that I didn't say goodnight to Beatrice."
+  },
+  "107": {
+    "text": "All we ever do is trade insults, but maybe I should've thanked her once."
+  },
+  "108": {
+    "text": "...Wh-What's this?"
+  },
+  "109": {
+    "text": "His heart thunders. Goosebumps rise, his teeth chatter, and deep, bone-chilling cold sets him trembling."
+  },
+  "110": {
+    "text": "S-So cold..."
+  },
+  "111": {
+    "text": "This is bad. What's happening to me?"
+  },
+  "112": {
+    "text": "...Blergh!"
+  },
+  "113": {
+    "text": "Gah... Hrk, ugh...! Aaah...!"
+  },
+  "114": {
+    "text": "Nausea hits him suddenly. He empties his stomach, but the heaviness in his limbs only grows."
+  },
+  "115": {
+    "text": "S-Somebody...!"
+  },
+  "116": {
+    "text": "What's happening to him? Subaru forces his trembling body out of the room in search of help."
+  },
+  "117": {
+    "text": "—Roswaal Manor, Hallway — Late Night"
+  },
+  "118": {
+    "text": "Ugh... Aaah... Hah... Hah...!"
+  },
+  "119": {
+    "text": "S-Someone... H-Help...!"
+  },
+  "120": {
+    "text": "Blargh...!"
+  },
+  "121": {
+    "text": "Still retching, Subaru crawls onward."
+  },
+  "122": {
+    "text": "He can't think straight anymore. In his mind, only the image of one girl takes shape."
+  },
+  "123": {
+    "text": "Emi... lia...!"
+  },
+  "124": {
+    "text": "Emilia..."
+  },
+  "125": {
+    "text": "He has to get to Emilia. Duty and some other feeling he has no words for drive him onward."
+  },
+  "126": {
+    "text": "—? A... chain...?"
+  },
+  "127": {
+    "text": "Aaaaagh!"
+  },
+  "128": {
+    "text": "He hears a shrill metallic sound, and in that instant something sends him flying."
+  },
+  "129": {
+    "text": "Wh-What...?"
+  },
+  "130": {
+    "text": "—Huh?"
+  },
+  "131": {
+    "text": "Aaaaaaagh!"
+  },
+  "132": {
+    "text": "(It hurts, it hurts, it hurts! No, I'm dying, I'm dying! I don't want to die! I don't want to—)"
+  },
+  "50075": {
+    "text": "..."
+  },
+  "56107": {
+    "text": "...?"
+  },
+  "84386": {
+    "text": "Oh..."
+  },
+  "17273": {
+    "text": "—"
+  },
+  "33107": {
+    "text": "—?"
+  }
+}

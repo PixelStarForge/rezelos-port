@@ -1,0 +1,515 @@
+{
+  "1": {
+    "text": "In the middle of a fierce fight with the doglike mabeast, Subaru loses consciousness..."
+  },
+  "2": {
+    "text": "...so you're giving up?"
+  },
+  "3": {
+    "text": "Is there no other way to save him?"
+  },
+  "4": {
+    "text": "...I suppose. The rest is up to you, in fact."
+  },
+  "5": {
+    "text": "I'll save him. I promise."
+  },
+  "6": {
+    "text": "—Arlam Village House, Dawn"
+  },
+  "7": {
+    "text": "When Subaru woke up, the sun had risen and peace was returning to the village."
+  },
+  "8": {
+    "text": "Another unfamiliar ceiling..."
+  },
+  "9": {
+    "text": "Ouch..."
+  },
+  "10": {
+    "text": "Can't move... I've got scars everywhere..."
+  },
+  "11": {
+    "text": "I guess I barely made it, and they patched me up..."
+  },
+  "12": {
+    "text": "Emilia..."
+  },
+  "13": {
+    "text": "I guess I owe her again..."
+  },
+  "14": {
+    "text": "I'm not so sure about that."
+  },
+  "15": {
+    "text": "You achieved a lot for all the work you put in. I doubt Lia is keeping score."
+  },
+  "16": {
+    "text": "Puck..."
+  },
+  "17": {
+    "text": "Hey. Good morning, Subaru."
+  },
+  "18": {
+    "text": "You say I achieved a lot, but I don't remember anything after those dogs started chomping on me."
+  },
+  "19": {
+    "text": "“Chomping.” That's a cute way to put it."
+  },
+  "20": {
+    "text": "It was more like “crunch, munch, squelch, rip, crack, splat!”"
+  },
+  "21": {
+    "text": "I'd definitely be dead with sound effects like that. I'd be short five or six arms."
+  },
+  "22": {
+    "text": "Well, that extra damage went somewhere. The blue-haired maid was in quite a state, too."
+  },
+  "23": {
+    "text": "Oh, right! Rem!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Is Rem safe?",
+        "quote": "Is Rem all right?!"
+      },
+      {
+        "i": 1,
+        "subject": "Voice your fears",
+        "quote": "That bad? Oh, no..."
+      }
+    ]
+  },
+  "24": {
+    "text": "Easy, now."
+  },
+  "25": {
+    "text": "She heals incredibly fast in her oni form."
+  },
+  "26": {
+    "text": "By the time she carried you back, there wasn't a scratch on her you could see."
+  },
+  "27": {
+    "text": "Oh, thank goodness... So Rem made it back to the village, too."
+  },
+  "28": {
+    "text": "What about the kids? Were you able to lift their curses?"
+  },
+  "29": {
+    "text": "They're fine. Betty and I took care of it. No problem."
+  },
+  "30": {
+    "text": "You made exactly the right call, Subaru. Round of applause!"
+  },
+  "31": {
+    "text": "Has Emilia been here all night?"
+  },
+  "32": {
+    "text": "Helping you wore her out. She used up some of her Od, too. Can you let her sleep?"
+  },
+  "33": {
+    "text": "—Arlam Village Square, Morning"
+  },
+  "34": {
+    "text": "Everything hurts, but at least I can move. Let's see how everyone's doing..."
+  },
+  "35": {
+    "text": "You're up, Barusu."
+  },
+  "36": {
+    "text": "Ram... Uh, about Rem, I..."
+  },
+  "37": {
+    "text": "Ah...!"
+  },
+  "38": {
+    "text": "How shameless. You were badly hurt, and the moment you wake up you're begging for food."
+  },
+  "39": {
+    "text": "Did you catch being a dog when it bit you?"
+  },
+  "40": {
+    "text": "How do you even catch “being a dog”?"
+  },
+  "41": {
+    "text": "Eat up."
+  },
+  "42": {
+    "text": "Sho hawt!"
+  },
+  "43": {
+    "text": "Ram shoved a piping-hot potato into Subaru's mouth."
+  },
+  "44": {
+    "text": "Hah! Hah!"
+  },
+  "45": {
+    "text": "Delicious, isn't it?"
+  },
+  "46": {
+    "text": "I thought I was going to die! It was delicious, though!"
+  },
+  "47": {
+    "text": "Freshly cooked. Well, freshly steamed."
+  },
+  "48": {
+    "text": "What's with the smug look?!"
+  },
+  "49": {
+    "text": "Yes, yes. I'll give you another one if you keep quiet and eat it."
+  },
+  "50": {
+    "text": "...Well, you did well last night. Thank you.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Get sarcastic",
+        "quote": "Good work, huh? Talking down to me as usual. What're you thanking me for, anyway?"
+      },
+      {
+        "i": 1,
+        "subject": "Get flustered",
+        "quote": "Cut it out. Hearing you thank me makes me feel all funny."
+      }
+    ]
+  },
+  "51": {
+    "text": "When harm comes to his subjects, the lord must answer for it."
+  },
+  "52": {
+    "text": "Those Ulgarms could have kept terrorizing the children. You did the right thing, Barusu."
+  },
+  "53": {
+    "text": "Ulgarms... Is that what those black mabeasts are called?"
+  },
+  "54": {
+    "text": "Yes. But it's all right now."
+  },
+  "55": {
+    "text": "We repaired the breach in the forest ward. The village is safe."
+  },
+  "56": {
+    "text": "We checked the ward all night. No Ulgarms should be able to cross into the village now."
+  },
+  "57": {
+    "text": "You can put your mind at ease."
+  },
+  "58": {
+    "text": "Oh, good...!"
+  },
+  "59": {
+    "text": "Subaru is relieved to find the children safe from the Ulgarms. But Beatrice has news of her own..."
+  },
+  "60": {
+    "text": "—Arlam Village Square, Morning"
+  },
+  "61": {
+    "text": "The kids all look fine. Guess it was worth the trouble..."
+  },
+  "62": {
+    "text": "Now I just have to find Rem—"
+  },
+  "63": {
+    "text": "—! Hey, Beako!"
+  },
+  "64": {
+    "text": "Just the person I wanted to see, in fact."
+  },
+  "65": {
+    "text": "...I heard you helped lift the children's curses. Thanks."
+  },
+  "66": {
+    "text": "...Don't mention it."
+  },
+  "67": {
+    "text": "Betty only did it because my dear brother asked, I suppose."
+  },
+  "68": {
+    "text": "There's something else I need to tell you, in fact."
+  },
+  "69": {
+    "text": "—Arlam Village Outskirts, Morning"
+  },
+  "70": {
+    "text": "What's so important you brought me all the way out here?"
+  },
+  "71": {
+    "text": "...You'll be dead in less than half a day, I suppose.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Stay silent",
+        "quote": "――"
+      },
+      {
+        "i": 1,
+        "subject": "Act shocked",
+        "quote": "Whaaaat?! You've gotta be kidding meee!"
+      }
+    ]
+  },
+  "72": {
+    "text": "You're taking this better than I expected. I thought you'd bawl your eyes out, in fact."
+  },
+  "73": {
+    "text": "...The curses haven't been lifted, have they?"
+  },
+  "74": {
+    "text": "The pack of mabeasts put a whole new set of curses on you in the forest, in fact."
+  },
+  "75": {
+    "text": "Can you tell me why they can't be lifted?"
+  },
+  "76": {
+    "text": "Too many curses are tangled together. That makes them too complex to undo, I suppose."
+  },
+  "77": {
+    "text": "Piled on top of each other?"
+  },
+  "78": {
+    "text": "With one curse, I can take the end of the thread and undo it, I suppose."
+  },
+  "79": {
+    "text": "The curses on you are more like a great knot of threads. They're all tangled together, in fact."
+  },
+  "80": {
+    "text": "I think I get why it's hard to undo. But why half a day?"
+  },
+  "81": {
+    "text": "Within half a day, the mabeasts will activate their spells to feed on your mana, in fact."
+  },
+  "82": {
+    "text": "Their curse steals mana from its target, I suppose."
+  },
+  "83": {
+    "text": "In short, they've made you their dinner, I suppose.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Accept it",
+        "quote": "They got hungry, so they attacked people. Guess wild animals keep it simple."
+      },
+      {
+        "i": 1,
+        "subject": "Get fed up",
+        "quote": "My mana doesn't even taste good..."
+      }
+    ]
+  },
+  "84": {
+    "text": "I should be grateful those dogs haven't felt peckish yet, huh?"
+  },
+  "85": {
+    "text": "Aren't you afraid, I suppose?"
+  },
+  "86": {
+    "text": "Huh?"
+  },
+  "87": {
+    "text": "Betty's just told you how long you have to live, in fact."
+  },
+  "88": {
+    "text": "Of course I'm scared..."
+  },
+  "89": {
+    "text": "But I don't think you're mean enough to come all this way just to tell me I'm going to die."
+  },
+  "90": {
+    "text": "...What do you think you know about Betty, I suppose?"
+  },
+  "91": {
+    "text": "Feels like I've known you at least four times as long as you think."
+  },
+  "92": {
+    "text": "That makes no sense, in fact. But the odds of your survival really are very low, I suppose."
+  },
+  "93": {
+    "text": "Tell me what I can do with those terrible odds."
+  },
+  "94": {
+    "text": "The spell lets them feed. If the one doing the eating dies, the meal ends, I suppose."
+  },
+  "95": {
+    "text": "I see. I just have to take down the things that put the curses on me..."
+  },
+  "96": {
+    "text": "Only there are so damn many of them."
+  },
+  "97": {
+    "text": "That's why my dear brother hasn't told that girl about your curses, in fact."
+  },
+  "98": {
+    "text": "Right... If Emilia knew, she'd push herself way too far."
+  },
+  "99": {
+    "text": "I'd be glad she cared. But the thought of her doing that scares me."
+  },
+  "100": {
+    "text": "The difficulty setting is positively oni-level. It's impossible. Might as well give—"
+  },
+  "101": {
+    "text": "...so you're giving up?"
+  },
+  "102": {
+    "text": "Is there no other way to save him?"
+  },
+  "103": {
+    "text": "A voice suddenly came back to Subaru."
+  },
+  "104": {
+    "text": "No way..."
+  },
+  "105": {
+    "text": "That's it, I suppose. The rest is up to you, in fact."
+  },
+  "106": {
+    "text": "I'll save him. I promise."
+  },
+  "107": {
+    "text": "...Where's Rem?"
+  },
+  "108": {
+    "text": "Beako... Beatrice. Where is Rem?!"
+  },
+  "109": {
+    "text": "What would you do in her place, I suppose?"
+  },
+  "110": {
+    "text": "I couldn't let that go without saying something."
+  },
+  "111": {
+    "text": "Ram..."
+  },
+  "112": {
+    "text": "Lady Beatrice. Has Rem gone into the forest by herself...?"
+  },
+  "113": {
+    "text": "I... I have to do this myself..."
+  },
+  "114": {
+    "text": "I can take the pain... No one else needs to get hurt..."
+  },
+  "115": {
+    "text": "Why...? Why would Rem go that far for me?!"
+  },
+  "116": {
+    "text": "Ram turned to leave without a word. Subaru grabbed her arm."
+  },
+  "117": {
+    "text": "Wait!"
+  },
+  "118": {
+    "text": "Let go of me, Barusu. I'm in no mood to be gentle with you."
+  },
+  "119": {
+    "text": "If you want to help Rem, and you think of me as an ally at all, answer me. Can you find her?"
+  },
+  "120": {
+    "text": "Yes. I'll use my clairvoyance."
+  },
+  "121": {
+    "text": "Clairvoyance?"
+  },
+  "122": {
+    "text": "It lets me see through the eyes of creatures on the same wavelength as me."
+  },
+  "123": {
+    "text": "Birds, insects, animals... There's no shortage of them in the forest."
+  },
+  "124": {
+    "text": "Like a bunch of security cameras that let you see through their eyes..."
+  },
+  "125": {
+    "text": "Well, if it'll help us reach Rem, it's good enough for me."
+  },
+  "126": {
+    "text": "So, are you the kind of maid who can fight?"
+  },
+  "127": {
+    "text": "What exactly are you asking?"
+  },
+  "128": {
+    "text": "I'm coming into the forest with you."
+  },
+  "129": {
+    "text": "You intend to come with me?"
+  },
+  "130": {
+    "text": "Yeah. If a fight breaks out, I'll be dead weight, mind you."
+  },
+  "131": {
+    "text": "If you're expecting me to fight as well as Rem can in her oni form, I can't."
+  },
+  "132": {
+    "text": "You're twins, right? If Rem's an oni, doesn't that make you one too?"
+  },
+  "133": {
+    "text": "Unlike Rem, I don't have a horn."
+  },
+  "134": {
+    "text": "All I can do is get a little carried away with my wind magic."
+  },
+  "135": {
+    "text": "...Bringing back the younger sister means giving up on your own life, in fact."
+  },
+  "136": {
+    "text": "You realize that, I suppose?"
+  },
+  "137": {
+    "text": "Not quite. Let me set you straight."
+  },
+  "138": {
+    "text": "Getting used to dying and giving up is stupid. Your life matters. You've only got one."
+  },
+  "139": {
+    "text": "You all fought like hell to keep me alive. That's how I know."
+  },
+  "140": {
+    "text": "So I'm going to fight for it, even if I look pathetic."
+  },
+  "141": {
+    "text": "Let's turn this whole thing around. We already came back from the worst of it."
+  },
+  "142": {
+    "text": "I'm greedy. I want to see what happens afterward, and I want to be there for it."
+  },
+  "143": {
+    "text": "Come on, fate. One last showdown. Give me your best shot!"
+  },
+  "144": {
+    "text": "No, wait. What if it's good?"
+  },
+  "145": {
+    "text": "That's painfully forced, in fact. People who are really upset don't make such a show of it, I suppose."
+  },
+  "146": {
+    "text": "That's how much you accomplished."
+  },
+  "147": {
+    "text": "Hear us out, okay?"
+  },
+  "82622": {
+    "text": "...Zzz..."
+  },
+  "37284": {
+    "text": "..."
+  },
+  "44256": {
+    "text": "..."
+  },
+  "27598": {
+    "text": "—"
+  },
+  "45648": {
+    "text": "—!"
+  },
+  "82132": {
+    "text": "—"
+  },
+  "57446": {
+    "text": "—"
+  },
+  "76023": {
+    "text": "—!"
+  }
+}

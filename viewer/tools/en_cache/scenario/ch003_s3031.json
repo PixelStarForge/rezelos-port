@@ -1,0 +1,299 @@
+{
+  "1": {
+    "text": "Killed by the guard, Subaru begins his search for the reason behind his death again."
+  },
+  "2": {
+    "text": "—Gilmore Prison Visiting Room, Day"
+  },
+  "3": {
+    "text": "—I was so, so surprised when I heard you'd been arrested out of nowhere."
+  },
+  "4": {
+    "text": "I don't care what anyone says. I know you'd never do something like—"
+  },
+  "5": {
+    "text": "—U-Uwaaaah?!"
+  },
+  "6": {
+    "text": "Subaru?!"
+  },
+  "7": {
+    "text": "Subaru?!"
+  },
+  "8": {
+    "text": "Hey, Subaru, are you all right? Have you really calmed down?"
+  },
+  "9": {
+    "text": "Y-Yeah. I'm calm now. Sorry I shouted like that..."
+  },
+  "10": {
+    "text": "I was a little... okay, a lot on edge. Prison life's rough, ha ha..."
+  },
+  "11": {
+    "text": "Subaru... It hurts to see you like this."
+  },
+  "12": {
+    "text": "I'll ask Master Roswaal to do whatever he can to get you out sooner."
+  },
+  "13": {
+    "text": "Yeah, please do..."
+  },
+  "14": {
+    "text": "(Emilia and Rem's first visit again. I must've used Return by Death.)"
+  },
+  "15": {
+    "text": "(The portly guard killed me. He did it the same way, so it had to be him the first time too.)"
+  },
+  "16": {
+    "text": "(He said I said too much and made extra work for him...)"
+  },
+  "17": {
+    "text": "(What did I say that I shouldn't have...?)"
+  },
+  "18": {
+    "text": "(The only thing I kept doing last time was saying I was innocent. Could that be it?)"
+  },
+  "19": {
+    "text": "Is that really why...?"
+  },
+  "20": {
+    "text": "—Subaru. Subaru, are you listening?"
+  },
+  "21": {
+    "text": "Huh? Oh... Sorry. I was thinking about something..."
+  },
+  "22": {
+    "text": "Thinking about something... It's important, isn't it?"
+  },
+  "23": {
+    "text": "Can Rem and Lady Emilia help at all? I'd do anything for you, Subaru."
+  },
+  "24": {
+    "text": "That's really good to hear. Just let me get my thoughts straight."
+  },
+  "25": {
+    "text": "(Calm down, Natsuki Subaru... Someone stands to gain from you being in prison.)"
+  },
+  "26": {
+    "text": "(Whoever framed Otto and me must've been sick of hearing me insist I was innocent.)"
+  },
+  "27": {
+    "text": "(That means someone working at this prison is connected to whoever framed me for murder.)"
+  },
+  "28": {
+    "text": "(Ram said there was something fishy going on, too. This might go deeper than just pinning a crime on me.)"
+  },
+  "29": {
+    "text": "(Either way, nothing's gonna happen if I sit around and wait. Time to make a move myself.)"
+  },
+  "30": {
+    "text": "...All right. Emilia-tan, Rem. There's something I'd like to ask you both. Can I count on you?"
+  },
+  "31": {
+    "text": "Of course! Just tell us what you need."
+  },
+  "32": {
+    "text": "Anything that would help you, Subaru."
+  },
+  "33": {
+    "text": "Thanks. It's about the case I was arrested for. Could you look into the victim?"
+  },
+  "34": {
+    "text": "The murder victim... All right."
+  },
+  "35": {
+    "text": "Master Roswaal and Sister are already looking into the case. We should be able to tell you everything tomorrow."
+  },
+  "36": {
+    "text": "Oh, and I baked some treats to take your mind off things. Please have some and try to cheer up."
+  },
+  "37": {
+    "text": "Thanks for everything. These'll keep me going while I put up with this ridiculous mess."
+  },
+  "38": {
+    "text": "I'll hand out lots of flyers telling everyone you're innocent, too!"
+  },
+  "39": {
+    "text": "Y-Yeah, thanks. I really appreciate the thought. I mean it."
+  },
+  "40": {
+    "text": "A day after Subaru asks about the murder that put him in prison, Rem appears in the visiting room."
+  },
+  "41": {
+    "text": "—Gilmore Prison Visiting Room, Day"
+  },
+  "42": {
+    "text": "Subaru, Subaru! I've brought the information you asked for!"
+  },
+  "43": {
+    "text": "You wanted to know about the victim."
+  },
+  "44": {
+    "text": "Oh! Rem and Ram? I didn't think you'd come too!"
+  },
+  "45": {
+    "text": "Yes. I was expecting never to see your face again, Barusu. What a disappointment."
+  },
+  "46": {
+    "text": "That prison uniform really does suit you, though. Looks like you've found your calling."
+  },
+  "47": {
+    "text": "I'm deeply honored by your lavish praise... Now, could we get to the point, Sister?"
+  },
+  "48": {
+    "text": "I'd make you wait a little longer, but this place is depressing. Let's get on with it."
+  },
+  "49": {
+    "text": "Well... The man who died that day was Count Keol. He was a leading moderate among the conservative nobles."
+  },
+  "50": {
+    "text": "A conservative noble and a moderate...?"
+  },
+  "51": {
+    "text": "Do we really have to start there?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask for details",
+        "quote": "Sorry. Could you explain, please?"
+      },
+      {
+        "i": 1,
+        "subject": "I know this",
+        "quote": "W-Wait! Wasn't it about whether they wanted to honor the covenant with the Dragon? Something like that?"
+      }
+    ]
+  },
+  "52": {
+    "text": "Here, the conservatives are a faction that wants to restore the Dragon Kingdom to its old ways."
+  },
+  "53": {
+    "text": "Right... The royal family had a covenant with the Dragon. They all died of illness, and that started the Royal Selection?"
+  },
+  "54": {
+    "text": "More or less. They believe the kingdom will prosper if it keeps honoring the covenant with the Dragon."
+  },
+  "55": {
+    "text": "They can't stand Lady Emilia, given that she's a half-elf."
+  },
+  "56": {
+    "text": "Lady Emilia isn't the only one. Lady Crusch has said outright that she'll break the covenant with the Dragon."
+  },
+  "57": {
+    "text": "Lady Anastasia and Lady Priscilla are from abroad. The conservatives likely oppose them too."
+  },
+  "58": {
+    "text": "That's four out of five... Wait, what about Felt?"
+  },
+  "59": {
+    "text": "House Astrea sponsors her. Beyond that, they don't know what to make of her."
+  },
+  "60": {
+    "text": "Most of the conservative nobles would normally have backed Lady Crusch, but..."
+  },
+  "61": {
+    "text": "With nobody to rally behind, they keep splitting and forming new alliances. That's where they are now."
+  },
+  "62": {
+    "text": "They've lost their base and can't hold the faction together anymore."
+  },
+  "63": {
+    "text": "Count Keol was well known as a moderate who kept the more extreme hard-liners in check."
+  },
+  "64": {
+    "text": "The people in his domain liked him. In politics, that much influence earned him plenty of enemies."
+  },
+  "65": {
+    "text": "I think I've got it. Basically, I've been dragged into one hell of a mess..."
+  },
+  "66": {
+    "text": "If this is a struggle for power, someone inside the prison could easily be working for them."
+  },
+  "67": {
+    "text": "Keep a low profile and stay put."
+  },
+  "68": {
+    "text": "Yeah... This is way bigger than I thought. I don't see what I can do about it in here..."
+  },
+  "69": {
+    "text": "Rem was right there beside you that day, and this still happened..."
+  },
+  "70": {
+    "text": "You don't have to blame yourself, Rem. The killer used a guard to lure me to the scene."
+  },
+  "71": {
+    "text": "They picked me. Maybe they thought getting me locked up would hurt Emilia-tan in the Royal Selection..."
+  },
+  "72": {
+    "text": "That would explain it."
+  },
+  "73": {
+    "text": "But why would they target Subaru instead of Rem or Lady Emilia...?"
+  },
+  "74": {
+    "text": "Because he's careless. The guards found you holding the murder weapon. Are you an idiot?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Admit fault",
+        "quote": "I have no excuse!"
+      },
+      {
+        "i": 1,
+        "subject": "Make an excuse",
+        "quote": "Anyone would panic if they found a dead body in an alley!"
+      }
+    ]
+  },
+  "75": {
+    "text": "Honestly, you've made so much extra work for me. You know what to expect when you get back to the manor."
+  },
+  "76": {
+    "text": "Shopping, scrubbing toilets, whatever you need! Put me to work as much as you like!"
+  },
+  "77": {
+    "text": "...Man, Sister can be tough."
+  },
+  "78": {
+    "text": "Hee hee. You have it wrong, Subaru. Sister is sure you'll make it back to the manor."
+  },
+  "79": {
+    "text": "That was her way of cheering you on. She's wonderful, isn't she?"
+  },
+  "80": {
+    "text": "Oh... Yeah, maybe you're right."
+  },
+  "81": {
+    "text": "Hah!"
+  },
+  "82": {
+    "text": "Wait, is that actually true?!"
+  },
+  "83": {
+    "text": "Oh, time's up... Thanks, both of you. Even knowing a little more about what's going on is a big help."
+  },
+  "84": {
+    "text": "Oh, I baked an Appa tart for you. Please have some."
+  },
+  "85": {
+    "text": "Oh, nice! They'd never serve anything this sweet in here. I'll savor every bite."
+  },
+  "86": {
+    "text": "Flustered or not, I wouldn't pick up the murder weapon. Now we all have to deal with it. I'll see you at the manor."
+  },
+  "87": {
+    "text": "The royals sworn to the Dragon died of illness, so the Royal Selection began. Right?"
+  },
+  "88": {
+    "text": "Yes. We call the faction that wants to restore the Dragon Kingdom to its old ways the conservatives."
+  },
+  "38518": {
+    "text": "—?!"
+  },
+  "42798": {
+    "text": "——."
+  },
+  "48153": {
+    "text": "——."
+  }
+}

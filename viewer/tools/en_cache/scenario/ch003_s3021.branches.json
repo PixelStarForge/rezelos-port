@@ -1,0 +1,18 @@
+{
+  "38:b0:subject": "Why kill me?",
+  "38:b0:quote": "Why did they kill me...?",
+  "38:b1:subject": "Who's the killer?",
+  "38:b1:quote": "Who even killed me in the first place...?",
+  "58:b0:subject": "Find a friend",
+  "58:b0:quote": "I'm getting nowhere on my own. Maybe I should talk to Otto or Ricardo and the others.",
+  "58:b1:subject": "Stay put",
+  "58:b1:quote": "No, I need to sit tight and get my thoughts in order.",
+  "63:b0:subject": "Otto",
+  "63:b0:quote": "Otto, I guess... He got dragged into this too. Maybe he noticed something.",
+  "63:b1:subject": "Ricardo's group",
+  "63:b1:quote": "Ricardo and his crew, I guess... When push comes to shove, I could use some muscle.",
+  "146:b0:subject": "How long inside?",
+  "146:b0:quote": "How long have you been in here?",
+  "146:b1:subject": "Ask about work",
+  "146:b1:quote": "What did you do before they put you in here?"
+}

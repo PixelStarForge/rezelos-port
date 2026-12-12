@@ -1,0 +1,833 @@
+{
+  "1": {
+    "text": "—It's the night of the breakout, and Subaru is still missing one vital piece of his plan to escape Gilmore Prison."
+  },
+  "2": {
+    "text": "—Subaru's cell, night."
+  },
+  "3": {
+    "text": "The drawbridge controls?"
+  },
+  "4": {
+    "text": "Yeah. It's the only way into the prison. If they raise it, our whole escape plan is shot."
+  },
+  "5": {
+    "text": "So we need to get to the controls first. Any idea where they are?"
+  },
+  "6": {
+    "text": "Sorry. I didn't even know there was a drawbridge."
+  },
+  "7": {
+    "text": "Right... You've been here a long time, but that doesn't mean you've seen every part of the prison."
+  },
+  "8": {
+    "text": "That's a problem. I guess we'll just have to search while everyone's in a panic."
+  },
+  "9": {
+    "text": "This is only a guess, but I can think of a likely spot."
+  },
+  "10": {
+    "text": "Really?!"
+  },
+  "11": {
+    "text": "Right. If the bridge is past the main gate, its controls won't be far from there. In that case..."
+  },
+  "12": {
+    "text": "All right! That narrows it way down!"
+  },
+  "13": {
+    "text": "You really came through at the last second. Thanks for everything you've done to help."
+  },
+  "14": {
+    "text": "Forget it. Just look after the others you're taking with you."
+  },
+  "15": {
+    "text": "Yeah, of course I will."
+  },
+  "16": {
+    "text": "Still won't change your mind, huh?"
+  },
+  "17": {
+    "text": "No. I'll stay here and pray you make it out."
+  },
+  "18": {
+    "text": "You picked a hell of a time to start praying. Puts a lot of pressure on me, you know."
+  },
+  "19": {
+    "text": "Still in here, lad? The others are already heading out."
+  },
+  "20": {
+    "text": "Ricardo! All right, got it. ...See you, old man."
+  },
+  "21": {
+    "text": "Take care of yourself."
+  },
+  "22": {
+    "text": "—Gilmore Prison watchtower, morning."
+  },
+  "23": {
+    "text": "The rain's stopped..."
+  },
+  "24": {
+    "text": "It's cleared right up. Might be warm today."
+  },
+  "25": {
+    "text": "North, all clear. West, all clear. South, all clea—huh?!"
+  },
+  "26": {
+    "text": "Wh-what in the world...?! An ice bridge across the lake?!"
+  },
+  "27": {
+    "text": "I-I have to tell the warden!"
+  },
+  "28": {
+    "text": "—Gilmore Prison perimeter, morning."
+  },
+  "29": {
+    "text": "An ice bridge? Is that why they sent for me? Did the prisoners find a mage on the outside?"
+  },
+  "30": {
+    "text": "What do we do? If we keep watch here, they'll probably come this way sooner or later."
+  },
+  "31": {
+    "text": "Wait. Doesn't it strike you as a bit too obvious?"
+  },
+  "32": {
+    "text": "You mean it's a decoy?"
+  },
+  "33": {
+    "text": "It could be..."
+  },
+  "34": {
+    "text": "Then again, they could be counting on us to think that."
+  },
+  "35": {
+    "text": "No choice, then. We'll split up."
+  },
+  "36": {
+    "text": "Go check the bridge over there. I'll keep watch here."
+  },
+  "37": {
+    "text": "Understood!"
+  },
+  "38": {
+    "text": "Backup should be here soon. Whatever it takes, we stop them here!"
+  },
+  "39": {
+    "text": "—Gilmore Prison perimeter, morning."
+  },
+  "40": {
+    "text": "Clever, lad. Who'd think a bridge made of ice magic was just a decoy?"
+  },
+  "41": {
+    "text": "You fooled me. I thought we were crossing that bridge for sure."
+  },
+  "42": {
+    "text": "Now the guards won't be able to follow us."
+  },
+  "43": {
+    "text": "It won't go that smoothly. At best it buys us some time."
+  },
+  "44": {
+    "text": "It's so obvious it makes them suspicious, you mean?"
+  },
+  "45": {
+    "text": "Yeah. But they'll still have to send some people to check it out."
+  },
+  "46": {
+    "text": "If we split up the guards, we have fewer to deal with."
+  },
+  "47": {
+    "text": "You lot! So this is where you're hiding!"
+  },
+  "48": {
+    "text": "Whoa!"
+  },
+  "49": {
+    "text": "Aw, crap! They found us already?!"
+  },
+  "50": {
+    "text": "I see! The ice bridge was a decoy, and you're really after the original bridge!"
+  },
+  "51": {
+    "text": "I'll get all the credit for this."
+  },
+  "52": {
+    "text": "Hmph. What are you gonna do all by yourself?"
+  },
+  "53": {
+    "text": "Gagagagagh!!"
+  },
+  "54": {
+    "text": "Do what all by myself?"
+  },
+  "55": {
+    "text": "Damn it, I forgot about the collars!"
+  },
+  "56": {
+    "text": "What now, lad?"
+  },
+  "57": {
+    "text": "Ricardo, I'll draw his attention. While he's distracted—"
+  },
+  "58": {
+    "text": "Hold it, lad! Charging him all on your own is flat-out reckless!"
+  },
+  "59": {
+    "text": "No, this is how we beat the collars! Raaaargh! Outta my way!"
+  },
+  "60": {
+    "text": "Tch! Think you can muscle your way past? Not a chance!"
+  },
+  "61": {
+    "text": "Gaaaaah!!"
+  },
+  "62": {
+    "text": "N-now... Ricar—!"
+  },
+  "63": {
+    "text": "Ah, I get it!"
+  },
+  "64": {
+    "text": "Wh-you—n-no time, guh!"
+  },
+  "65": {
+    "text": "Mr. Natsuki! Are you all right?"
+  },
+  "66": {
+    "text": "M-more or less. I'm starting to get used to that by now."
+  },
+  "67": {
+    "text": "You certainly don't look like it..."
+  },
+  "68": {
+    "text": "That's a bit much, even for bluffing, yes it is."
+  },
+  "69": {
+    "text": "No kidding. Here, can you stand?"
+  },
+  "70": {
+    "text": "Yeah, thanks. I knew you wouldn't let me down, Ricardo."
+  },
+  "71": {
+    "text": "Good thing Ricardo moved so quickly. Please don't do anything that reckless again."
+  },
+  "72": {
+    "text": "Nah. The lad knew what he was doing when he ran in. Right?"
+  },
+  "73": {
+    "text": "Well, I wasn't a hundred percent sure..."
+  },
+  "74": {
+    "text": "What are you two talking about? Could you please explain?"
+  },
+  "75": {
+    "text": "One of these things can only shock one collar at a time."
+  },
+  "76": {
+    "text": "So that's how it works?!"
+  },
+  "77": {
+    "text": "Can't believe a bluff like that fooled me. I'm getting careless!"
+  },
+  "78": {
+    "text": "Looks like I'll be owing you one for a while, lad!"
+  },
+  "79": {
+    "text": "Nah. Even knowing that, I'd never have pulled it off by myself."
+  },
+  "80": {
+    "text": "(And I only knew because you put yourself in harm's way to get me out last time.)"
+  },
+  "81": {
+    "text": "Now, it'd be a big help if that guy had the key to the collars on him..."
+  },
+  "82": {
+    "text": "I'm looking for it now. Um... let's see..."
+  },
+  "83": {
+    "text": "I-I found it! The key to the collars!"
+  },
+  "84": {
+    "text": "Yes!"
+  },
+  "85": {
+    "text": "No more nasty shocks, yes indeed."
+  },
+  "86": {
+    "text": "H-hurry up and take mine off!"
+  },
+  "87": {
+    "text": "Ah, I finally feel free."
+  },
+  "88": {
+    "text": "Hold on. It's too early to start celebrating."
+  },
+  "89": {
+    "text": "Aye! Let's get moving. The bridge is just ahead!"
+  },
+  "90": {
+    "text": "Oh, right. The drawbridge..."
+  },
+  "91": {
+    "text": "That's the big thing. Ricardo and I will go to the controls. Otto, you lot keep going."
+  },
+  "92": {
+    "text": "What? Wouldn't it be better if we all went together?"
+  },
+  "93": {
+    "text": "The guards will be at the bridge too. Someone has to deal with them."
+  },
+  "94": {
+    "text": "So we'll go on ahead and take the bridge?"
+  },
+  "95": {
+    "text": "Then leave it to us."
+  },
+  "96": {
+    "text": "Heh. Without these collars, no way we're losing to those guards!"
+  },
+  "97": {
+    "text": "I'll make 'em pay for what they've put us through."
+  },
+  "98": {
+    "text": "That's the idea. You're with me, Ricardo."
+  },
+  "99": {
+    "text": "Aye! One last push. Let's go!"
+  },
+  "100": {
+    "text": "—Subaru and Ricardo head for the drawbridge controls. They're almost free, but someone is waiting for them..."
+  },
+  "101": {
+    "text": "—Gilmore Prison corridor, morning."
+  },
+  "102": {
+    "text": "If the old man was right, it should be right up ahead..."
+  },
+  "103": {
+    "text": "Godoloph! Wh-what are you doing here?!"
+  },
+  "104": {
+    "text": "That's Warden to you, scum."
+  },
+  "105": {
+    "text": "Damn it, he beat us here!"
+  },
+  "106": {
+    "text": "I can read you fools like an open book."
+  },
+  "107": {
+    "text": "You bastard, what are you—"
+  },
+  "108": {
+    "text": "Easy, lad. I reckon the thing that old man just touched is what we're after."
+  },
+  "109": {
+    "text": "—Bridge to Gilmore Prison, morning."
+  },
+  "110": {
+    "text": "Oh no! The drawbridge!"
+  },
+  "111": {
+    "text": "Trouble! The guards are coming from the other side!"
+  },
+  "112": {
+    "text": "What?!"
+  },
+  "113": {
+    "text": "Ha! Without the collars, I can take a guard or two!"
+  },
+  "114": {
+    "text": "Come on, then! Let's see what you've got!"
+  },
+  "115": {
+    "text": "Yaaaaaah!"
+  },
+  "116": {
+    "text": "Wait! Aren't there a few too many of them?!"
+  },
+  "117": {
+    "text": "It's a dirty trick, throwing all those men at us!"
+  },
+  "118": {
+    "text": "Yeah! Fight fair!"
+  },
+  "119": {
+    "text": "Hyaah!"
+  },
+  "120": {
+    "text": "Gaaah!"
+  },
+  "121": {
+    "text": "Leave this to us, yes you can."
+  },
+  "122": {
+    "text": "W-we'll protect everyone till the captain gets back."
+  },
+  "123": {
+    "text": "Th-they're incredible..."
+  },
+  "124": {
+    "text": "Those little guys were that strong this whole time?!"
+  },
+  "125": {
+    "text": "That's the Iron Fang for you! At this rate, we can hold out till Mr. Natsuki and Ricardo—"
+  },
+  "126": {
+    "text": "ROOOOOOOAR!"
+  },
+  "127": {
+    "text": "Wh-wh-what is that monster?!"
+  },
+  "128": {
+    "text": "You've gotta be kidding! What are we supposed to do against something that big?"
+  },
+  "129": {
+    "text": "H-hey, I've gotta ask. Any chance you can take care of that, too?"
+  },
+  "130": {
+    "text": "Th-this might be a bit dangerous without the captain..."
+  },
+  "131": {
+    "text": "Nobody warned me about this!"
+  },
+  "132": {
+    "text": "—Gilmore Prison corridor, morning."
+  },
+  "133": {
+    "text": "What's that noise?"
+  },
+  "134": {
+    "text": "It seems your friends have met the lake's guardian."
+  },
+  "135": {
+    "text": "Its guardian?"
+  },
+  "136": {
+    "text": "A water dragon guards the lake. Try to cross any way but the drawbridge, and... snap!"
+  },
+  "137": {
+    "text": "Damn!"
+  },
+  "138": {
+    "text": "Even if you ran, you wouldn't make it in time. And I have no intention of letting you leave."
+  },
+  "139": {
+    "text": "Leave this to me, lad."
+  },
+  "140": {
+    "text": "Oh? You'll be my opponent?"
+  },
+  "141": {
+    "text": "I've had my eye on you. A physique as formidable as yours is wasted on an ordinary prisoner."
+  },
+  "142": {
+    "text": "Well? What do you say to working for me? I think it's a fair offer."
+  },
+  "143": {
+    "text": "Don't much care for that offer!"
+  },
+  "144": {
+    "text": "There's only one person I've ever chosen to follow, and that's the young miss!"
+  },
+  "145": {
+    "text": "Then I'll break you. You'll learn who the master is and who's the pet..."
+  },
+  "146": {
+    "text": "I'll make sure it sinks into your bones!"
+  },
+  "147": {
+    "text": "Too slow!"
+  },
+  "148": {
+    "text": "Guh!"
+  },
+  "149": {
+    "text": "Take that!"
+  },
+  "150": {
+    "text": "Oof! Guh... Agh... Ngh!"
+  },
+  "151": {
+    "text": "And one more for good measure!"
+  },
+  "152": {
+    "text": "Ngaaah!"
+  },
+  "153": {
+    "text": "I-impossible... Guh! You're n-nothing like the helpless prisoners..."
+  },
+  "154": {
+    "text": "Actually, let's go another round!"
+  },
+  "155": {
+    "text": "Oof! Urgh! Augh! Gah!"
+  },
+  "156": {
+    "text": "Agh! Hah! Eek! Urgh!"
+  },
+  "157": {
+    "text": "AIEEEGH!"
+  },
+  "158": {
+    "text": "GUHOOOOH!"
+  },
+  "159": {
+    "text": "You idiot. I've been through battles you couldn't even imagine!"
+  },
+  "160": {
+    "text": "What even is human dignity...?"
+  },
+  "161": {
+    "text": "Lad, what're you staring at?"
+  },
+  "162": {
+    "text": "S-sorry. That was so one-sided and satisfying I nearly ascended into another dimension..."
+  },
+  "163": {
+    "text": "I've got no idea what you're on about. Aren't you gonna do something about the drawbridge?"
+  },
+  "164": {
+    "text": "Oh, r-right! Is this it?"
+  },
+  "165": {
+    "text": "I'll make sure it stays in place for a while."
+  },
+  "166": {
+    "text": "Hey, Ricardo. Sorry for the trouble, but can you carry the guy you just flattened?"
+  },
+  "167": {
+    "text": "Aye, sure. He's our witness. Best handle him with care if we want to clear your name!"
+  },
+  "168": {
+    "text": "Yeah, thanks."
+  },
+  "169": {
+    "text": "All right, let's hurry to the bridge. Who knows how things are going over there?"
+  },
+  "170": {
+    "text": "Let's go!"
+  },
+  "171": {
+    "text": "—Bridge to Gilmore Prison, morning."
+  },
+  "172": {
+    "text": "Aaaaaah!"
+  },
+  "173": {
+    "text": "Yaaah!"
+  },
+  "174": {
+    "text": "Ngh!"
+  },
+  "175": {
+    "text": "ROOOOOOOAR!"
+  },
+  "176": {
+    "text": "Oh, the drawbridge..."
+  },
+  "177": {
+    "text": "All right! Now we've got a way out of here!"
+  },
+  "178": {
+    "text": "But we can't cross with that water dragon in the way!"
+  },
+  "179": {
+    "text": "Grab as many as you can while the warden's dragon has them pinned down!"
+  },
+  "180": {
+    "text": "Yes, sir!"
+  },
+  "181": {
+    "text": "Ngh... We're doing all we can to protect everyone and fight the guards and the dragon, but we're at our limit..."
+  },
+  "182": {
+    "text": "J-just a little longer! If we hang on, the captain will—"
+  },
+  "183": {
+    "text": "Ah?!"
+  },
+  "184": {
+    "text": "Hyaah!"
+  },
+  "185": {
+    "text": "GRAAAAAAH?!"
+  },
+  "186": {
+    "text": "Was that...?"
+  },
+  "187": {
+    "text": "Captain!"
+  },
+  "188": {
+    "text": "Aye! Sorry for the wait!"
+  },
+  "189": {
+    "text": "Everyone okay?"
+  },
+  "190": {
+    "text": "Mr. Natsuki! Yes, somehow we managed!"
+  },
+  "191": {
+    "text": "Raaaargh! Outta my way!"
+  },
+  "192": {
+    "text": "Gah!!"
+  },
+  "193": {
+    "text": "Oof!!"
+  },
+  "194": {
+    "text": "That's for everything you've done for us!"
+  },
+  "195": {
+    "text": "Everybody, run! Straight across the drawbridge!"
+  },
+  "196": {
+    "text": "R-right!"
+  },
+  "197": {
+    "text": "Eek! Th-that's terrifying!"
+  },
+  "198": {
+    "text": "You want us to run through that?!"
+  },
+  "199": {
+    "text": "We'll handle the water dragon! Hurry while you can!"
+  },
+  "200": {
+    "text": "O-okay!"
+  },
+  "201": {
+    "text": "Let's go, Tivey."
+  },
+  "202": {
+    "text": "HYAAAAH!!"
+  },
+  "203": {
+    "text": "GRAAAAAAAH!"
+  },
+  "204": {
+    "text": "Why don't you take a little nap?!"
+  },
+  "205": {
+    "text": "Roooooar..."
+  },
+  "206": {
+    "text": "They took it down..."
+  },
+  "207": {
+    "text": "Those three really are in a league of their own."
+  },
+  "208": {
+    "text": "—Woods near Gilmore Prison, day."
+  },
+  "209": {
+    "text": "All right, the far shore. We made it. We're free."
+  },
+  "210": {
+    "text": "We did it! We broke out!"
+  },
+  "211": {
+    "text": "Yeeee-haw!"
+  },
+  "212": {
+    "text": "Subaru!"
+  },
+  "213": {
+    "text": "Emilia!"
+  },
+  "214": {
+    "text": "Thanks for the ice bridges! I'm so glad you came!"
+  },
+  "215": {
+    "text": "I told you I'd help. I'm glad I could be of use."
+  },
+  "216": {
+    "text": "Emilia...!"
+  },
+  "217": {
+    "text": "Emilia-tan really is the Goddess of Liberty! My Statue of Liberty! My favorite heroine!"
+  },
+  "218": {
+    "text": "Sorry. I'm not quite sure what you're talking about."
+  },
+  "219": {
+    "text": "Subaru...! Thank goodness you're all right!"
+  },
+  "220": {
+    "text": "Sorry I made you worry. Your encouragement helped me a ton, too."
+  },
+  "221": {
+    "text": "Ricardo! The trouble you put me to..."
+  },
+  "222": {
+    "text": "Oh, you came too, miss!"
+  },
+  "223": {
+    "text": "Of course I did! You're always doing something reckless..."
+  },
+  "224": {
+    "text": "Miss..."
+  },
+  "225": {
+    "text": "We're sorry for all the trouble."
+  },
+  "226": {
+    "text": "Ah, you two are fine. Well done, both of you. I'm glad you're safe."
+  },
+  "227": {
+    "text": "Um... where's Big Sis?"
+  },
+  "228": {
+    "text": "Mimi's grounded. She'd just have made a bigger scene if I'd brought her here."
+  },
+  "229": {
+    "text": "By the way, what's that dirty rag you're carrying, Ricardo?"
+  },
+  "230": {
+    "text": "Hm? You can tell from his face, miss—actually, maybe you can't."
+  },
+  "231": {
+    "text": "I never thought a face could get that bad. Is that... the warden?"
+  },
+  "232": {
+    "text": "Bingo. Otto and I need him to clear our names."
+  },
+  "233": {
+    "text": "Of course. You've saved me a fair bit of trouble."
+  },
+  "234": {
+    "text": "I know someone in the investigation I can trust. I'll take him there now, if that's all right with you."
+  },
+  "235": {
+    "text": "As long as everyone finds out Subaru isn't a bad boy, I don't mind."
+  },
+  "236": {
+    "text": "Sounds good. I don't have any connections like that. You'd be doing me a huge favor."
+  },
+  "237": {
+    "text": "All right, I'll take that dirty rag off your hands, then."
+  },
+  "238": {
+    "text": "Ahh. We're finally free. I want to get as far away from here as possible."
+  },
+  "239": {
+    "text": "We'll be on our way here, then."
+  },
+  "240": {
+    "text": "Yeah. Thanks for everything. Try not to get caught again, okay?"
+  },
+  "241": {
+    "text": "Heh. We'll lie low for a while."
+  },
+  "242": {
+    "text": "We'd better be off, too. Things'll get messy if the knights from the capital turn up."
+  },
+  "243": {
+    "text": "Aye! This is where we part ways, lads!"
+  },
+  "244": {
+    "text": "Yeah. Take care!"
+  },
+  "245": {
+    "text": "Thanks for everything! I'll come by to thank you properly later!"
+  },
+  "246": {
+    "text": "Gahahahaha! Don't worry about it!"
+  },
+  "247": {
+    "text": "Oh, that reminds me, miss."
+  },
+  "248": {
+    "text": "Hm? What is it?"
+  },
+  "249": {
+    "text": "I forgot to mention it. See? I got that collar off, just like I said I would."
+  },
+  "250": {
+    "text": "Sigh... Why are you so proud of that? Of course you did."
+  },
+  "251": {
+    "text": "It took years to get the last one off you, and you went and got yourself another one."
+  },
+  "252": {
+    "text": "You really are a high-maintenance watchdog."
+  },
+  "253": {
+    "text": "I came back to you safe and sound, didn't I? Cut me a little slack!"
+  },
+  "254": {
+    "text": "No slack. I'll think up a punishment for when we get home."
+  },
+  "255": {
+    "text": "The captain should cut back on drinking, yes he should."
+  },
+  "256": {
+    "text": "What?!"
+  },
+  "257": {
+    "text": "Oh, that's good! Tivey, you're a clever one."
+  },
+  "258": {
+    "text": "Hey, Tivey! What kind of vice captain sells out his own captain?!"
+  },
+  "259": {
+    "text": "I haven't had a drop this whole time in prison!"
+  },
+  "260": {
+    "text": "Of course you couldn't drink in prison."
+  },
+  "261": {
+    "text": "Anyway, we're about to get busy. You won't have time to get drunk."
+  },
+  "262": {
+    "text": "We've gotta clear Mr. Natsuki first, then catch Duke Iglesia before he gets too far."
+  },
+  "263": {
+    "text": "And collect a little token of gratitude from Margrave Mathers."
+  },
+  "264": {
+    "text": "You're already adding up what you stand to make, huh?"
+  },
+  "265": {
+    "text": "Of course. Duke Iglesia owes me for plenty of things, especially."
+  },
+  "266": {
+    "text": "First, the food, drinks, and repairs at the place you and Mimi wrecked."
+  },
+  "267": {
+    "text": "Then penalties for the contracts you were meant to fulfill while you were locked up."
+  },
+  "268": {
+    "text": "Duke Iglesia had nothing to do with any of that."
+  },
+  "269": {
+    "text": "You can pay the penalties yourself if you'd rather, Ricardo."
+  },
+  "270": {
+    "text": "Oh, no. I poked a bush expecting a snake and out came an oni."
+  },
+  "271": {
+    "text": "Anyway, conservatives or whatever they call themselves, they're paying for the trouble they caused us."
+  },
+  "272": {
+    "text": "Later, Anastasia's camp took its revenge on House Iglesia with ruthless economic sanctions."
+  },
+  "273": {
+    "text": "They drove the ducal house to ruin. But that's another story."
+  },
+  "274": {
+    "text": "ROOOOOOOAR!"
+  },
+  "275": {
+    "text": "ROOOOOOOAR!"
+  },
+  "276": {
+    "text": "ROOOOOOOAR!!"
+  },
+  "17730": {
+    "text": "...Wait."
+  }
+}

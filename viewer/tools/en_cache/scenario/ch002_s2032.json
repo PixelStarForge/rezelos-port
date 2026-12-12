@@ -1,0 +1,509 @@
+{
+  "1": {
+    "text": "—Hoping to uncover the attacker's identity, Subaru chooses to stay at the manor as a guest..."
+  },
+  "2": {
+    "text": "—Roswaal Manor, Hallway — Day"
+  },
+  "3": {
+    "text": "I figured if I stayed as a guest, I'd have time to look for clues about the attacker between meals..."
+  },
+  "4": {
+    "text": "But what do I actually do? I guess I could start by asking everyone a few casual questions..."
+  },
+  "5": {
+    "text": "Hmm?"
+  },
+  "6": {
+    "text": "Oh, that's where I landed!"
+  },
+  "7": {
+    "text": "—Roswaal Manor, Garden — Day"
+  },
+  "8": {
+    "text": "Sorry I made a mess..."
+  },
+  "9": {
+    "text": "If you'll excuse me, sir."
+  },
+  "10": {
+    "text": "Huh? Wait... She didn't even give me a chance to talk..."
+  },
+  "11": {
+    "text": "Hmm... I guess I'll walk around and see if anything looks out of place."
+  },
+  "12": {
+    "text": "—Roswaal Manor, Dining Room — Day"
+  },
+  "13": {
+    "text": "Hmm... Nothing looks unusual..."
+  },
+  "14": {
+    "text": "?!"
+  },
+  "15": {
+    "text": "What looks like nooothing, might I ask?"
+  },
+  "16": {
+    "text": "Ros! Don't sneak up on me! I thought you were someone else!"
+  },
+  "17": {
+    "text": "Hmm?"
+  },
+  "18": {
+    "text": "—Roswaal Manor Guest Room, Evening"
+  },
+  "19": {
+    "text": "Okay, let's get the facts straight..."
+  },
+  "20": {
+    "text": "Magic that saps your strength until you die in your sleep... The sound of a chain..."
+  },
+  "21": {
+    "text": "It's easy to confuse them, but I don't think those chains on Ros are the ones I heard."
+  },
+  "22": {
+    "text": "Yes, come in."
+  },
+  "23": {
+    "text": "Your tea, sir."
+  },
+  "24": {
+    "text": "Oh, thanks. Want some?"
+  },
+  "25": {
+    "text": "No, thank you, sir."
+  },
+  "26": {
+    "text": "Look, you don't have to be so formal around me, you know?"
+  },
+  "27": {
+    "text": "...Excuse me."
+  },
+  "28": {
+    "text": "...Well, it is my first day here."
+  },
+  "29": {
+    "text": "—Roswaal Manor, Forbidden Library — Morning"
+  },
+  "30": {
+    "text": "Hey."
+  },
+  "31": {
+    "text": "Every day, you barge in without knocking. Your rudeness knows no bounds, in fact."
+  },
+  "32": {
+    "text": "It would be in your best interest to leave before I throw you out, I suppose.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask a question",
+        "quote": "H-Hold it! Time out! I've got something to ask you!"
+      },
+      {
+        "i": 1,
+        "subject": "Brace yourself",
+        "quote": "Whoa, whoa, whoa! Please don't blast me away!"
+      }
+    ]
+  },
+  "33": {
+    "text": "Something to ask me?"
+  },
+  "34": {
+    "text": "Is there some kind of magic that weakens people until they die like they're just falling asleep?!"
+  },
+  "35": {
+    "text": "...If all you're asking is whether such a thing exists, yes, it does, I suppose."
+  },
+  "36": {
+    "text": "It really does..."
+  },
+  "37": {
+    "text": "It's closer to a curse than magic, I suppose. Curse users specialize in many spells like that."
+  },
+  "38": {
+    "text": "Curse users...?"
+  },
+  "39": {
+    "text": "Curses are an offshoot of magic and spirit arts, originating up north in Gusteko, I suppose."
+  },
+  "40": {
+    "text": "Most of them are hopeless at it, in fact. They can barely control their curses."
+  },
+  "41": {
+    "text": "Though there's an easier way than a curse, I suppose."
+  },
+  "42": {
+    "text": "An easier way?"
+  },
+  "43": {
+    "text": "You've experienced one of them firsthand, in fact."
+  },
+  "44": {
+    "text": "Wait, you don't mean...!"
+  },
+  "45": {
+    "text": "I could've died when you yanked all that mana out of me?!"
+  },
+  "46": {
+    "text": "Mana is life itself, in fact. Keep draining it by force, and the person can weaken until they die."
+  },
+  "47": {
+    "text": "You weren't the one who killed me, were you...?!"
+  },
+  "48": {
+    "text": "Alas, Betty is very busy. Going to the trouble of killing you would be a waste of my time, in fact."
+  },
+  "49": {
+    "text": "Can anybody slurp up mana like that?"
+  },
+  "50": {
+    "text": "That description is deeply offensive, I suppose."
+  },
+  "51": {
+    "text": "At the manor, only Betty and Bubby can do it, I suppose. Even Roswaal can't, in fact."
+  },
+  "52": {
+    "text": "Huh. That's a rarer skill than I thought."
+  },
+  "53": {
+    "text": "Try not to go around slurping it up all the time."
+  },
+  "54": {
+    "text": "I'm already low on blood right now. It wouldn't take much to finish me off."
+  },
+  "55": {
+    "text": "Ah, I put all your guts back, but the missing blood stayed missing, I suppose."
+  },
+  "56": {
+    "text": "Well, Betty wasn't obliged to do that much for you anyway, in fact."
+  },
+  "57": {
+    "text": "Guts?"
+  },
+  "58": {
+    "text": "The way you said that, it almost sounds like you're the one who healed my wounds."
+  },
+  "59": {
+    "text": "Trying to take credit for Emilia's work? That's low."
+  },
+  "60": {
+    "text": "That half-trained girl can't heal a fatal wound yet, I suppose."
+  },
+  "61": {
+    "text": "Bubby and the girl stabilized you. Betty healed the wound, in fact."
+  },
+  "62": {
+    "text": "Huh?! Seriously?! You're lying, right? You must be. Lying is bad, you know. Just say no to lying!"
+  },
+  "63": {
+    "text": "You're noisy, in fact. If you're that ungrateful, you can get out, I suppose."
+  },
+  "64": {
+    "text": "Aaaah?!"
+  },
+  "65": {
+    "text": "—Roswaal Manor, Garden — Morning"
+  },
+  "66": {
+    "text": "Um, are you all right this time, too?"
+  },
+  "67": {
+    "text": "...I'm f-fine... Haha..."
+  },
+  "68": {
+    "text": "—Time slips away while Subaru fails to turn up a lead on the attacker..."
+  },
+  "69": {
+    "text": "—Roswaal Manor Guest Room, Evening"
+  },
+  "70": {
+    "text": "All I have is \"curse\" and \"chain.\" I still don't know a damn thing."
+  },
+  "71": {
+    "text": "If Return by Death works like before, I died three times in the capital and made it through on the fourth."
+  },
+  "72": {
+    "text": "That doesn't mean I'm giving up on this one."
+  },
+  "73": {
+    "text": "That's why I asked Puck to keep a close eye on Emilia..."
+  },
+  "74": {
+    "text": "Hmm? Come in."
+  },
+  "75": {
+    "text": "If you'll excuse me, sir."
+  },
+  "76": {
+    "text": "You're actually studying."
+  },
+  "77": {
+    "text": "That's pretty rude, you know. I'm a guest at the manor, albeit unofficially."
+  },
+  "78": {
+    "text": "A freeloader with the title of guest. That's how I understand it, sir."
+  },
+  "79": {
+    "text": "Here you are. You may drink it gratefully."
+  },
+  "80": {
+    "text": "Thanks.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Talk around it",
+        "quote": "Its distinctive flavors mingle on the palate in a complex interplay, each making the next even more intense."
+      },
+      {
+        "i": 1,
+        "subject": "Give an honest opinion",
+        "quote": "Yeah... it's still awful."
+      }
+    ]
+  },
+  "81": {
+    "text": "An assessment like that is an insult to the manor's finest tea leaves."
+  },
+  "82": {
+    "text": "——Ah."
+  },
+  "83": {
+    "text": "That's because you have an unrefined palate, sir."
+  },
+  "84": {
+    "text": "——Ah."
+  },
+  "85": {
+    "text": "A maid taking a break and drinking her own guest's tea right in front of him. I'm speechless at your nerve."
+  },
+  "86": {
+    "text": "Didn't you ask me to be less formal, sir?"
+  },
+  "87": {
+    "text": "I was only honoring your request."
+  },
+  "88": {
+    "text": "So, how are your studies coming?"
+  },
+  "89": {
+    "text": "Pretty good. I can read fairy tales at this level now."
+  },
+  "90": {
+    "text": "Have you finished it?"
+  },
+  "91": {
+    "text": "Yeah. The little differences were fun to spot. A real cultural exchange, you know?"
+  },
+  "92": {
+    "text": "Maybe I should import a few fairy tales from back home."
+  },
+  "93": {
+    "text": "Like “The Red Oni Who Cried.”"
+  },
+  "94": {
+    "text": "The Red Oni Who Cried...?"
+  },
+  "95": {
+    "text": "Want me to tell it to you?"
+  },
+  "96": {
+    "text": "To begin, may I have your undivided attention?"
+  },
+  "97": {
+    "text": "Once upon a time there lived a red oni and a blue oni. They were the best of friends."
+  },
+  "98": {
+    "text": "The red oni wanted to befriend the villagers. But they were afraid and kept their distance."
+  },
+  "99": {
+    "text": "The blue oni hated seeing his friend so lonely, so he came up with a plan."
+  },
+  "100": {
+    "text": "I'll go on a rampage in the village, Red Oni. Then you come and stop me."
+  },
+  "101": {
+    "text": "Once you do that, the villagers are sure to trust you."
+  },
+  "102": {
+    "text": "The plan worked, and the red oni befriended the humans. But something began to bother him."
+  },
+  "103": {
+    "text": "The blue oni hadn't been back to see him since that day."
+  },
+  "104": {
+    "text": "One day, the Red Oni went to see his friend. The Blue Oni's door was shut tight, with a note pinned to it."
+  },
+  "105": {
+    "text": "This is what it said."
+  },
+  "106": {
+    "text": "Dear Red Oni, I hope you stay friends with the humans and have a happy life."
+  },
+  "107": {
+    "text": "\"If I stay friends with you, the villagers may decide you're a wicked oni, too.\""
+  },
+  "108": {
+    "text": "\"So I'm going away on a journey. But I'll never forget you. Goodbye.\""
+  },
+  "109": {
+    "text": "Take care of yourself. Your friend, wherever I go, Blue Oni."
+  },
+  "110": {
+    "text": "The red oni read it over and over in silence. Then he wept, and the tears rolled down his face..."
+  },
+  "111": {
+    "text": "The end."
+  },
+  "112": {
+    "text": "...That's a sad story."
+  },
+  "113": {
+    "text": "Yeah. I think it's a kind story, too, though."
+  },
+  "114": {
+    "text": "I think everyone in that story is a fool. Both oni and all the villagers."
+  },
+  "115": {
+    "text": "That's harsh. Though I can't say I disagree."
+  },
+  "116": {
+    "text": "That's why I love this story and hate it at the same time."
+  },
+  "117": {
+    "text": "What the blue oni did was really cool. It was also incredibly stupid. He gave up everything for nothing."
+  },
+  "118": {
+    "text": "Me, I like to get something back for all the work I put in."
+  },
+  "119": {
+    "text": "So that's how you feel about the Blue Oni. I think the Red Oni is the hopeless one."
+  },
+  "120": {
+    "text": "He dragged his friend into it, gave up nothing himself, and made the Blue Oni pay the price."
+  },
+  "121": {
+    "text": "So what should the two oni have done, then?"
+  },
+  "122": {
+    "text": "If the Red Oni truly wanted human friends, he should have broken off his horns and gone to the village."
+  },
+  "123": {
+    "text": "He should've been willing to sacrifice something before the Blue Oni felt he had to."
+  },
+  "124": {
+    "text": "That's a pretty extreme take, wow."
+  },
+  "125": {
+    "text": "Is it...? Which of the two oni would you want to be friends with, sir?"
+  },
+  "126": {
+    "text": "Which of the two?"
+  },
+  "127": {
+    "text": "The Red Oni, who wants things and leaves others to fix them, or the Blue Oni, who revels in self-sacrifice?"
+  },
+  "128": {
+    "text": "...How dull. You'd befriend both? Fickle and indecisive, aren't you, sir?"
+  },
+  "129": {
+    "text": "You'll regret that someday."
+  },
+  "130": {
+    "text": "I don't remember the story having that moral!"
+  },
+  "131": {
+    "text": "Setting your homeland aside, which of our stories left an impression on you?"
+  },
+  "132": {
+    "text": "Let's see. The dragon story in the middle, and the witch story right at the end."
+  },
+  "133": {
+    "text": "I finally know why it's called the Dragon Kingdom of Lugunica."
+  },
+  "134": {
+    "text": "I see."
+  },
+  "135": {
+    "text": "It mentions a covenant between the royal family and the Dragon. Sounds more like history than a fairy tale."
+  },
+  "136": {
+    "text": "Yes. It actually happened."
+  },
+  "137": {
+    "text": "Even now, the Azure Dragon watches over the peace of our kingdom from far beyond the Great Waterfall."
+  },
+  "138": {
+    "text": "Until the covenant it made with the royal family is fulfilled."
+  },
+  "139": {
+    "text": "Wait. Didn't the whole family that made the deal with the Dragon just die?"
+  },
+  "140": {
+    "text": "Yes. Rather abruptly."
+  },
+  "141": {
+    "text": "No one knows what the Dragon wants."
+  },
+  "142": {
+    "text": "What will it do now? Only the gods know... Or only the Dragon, I suppose, sir."
+  },
+  "143": {
+    "text": "Hmm..."
+  },
+  "144": {
+    "text": "Oh, Ram, about this story with the witch..."
+  },
+  "145": {
+    "text": "I don't wish to discuss it."
+  },
+  "146": {
+    "text": "Huh?"
+  },
+  "147": {
+    "text": "I've stayed too long."
+  },
+  "148": {
+    "text": "I'll be back to call you for dinner, sir."
+  },
+  "149": {
+    "text": "O-Okay..."
+  },
+  "150": {
+    "text": "The story you told me about the oni... Please don't tell Rem. It's the sort of story she wouldn't like."
+  },
+  "151": {
+    "text": "Hmm... The witch is off limits, huh? Is the story really that bad?"
+  },
+  "152": {
+    "text": "A scary witch. A wicked witch. Even saying her name is frightening."
+  },
+  "153": {
+    "text": "Everyone called her by the same name. The Witch of Envy..."
+  },
+  "154": {
+    "text": "Utterly ridiculous, in fact. Why did you come here in the first place, I suppose?"
+  },
+  "155": {
+    "text": "I came because I've got something to ask you."
+  },
+  "54462": {
+    "text": "—"
+  },
+  "35325": {
+    "text": "...That's right."
+  },
+  "38041": {
+    "text": "..."
+  },
+  "42620": {
+    "text": "..."
+  },
+  "24420": {
+    "text": "..."
+  },
+  "30323": {
+    "text": "..."
+  }
+}

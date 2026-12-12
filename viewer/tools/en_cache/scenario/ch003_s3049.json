@@ -1,0 +1,548 @@
+{
+  "1": {
+    "text": "Subaru and his friends press ahead with their escape plan. At last, the tunnel to the sewer is nearly done."
+  },
+  "2": {
+    "text": "—Gilmore Prison Yard, Day"
+  },
+  "3": {
+    "text": "Next up, side bends."
+  },
+  "4": {
+    "text": "One, two!"
+  },
+  "5": {
+    "text": "Three, four!"
+  },
+  "6": {
+    "text": "Five, six!"
+  },
+  "7": {
+    "text": "Seven, eight, yes!"
+  },
+  "8": {
+    "text": "—Gilmore Prison Hallway, Day"
+  },
+  "9": {
+    "text": "So? Have you learned what those people are up to with that suspicious dance?"
+  },
+  "10": {
+    "text": "They seem to be planning something, sir. I haven't figured out what yet..."
+  },
+  "11": {
+    "text": "I see. Let them think we're not watching for a little longer."
+  },
+  "12": {
+    "text": "What could those people accomplish, even if they put their heads together?"
+  },
+  "13": {
+    "text": "Report every development to me, though."
+  },
+  "14": {
+    "text": "Yes, sir!"
+  },
+  "15": {
+    "text": "Whatever they're thinking, it's better than having them cause a scene."
+  },
+  "16": {
+    "text": "They won't be leaving this prison alive, either way."
+  },
+  "17": {
+    "text": "—Gilmore Prison Dining Hall, Night"
+  },
+  "18": {
+    "text": "How's the tunnel? Coming along?"
+  },
+  "19": {
+    "text": "We should reach the sewer by tomorrow."
+  },
+  "20": {
+    "text": "Good. We'll go tomorrow night, as planned."
+  },
+  "21": {
+    "text": "The old guy says fifteen other prisoners will break out with us."
+  },
+  "22": {
+    "text": "Twenty with us included, eh? That sounds about right."
+  },
+  "23": {
+    "text": "There are over two hundred inmates here. That's less than one in ten, but it'll still raise a huge fuss, yes, yes."
+  },
+  "24": {
+    "text": "They can't pass escaped prisoners off as dead. Duke Iglesia will insist on checking."
+  },
+  "25": {
+    "text": "Especially for me and you, Otto. We're the ones they framed for Count Keol's murder."
+  },
+  "26": {
+    "text": "I'd feel better about it if the old guy were coming too..."
+  },
+  "27": {
+    "text": "Anyway, tomorrow's the night. Let's do this!"
+  },
+  "28": {
+    "text": "Preparations are complete. It's time to put the escape plan into action."
+  },
+  "29": {
+    "text": "—Subaru's Cell, Night"
+  },
+  "30": {
+    "text": "Do the duplicate keys work?"
+  },
+  "31": {
+    "text": "They do. I made sure to test them first."
+  },
+  "32": {
+    "text": "Heh. The guards would lose it if they knew every escapee had a copy of the cell key made from soap."
+  },
+  "33": {
+    "text": "...Good, it opened."
+  },
+  "34": {
+    "text": "—Hey, last chance. Are you sure you won't—"
+  },
+  "35": {
+    "text": "—My mind's made up. I'm here to pay for what I've done."
+  },
+  "36": {
+    "text": "...I don't understand, but all right. If we get out safely, the other prisoners will be saved too."
+  },
+  "37": {
+    "text": "Well, I'm off."
+  },
+  "38": {
+    "text": "Take care. Do this right."
+  },
+  "39": {
+    "text": "—Gilmore Prison Yard, Night"
+  },
+  "40": {
+    "text": "...Okay, everyone's here."
+  },
+  "41": {
+    "text": "Yeah! Every last one of us."
+  },
+  "42": {
+    "text": "It's impressive enough that everyone made it here without getting caught."
+  },
+  "43": {
+    "text": "Yeah, the old guy knew the guards' rounds and when they made them."
+  },
+  "44": {
+    "text": "Right, let's get moving! I'll lead the way."
+  },
+  "45": {
+    "text": "We need to make sure that big body of yours fits."
+  },
+  "46": {
+    "text": "I think he'll manage, given how wide it is."
+  },
+  "47": {
+    "text": "Ricardo climbs into the tunnel they've all helped dig."
+  },
+  "48": {
+    "text": "A moment later, his voice comes from deep inside."
+  },
+  "49": {
+    "text": "It's a little tight, but I can get through!"
+  },
+  "50": {
+    "text": "All right!"
+  },
+  "51": {
+    "text": "It stinks down here, though!"
+  },
+  "52": {
+    "text": "Well, it is a sewer..."
+  },
+  "53": {
+    "text": "Maybe we should've made masks out of sheets or something."
+  },
+  "54": {
+    "text": "Masks...?"
+  },
+  "55": {
+    "text": "Cover your nose and mouth and it'll block at least some of the smell."
+  },
+  "56": {
+    "text": "I see... But it's a little late to be picky. We'll just have to put up with it."
+  },
+  "57": {
+    "text": "—Gilmore Prison Sewer, Night"
+  },
+  "58": {
+    "text": "I-It's even worse than I expected."
+  },
+  "59": {
+    "text": "Now this is a smell that'll make your nose curl."
+  },
+  "60": {
+    "text": "With a smell this strong, it'll probably stick to us for a while after we get out."
+  },
+  "61": {
+    "text": "Ugh... It smells so bad Big Sis might not want me anywhere near her..."
+  },
+  "62": {
+    "text": "H-Hey, please go a little faster."
+  },
+  "63": {
+    "text": "At this rate, the smell alone's gonna kill me."
+  },
+  "64": {
+    "text": "The trouble is, that doesn't sound like a joke."
+  },
+  "65": {
+    "text": "You heard him, Ricardo. Pick up the pace a little."
+  },
+  "66": {
+    "text": "I'd love to, but I can barely move in a pipe this narrow.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Fair enough",
+        "quote": "That's fair, considering how big you are..."
+      },
+      {
+        "i": 1,
+        "subject": "Make a suggestion",
+        "quote": "Couldn't you pop your shoulder out, like an escape artist?"
+      }
+    ]
+  },
+  "67": {
+    "text": "Still, if I don't speed up, my nose'll give out too."
+  },
+  "68": {
+    "text": "Yeah, go as fast as you can."
+  },
+  "69": {
+    "text": "I know. I'm doing my best here, so quit rushing me."
+  },
+  "70": {
+    "text": "They crawl through the narrow pipe full of filth, barely squeezing through as they try not to retch."
+  },
+  "71": {
+    "text": "Coated in muck and dizzy from the stench, they can think of one question. Why?"
+  },
+  "72": {
+    "text": "Why did they have to go through this? Why did it have to be this miserable?"
+  },
+  "73": {
+    "text": "They thought of one grievance after another and crawled on, each with the same sinking feeling."
+  },
+  "74": {
+    "text": "At last—"
+  },
+  "75": {
+    "text": "Oh, I smell rain."
+  },
+  "76": {
+    "text": "Is it raining out there? Wait, more importantly—"
+  },
+  "77": {
+    "text": "—I can see it! Light!"
+  },
+  "78": {
+    "text": "The light blinds them for an instant. Their eyes adjust, and Subaru and the others take in the view."
+  },
+  "79": {
+    "text": "And what they see is..."
+  },
+  "80": {
+    "text": "We're out... We're outside!"
+  },
+  "81": {
+    "text": "Woooooo!"
+  },
+  "82": {
+    "text": "We made it... We made it! We're free!"
+  },
+  "83": {
+    "text": "Big Sis, Big Sis...! I did it!"
+  },
+  "84": {
+    "text": "We all made it out safely, yes, yes!"
+  },
+  "85": {
+    "text": "W-We did it! We won...!"
+  },
+  "86": {
+    "text": "Never again! Once was plenty for me!"
+  },
+  "87": {
+    "text": "Ah...!"
+  },
+  "88": {
+    "text": "Look, Mr. Natsuki! The rain's stopping...!"
+  },
+  "89": {
+    "text": "It is! Look, the clouds are breaking! The blue sky and the blue lake are here to congratulate us—huh?"
+  },
+  "90": {
+    "text": "Huh...?"
+  },
+  "91": {
+    "text": "What...?"
+  },
+  "92": {
+    "text": "Wh-Wh-Wh..."
+  },
+  "93": {
+    "text": "What the hell is that?!"
+  },
+  "94": {
+    "text": "The rain soaks them, washing away the filth and stench. In the middle of celebrating, they finally see it."
+  },
+  "95": {
+    "text": "After all that work to leave the prison, a vast lake stands between them and freedom."
+  },
+  "96": {
+    "text": "N-No... The prison was surrounded by a lake the whole time?!"
+  },
+  "97": {
+    "text": "—! That's why they brought us in a dragon carriage with no windows. They didn't want us to see this!"
+  },
+  "98": {
+    "text": "Ricardo punches the ground in frustration. Otto crumples where he stands."
+  },
+  "99": {
+    "text": "Hetaro and Tivey hug each other and sink to the ground, unable to hide their disappointment."
+  },
+  "100": {
+    "text": "Subaru feels it too. All that work on the escape, and he's left with nothing but anger and disappointment."
+  },
+  "101": {
+    "text": "But if Subaru gives up now, their plan really is over!"
+  },
+  "102": {
+    "text": "No! We're not finished yet! If the lake surrounds us, we'll cross it, or else..."
+  },
+  "103": {
+    "text": "—There! There's a bridge! If we cross that bridge, we can get out! It's too early to give up..."
+  },
+  "104": {
+    "text": "Come on, everyone! Get across that bridge before they see us!"
+  },
+  "105": {
+    "text": "Woooo! I'm gonna be first!"
+  },
+  "106": {
+    "text": "No fair! I'll be first!"
+  },
+  "107": {
+    "text": "I said hurry. I didn't say it was a race."
+  },
+  "108": {
+    "text": "—Bridge to Gilmore Prison"
+  },
+  "109": {
+    "text": "Just a little farther! Stay sharp, everybody."
+  },
+  "110": {
+    "text": "Heh heh, see you on the other side!"
+  },
+  "111": {
+    "text": "Don't you dare get ahead of me!"
+  },
+  "112": {
+    "text": "Hey, what's with the fighting?"
+  },
+  "113": {
+    "text": "Huh? Something's wrong with the bridge..."
+  },
+  "114": {
+    "text": "Aaaaagh!"
+  },
+  "115": {
+    "text": "Th-The bridge!"
+  },
+  "116": {
+    "text": "The bridge shudders and swings up, a towering wall cutting off their only way across."
+  },
+  "117": {
+    "text": "A drawbridge...! We didn't see that coming."
+  },
+  "118": {
+    "text": "No... We were so close..."
+  },
+  "119": {
+    "text": "The timing was too good. They must've been waiting for this...!"
+  },
+  "120": {
+    "text": "Quite a show, isn't it? You were so close to escaping, and one little move turned all that excitement into despair."
+  },
+  "121": {
+    "text": "Wh-What are you doing here...? Did you know this whole time?!"
+  },
+  "122": {
+    "text": "Does it hurt? Are you sad? Those faces were worth letting you get this far."
+  },
+  "123": {
+    "text": "You rotten bastard!"
+  },
+  "124": {
+    "text": "Seize them! Every last one!"
+  },
+  "125": {
+    "text": "Yes, sir!"
+  },
+  "126": {
+    "text": "You heard the warden. Get ready!"
+  },
+  "127": {
+    "text": "Gyaaaagh!"
+  },
+  "128": {
+    "text": "Gwaaaagh!"
+  },
+  "129": {
+    "text": "Mr. Natsuki, run...!"
+  },
+  "130": {
+    "text": "Otto!"
+  },
+  "131": {
+    "text": "Gaaaaagh!"
+  },
+  "132": {
+    "text": "Don't kill them too quickly. Make an example of them in front of the other prisoners."
+  },
+  "133": {
+    "text": "Damn it...! Is this all just going Duke Iglesia's way after all?"
+  },
+  "134": {
+    "text": "What? How do you know Duke Iglesia's name?"
+  },
+  "135": {
+    "text": "Well, you'll be dead soon enough. It hardly matters."
+  },
+  "136": {
+    "text": "Hraaaah!"
+  },
+  "137": {
+    "text": "Urgh?!"
+  },
+  "138": {
+    "text": "Damn it! The collar controls!"
+  },
+  "139": {
+    "text": "The current... stopped?"
+  },
+  "140": {
+    "text": "This bastard! His collar should still be shocking him!"
+  },
+  "141": {
+    "text": "Idiot! Turn it up!"
+  },
+  "142": {
+    "text": "Y-Yes, sir!"
+  },
+  "143": {
+    "text": "Gaaaaaaagh!"
+  },
+  "144": {
+    "text": "Ricardo!"
+  },
+  "145": {
+    "text": "Give me that!"
+  },
+  "146": {
+    "text": "Hmph. Look at the size of you. A normal shock won't do the job, it seems."
+  },
+  "147": {
+    "text": "I don't mind that. A good man like you, I'd have loved to fight hand to hand any other time!"
+  },
+  "148": {
+    "text": "Gaaaaaaaagh!"
+  },
+  "149": {
+    "text": "Ricardo! Stooooop!"
+  },
+  "150": {
+    "text": "What are you doing, lad?! Now's your chance! Run!"
+  },
+  "151": {
+    "text": "How can I run off and leave you all behind?!"
+  },
+  "152": {
+    "text": "You bloody fool! Even if only one of us gets away, that's what we need right now!"
+  },
+  "153": {
+    "text": "Tell the young miss! Tell somebody on the outside what they're doing!"
+  },
+  "154": {
+    "text": "And tell them every rotten thing these bastards have been up to!"
+  },
+  "155": {
+    "text": "Now get out of here!"
+  },
+  "156": {
+    "text": "I'm sorry, Ricardo. I'll bring help. I swear I'll bring help!"
+  },
+  "157": {
+    "text": "Damn it, one of them got—"
+  },
+  "158": {
+    "text": "Wait!"
+  },
+  "159": {
+    "text": "Hmph. Let him go. What can one little nobody do on his own?"
+  },
+  "160": {
+    "text": "Hah, hah, hah..."
+  },
+  "161": {
+    "text": "(It's freezing! But this is nothing compared to what Ricardo and the others are going through!)"
+  },
+  "162": {
+    "text": "(Hurry! Get out and ask Emilia and Anastasia for help!)"
+  },
+  "163": {
+    "text": "(For Ricardo, who got me out. And to save everybody else.)"
+  },
+  "164": {
+    "text": "Pwah! A-Almost at the shore—huh?"
+  },
+  "165": {
+    "text": "Roooooooaaaar!"
+  },
+  "166": {
+    "text": "What?"
+  },
+  "167": {
+    "text": "Dark. And it smells of rancid fish. Subaru realizes he's inside a water dragon's mouth."
+  },
+  "168": {
+    "text": "N-No way..."
+  },
+  "169": {
+    "text": "I promised Ricardo. I told him I'd bring help..."
+  },
+  "170": {
+    "text": "It can't just end here—!"
+  },
+  "171": {
+    "text": "Rows of sharp teeth tear into Subaru, breaking and crushing him. The creature savors the blood and meat."
+  },
+  "172": {
+    "text": "The limp scraps slide down into the dark of its throat..."
+  },
+  "173": {
+    "text": "Don't be ridiculous! What am I supposed to do with my shoulder out of its socket?"
+  },
+  "174": {
+    "text": "Even then, I bet you'd find a way, Ricardo."
+  },
+  "175": {
+    "text": "Oh, no. Even I can't do a thing with a shoulder out of joint."
+  },
+  "176": {
+    "text": "Roooooooaaaar!"
+  },
+  "66344": {
+    "text": "Are you sure, sir?"
+  },
+  "80618": {
+    "text": "Urgh..."
+  }
+}

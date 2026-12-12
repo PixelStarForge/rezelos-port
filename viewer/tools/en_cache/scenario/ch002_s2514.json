@@ -1,0 +1,641 @@
+{
+  "1": {
+    "text": "Subaru will keep his promise to Ram and save everyone. He returns to the first day for the fourth time."
+  },
+  "2": {
+    "text": "—Roswaal Manor Guest Room, Morning"
+  },
+  "3": {
+    "text": "I'm... back."
+  },
+  "4": {
+    "text": "Sister, Sister. Our guest seems to be half asleep."
+  },
+  "5": {
+    "text": "Rem, Rem. Our poor guest seems to have gone senile at his age."
+  },
+  "6": {
+    "text": "Seeing Ram alive on their fourth first meeting thrilled Subaru. Seeing Rem brought fear and confusion."
+  },
+  "7": {
+    "text": "Sir, what is it? Are you feeling unwell?"
+  },
+  "8": {
+    "text": "Sir, what's wrong? Did you have an episode?"
+  },
+  "9": {
+    "text": "...No, I'm fine."
+  },
+  "10": {
+    "text": "I believe in you two. Let's all get along, okay?"
+  },
+  "11": {
+    "text": "Sister, Sister. This is terrible. I can't understand a word our guest is saying."
+  },
+  "12": {
+    "text": "Rem, Rem. This is terrible. Our guest can't tell dreams from reality."
+  },
+  "13": {
+    "text": "Ouch. I say I trust you, and you tell me I can't even tell when I'm awake..."
+  },
+  "14": {
+    "text": "But that'll hardly stop me! Someone put her faith in me, and I'm going to live up to it!"
+  },
+  "15": {
+    "text": "I feel terrible for whoever had to put faith in you, sir."
+  },
+  "16": {
+    "text": "Whoever had faith in you was probably a figment of your imagination, sir."
+  },
+  "17": {
+    "text": "...Maybe she does deserve some sympathy. But she was real."
+  },
+  "18": {
+    "text": "That's why I'm here. So let's do this together.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Apologize in Advance",
+        "quote": "I might wind up causing a lot more trouble for you."
+      },
+      {
+        "i": 1,
+        "subject": "Ask for Leniency",
+        "quote": "If you could go easy on me, that'd be a big help."
+      }
+    ]
+  },
+  "19": {
+    "text": "You've already caused plenty of trouble, sir. Don't worry about it."
+  },
+  "20": {
+    "text": "No, you really do need to think about what you've done, sir."
+  },
+  "21": {
+    "text": "Ha ha. Every bit as harsh as I remember..."
+  },
+  "22": {
+    "text": "Just then, there was a knock and Emilia came in."
+  },
+  "23": {
+    "text": "Quite a commotion for this early in the morning. I'm glad you're looking so well, Subaru.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Play It Up",
+        "quote": "You bet! One look at Emilia-tan's face and I'm good as new!"
+      },
+      {
+        "i": 1,
+        "subject": "Thank Emilia",
+        "quote": "Yeah. And thanks for everything, Emilia-tan."
+      }
+    ]
+  },
+  "24": {
+    "text": "I-I am? I'm not quite sure why, but I'm glad to hear it."
+  },
+  "25": {
+    "text": "Anyway, good morning."
+  },
+  "26": {
+    "text": "I'm the one who should be thanking you. I ought to find a proper way to do it."
+  },
+  "27": {
+    "text": "Lady Emilia, we can discuss that at breakfast..."
+  },
+  "28": {
+    "text": "You're right."
+  },
+  "29": {
+    "text": "Anyway, good morning."
+  },
+  "30": {
+    "text": "Yeah, good morning. ...All right, time to get going!"
+  },
+  "31": {
+    "text": "—Roswaal Manor Dining Hall, Morning"
+  },
+  "32": {
+    "text": "Nooow, go on. Ask for anything you liiike!"
+  },
+  "33": {
+    "text": "Hire me to work here at the manor!"
+  },
+  "34": {
+    "text": "I've got two big things to do if I'm going to get through this week at Roswaal Manor."
+  },
+  "35": {
+    "text": "First, I have to earn the trust of everyone who lives here."
+  },
+  "36": {
+    "text": "I'm an outsider. If anything happens, I'm first on the list of suspects."
+  },
+  "37": {
+    "text": "Ram sided with me last time, but it was obvious from what she said that she still had her doubts."
+  },
+  "38": {
+    "text": "Roswaal and I haven't butted heads yet, but I'm sure he has doubts too."
+  },
+  "39": {
+    "text": "To earn their trust, I'll have to show them I'm harmless and work as hard as I can."
+  },
+  "40": {
+    "text": "Second, I need to take down the curse user who attacks Roswaal Manor."
+  },
+  "41": {
+    "text": "I still don't have a lead on that, but I know Rem isn't the one who did it."
+  },
+  "42": {
+    "text": "That's why I came back."
+  },
+  "43": {
+    "text": "All of us are going to make it to the fifth morning with a smile!"
+  },
+  "44": {
+    "text": "And to do that, I have to—!"
+  },
+  "45": {
+    "text": "Barusu, you left dust on the window frame."
+  },
+  "46": {
+    "text": "Oh, my apologies! I'll wipe it up right away!"
+  },
+  "47": {
+    "text": "(Just give it everything I've got!)"
+  },
+  "48": {
+    "text": "Subaru works to break the cycle of deaths. Puck gives him a lesson in magic."
+  },
+  "49": {
+    "text": "—Roswaal Manor Garden, Day"
+  },
+  "50": {
+    "text": "I'm beat!"
+  },
+  "51": {
+    "text": "Look at you, working so hard."
+  },
+  "52": {
+    "text": "And I'm nowhere near done. Dinner prep, bath cleaning... I've got to get back after a quick break."
+  },
+  "53": {
+    "text": "You're really giving it your all on your first day."
+  },
+  "54": {
+    "text": "Well, there's kind of a lot riding on this..."
+  },
+  "55": {
+    "text": "...By the way, what kind of magic can Emilia-tan use?"
+  },
+  "56": {
+    "text": "Technically, Lia isn't a mage. She's a spirit arts user. That's why she has a contract with me."
+  },
+  "57": {
+    "text": "Mages and spirit arts users are different, huh?"
+  },
+  "58": {
+    "text": "Mages cast spells with the mana inside them."
+  },
+  "59": {
+    "text": "Spirit arts users, on the other hand, use mana from the air around them."
+  },
+  "60": {
+    "text": "And what difference does that make, Professor?"
+  },
+  "61": {
+    "text": "Simple. One uses a Gate, the other doesn't."
+  },
+  "62": {
+    "text": "A Gate?"
+  },
+  "63": {
+    "text": "A gateway inside your body that lets mana pass. You draw mana in through it and let mana out through it."
+  },
+  "64": {
+    "text": "Oooh. It's a faucet for my MP."
+  },
+  "65": {
+    "text": "You should have one, too, Subaru.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Be Amazed",
+        "quote": "Seriously?! Does that mean I can use magic too?!"
+      },
+      {
+        "i": 1,
+        "subject": "Get Excited",
+        "quote": "Finally! This is the moment I've been waiting for!"
+      }
+    ]
+  },
+  "66": {
+    "text": "That's what it means, yeah."
+  },
+  "67": {
+    "text": "Want me to check your affinity? There are four mana elements in magic: fire, water, wind, and earth..."
+  },
+  "68": {
+    "text": "Myoong, myoong, myoong, myoong..."
+  },
+  "69": {
+    "text": "Whoa! Actual magic sound effects!"
+  },
+  "70": {
+    "text": "...I got it. I know your affinity, Subaru."
+  },
+  "71": {
+    "text": "Here it comes! Is it fire, for my burning passion? Or water, because I'm such a cool customer?"
+  },
+  "72": {
+    "text": "Wind, for my breezy charm? Or earth, because I'm as solid and dependable as the ground?"
+  },
+  "73": {
+    "text": "It's Yin."
+  },
+  "74": {
+    "text": "None of the above?!"
+  },
+  "75": {
+    "text": "Oh, that's rare. A Yin affinity."
+  },
+  "76": {
+    "text": "What's Yin supposed to be?! You said there were four! That's not even on the list!"
+  },
+  "77": {
+    "text": "Beyond the four basics, there's Yin and Yang."
+  },
+  "78": {
+    "text": "Is it secretly some incredible power? Am I a once-in-five-thousand-years prodigy or something?!"
+  },
+  "79": {
+    "text": "Well, Yin magic is mostly known for blinding people, blocking sound, slowing them down..."
+  },
+  "80": {
+    "text": "A whole build for debuffs?!"
+  },
+  "81": {
+    "text": "One of the simplest is Shamak."
+  },
+  "82": {
+    "text": "That's a spell that stops you from seeing, right...?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "See the Downside",
+        "quote": "A smokescreen...? Lame."
+      },
+      {
+        "i": 1,
+        "subject": "See the Upside",
+        "quote": "A smokescreen, huh...? Depends how I use it, I guess."
+      }
+    ]
+  },
+  "83": {
+    "text": "It sounds simple, but it depends how you use it."
+  },
+  "84": {
+    "text": "Want me to show you?"
+  },
+  "85": {
+    "text": "Wait, Puck..."
+  },
+  "86": {
+    "text": "Seriously?! Show me, show me!"
+  },
+  "87": {
+    "text": "Shamak..."
+  },
+  "89": {
+    "text": "How was that? That's Shamak."
+  },
+  "90": {
+    "text": "Are you all right...?"
+  },
+  "91": {
+    "text": "Y-Yeah... It doesn't look flashy, but it's pretty powerful, huh?"
+  },
+  "92": {
+    "text": "So I'll be able to cast Shamak too, right?"
+  },
+  "93": {
+    "text": "Depends on how much you practice. Want a trial lesson?"
+  },
+  "94": {
+    "text": "Yes, please, Master!"
+  },
+  "95": {
+    "text": "I'll help, but we'll use your mana. The spell itself will come out of your Gate."
+  },
+  "96": {
+    "text": "Lia, step back. If his mana goes wild and he pops, you might get it all over your clothes."
+  },
+  "97": {
+    "text": "Um... Is this far enough?"
+  },
+  "98": {
+    "text": "That's only if I screw up in the most impossible way, right?!"
+  },
+  "99": {
+    "text": "If you can still joke, you'll be fine."
+  },
+  "100": {
+    "text": "Picture mana flowing through your body. Then push a little of it out through your Gate."
+  },
+  "101": {
+    "text": "Leave the visuals to me. I'm a pro at imagining things. Myoong, myoong, myoong..."
+  },
+  "102": {
+    "text": "...Uh-oh. Hang on, your Gate just—"
+  },
+  "103": {
+    "text": "Pffbht!"
+  },
+  "104": {
+    "text": "Long story short, you can't control your Gate very well. Better take it easy."
+  },
+  "105": {
+    "text": "You're the one who said I'd be fine."
+  },
+  "106": {
+    "text": "Tee-hee!"
+  },
+  "107": {
+    "text": "That's not cute, you know!"
+  },
+  "108": {
+    "text": "For better or worse, your Gate hasn't seen much use, Subaru."
+  },
+  "109": {
+    "text": "So it ignored what you wanted and dumped all your mana out at once."
+  },
+  "110": {
+    "text": "What am I, a bottle of soy sauce with a loose cap...? Wait. My body..."
+  },
+  "111": {
+    "text": "Don't move. You used up all your mana. You might be done working for the day."
+  },
+  "112": {
+    "text": "That won't do!"
+  },
+  "113": {
+    "text": "Nnngh...!"
+  },
+  "114": {
+    "text": "I said don't push yourself."
+  },
+  "115": {
+    "text": "Now's exactly when I have to push myself! I can't waste a day."
+  },
+  "116": {
+    "text": "You really are hopeless sometimes."
+  },
+  "117": {
+    "text": "...Huh? Emilia-tan, what are you—mmph!"
+  },
+  "118": {
+    "text": "Chew."
+  },
+  "119": {
+    "text": "Chew and swallow. Ready, go."
+  },
+  "120": {
+    "text": "Gulp..."
+  },
+  "121": {
+    "text": "Whoaaaaa—?!"
+  },
+  "122": {
+    "text": "W-What was that...?"
+  },
+  "123": {
+    "text": "It's a bokko fruit."
+  },
+  "124": {
+    "text": "It gets the mana in your body moving again. It won't do much, but it'll give your Gate a bit of strength."
+  },
+  "125": {
+    "text": "Sorry... I keep making trouble for you."
+  },
+  "126": {
+    "text": "You don't understand, Subaru."
+  },
+  "127": {
+    "text": "Huh?"
+  },
+  "128": {
+    "text": "One “thank you” feels better than hearing “sorry” over and over."
+  },
+  "129": {
+    "text": "I did it because I wanted to help. I didn't do it for an apology, okay?"
+  },
+  "130": {
+    "text": "Roswaal has his doubts about the manor's sudden visitor. He asks Ram what she makes of Subaru."
+  },
+  "131": {
+    "text": "—Roswaal's Study, Night"
+  },
+  "132": {
+    "text": "Sooo, Ram, tell me. What's your impression of him?"
+  },
+  "133": {
+    "text": "He's almost entirely useless at his work. But at times, he's much too quick to catch on."
+  },
+  "134": {
+    "text": "I think we should watch him a little longer..."
+  },
+  "135": {
+    "text": "We must handle this matter veeery carefully."
+  },
+  "136": {
+    "text": "And as her sister, I need you to make quite suuure Rem doesn't act too hastily."
+  },
+  "137": {
+    "text": "...Yes, Master Roswaal."
+  },
+  "138": {
+    "text": "—Roswaal Manor Bath, Night"
+  },
+  "139": {
+    "text": "All right... Bath's clean!"
+  },
+  "140": {
+    "text": "If they find something to complain about now, I'll be impressed..."
+  },
+  "141": {
+    "text": "At the end of his first day, Subaru tries to learn what he can about stopping the curse user."
+  },
+  "142": {
+    "text": "—Subaru's Room, Night"
+  },
+  "143": {
+    "text": "First day went pretty well. I made real progress with Ram and Rem! ...Probably."
+  },
+  "144": {
+    "text": "But the curse user's still coming. How am I supposed to fight them...?"
+  },
+  "145": {
+    "text": "Before anything else, I've got to understand how curses work, right?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Look It Up",
+        "quote": "Should I look it up myself? There were a bunch of books in the Forbidden Library."
+      },
+      {
+        "i": 1,
+        "subject": "Ask Someone",
+        "quote": "I guess I have to ask someone. The question is who to ask."
+      }
+    ]
+  },
+  "146": {
+    "text": "No, that won't work. I can still only read the simplest characters."
+  },
+  "147": {
+    "text": "Hmm... Guess I'll have to—"
+  },
+  "148": {
+    "text": "If I ask Emilia, she'll wonder why I want to know. I'd just worry her."
+  },
+  "149": {
+    "text": "Hmm... Guess I'll have to—"
+  },
+  "150": {
+    "text": "—Roswaal Manor, Forbidden Library, Night"
+  },
+  "151": {
+    "text": "...You want to learn about curse users?"
+  },
+  "152": {
+    "text": "Yeah. How do you stop a curse?"
+  },
+  "153": {
+    "text": "You can't, in fact."
+  },
+  "154": {
+    "text": "Once a curse takes effect, there's no stopping it, I suppose. That's precisely what makes it a curse."
+  },
+  "155": {
+    "text": "It even bypasses instant-death resistance? Seriously...?"
+  },
+  "156": {
+    "text": "That said, before it takes effect, it's just a spell formula. Betty can undo one easily, in fact."
+  },
+  "157": {
+    "text": "Hm...? Sniff, sniff... The Witch's miasma..."
+  },
+  "158": {
+    "text": "Come to think of it, Rem said something like that too."
+  },
+  "159": {
+    "text": "What's this Witch about, anyway? Is she with the curse users or something?"
+  },
+  "160": {
+    "text": "In this world, there is but one person that word refers to, I suppose."
+  },
+  "161": {
+    "text": "The Witch of Envy..."
+  },
+  "162": {
+    "text": "Yes, that is it, in fact. Satella, the Witch of Envy."
+  },
+  "163": {
+    "text": "She devoured all six witches of Sin and swallowed half the world—the worst calamity, I suppose."
+  },
+  "164": {
+    "text": "They say she longed for love. They say no words could reach her."
+  },
+  "165": {
+    "text": "They say her body never aged, never withered, and would never perish."
+  },
+  "166": {
+    "text": "They say the Dragon, the Hero, and the Sage together sealed her away, but even they couldn't kill her..."
+  },
+  "167": {
+    "text": "And they say she was... a silver-haired half-elf."
+  },
+  "168": {
+    "text": "I am..."
+  },
+  "169": {
+    "text": "...Satella."
+  },
+  "170": {
+    "text": "Hey... why would somebody pretend to be the Witch of Envy?"
+  },
+  "171": {
+    "text": "Actually, “pretend” sounds harsh. Why would somebody borrow the Witch of Envy's name?"
+  },
+  "172": {
+    "text": "Whatever you call it, that's a death wish, I suppose. You'd have to be out of your mind."
+  },
+  "173": {
+    "text": "Oh..."
+  },
+  "174": {
+    "text": "You've got terrible taste..."
+  },
+  "175": {
+    "text": "I get it. That's why..."
+  },
+  "176": {
+    "text": "Hm?"
+  },
+  "177": {
+    "text": "If she made me think she was some scary weirdo, I wouldn't get dragged into the Royal Selection mess..."
+  },
+  "178": {
+    "text": "What are you talking about, I suppose?"
+  },
+  "179": {
+    "text": "...It's nothing."
+  },
+  "180": {
+    "text": "Could come in handy against a lot of enemies at once. Maybe it's a good fit for a strategist like me."
+  },
+  "181": {
+    "text": "Someone's excited."
+  },
+  "182": {
+    "text": "Sister, Sister. It looks like our guest isn't satisfied with how we nursed him."
+  },
+  "183": {
+    "text": "Rem, Rem. It looks like our guest wants us to nurse him lewdly."
+  },
+  "184": {
+    "text": "Bit of a leap there... Well, I guess we're not going to see eye to eye."
+  },
+  "53623": {
+    "text": "—"
+  },
+  "84430": {
+    "text": "—"
+  },
+  "37590": {
+    "text": "—"
+  },
+  "32118": {
+    "text": "..."
+  },
+  "15599": {
+    "text": "...?"
+  },
+  "38868": {
+    "text": "..."
+  },
+  "82785": {
+    "text": "..."
+  },
+  "61143": {
+    "text": "...Hm?"
+  },
+  "86764": {
+    "text": "—"
+  },
+  "76570": {
+    "text": "..."
+  }
+}

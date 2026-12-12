@@ -1,0 +1,635 @@
+{
+  "1": {
+    "text": "—After an unexpected reunion with Ricardo and his crew, Subaru and Otto begin their second day in prison."
+  },
+  "2": {
+    "text": "—Gilmore Prison Visiting Room, Day"
+  },
+  "3": {
+    "text": "Subaru!"
+  },
+  "4": {
+    "text": "Subaru!"
+  },
+  "5": {
+    "text": "Emilia-tan, Rem! You both came!"
+  },
+  "6": {
+    "text": "Of course we did. I was so, so surprised when I heard you'd been arrested out of nowhere."
+  },
+  "7": {
+    "text": "I don't care what anyone says. I know you'd never do something like this!"
+  },
+  "8": {
+    "text": "Th-thanks, Emilia-tan...! Sniff... Nobody else believed me."
+  },
+  "9": {
+    "text": "A thousand judges could find me guilty, and just hearing you say that would save me, Emilia-tan!"
+  },
+  "10": {
+    "text": "That's no good. We have to make sure everybody knows you're innocent!"
+  },
+  "11": {
+    "text": "On the way here, I handed out flyers saying, \"Look what a good boy Subaru is.\""
+  },
+  "12": {
+    "text": "Flyers...?"
+  },
+  "13": {
+    "text": "Here. I did a really good job drawing it, didn't I?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Mumble a reply",
+        "quote": "Y-Yeah..."
+      },
+      {
+        "i": 1,
+        "subject": "Fake a compliment",
+        "quote": "Y-Yeah, you nailed it! You got my eyes just right!"
+      }
+    ]
+  },
+  "14": {
+    "text": "You handed these out...?"
+  },
+  "15": {
+    "text": "Subaru, Rem will wait for you for ten years! Twenty, even!"
+  },
+  "16": {
+    "text": "Come on, Rem! You're supposed to believe I'm innocent too!"
+  },
+  "17": {
+    "text": "Of course! Rem will always believe in you, Subaru!"
+  },
+  "18": {
+    "text": "Are we even having the same conversation?!"
+  },
+  "19": {
+    "text": "Oh! And I baked some treats for you. Please have some if you like!"
+  },
+  "20": {
+    "text": "Oh, seriously?! Prison food is just as bland as you'd think. I'll gladly take them."
+  },
+  "21": {
+    "text": "...Hey, Subaru. Is there anything else you're having trouble with?"
+  },
+  "22": {
+    "text": "Roswaal and Ram are looking into the case, but I think it's going to take a little longer."
+  },
+  "23": {
+    "text": "I thought bringing you something might at least cheer you up a little..."
+  },
+  "24": {
+    "text": "Emilia-tan... Just knowing you care has filled my heart to bursting...!"
+  },
+  "25": {
+    "text": "Enough of that. Is there anything you want? Something you'd like to do when you get out?"
+  },
+  "26": {
+    "text": "Shot down! Well, they only just locked me up. I still don't know my way around."
+  },
+  "27": {
+    "text": "The warden here's a real piece of work, so yeah, I'd like to get out of here as soon as I can..."
+  },
+  "28": {
+    "text": "Did something happen to upset you?"
+  },
+  "29": {
+    "text": "No, I'm okay so far. Thanks for worrying about me."
+  },
+  "30": {
+    "text": "I know more people here than you'd expect, so at least I'm not on my own."
+  },
+  "31": {
+    "text": "That's good. I'm glad you're doing better than I thought."
+  },
+  "32": {
+    "text": "With that said, Natsuki Subaru is off to do his time like a good little inmate!"
+  },
+  "33": {
+    "text": "Don't push yourself. We'll do everything we can to get you out soon!"
+  },
+  "34": {
+    "text": "Right!"
+  },
+  "35": {
+    "text": "—On his second day in prison, Subaru runs into another familiar face at the work site."
+  },
+  "36": {
+    "text": "—Gilmore Prison work site, day."
+  },
+  "37": {
+    "text": "Oh!"
+  },
+  "38": {
+    "text": "Ah!"
+  },
+  "39": {
+    "text": "We are stuck in the same place. I figured I'd run into you sooner or later, Thug Two!"
+  },
+  "40": {
+    "text": "Huh? Don't call me that!"
+  },
+  "41": {
+    "text": "Well, I don't know your name."
+  },
+  "42": {
+    "text": "It's Rachins. So you were the one who fought Gaston yesterday, huh?"
+  },
+  "43": {
+    "text": "For the record, I got dragged into that too."
+  },
+  "44": {
+    "text": "I'm not here to pick a fight. Last thing I need is a repeat of yesterday."
+  },
+  "45": {
+    "text": "If you can keep your head down, so can I. We'd better start working before the guards notice us."
+  },
+  "46": {
+    "text": "Right."
+  },
+  "47": {
+    "text": "Nghhh! I'm done for. My arms, my back..."
+  },
+  "48": {
+    "text": "Heh. Pathetic. We just got started."
+  },
+  "49": {
+    "text": "For all your talk, you don't exactly look like you're hard at work either."
+  },
+  "50": {
+    "text": "What kind of idiot does all the work they're told to? Just look busy when the guards are watching."
+  },
+  "51": {
+    "text": "Crunch. Munch, munch."
+  },
+  "52": {
+    "text": "Hey, is that an Appa? Where'd you get it?"
+  },
+  "53": {
+    "text": "Heh. I've got connections who can get me stuff like this."
+  },
+  "54": {
+    "text": "Oh yeah? From where? Gotta get some fruit for the vitamins or you'll run out of steam."
+  },
+  "55": {
+    "text": "Vita-whats? I don't know what you're on about, but I'm still not telling you."
+  },
+  "56": {
+    "text": "Huh? I didn't ask you to hand over the one you're eating. What's the harm in telling me?"
+  },
+  "57": {
+    "text": "Crunch... munch, munch."
+  },
+  "58": {
+    "text": "You're just showing off now. Whatever. Have it your way. I'm going back to work."
+  },
+  "59": {
+    "text": "Stingy bastard."
+  },
+  "60": {
+    "text": "It's not like it'd cost him anything to tell me where he got it..."
+  },
+  "61": {
+    "text": "You there! What do you think you're doing?!"
+  },
+  "62": {
+    "text": "...Huh?"
+  },
+  "63": {
+    "text": "You're supposed to be working! Where'd you get that thing?"
+  },
+  "64": {
+    "text": "No, it's not what you think...!"
+  },
+  "65": {
+    "text": "Talking back to me?!"
+  },
+  "66": {
+    "text": "Gah! I messed up! I'm sorry, okay? I—"
+  },
+  "67": {
+    "text": "Sorry? You don't look sorry to me!"
+  },
+  "68": {
+    "text": "Hey, come on. All he did was slack off a little..."
+  },
+  "69": {
+    "text": "I-I'm sorry... Ow! Damn it, I'm apologizing, aren't I?!"
+  },
+  "70": {
+    "text": "\"Damn it,\" is it? Still defying me, huh?"
+  },
+  "71": {
+    "text": "That's going too far... Damn it. Guess I have to do something."
+  },
+  "72": {
+    "text": "Nghhh... You bastard... I said I'm sorry!"
+  },
+  "73": {
+    "text": "Looks like we're going to have to teach you a proper lesson!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Report a fight",
+        "quote": "Sir! There's trouble! A fight's broken out over there..."
+      },
+      {
+        "i": 1,
+        "subject": "Report the Appas",
+        "quote": "Sir! There's trouble! Someone over there has a whole bunch of Appas...!"
+      }
+    ]
+  },
+  "74": {
+    "text": "What?! One problem after another!"
+  },
+  "75": {
+    "text": "This is outrageous. What do you think Gilmore Prison is?!"
+  },
+  "76": {
+    "text": "...There he goes."
+  },
+  "77": {
+    "text": "What?! He's the one handing out Appas?!"
+  },
+  "78": {
+    "text": "Who's responsible? Step forward and make it easy on yourself!"
+  },
+  "79": {
+    "text": "...There he goes."
+  },
+  "80": {
+    "text": "Hey. Are you all right?"
+  },
+  "81": {
+    "text": "Ow, ow, ow..."
+  },
+  "82": {
+    "text": "I'm n-not thanking you, got it?"
+  },
+  "83": {
+    "text": "I didn't do it so you'd thank me."
+  },
+  "84": {
+    "text": "Hmph. Damn you..."
+  },
+  "85": {
+    "text": "Man, you really don't make it easy, do you?"
+  },
+  "86": {
+    "text": "—Day three. Emilia and Rem visit again. It seems it will take a little longer to clear Subaru's name."
+  },
+  "87": {
+    "text": "—Gilmore Prison visiting room, day."
+  },
+  "88": {
+    "text": "So that's where things stand. I'm sorry, Subaru."
+  },
+  "89": {
+    "text": "It's gotten that complicated, huh?"
+  },
+  "90": {
+    "text": "Yes. Master Roswaal and Sister have asked for an inquiry repeatedly, but no one is taking it seriously..."
+  },
+  "91": {
+    "text": "Sounds like there's more to this than I thought."
+  },
+  "92": {
+    "text": "I'll draw some more flyers to show everyone what a good boy you are, Subaru!"
+  },
+  "93": {
+    "text": "Yeah! Whether or not it works, I appreciate the thought, Emilia-tan!"
+  },
+  "94": {
+    "text": "We'll keep looking into the case, too."
+  },
+  "95": {
+    "text": "Please don't lose heart, Subaru. I believe in you!"
+  },
+  "96": {
+    "text": "Just knowing what's going on is a big step forward. I owe you both. Really."
+  },
+  "97": {
+    "text": "Give Roswaal and Ram my best, too!"
+  },
+  "98": {
+    "text": "—Gilmore Prison corridor, day."
+  },
+  "99": {
+    "text": "Hmm..."
+  },
+  "100": {
+    "text": "I put on a brave face, but I'm getting worried..."
+  },
+  "101": {
+    "text": "Who knows what'll happen if I'm stuck here for a crime I didn't commit? Prison's rough enough already."
+  },
+  "102": {
+    "text": "Hey."
+  },
+  "103": {
+    "text": "Huh?"
+  },
+  "104": {
+    "text": "Come here. Hurry up."
+  },
+  "105": {
+    "text": "Hurry up? What are you doing here, anyway?"
+  },
+  "106": {
+    "text": "Get in this visiting room."
+  },
+  "107": {
+    "text": "...Huh?"
+  },
+  "108": {
+    "text": "L-listen. I'm just paying you back for yesterday. Don't get the wrong idea."
+  },
+  "109": {
+    "text": "That's it. You're on your own now."
+  },
+  "110": {
+    "text": "What's with him...? Is somebody here to see me?"
+  },
+  "111": {
+    "text": "—Gilmore Prison visiting room, day."
+  },
+  "112": {
+    "text": "...Hm? Well, if it isn't you. It's been a while."
+  },
+  "113": {
+    "text": "Oh, Old Man Rom! It sure has."
+  },
+  "114": {
+    "text": "Never thought I'd see you in a place like this. What have you done now?"
+  },
+  "115": {
+    "text": "It's a long story... What are you doing here, Rom?"
+  },
+  "116": {
+    "text": "I'm only here to do a bit of business with the prisoners and guards."
+  },
+  "117": {
+    "text": "I see... So you were the connection Rachins was talking about."
+  },
+  "118": {
+    "text": "Have you come because there's something you need as well?"
+  },
+  "119": {
+    "text": "Market price plus thirty percent. I can get most things, though some goods will cost you extra."
+  },
+  "120": {
+    "text": "I see. Something like an Appa would be pretty easy to get, then."
+  },
+  "121": {
+    "text": "So that's how he's thanking me for yesterday. Man, he's awkward."
+  },
+  "122": {
+    "text": "Why are you carrying on to yourself? If you've nothing to order, I'm off."
+  },
+  "123": {
+    "text": "Oh, wait. Rachins went through all this trouble. I should order something..."
+  },
+  "124": {
+    "text": "Hey, could I pay you to contact someone on the outside?"
+  },
+  "125": {
+    "text": "Who is it? Go ahead and tell me."
+  },
+  "126": {
+    "text": "I was framed, and from what I hear, things outside are getting pretty complicated."
+  },
+  "127": {
+    "text": "I was hoping Reinhard could help."
+  },
+  "128": {
+    "text": "What are you saying? The Sword Saint isn't going to go out of his way for the likes of you."
+  },
+  "129": {
+    "text": "That's where you're wrong. Reinhard's my best friend!"
+  },
+  "130": {
+    "text": "Oh? If that's true, you want me to take him a message, then?"
+  },
+  "131": {
+    "text": "I'm not lying! Once I'm out, I'll beg Roswaal for the money if I have to!"
+  },
+  "132": {
+    "text": "Well, I still owe you for helping me once..."
+  },
+  "133": {
+    "text": "All right. I'll take the job."
+  },
+  "134": {
+    "text": "Knew you'd see it my way!"
+  },
+  "135": {
+    "text": "Now, what will you ask of the Sword Saint?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Solve the case",
+        "quote": "Find the mastermind for me."
+      },
+      {
+        "i": 1,
+        "subject": "Get me out",
+        "quote": "Get me out of here!"
+      }
+    ]
+  },
+  "136": {
+    "text": "The mastermind... So you want him to find whoever framed you."
+  },
+  "137": {
+    "text": "That's it. Roswaal and Ram are on the case, but I don't think they've found anything decisive."
+  },
+  "138": {
+    "text": "If those two are having trouble, someone with real power must be working against them."
+  },
+  "139": {
+    "text": "Reinhard can handle anyone, even if they're a big deal in the capital."
+  },
+  "140": {
+    "text": "I see. I'll tell the lad to lend Margrave Mathers a hand."
+  },
+  "141": {
+    "text": "I'm counting on you, Old Man Rom!"
+  },
+  "142": {
+    "text": "Once Reinhard hears that, he'll grab whoever set me up and get me out in no time!"
+  },
+  "143": {
+    "text": "—Rachins introduces Subaru to Rom. Once Subaru realizes Rom can reach Reinhard, he stops thinking."
+  },
+  "144": {
+    "text": "—Gilmore Prison visiting room, day."
+  },
+  "145": {
+    "text": "Well, that solves everything!"
+  },
+  "146": {
+    "text": "I see. If anyone can sort it out, that lad can..."
+  },
+  "147": {
+    "text": "But are you sure that's what you want?"
+  },
+  "148": {
+    "text": "Huh?"
+  },
+  "149": {
+    "text": "You run into trouble, call your good friend Reinhard the Sword Saint, and there go all your problems."
+  },
+  "150": {
+    "text": "One day it'll be your undoing, leaving everything to other people like this."
+  },
+  "151": {
+    "text": "Whoa, Old Man Rom. Why so serious all of a sudden?"
+  },
+  "152": {
+    "text": "He'll take care of everything. What's the problem with that?"
+  },
+  "153": {
+    "text": "It's a brilliant plan, if I do say so myself. If you've got a better one, I'd love to hear it! Hahaha!"
+  },
+  "154": {
+    "text": "If that's how you feel, I'll say no more. Stay strong, lad."
+  },
+  "155": {
+    "text": "Yeah, I'm counting on you. You take care too, Rom!"
+  },
+  "156": {
+    "text": "Hah... hah... hah...!"
+  },
+  "157": {
+    "text": "Why does my chest hurt all of a sudden? I just made a totally airtight argument!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Reassure yourself",
+        "quote": "I made the right choice..."
+      },
+      {
+        "i": 1,
+        "subject": "Stop thinking",
+        "quote": "I'm fine. This'll get me out of here."
+      }
+    ]
+  },
+  "158": {
+    "text": "Yeah, of course! They say do all you can and leave the rest to fate. Though that doesn't sound quite right..."
+  },
+  "159": {
+    "text": "And so Subaru stopped thinking."
+  },
+  "160": {
+    "text": "—Gilmore Prison exercise yard, day."
+  },
+  "161": {
+    "text": "Hee hee... Ahaha..."
+  },
+  "162": {
+    "text": "M-Mr. Natsuki?! Wh-what happened to you?"
+  },
+  "163": {
+    "text": "Why are you in the corner of the yard looking more serene than I've ever seen you?"
+  },
+  "164": {
+    "text": "Why the long face, Otto? Come look. There's a beautiful bug sitting on this lovely flower."
+  },
+  "165": {
+    "text": "The sky's blue. The air's fresh. Why spend your life worrying about every little thing?"
+  },
+  "166": {
+    "text": "Uh... what?"
+  },
+  "167": {
+    "text": "—The next morning."
+  },
+  "168": {
+    "text": "Zzz... snrrrk... Hee hee hee... Emilia-taaan..."
+  },
+  "169": {
+    "text": "...baru..."
+  },
+  "170": {
+    "text": "Subaru, it's time to wake up."
+  },
+  "171": {
+    "text": "Mm... huh...?"
+  },
+  "172": {
+    "text": "Good morning, Subaru. I see you slept well, even in a prison cell."
+  },
+  "173": {
+    "text": "Huh? Oh, Reinhard... Morniiin'..."
+  },
+  "174": {
+    "text": "Sorry I kept you waiting. Old Man Rom told me what happened, so I came to get you.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "That was fast",
+        "quote": "Whoa, that was fast... That's Reinhard for you."
+      },
+      {
+        "i": 1,
+        "subject": "I knew he'd come",
+        "quote": "That's Reinhard for you. I knew you'd come."
+      }
+    ]
+  },
+  "175": {
+    "text": "If I'd realized sooner, you'd never have been imprisoned. The fault is mine."
+  },
+  "176": {
+    "text": "What are you talking about? You don't owe me an apology for anything."
+  },
+  "177": {
+    "text": "My name's cleared and I get to walk out of here. That's all I need."
+  },
+  "178": {
+    "text": "Hey, who's that over your shoulder?"
+  },
+  "179": {
+    "text": "I've come for you, Lord Zelga. Would you do me the honor of coming with us?"
+  },
+  "180": {
+    "text": "...It seems I don't have much choice."
+  },
+  "181": {
+    "text": "Much obliged."
+  },
+  "182": {
+    "text": "Hm? Wait, you two know each other? Oh well."
+  },
+  "183": {
+    "text": "When I'm in trouble, I can always count on Reinhard."
+  },
+  "184": {
+    "text": "Outside the prison walls, two water dragons nestled together in the lake beneath a clear blue sky."
+  },
+  "185": {
+    "text": "Of course. You're my closest friend. Although I'm sure you could have cleared your name without me, Subaru."
+  },
+  "186": {
+    "text": "No way. You give me way too much credit."
+  },
+  "187": {
+    "text": "Nothing to worry about... I don't have a single problem in the world..."
+  },
+  "188": {
+    "text": "That's my eyebrow, though..."
+  },
+  "16574": {
+    "text": "..."
+  },
+  "84445": {
+    "text": "..."
+  },
+  "35471": {
+    "text": "—"
+  }
+}

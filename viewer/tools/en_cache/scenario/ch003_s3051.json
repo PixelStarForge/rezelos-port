@@ -1,0 +1,1256 @@
+{
+  "1": {
+    "text": "—Subaru made it over the wall, only to die in the lake. The horror of that death nearly breaks him..."
+  },
+  "2": {
+    "text": "—Gilmore Prison visiting room, day."
+  },
+  "3": {
+    "text": "I was reeeally surprised to hear you'd been arrested all of a sudden."
+  },
+  "4": {
+    "text": "No matter what anyone says, I know you didn't do this, Subaru!"
+  },
+  "5": {
+    "text": "Uh... ah."
+  },
+  "6": {
+    "text": "Subaru...?"
+  },
+  "7": {
+    "text": "As he comes to, he checks his body first. His hands, his legs, his head. Are they still there?"
+  },
+  "8": {
+    "text": "He'd been torn to pieces between its teeth. Not even his bones had been left intact."
+  },
+  "9": {
+    "text": "Of all the deaths Subaru had experienced, this one shook him like no other."
+  },
+  "10": {
+    "text": "He'd been eaten alive. Now he knew what that meant."
+  },
+  "11": {
+    "text": "Urk... Blegh!"
+  },
+  "12": {
+    "text": "His stomach emptied all at once. The room swam, and he couldn't lift his head."
+  },
+  "13": {
+    "text": "Subaru?! Subaru!"
+  },
+  "14": {
+    "text": "S-someone help! Please! Subaru! Subaru!"
+  },
+  "15": {
+    "text": "Their voices sounded far away. They were worried about him, and they sounded so far away."
+  },
+  "16": {
+    "text": "But he couldn't answer them."
+  },
+  "17": {
+    "text": "He couldn't answer..."
+  },
+  "18": {
+    "text": "—Subaru's cell, night."
+  },
+  "19": {
+    "text": "Uh... ah."
+  },
+  "20": {
+    "text": "Slowly, his mind rose to the surface, emerging from the depths of unconsciousness."
+  },
+  "21": {
+    "text": "Cold air. A hard surface against his back. It was familiar, but his body hadn't caught up."
+  },
+  "22": {
+    "text": "That was Return by Death."
+  },
+  "23": {
+    "text": "His body and mind were out of step. He looked around."
+  },
+  "24": {
+    "text": "Am I... in my cell?"
+  },
+  "25": {
+    "text": "You're awake."
+  },
+  "26": {
+    "text": "Ah. Hey, old man."
+  },
+  "27": {
+    "text": "They said you passed out during your visit. The guard complained you made a mess of his room."
+  },
+  "28": {
+    "text": "...Right. So I just passed out..."
+  },
+  "29": {
+    "text": "He remembered what he'd done in the visiting room. Emilia and Rem must have been terribly worried."
+  },
+  "30": {
+    "text": "But what he'd just been through was too much for him."
+  },
+  "31": {
+    "text": "Hey. Do you know anything about dragons that live underwater?"
+  },
+  "32": {
+    "text": "Huh? Water dragons? Where did that come from?"
+  },
+  "33": {
+    "text": "Water dragons..."
+  },
+  "34": {
+    "text": "They're fiercer than ground dragons. They don't take to people easily. Are you still half asleep or what?"
+  },
+  "35": {
+    "text": "You're nicer than you look. Even when you punched me in the mess hall, you had your reasons."
+  },
+  "36": {
+    "text": "The prisoners aren't all that bad, either. They even helped us with our plan."
+  },
+  "37": {
+    "text": "Ricardo, Hetaro, and Tivey never treated us like we were enemies, even though we're on rival sides."
+  },
+  "38": {
+    "text": "Otto... Well, he's in the same boat as me. He didn't exactly have a choice."
+  },
+  "39": {
+    "text": "What are you going on about? Did you hit your head when you fell?"
+  },
+  "40": {
+    "text": "My head? It was way worse than that. I don't think I've ever been through anything so awful..."
+  },
+  "41": {
+    "text": "Being torn apart and eaten alive was unbearable. He couldn't even tell when he'd died."
+  },
+  "42": {
+    "text": "When had he blacked out? When had he been swallowed? When had he stopped being himself?"
+  },
+  "43": {
+    "text": "Left behind by everything and thrown back into the same hell, he felt his spirit shatter."
+  },
+  "44": {
+    "text": "And yet..."
+  },
+  "45": {
+    "text": "I still can't give up on a single thing..."
+  },
+  "46": {
+    "text": "...You."
+  },
+  "47": {
+    "text": "Sorry to be a bother, old man. While I'm at it, can I ask you something?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask a favor",
+        "quote": "Could you look the other way for what I'm about to do?"
+      },
+      {
+        "i": 1,
+        "subject": "Serious question",
+        "quote": "There's something I want to ask you. How do you know Ledhal Iglesia?"
+      }
+    ]
+  },
+  "48": {
+    "text": "I don't know what you're planning. Just don't upset the order in here. That's all I ask."
+  },
+  "49": {
+    "text": "Yeah, I understand. I owe you."
+  },
+  "50": {
+    "text": "—Learning from the failed escape, Subaru starts planning another. First, he needs someone to help."
+  },
+  "51": {
+    "text": "—Gilmore Prison corridor, day."
+  },
+  "52": {
+    "text": "I won't give up, but now what? Last time nearly worked. I just got it wrong at the very end."
+  },
+  "53": {
+    "text": "If I wait, the massacre still happens. So I know what I've got to do."
+  },
+  "54": {
+    "text": "I'll need everyone in the end. But who should I talk to first?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Otto",
+        "quote": "Maybe I'll ask Otto. I could use a fresh perspective."
+      },
+      {
+        "i": 1,
+        "subject": "Ricardo",
+        "quote": "...Ricardo. Advice from a guy who's broken out before is worth having."
+      }
+    ]
+  },
+  "55": {
+    "text": "Otto's Divine Protection of the Soul of Language did wonders last time. I'll go see him!"
+  },
+  "56": {
+    "text": "—Subaru decides to talk to Otto first about how to get out of Gilmore Prison."
+  },
+  "57": {
+    "text": "—Gilmore Prison mess hall, day."
+  },
+  "58": {
+    "text": "N-no... You mean if we do nothing, they'll kill us all to keep us quiet?"
+  },
+  "59": {
+    "text": "That's about the size of it. I wouldn't blame you if you didn't believe me right away."
+  },
+  "60": {
+    "text": "N-no, it's hard to believe, but it does explain a number of things."
+  },
+  "61": {
+    "text": "And I don't think you'd joke about something like this, Mr. Natsuki."
+  },
+  "62": {
+    "text": "All right. Tell me what I can do to help."
+  },
+  "63": {
+    "text": "For starters, could you ask those rats you've been feeding to find us a way out?"
+  },
+  "64": {
+    "text": "Huh? Did I tell you I'd been getting information from the rats?"
+  },
+  "65": {
+    "text": "Nope. But I figured you had a better reason to talk to rats than hiding from reality."
+  },
+  "66": {
+    "text": "I never knew you had so much faith in me, Mr. Natsuki..."
+  },
+  "67": {
+    "text": "There should be a sewer pipe beneath us. Find the shortest route we can dig to reach it."
+  },
+  "68": {
+    "text": "Leave it to me! I'll live up to your expectations, Mr. Natsuki!"
+  },
+  "69": {
+    "text": "The problem's what we do once we're out of the sewer."
+  },
+  "70": {
+    "text": "What do you mean?"
+  },
+  "71": {
+    "text": "Apparently the prison is surrounded by a lake."
+  },
+  "72": {
+    "text": "What?! Well, they did blindfold us on the way in. How did you find that out?"
+  },
+  "73": {
+    "text": "Oh, well, uh... someone told me when they came to visit?"
+  },
+  "74": {
+    "text": "I see. If you heard it from Miss Rem or Miss Ram, it must be reliable."
+  },
+  "75": {
+    "text": "But then digging a tunnel won't do us any good, will it?"
+  },
+  "76": {
+    "text": "What do we do? What can we possibly do...?"
+  },
+  "77": {
+    "text": "No, we dig the tunnel as planned."
+  },
+  "78": {
+    "text": "Huh? But it's surrounded by a lake, isn't it?"
+  },
+  "79": {
+    "text": "Hear me out. There's a bridge across the lake."
+  },
+  "80": {
+    "text": "O-of course! They brought us here in a dragon carriage. There had to be a bridge!"
+  },
+  "81": {
+    "text": "And odds are the guards will be all over it."
+  },
+  "82": {
+    "text": "Oh, come on! Don't get my hopes up like that!"
+  },
+  "83": {
+    "text": "The upside is, if we go any other way, we can slip past the guards."
+  },
+  "84": {
+    "text": "You mean cross the lake without using the bridge?"
+  },
+  "85": {
+    "text": "...Could we get a boat?"
+  },
+  "86": {
+    "text": "No. There's a huge water dragon in the lake. A little boat wouldn't last a second."
+  },
+  "87": {
+    "text": "Th-there's a dragon too?! That means we can't even swim across!"
+  },
+  "88": {
+    "text": "Which brings me to you, Otto. There's something only you can do."
+  },
+  "89": {
+    "text": "W-wait! You're not going to use me as bait, are you?!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Deny it",
+        "quote": "I'm not using you as bait!"
+      },
+      {
+        "i": 1,
+        "subject": "Play along",
+        "quote": "Right! While you're running from the water dragon, we can... Wait, no!"
+      }
+    ]
+  },
+  "90": {
+    "text": "I don't want to put anyone in danger. I'm talking about your Divine Protection of the Soul of Language."
+  },
+  "91": {
+    "text": "Ohhh, is that all? Ha ha..."
+  },
+  "92": {
+    "text": "Wait! That's just as dangerous as using me for bait!"
+  },
+  "93": {
+    "text": "Really? You talk to all sorts of creatures and get them to help you."
+  },
+  "94": {
+    "text": "You've got the wrong idea, Mr. Natsuki. My Divine Protection of the Soul of Language can't do everything."
+  },
+  "95": {
+    "text": "It lets us understand each other. Talking to an animal doesn't make it tame."
+  },
+  "96": {
+    "text": "Is that how it works?"
+  },
+  "97": {
+    "text": "That's how it works."
+  },
+  "98": {
+    "text": "That's a problem. I was counting on you for a big part of the plan. I guess I'll have to rethink it."
+  },
+  "99": {
+    "text": "W-were you really counting on me that much?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Push harder",
+        "quote": "Of course I am! You're the whole key to this plan, Otto. We can't do it without you!"
+      },
+      {
+        "i": 1,
+        "subject": "Back off",
+        "quote": "Of course I'm counting on you, Otto. But I can't ask you to shoulder this whole thing..."
+      }
+    ]
+  },
+  "100": {
+    "text": "M-Mr. Natsuki! I don't think anyone's ever depended on me this much before."
+  },
+  "101": {
+    "text": "I-I'll do it!"
+  },
+  "102": {
+    "text": "You will?!"
+  },
+  "103": {
+    "text": "Of course. You asked me yourself. We were both framed. We have to help each other!"
+  },
+  "104": {
+    "text": "O-Otto, you..."
+  },
+  "105": {
+    "text": "Oh, but keep your expectations low, please. I won't know if I can persuade it until I try."
+  },
+  "106": {
+    "text": "Fair enough. If talking to the water dragon doesn't work, we'll find another way."
+  },
+  "107": {
+    "text": "I'm sorry. This is the part where I'd sound a lot cooler if I could say, \"Leave it all to me.\""
+  },
+  "108": {
+    "text": "You idiot... You already look pretty damn cool to me."
+  },
+  "109": {
+    "text": "Hee hee. Would you like my meat?"
+  },
+  "110": {
+    "text": "(He's so easy...)"
+  },
+  "111": {
+    "text": "—Gilmore Prison mess hall, night."
+  },
+  "112": {
+    "text": "A prison break, huh? You've gotten pretty bold, lad!"
+  },
+  "113": {
+    "text": "Like I said, that bastard Godoloph's planning something awful in five days. We can't just wait around."
+  },
+  "114": {
+    "text": "Aye, you look like you mean it. I'll lend a hand!"
+  },
+  "115": {
+    "text": "If that hard-line Duke Iglesia gets his way, the young miss might be in danger, too."
+  },
+  "116": {
+    "text": "I-it's our job to protect the young miss! Please let us help, Mr. Natsuki."
+  },
+  "117": {
+    "text": "That's good to hear. Hetaro and Tivey, I'd like you to help Otto dig a tunnel."
+  },
+  "118": {
+    "text": "Dig a tunnel?"
+  },
+  "119": {
+    "text": "Yes, to the sewer pipe outside the wall. You two are small enough to fit."
+  },
+  "120": {
+    "text": "Although I'm worried the dirt from the digging might give us away..."
+  },
+  "121": {
+    "text": "I've got an idea about that. Leave it to me."
+  },
+  "122": {
+    "text": "And... right. We've gotta do something about the smell in the sewer."
+  },
+  "123": {
+    "text": "Aye, we sure do! Our noses are sharper than yours. Just thinking about it makes me feel faint."
+  },
+  "124": {
+    "text": "Thank you for thinking of us..."
+  },
+  "125": {
+    "text": "What can we do about the smell?"
+  },
+  "126": {
+    "text": "Cover our noses and mouths with cloth, I guess. It'll be better than nothing."
+  },
+  "127": {
+    "text": "Right. We could use bedsheets for that... Oh."
+  },
+  "128": {
+    "text": "What's the matter? Something on my face?"
+  },
+  "129": {
+    "text": "Oh, no, nothing like that..."
+  },
+  "130": {
+    "text": "I just think it'd be quite a sight to see you trying to cover up that muzzle."
+  },
+  "131": {
+    "text": "Right? Just imagine it. He'd look like a robber!"
+  },
+  "132": {
+    "text": "He might look rather dashing as a masked outlaw, yes he might."
+  },
+  "133": {
+    "text": "Big Sis would love it..."
+  },
+  "134": {
+    "text": "Quit making me the butt of all your jokes!"
+  },
+  "135": {
+    "text": "—Subaru's cell, night."
+  },
+  "136": {
+    "text": "There's something I want to ask you, old man."
+  },
+  "137": {
+    "text": "What's this all of a sudden?"
+  },
+  "138": {
+    "text": "Does the name Duke Iglesia mean anything to you?"
+  },
+  "139": {
+    "text": "That look says it does."
+  },
+  "140": {
+    "text": "I'd be lying if I said no. What about him?"
+  },
+  "141": {
+    "text": "A very capable maid at the manor told me this..."
+  },
+  "142": {
+    "text": "They're planning to massacre the prisoners?!"
+  },
+  "143": {
+    "text": "Yeah. If we don't want to die, we've got to get out by the fifth night."
+  },
+  "144": {
+    "text": "I see... So that's what this is about..."
+  },
+  "145": {
+    "text": "I need your help. We're short on time and people, and the prisoners trust you."
+  },
+  "146": {
+    "text": "Please!"
+  },
+  "147": {
+    "text": "All right. If they're going to kill my friends, I can't just sit here and watch."
+  },
+  "148": {
+    "text": "I'll help. I'll tell the men I trust to follow your lead."
+  },
+  "149": {
+    "text": "Thanks... I owe you."
+  },
+  "150": {
+    "text": "Don't mention it. I brought this on myself."
+  },
+  "151": {
+    "text": "Huh?"
+  },
+  "152": {
+    "text": "All of this is my..."
+  },
+  "153": {
+    "text": "Y-you know something, don't you? You do! That's why—"
+  },
+  "154": {
+    "text": "I'm sorry."
+  },
+  "155": {
+    "text": "What are you apologizing for?! I want to know the reason!"
+  },
+  "156": {
+    "text": "I'm not going to tell you. This is how I make amends."
+  },
+  "157": {
+    "text": "Make amends? You might get killed, too!"
+  },
+  "158": {
+    "text": "I already threw this life away once."
+  },
+  "159": {
+    "text": "Ah...?!"
+  },
+  "160": {
+    "text": "Anyway, if you make it out, Godoloph will have to call off the massacre. Right?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Complain",
+        "quote": "Why do you have to be so damn stubborn...?"
+      },
+      {
+        "i": 1,
+        "subject": "Concede",
+        "quote": "Yeah, I guess you've got a point, but..."
+      }
+    ]
+  },
+  "161": {
+    "text": "There's something I refuse to give up. That's all there is to it."
+  },
+  "162": {
+    "text": "All right. We pull off the breakout, and you stay here to serve your time like before. Is that right?"
+  },
+  "163": {
+    "text": "Yeah. Make it count. I'll do everything I can to help."
+  },
+  "164": {
+    "text": "Yeah. Of course I will!"
+  },
+  "165": {
+    "text": "I'm counting on you. It's not like I want to die, you know..."
+  },
+  "166": {
+    "text": "Mr. Natsuki... Y-you really were worried about me..."
+  },
+  "167": {
+    "text": "This isn't the time for jokes. I need your Divine Protection of the Soul of Language."
+  },
+  "168": {
+    "text": "He put himself in harm's way for me last time. I have to repay him for that."
+  },
+  "169": {
+    "text": "—Subaru goes to Ricardo to ask how they might break out."
+  },
+  "170": {
+    "text": "—Gilmore Prison mess hall, day."
+  },
+  "171": {
+    "text": "I see. I get the picture. Count me in."
+  },
+  "172": {
+    "text": "Glad we're on the same page, but you believe me just like that?"
+  },
+  "173": {
+    "text": "I trust you, lad. It all adds up, too. I'd have a harder time not believing you."
+  },
+  "174": {
+    "text": "A breakout, though. How exactly are you planning to pull that off?"
+  },
+  "175": {
+    "text": "That's what I wanted to ask you about. That's why we're talking."
+  },
+  "176": {
+    "text": "Aye, good point. The biggest problem with getting out of here is...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Get spotted",
+        "quote": "Our first hurdle is getting past the guards without being spotted."
+      },
+      {
+        "i": 1,
+        "subject": "Get surrounded",
+        "quote": "It's how many guards there are that worries me. If they surround us, we're done for."
+      }
+    ]
+  },
+  "177": {
+    "text": "They'll spot us at some point. Our only chance is to lie low until we're close enough to get away."
+  },
+  "178": {
+    "text": "Yeah. I wonder if there's any way to pull the wool over the guards' eyes..."
+  },
+  "179": {
+    "text": "I don't think we can fool them. Taking them on, though, that might be doable."
+  },
+  "180": {
+    "text": "Huh?"
+  },
+  "181": {
+    "text": "Assuming we can get rid of these blasted collars."
+  },
+  "182": {
+    "text": "Without the collars, you could take on that many guards?"
+  },
+  "183": {
+    "text": "Aye, no big deal. What? Did I say something funny?"
+  },
+  "184": {
+    "text": "No, no, no. I know you're the captain of the Iron Fang, but still..."
+  },
+  "185": {
+    "text": "You can do it?"
+  },
+  "186": {
+    "text": "I've watched these guards enough to know how strong they are."
+  },
+  "187": {
+    "text": "Long as they can't freeze me up with those shocks, I reckon I can take 'em."
+  },
+  "188": {
+    "text": "I hadn't even considered fighting them. But how do we get the collars off?"
+  },
+  "189": {
+    "text": "There'll be a key. The collars look cheap, so one key'll probably open them all."
+  },
+  "190": {
+    "text": "That's why they'll guard it closely, though. One of the senior guards probably keeps it on him."
+  },
+  "191": {
+    "text": "You know a lot about this. That's really helpful."
+  },
+  "192": {
+    "text": "I've worn one of these before. The young miss saw it when she visited and gave me an earful."
+  },
+  "193": {
+    "text": "Hm? What's Anastasia got to do with it?"
+  },
+  "194": {
+    "text": "Ah, sorry... Forget I said that. It's a long story, is all."
+  },
+  "195": {
+    "text": "Anyway, get these collars off and I'll handle the rest!"
+  },
+  "196": {
+    "text": "I haven't had a good scrap since I got here. Might as well make it a big one!"
+  },
+  "197": {
+    "text": "Didn't you get locked up because you got into a scrap?"
+  },
+  "198": {
+    "text": "Gahahaha! You've got me there, lad."
+  },
+  "199": {
+    "text": "—Gilmore Prison mess hall, night."
+  },
+  "200": {
+    "text": "I see. That explains a lot of things, Mr. Natsuki."
+  },
+  "201": {
+    "text": "But a prison break? Won't that be awfully difficult?"
+  },
+  "202": {
+    "text": "That’s why we all have to work together."
+  },
+  "203": {
+    "text": "If that hard-line Duke Iglesia gets his way, the young miss might be in danger, too."
+  },
+  "204": {
+    "text": "I-it's our job to protect the young miss! Please let us help, Mr. Natsuki."
+  },
+  "205": {
+    "text": "That's good to hear. Hetaro and Tivey, I'd like you two to dig a tunnel."
+  },
+  "206": {
+    "text": "Dig a tunnel?"
+  },
+  "207": {
+    "text": "Rem suggested digging from behind the storeroom to reach a sewer pipe."
+  },
+  "208": {
+    "text": "Otto, you've been feeding those rats, right?"
+  },
+  "209": {
+    "text": "Can you use your Divine Protection of the Soul of Language to ask them where we should start digging?"
+  },
+  "210": {
+    "text": "Huh? You noticed I was feeding the rats, Mr. Natsuki?"
+  },
+  "211": {
+    "text": "Of course. And I know you weren't doing it just to forget about where you are."
+  },
+  "212": {
+    "text": "You've already got a good idea where to look, haven't you?"
+  },
+  "213": {
+    "text": "M-Mr. Natsuki... You know me that well..."
+  },
+  "214": {
+    "text": "Of course I trust you! Anyway, we're short on time, so we start tomorrow."
+  },
+  "215": {
+    "text": "Right! But digging leaves a lot of dirt, and I'm worried someone will notice it..."
+  },
+  "216": {
+    "text": "I've got an idea about that. Leave it to me."
+  },
+  "217": {
+    "text": "And... right. We've gotta do something about the smell in the sewer."
+  },
+  "218": {
+    "text": "Aye, we sure do! Our noses are sharper than yours. Just thinking about it makes me feel faint."
+  },
+  "219": {
+    "text": "Thank you for thinking of us..."
+  },
+  "220": {
+    "text": "What can we do about the smell?"
+  },
+  "221": {
+    "text": "Cover our noses and mouths with cloth, I guess. It'll be better than nothing."
+  },
+  "222": {
+    "text": "Right. We could use bedsheets for that... Oh."
+  },
+  "223": {
+    "text": "What's the matter? Something on my face?"
+  },
+  "224": {
+    "text": "Oh, no, nothing like that..."
+  },
+  "225": {
+    "text": "I just think it'd be quite a sight to see you trying to cover up that muzzle."
+  },
+  "226": {
+    "text": "Right? Just imagine it. He'd look like a robber!"
+  },
+  "227": {
+    "text": "He might look rather dashing as a masked outlaw, yes he might."
+  },
+  "228": {
+    "text": "Big Sis would love it..."
+  },
+  "229": {
+    "text": "Quit making me the butt of all your jokes!"
+  },
+  "230": {
+    "text": "—Subaru's cell, night."
+  },
+  "231": {
+    "text": "There's something I want to ask you, old man."
+  },
+  "232": {
+    "text": "What's this all of a sudden?"
+  },
+  "233": {
+    "text": "Does the name Duke Iglesia mean anything to you?"
+  },
+  "234": {
+    "text": "That look says it does."
+  },
+  "235": {
+    "text": "I'd be lying if I said no. What about him?"
+  },
+  "236": {
+    "text": "A very capable maid at the manor told me this..."
+  },
+  "237": {
+    "text": "They're planning to massacre the prisoners?!"
+  },
+  "238": {
+    "text": "Yeah. If we don't want to die, we've got to get out by the fifth night."
+  },
+  "239": {
+    "text": "I see... So that's what this is about..."
+  },
+  "240": {
+    "text": "I need your help. We're short on time and people, and the prisoners trust you."
+  },
+  "241": {
+    "text": "Please!"
+  },
+  "242": {
+    "text": "All right. If they're going to kill my friends, I can't just sit here and watch."
+  },
+  "243": {
+    "text": "I'll help. I'll tell the men I trust to follow your lead."
+  },
+  "244": {
+    "text": "Thanks... I owe you."
+  },
+  "245": {
+    "text": "Don't mention it. I brought this on myself."
+  },
+  "246": {
+    "text": "Huh?"
+  },
+  "247": {
+    "text": "All of this is my..."
+  },
+  "248": {
+    "text": "Y-you know something, don't you? You do! That's why—"
+  },
+  "249": {
+    "text": "I'm sorry."
+  },
+  "250": {
+    "text": "What are you apologizing for?! I want to know the reason!"
+  },
+  "251": {
+    "text": "I'm not going to tell you. This is how I make amends."
+  },
+  "252": {
+    "text": "Make amends? You might get killed, too!"
+  },
+  "253": {
+    "text": "I already threw this life away once."
+  },
+  "254": {
+    "text": "Ah...?!"
+  },
+  "255": {
+    "text": "I'm not about to ask to be saved now."
+  },
+  "256": {
+    "text": "But the others are different. Save them if you can. I'll do whatever I can to help you.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Nod",
+        "quote": "...If that's how strongly you feel, all right."
+      },
+      {
+        "i": 1,
+        "subject": "Shake your head",
+        "quote": "No. If I'm saving them, I'm saving you too."
+      }
+    ]
+  },
+  "257": {
+    "text": "Please. They may have committed crimes, but nothing worth killing them for."
+  },
+  "258": {
+    "text": "I don't want them caught up in this massacre."
+  },
+  "259": {
+    "text": "Sigh... You're one stubborn old man."
+  },
+  "260": {
+    "text": "All right. We pull off the breakout, and you stay here to serve your time like before. Is that right?"
+  },
+  "261": {
+    "text": "Yeah. Make it count. I'll do everything I can to help."
+  },
+  "262": {
+    "text": "Yeah. Of course I will!"
+  },
+  "263": {
+    "text": "Don't make me say it again. This is my problem."
+  },
+  "264": {
+    "text": "I don't expect you to agree. Just try to understand."
+  },
+  "265": {
+    "text": "We could get more people on our side, but then we'd be that much more likely to get caught."
+  },
+  "266": {
+    "text": "Ah! Why do you know that name...?"
+  },
+  "267": {
+    "text": "Let's stop keeping secrets. We both need to get out of this alive this time."
+  },
+  "268": {
+    "text": "—Subaru's question changes the Cell Boss's expression. Sensing he's at a turning point, Subaru braces himself."
+  },
+  "269": {
+    "text": "—Subaru's cell, night."
+  },
+  "270": {
+    "text": "The Cell Boss's face stiffened at the question, his hostility plain for Subaru to see."
+  },
+  "271": {
+    "text": "(Who knows how this'll go? Either way, I can't break out till I get through to him. Here goes.)"
+  },
+  "272": {
+    "text": "Tension mounted. Knowing his first words could decide everything, Subaru weighed what to say."
+  },
+  "273": {
+    "text": "But..."
+  },
+  "274": {
+    "text": "You're with Ledhal... No, you're not."
+  },
+  "275": {
+    "text": "Oh..."
+  },
+  "276": {
+    "text": "If you worked for him, you would lie low and stick to a plan. You had your chance last night."
+  },
+  "277": {
+    "text": "And I can't think of a reason he'd want me dead after all this time. Though that's weak evidence by itself."
+  },
+  "278": {
+    "text": "No, you're right. I don't work for Ledhal. If anything, I'm definitely his enemy."
+  },
+  "279": {
+    "text": "Ledhal's enemy..."
+  },
+  "280": {
+    "text": "I'm in here because Ledhal framed me for murdering a political rival. Did you know Count Keol?"
+  },
+  "281": {
+    "text": "Count Keol...! The leading moderate is dead?!"
+  },
+  "282": {
+    "text": "Another guy and I got blamed. Whoever ordered the hit wants us quiet about being framed."
+  },
+  "283": {
+    "text": "So he's probably going to kill us to shut us up. And the way he's going to do it..."
+  },
+  "284": {
+    "text": "The way he's going to do it?"
+  },
+  "285": {
+    "text": "Hide a tree in a forest. He's going to kill everyone in the prison so no one asks why the two of us died."
+  },
+  "286": {
+    "text": "That's absurd. Even Ledhal wouldn't go that far..."
+  },
+  "287": {
+    "text": "No... If he had a reason. With a good enough reason, Ledhal would do it."
+  },
+  "288": {
+    "text": "You certainly know a lot about him. Are you finally going to tell me why?"
+  },
+  "289": {
+    "text": "What's Ledhal Iglesia to you? Why is he trying to kill you?"
+  },
+  "290": {
+    "text": "You... No. After all you've told me, there's little point in wondering who you are."
+  },
+  "291": {
+    "text": "You've guessed, haven't you? Ledhal wants me dead because I have something over him. That something..."
+  },
+  "292": {
+    "text": "That something is my very existence. My name is Zelga. Zelga Iglesia."
+  },
+  "293": {
+    "text": "Iglesia...!"
+  },
+  "294": {
+    "text": "Ledhal Iglesia is my own younger brother."
+  },
+  "295": {
+    "text": "Come on, you've gotta be kidding. Your own brother's trying to kill you? That's messed up!"
+  },
+  "296": {
+    "text": "That's the nobility for you. Siblings killing each other over their inheritance isn't so unusual."
+  },
+  "297": {
+    "text": "That doesn't make it okay! Damn it!"
+  },
+  "298": {
+    "text": "You're a strange one. I thought you knew more about all this than you do."
+  },
+  "299": {
+    "text": "I told you I got dragged into it. Into a fight over your inheritance, by the sound of it."
+  },
+  "300": {
+    "text": "You fought with Ledhal over who would inherit House Iglesia. Your brother set you up."
+  },
+  "301": {
+    "text": "Then he threw you in here and took over the house without a hitch. How am I doing?"
+  },
+  "302": {
+    "text": "Broadly right, but you're wrong about one important thing."
+  },
+  "303": {
+    "text": "As far as the world knows, I'm dead. Zelga Iglesia lost the succession struggle and died in disgrace."
+  },
+  "304": {
+    "text": "Ledhal keeps me rotting here. I put up with the shame for the retainers who stood by me."
+  },
+  "305": {
+    "text": "They begged me not to choose death. To go on living. That's the only reason."
+  },
+  "306": {
+    "text": "I see. So that's why...!"
+  },
+  "307": {
+    "text": "Hearing the resignation in Zelga's voice, Subaru found the answer he'd been looking for."
+  },
+  "308": {
+    "text": "Last time, Zelga had agreed to help them escape but refused to leave the prison himself."
+  },
+  "309": {
+    "text": "The reason was..."
+  },
+  "310": {
+    "text": "You lost the fight to inherit the house. So you've decided to do whatever the winner wants?!"
+  },
+  "311": {
+    "text": "It's only right. My own brother defeated me. What right has the loser to defy the victor?"
+  },
+  "312": {
+    "text": "If Ledhal wants me dead, I must accept it. That's the lot of the man who lost."
+  },
+  "313": {
+    "text": "What the hell is that? How can you think like that?"
+  },
+  "314": {
+    "text": "It's how I make amends. I took my own brother's life. I've no right to beg for mine."
+  },
+  "315": {
+    "text": "You killed your brother? Then this fight over the inheritance..."
+  },
+  "316": {
+    "text": "There were three of us. Our elder brother inherited first. When he died, Ledhal and I fought over what he left."
+  },
+  "317": {
+    "text": "My elder brother was honorable, but much too kind."
+  },
+  "318": {
+    "text": "If I let it go on, the parasites around him would ruin House Iglesia from within. So I killed him."
+  },
+  "319": {
+    "text": "He looked as though he didn't understand what was happening, right up to the end."
+  },
+  "320": {
+    "text": "I told myself it was common for brothers to kill each other. I took a stand for House Iglesia."
+  },
+  "321": {
+    "text": "And then you lost, and your younger brother took everything from you..."
+  },
+  "322": {
+    "text": "I get it. I get how you suffered, locked away for years in this prison."
+  },
+  "323": {
+    "text": "I can see how you might think it's your duty to play by the winner's rules."
+  },
+  "324": {
+    "text": "Then..."
+  },
+  "325": {
+    "text": "But that's as far as I'll go. I'm done listening to your excuses."
+  },
+  "326": {
+    "text": "What? Excuses, you say?"
+  },
+  "327": {
+    "text": "What else would you call it? You got beaten, badly. I believe you about that."
+  },
+  "328": {
+    "text": "But you're still alive. While you're alive, you can try again as often as it takes. You just quit."
+  },
+  "329": {
+    "text": "You couldn't stand the thought of losing again, so you got scared and ran!"
+  },
+  "330": {
+    "text": "Now you're playing king of the prison. What a joke. Is that all your noble training was good for?"
+  },
+  "331": {
+    "text": "How's the brother you killed supposed to rest in peace with you acting like this?!"
+  },
+  "332": {
+    "text": "Shut up!!!"
+  },
+  "333": {
+    "text": "Guaaah!"
+  },
+  "334": {
+    "text": "What do you know?! About how I feel, or the customs of the nobility?!"
+  },
+  "335": {
+    "text": "Nothing! I don't want to! I'm an only child from a middle-class family. I'm nowhere near being a noble!"
+  },
+  "336": {
+    "text": "I don't care about the duty you were born to or your noblesse oblige."
+  },
+  "337": {
+    "text": "But there's one thing I do know. As long as you're alive, you haven't lost."
+  },
+  "338": {
+    "text": "If you're alive, you can turn things around. There's always another chance."
+  },
+  "339": {
+    "text": "I'll fight as many times as it takes, against an impregnable prison or your high-and-mighty brother."
+  },
+  "340": {
+    "text": "You..."
+  },
+  "341": {
+    "text": "I'll say it again. Sit here and wait, and your brother will have everyone in the prison killed."
+  },
+  "342": {
+    "text": "Maybe you have a reason to die. Maybe you're ready. Are you going to make that choice for everyone else?"
+  },
+  "343": {
+    "text": "I only heard a little, so I can't be sure, but your brother may be plotting a coup. What about that?"
+  },
+  "344": {
+    "text": "A coup...? Against the Kingdom of Lugunica?!"
+  },
+  "345": {
+    "text": "His faction's dead set against the Royal Selection. You think it's all that unlikely?"
+  },
+  "346": {
+    "text": "If he goes through with it, people will die far beyond these prison walls. A lot more people."
+  },
+  "347": {
+    "text": "Maybe there's something honorable in accepting what happens when you lose."
+  },
+  "348": {
+    "text": "But what about your duties as a brother? Do your responsibilities to your family just go away?"
+  },
+  "349": {
+    "text": "It's never that simple when it comes to family."
+  },
+  "350": {
+    "text": "What are you...? How can a weakling like you refuse to give up like this?"
+  },
+  "351": {
+    "text": "How can you be so strong?"
+  },
+  "352": {
+    "text": "I'm not strong. I just don't know when to quit."
+  },
+  "353": {
+    "text": "Nobody can escape the hell that is themselves."
+  },
+  "354": {
+    "text": "You can't run away from yourself..."
+  },
+  "355": {
+    "text": "That's why we have to fight. Both of us. Against our enemies and against ourselves."
+  },
+  "356": {
+    "text": "I got scared and ran away. Yes. You're right about that."
+  },
+  "357": {
+    "text": "I ran, and I kept running! What's wrong with running away?!"
+  },
+  "358": {
+    "text": "I killed my brother, and my other brother nearly killed me. You want me to go on suffering all the same?!"
+  },
+  "359": {
+    "text": "I do."
+  },
+  "360": {
+    "text": "I understand wanting to give up. No one but you can know the weight you've been carrying."
+  },
+  "361": {
+    "text": "But even if I were in your place, I would never give up on living."
+  },
+  "362": {
+    "text": "And I'm being selfish here, but I don't want you to die. I really don't."
+  },
+  "363": {
+    "text": "We just happen to share a cell. We met two days ago, and I don't even like you."
+  },
+  "364": {
+    "text": "Yeah. You might see it that way. It's more than that to me."
+  },
+  "365": {
+    "text": "I owe you. I owe you big. So I'm not leaving you to rot."
+  },
+  "366": {
+    "text": "Even if you won't help, we'll do what we have to do. But even so..."
+  },
+  "367": {
+    "text": "When we leave here, I'd be glad if you came with us. Give it some thought, at least."
+  },
+  "368": {
+    "text": "Brother... I..."
+  },
+  "369": {
+    "text": "Where am I supposed to go from here...?"
+  },
+  "57095": {
+    "text": "—"
+  },
+  "20948": {
+    "text": "—"
+  },
+  "74432": {
+    "text": "..."
+  },
+  "13870": {
+    "text": "..."
+  },
+  "52068": {
+    "text": "Ah?!"
+  },
+  "25347": {
+    "text": "—"
+  },
+  "43237": {
+    "text": "—"
+  },
+  "33310": {
+    "text": "Otto..."
+  },
+  "38475": {
+    "text": "..."
+  },
+  "85730": {
+    "text": "Ah?!"
+  },
+  "56477": {
+    "text": "..."
+  },
+  "14040": {
+    "text": "—"
+  },
+  "51751": {
+    "text": "—"
+  },
+  "84836": {
+    "text": "—"
+  },
+  "88734": {
+    "text": "—"
+  },
+  "72763": {
+    "text": "Ngh..."
+  },
+  "45638": {
+    "text": "Ah!"
+  },
+  "10707": {
+    "text": "—"
+  },
+  "54458": {
+    "text": "—"
+  },
+  "26618": {
+    "text": "Ah—"
+  },
+  "71656": {
+    "text": "—"
+  }
+}

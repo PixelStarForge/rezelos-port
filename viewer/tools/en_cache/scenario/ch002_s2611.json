@@ -1,0 +1,353 @@
+{
+  "1": {
+    "text": "—Searching for a way to defeat the mysterious attacker, Subaru thinks of Reinhard, the Sword Saint."
+  },
+  "2": {
+    "text": "—Capital Main Street — Day"
+  },
+  "3": {
+    "text": "Okay, I made it to the capital. Now where do I go to find him?"
+  },
+  "4": {
+    "text": "I call him my best friend and I don't even know where he lives..."
+  },
+  "5": {
+    "text": "Maybe he'll just show up if I call him...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Call for him",
+        "quote": "Might as well try. Help me, Rein!"
+      },
+      {
+        "i": 1,
+        "subject": "Don't call",
+        "quote": "Nah, he's good, but even Reinhard won't just show up if I call. I gotta do this the hard way..."
+      }
+    ]
+  },
+  "6": {
+    "text": "Hello, Subaru. Were you calling for me?"
+  },
+  "7": {
+    "text": "I hadn't even finished calling you!"
+  },
+  "8": {
+    "text": "There's such a thing as showing up too fast!"
+  },
+  "9": {
+    "text": "I hadn't expected to see you again so soon myself, Subaru."
+  },
+  "10": {
+    "text": "...You know what? Fine. Saves me the trouble of looking for you."
+  },
+  "11": {
+    "text": "Listen, Reinhard. There's something I need to ask you—"
+  },
+  "12": {
+    "text": "Of course. I'll help."
+  },
+  "13": {
+    "text": "I haven't even explained anything!"
+  },
+  "14": {
+    "text": "Seeing that you're in trouble is enough for me. You're in a hurry, aren't you?"
+  },
+  "15": {
+    "text": "I'm glad you catch on quick, but are you secretly a psychic or something?"
+  },
+  "16": {
+    "text": "I don't know what a psychic is, but if a friend needs me, I'll do what little I can."
+  },
+  "17": {
+    "text": "What little you can... No, stop! If I keep reacting to everything you say, it'll be dark before we leave!"
+  },
+  "18": {
+    "text": "I'll explain on the way. For now, I need you to come with me to Roswaal Manor."
+  },
+  "19": {
+    "text": "A dragon carriage to Margrave Mathers's manor would take some time. Could you hold on to me a moment?"
+  },
+  "20": {
+    "text": "Huh? Wait a second. Why do you have me tucked under your arm?"
+  },
+  "21": {
+    "text": "I've got a really bad feeling about this."
+  },
+  "22": {
+    "text": "Here we go."
+  },
+  "23": {
+    "text": "H-Here we... You don't mean—"
+  },
+  "24": {
+    "text": "Waaaaaaaaah!!"
+  },
+  "25": {
+    "text": "—With Subaru tucked under his arm, Reinhard sets out for the Roswaal Domain. There, they find..."
+  },
+  "26": {
+    "text": "—In the Forest — Day"
+  },
+  "27": {
+    "text": "Subaru, we're about to enter the Roswaal Domain."
+  },
+  "28": {
+    "text": "W-We are?"
+  },
+  "29": {
+    "text": "Is something wrong, Subaru? You look bewildered."
+  },
+  "30": {
+    "text": "Of course I look bewildered!"
+  },
+  "31": {
+    "text": "How are you faster on foot than a dragon carriage?!"
+  },
+  "32": {
+    "text": "I was holding back quite a bit. I didn't want you to get sick while you were still recovering."
+  },
+  "33": {
+    "text": "If that's you holding back, what happens when you go all out? Do you just start teleporting?!"
+  },
+  "34": {
+    "text": "Oh, I recognize this place. We're near Arlam Village, right?"
+  },
+  "35": {
+    "text": "What is the meaning of this, sir?"
+  },
+  "36": {
+    "text": "That voice—?!"
+  },
+  "37": {
+    "text": "You left only to turn around and come straight back... You really are—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "It's a misunderstanding!",
+        "quote": "N-No, Rem! You've got the wrong idea..."
+      },
+      {
+        "i": 1,
+        "subject": "Blame Reinhard",
+        "quote": "Wait! I didn't mean to get back so soon. Reinhard just moves ridiculously fast..."
+      }
+    ]
+  },
+  "38": {
+    "text": "No excuses! I can't let you through—"
+  },
+  "39": {
+    "text": "I'm sorry. We're in a bit of a hurry."
+  },
+  "40": {
+    "text": "???"
+  },
+  "41": {
+    "text": "Hey, is she okay?! You sent her flying!"
+  },
+  "42": {
+    "text": "She's tougher than you think, Subaru. There's no need to worry."
+  },
+  "43": {
+    "text": "Though I suppose we'll have to explain ourselves later."
+  },
+  "44": {
+    "text": "—Near Arlam Village, Reinhard sets Subaru down. The two of them reach the forest bordering the village..."
+  },
+  "45": {
+    "text": "—In the Forest — Day"
+  },
+  "46": {
+    "text": "I know that girl from the village...! Hey, what are you doing out here?"
+  },
+  "47": {
+    "text": "Huh?"
+  },
+  "48": {
+    "text": "That's a ward to keep mabeasts away. You mustn't tamper with it."
+  },
+  "49": {
+    "text": "—?! Eeeek!"
+  },
+  "50": {
+    "text": "She looked terrified when she ran off..."
+  },
+  "51": {
+    "text": "...I seem to have frightened her."
+  },
+  "52": {
+    "text": "Well, if two grown men catch you in the middle of doing something you shouldn't, of course you'll be scared."
+  },
+  "53": {
+    "text": "Perhaps you're right... Subaru, would you mind stepping behind me?"
+  },
+  "54": {
+    "text": "Huh? What for?"
+  },
+  "55": {
+    "text": "Grrrr..."
+  },
+  "56": {
+    "text": "Ugh... That's one vicious-looking dog. Nothing normal about it!"
+  },
+  "57": {
+    "text": "A dog mabeast. An Ulgarm."
+  },
+  "58": {
+    "text": "Grrrr..."
+  },
+  "59": {
+    "text": "Rrrrrrr...!"
+  },
+  "60": {
+    "text": "There are quite a few of them. Thanks to you, we found them in time, Subaru.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Panic",
+        "quote": "Is this really the time for thanks?! We're completely surrounded!"
+      },
+      {
+        "i": 1,
+        "subject": "Trust Reinhard",
+        "quote": "And that's it for my part! Reinhard, you're up."
+      }
+    ]
+  },
+  "61": {
+    "text": "There's no need to worry. Dealing with dangerous beasts is part of my duties."
+  },
+  "62": {
+    "text": "I'll use this."
+  },
+  "63": {
+    "text": "Of course. It's what I came here to do."
+  },
+  "64": {
+    "text": "I'll use this."
+  },
+  "65": {
+    "text": "—?!"
+  },
+  "66": {
+    "text": "Oh, I get it! You throw the stick and distract them by tapping into their natural instinct to fetch!"
+  },
+  "67": {
+    "text": "You do come up with the most interesting ideas, Subaru."
+  },
+  "68": {
+    "text": "I was thinking of using it like this—"
+  },
+  "69": {
+    "text": "Awooooo!"
+  },
+  "70": {
+    "text": "A flash from the Sword Saint sends light spiraling outward and sweeps away every mabeast around them."
+  },
+  "71": {
+    "text": "Yeah, I'm the one with the interesting ideas, all right..."
+  },
+  "72": {
+    "text": "I suppose that's not what you were made for. I'm sorry."
+  },
+  "73": {
+    "text": "The branch Reinhard wielded crumbles into dust and falls back to the earth."
+  },
+  "74": {
+    "text": "For a moment, Subaru thinks he sees the lesser spirits in the trees flicker, as if to comfort the Sword Saint."
+  },
+  "75": {
+    "text": "Oh, man. I don't even know where to begin with what I just saw..."
+  },
+  "76": {
+    "text": "Subaru, I think that takes care of the danger for now."
+  },
+  "77": {
+    "text": "If you say so, Reinhard..."
+  },
+  "78": {
+    "text": "Hah, hah, hah..."
+  },
+  "79": {
+    "text": "Wh-What's this? What in the world happened here?"
+  },
+  "80": {
+    "text": "Yeah, uh... How am I supposed to explain this...?"
+  },
+  "81": {
+    "text": "I sensed a great many mabeasts, then they vanished. Was that your doing, sir?"
+  },
+  "82": {
+    "text": "Subaru warned me that the village was in danger. That's why I'm here."
+  },
+  "83": {
+    "text": "Oh... Fiery red hair, sky-blue eyes, and a knight's sword with dragon claws on its scabbard...!"
+  },
+  "84": {
+    "text": "Are you... Sir Reinhard, the Sword Saint?"
+  },
+  "85": {
+    "text": "I-I'm terribly sorry for my behavior, even if your arrival caught me by surprise."
+  },
+  "86": {
+    "text": "No, I ought to apologize for being so rude as to throw a lady aside."
+  },
+  "87": {
+    "text": "As you can see, I'm quite unharmed. I got to protect the village, too, so I'm happy."
+  },
+  "88": {
+    "text": "I-I am grateful you dealt with the mabeasts."
+  },
+  "89": {
+    "text": "But... what business do you have with our household?"
+  },
+  "90": {
+    "text": "There's no need to be on your guard. I didn't come to fight."
+  },
+  "91": {
+    "text": "If I could ask for one thing, would you hear out my dear friend Subaru?"
+  },
+  "92": {
+    "text": "If Subaru hadn't warned me, I'm sure the village would have been in danger."
+  },
+  "93": {
+    "text": "I-Is that true?"
+  },
+  "94": {
+    "text": "Hmm... P-Probably..."
+  },
+  "95": {
+    "text": "Well, it looks like my work here is done."
+  },
+  "96": {
+    "text": "I'll head back to the capital, then, Subaru. Give my regards to Lady Emilia."
+  },
+  "97": {
+    "text": "Even his exit is ridiculously smooth..."
+  },
+  "98": {
+    "text": "Would you mind telling me exactly what happened?"
+  },
+  "99": {
+    "text": "Oh, r-right. In that case, is it all right if I come to the manor?"
+  },
+  "100": {
+    "text": "Y-Yes. I'll show you the way."
+  },
+  "101": {
+    "text": "And so the attack on Roswaal Manor was brought to an end."
+  },
+  "102": {
+    "text": "Even with reinforcements, I won't let you take another step—"
+  },
+  "103": {
+    "text": "I didn't call him! I only thought about it!"
+  },
+  "41091": {
+    "text": "..."
+  },
+  "84271": {
+    "text": "..."
+  }
+}

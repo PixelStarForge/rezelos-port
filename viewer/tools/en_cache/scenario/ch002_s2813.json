@@ -1,0 +1,557 @@
+{
+  "1": {
+    "text": "—With everything they need at last, Subaru and Petra are ready to start making the wedding dress. But..."
+  },
+  "2": {
+    "text": "—Subaru's house, evening."
+  },
+  "3": {
+    "text": "Okay, I'll come back after dinner."
+  },
+  "4": {
+    "text": "Right. With how few days we've got left, we should start as early as we can."
+  },
+  "5": {
+    "text": "Are you sure it's okay to come after dark?"
+  },
+  "6": {
+    "text": "Sure! Mom and Dad trust me!"
+  },
+  "7": {
+    "text": "Hey, it's Subaru!"
+  },
+  "8": {
+    "text": "Let's play tag!"
+  },
+  "9": {
+    "text": "Subaru's it!"
+  },
+  "10": {
+    "text": "Whoa, hold on, you lot! It's already late. Tomorrow, okay?"
+  },
+  "11": {
+    "text": "I wanna play at Subaru's house again!"
+  },
+  "12": {
+    "text": "Can we come at night again?"
+  },
+  "13": {
+    "text": "Mom said it was okay if it's your house, Subaru!"
+  },
+  "14": {
+    "text": "Y-you can't come at night!"
+  },
+  "15": {
+    "text": "Huh...?"
+  },
+  "16": {
+    "text": "Why do you get to say, Petra?"
+  },
+  "17": {
+    "text": "Uh, th-that's, um..."
+  },
+  "18": {
+    "text": "I know why! Petra was at Subaru's place last night, too!"
+  },
+  "19": {
+    "text": "Whaaaat?!"
+  },
+  "20": {
+    "text": "I-I just went to bring him something for dinner..."
+  },
+  "21": {
+    "text": "Oh, and you two were together in the square earlier."
+  },
+  "22": {
+    "text": "Does that mean you two are...?"
+  },
+  "23": {
+    "text": "N-no! It's nothing like that! We had something really important to do—"
+  },
+  "24": {
+    "text": "Something important? What?"
+  },
+  "25": {
+    "text": "Something important is something important!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask for help",
+        "quote": "Hey, Petra, why don't we tell everyone and ask them to help out?"
+      },
+      {
+        "i": 1,
+        "subject": "Tell the truth",
+        "quote": "Hey, Petra, why don't we just tell everyone what really happened?"
+      }
+    ]
+  },
+  "26": {
+    "text": "No! They'll get the fancy fabric dirty for sure!"
+  },
+  "27": {
+    "text": "Yeah... I can't argue with that."
+  },
+  "28": {
+    "text": "So whatever you do, don't tell them about it!"
+  },
+  "29": {
+    "text": "What are you two whispering about?"
+  },
+  "30": {
+    "text": "Lovebirds!"
+  },
+  "31": {
+    "text": "All right, you little pests. That's enough!"
+  },
+  "32": {
+    "text": "Subaru rapped Mild and Lucas on the head for making fun of them."
+  },
+  "33": {
+    "text": "Ow!"
+  },
+  "34": {
+    "text": "Subaru hit me! Even my dad's never hit me!"
+  },
+  "35": {
+    "text": "Knowing you, I don't believe that for a second!"
+  },
+  "36": {
+    "text": "Old Milde asked Petra to do a veeery important job."
+  },
+  "37": {
+    "text": "And if you get in her way, she'll be so mad she'll come and split your precious backsides right in two!"
+  },
+  "38": {
+    "text": "E-eek!"
+  },
+  "39": {
+    "text": "Th-that's scary!"
+  },
+  "40": {
+    "text": "It sure is. If you don't want that to happen, stay in tonight and help your moms and dads."
+  },
+  "41": {
+    "text": "Or... else...!"
+  },
+  "42": {
+    "text": "Aaah, stop!"
+  },
+  "43": {
+    "text": "Crap! Retreat!"
+  },
+  "44": {
+    "text": "We'll get you for this!"
+  },
+  "45": {
+    "text": "Are you okay, Petra?"
+  },
+  "46": {
+    "text": "I'm fine. Really. Honestly, they're such kids..."
+  },
+  "47": {
+    "text": "Um... There really isn't anything with Subaru...?"
+  },
+  "48": {
+    "text": "N-no way! It'd never happen!"
+  },
+  "49": {
+    "text": "Subaru has scary eyes, short legs, and no prospects. He's not even remotely my type!"
+  },
+  "50": {
+    "text": "O-oh, okay..."
+  },
+  "51": {
+    "text": "Did you really have to say all of that?!"
+  },
+  "52": {
+    "text": "Hee hee. I guess that's a relief. You're the most grown-up of all of us."
+  },
+  "53": {
+    "text": "Y-you think so?"
+  },
+  "54": {
+    "text": "Yeah! Good luck with the chief's job, then."
+  },
+  "55": {
+    "text": "Yeah, thanks."
+  },
+  "56": {
+    "text": "Phew..."
+  },
+  "57": {
+    "text": "Well, we made it through that."
+  },
+  "58": {
+    "text": "Uh, thanks... for sticking up for me."
+  },
+  "59": {
+    "text": "Don't worry about it. Kids can be pretty cruel without even knowing it."
+  },
+  "60": {
+    "text": "A-and I don't really think your legs are that short or that you've got no prospects."
+  },
+  "61": {
+    "text": "\"That short\" means you think they're a little short, right?!"
+  },
+  "62": {
+    "text": "I mean, I do have short legs and zero prospects..."
+  },
+  "63": {
+    "text": "I-I don't think it's anything to worry about."
+  },
+  "64": {
+    "text": "You spoke up with me when the chief was going to scold me. I was happy to have you there."
+  },
+  "65": {
+    "text": "Well, I did spend a fortune, and I want to see Sera in her wedding dress, too."
+  },
+  "66": {
+    "text": "Sera isn't the only reason I wanted to make this wedding dress..."
+  },
+  "67": {
+    "text": "Huh?"
+  },
+  "68": {
+    "text": "Oh no, it's this late already. I've got to get home."
+  },
+  "69": {
+    "text": "Bye, Subaru! See you later!"
+  },
+  "70": {
+    "text": "Yeah, take care!"
+  },
+  "71": {
+    "text": "Sera isn't the only reason, huh?"
+  },
+  "72": {
+    "text": "Well... me neither."
+  },
+  "73": {
+    "text": "—Subaru and Petra get to work on the wedding dress in earnest."
+  },
+  "74": {
+    "text": "—Subaru's house, evening."
+  },
+  "75": {
+    "text": "All right. We start by cutting the fabric."
+  },
+  "76": {
+    "text": "There's barely enough, so we can't mess up. Hold it down tight, okay?"
+  },
+  "77": {
+    "text": "O-okay!"
+  },
+  "78": {
+    "text": "Here goes..."
+  },
+  "79": {
+    "text": "There, cut! Mission complete!"
+  },
+  "80": {
+    "text": "Nice work, Subaru. I'll make the pattern over here."
+  },
+  "81": {
+    "text": "Right. I'll sew the buttons on this part."
+  },
+  "82": {
+    "text": "Oh, wait. Let me check where they're supposed to go with you—"
+  },
+  "83": {
+    "text": "Still..."
+  },
+  "84": {
+    "text": "I can't believe you're this good at sewing, Subaru."
+  },
+  "85": {
+    "text": "Yeah?"
+  },
+  "86": {
+    "text": "I mean, look at you. Would you have guessed?"
+  },
+  "87": {
+    "text": "Look, Petra. You can't judge people by appearances."
+  },
+  "88": {
+    "text": "There are two maids who look like angels and are actually unbelievably strict, you know."
+  },
+  "89": {
+    "text": "Okaaay."
+  },
+  "90": {
+    "text": "Good."
+  },
+  "91": {
+    "text": "Hee hee... Teacher Subaru, I'd like to get good at sewing, too."
+  },
+  "92": {
+    "text": "If it's something I know how to do, I'll teach you."
+  },
+  "93": {
+    "text": "I've got field work during the day, though, so it'll have to be in the evening."
+  },
+  "94": {
+    "text": "Oh. You'll be tired. Maybe I'll just be a bother."
+  },
+  "95": {
+    "text": "Don't worry about that. I'm doing this because I want to."
+  },
+  "96": {
+    "text": "Why?"
+  },
+  "97": {
+    "text": "Huh?"
+  },
+  "98": {
+    "text": "Why are you doing so much for me, Subaru?"
+  },
+  "99": {
+    "text": "You bought the cloth and spoke to the chief with me. Most people wouldn't do all that.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "For Petra",
+        "quote": "I guess it's because you've been trying so hard, Petra..."
+      },
+      {
+        "i": 1,
+        "subject": "For Sera",
+        "quote": "I guess I just want Sera to have something beautiful to wear."
+      }
+    ]
+  },
+  "100": {
+    "text": "Are you doing it for me?"
+  },
+  "101": {
+    "text": "Sure. You were so earnest when you came and asked me."
+  },
+  "102": {
+    "text": "It's hard not to want to help when somebody asks you like that."
+  },
+  "103": {
+    "text": "Hmm..."
+  },
+  "104": {
+    "text": "Like you said, a wedding dress is a special thing for a bride, right?"
+  },
+  "105": {
+    "text": "I thought a beautiful dress would make it a nicer memory for her."
+  },
+  "106": {
+    "text": "Hmm..."
+  },
+  "107": {
+    "text": "You don't look convinced."
+  },
+  "108": {
+    "text": "Well, you've only just met Sera and me..."
+  },
+  "109": {
+    "text": "You don't need a reason to be nice to someone just because you haven't known them long."
+  },
+  "110": {
+    "text": "Natsuki Subaru, tireless villager in training! My motto's \"One good deed a day!\""
+  },
+  "111": {
+    "text": "...Hmm."
+  },
+  "112": {
+    "text": "I've got a dream, you know."
+  },
+  "113": {
+    "text": "Someday, I want to make clothes for a living in the capital."
+  },
+  "114": {
+    "text": "I really do want Sera to have a pretty wedding dress. She's looked after me since I was little."
+  },
+  "115": {
+    "text": "But what I want most is to turn the wedding dress in my head into a real one."
+  },
+  "116": {
+    "text": "So I'm using you and Sera to get what I want..."
+  },
+  "117": {
+    "text": "I see. So that's what this is about."
+  },
+  "118": {
+    "text": "A-are you mad? Are you disappointed in me?"
+  },
+  "119": {
+    "text": "Of course not. Now I understand. And I want to help you make that dream come true."
+  },
+  "120": {
+    "text": "Fashion is perfect for you, Petra. Everyone in the capital will want to wear what you make."
+  },
+  "121": {
+    "text": "Y-you think so...? Hee hee."
+  },
+  "122": {
+    "text": "Seeing you with a dream like that makes me a little jealous."
+  },
+  "123": {
+    "text": "When I got fired from the manor, I had no idea what to do with myself."
+  },
+  "124": {
+    "text": "When I help you and see you working so hard, I can forget about all that for a while."
+  },
+  "125": {
+    "text": "I guess I'm in the same boat as you."
+  },
+  "126": {
+    "text": "I'm making this dress for myself as much as I'm doing it for you or Sera."
+  },
+  "127": {
+    "text": "I see. We were thinking the same thing... Oh, but, um... you know..."
+  },
+  "128": {
+    "text": "I'm really glad you came to the village, Subaru."
+  },
+  "129": {
+    "text": "I wouldn't have taken that first step without you."
+  },
+  "130": {
+    "text": "And if you hadn't asked me to work on this, I'd still be moping around."
+  },
+  "131": {
+    "text": "Maybe we're more alike than either of us thought."
+  },
+  "132": {
+    "text": "Hee hee. Maybe we are."
+  },
+  "133": {
+    "text": "We made a promise to Milde, too. Let's make this the best wedding dress we can."
+  },
+  "134": {
+    "text": "Yeah!"
+  },
+  "135": {
+    "text": "—A few days after Subaru and Petra began their alterations, the new wedding dress was ready at last."
+  },
+  "136": {
+    "text": "—Subaru's house, night."
+  },
+  "137": {
+    "text": "All that's left is to put this flower on the front..."
+  },
+  "138": {
+    "text": "Wait, Subaru!"
+  },
+  "139": {
+    "text": "What's wrong?"
+  },
+  "140": {
+    "text": "I want to do the last bit!"
+  },
+  "141": {
+    "text": "All right. Go for it!"
+  },
+  "142": {
+    "text": "O-okay...!"
+  },
+  "143": {
+    "text": "There. It's finished!"
+  },
+  "144": {
+    "text": "We did it! Wow! It looks just like the dress I imagined!"
+  },
+  "145": {
+    "text": "Yeah, it's amazing! Guess there's a lot you can do if you give it a shot!"
+  },
+  "146": {
+    "text": "Thank you, Subaru! I couldn't have done this without you!"
+  },
+  "147": {
+    "text": "Come on. You worked hard too, Petra! We made it together."
+  },
+  "148": {
+    "text": "Yeah!"
+  },
+  "149": {
+    "text": "All that work, and she'll only wear it one day. Kind of a shame when you think about it..."
+  },
+  "150": {
+    "text": "The next woman who gets married in the village will wear it after Sera."
+  },
+  "151": {
+    "text": "I see. That's how a village works, huh? That means you might wear it someday too, Petra."
+  },
+  "152": {
+    "text": "I bet it'd look good on you."
+  },
+  "153": {
+    "text": "Y-you think so...?"
+  },
+  "154": {
+    "text": "Would you like to see me wearing it, Subaru?"
+  },
+  "155": {
+    "text": "Sure. You're still a kid now, but you'll be beautiful when you grow up, Petra!"
+  },
+  "156": {
+    "text": "A kid... Hmph!"
+  },
+  "157": {
+    "text": "What's wrong? You're puffing out your cheeks."
+  },
+  "158": {
+    "text": "I don't know! Hmph!"
+  },
+  "159": {
+    "text": "Why are you suddenly in a bad mood...?"
+  },
+  "160": {
+    "text": "Oh, right! You're going to the capital to work in fashion!"
+  },
+  "161": {
+    "text": "If you make your dream come true, you won't have a chance to wear it."
+  },
+  "162": {
+    "text": "Right."
+  },
+  "163": {
+    "text": "Are you still mad? Did I say something wrong?"
+  },
+  "164": {
+    "text": "Who knows?"
+  },
+  "165": {
+    "text": "I'm sorry. Come on, cheer up. It'd be a shame to stay mad after we just finished the dress."
+  },
+  "166": {
+    "text": "Hmph!"
+  },
+  "167": {
+    "text": "Your wish is my command, milady."
+  },
+  "168": {
+    "text": "Anything I wish?"
+  },
+  "169": {
+    "text": "Yeah, as long as it's something I can do."
+  },
+  "170": {
+    "text": "In that case..."
+  },
+  "171": {
+    "text": "If I open a shop in the capital someday, then, um..."
+  },
+  "172": {
+    "text": "Maybe you could come with me, Subaru..."
+  },
+  "173": {
+    "text": "Hm? You're talking so quietly I can't hear—"
+  },
+  "174": {
+    "text": "N-never mind!"
+  },
+  "175": {
+    "text": "If I tell them, they'll all come over and make a mess of the dress and the fabric!"
+  },
+  "67750": {
+    "text": "...Gulp."
+  },
+  "16714": {
+    "text": "Ah!"
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "1": {
+    "text": "Emilia lifts Subaru's spirits. Still embarrassed, he goes to Beatrice for a lead on the curse user."
+  },
+  "2": {
+    "text": "—Roswaal Manor, Forbidden Library, Night"
+  },
+  "3": {
+    "text": "I cried my eyes out in front of the girl I like. Then I fell asleep with tears and snot all over my face..."
+  },
+  "4": {
+    "text": "...What kind of humiliation play is that? I'm hopeless. So hopeless..."
+  },
+  "5": {
+    "text": "...You barge into my room late at night to tell me that, I suppose?"
+  },
+  "6": {
+    "text": "Don't be like that, Beako. We're friends, aren't we?"
+  },
+  "7": {
+    "text": "What business would Betty have being your friend...? Wait. What did you call me, I suppose?"
+  },
+  "8": {
+    "text": "Beako. I figure a nickname is the best way to show we're close."
+  },
+  "9": {
+    "text": "So I'm calling you Beako. It's the most affectionate thing I can do for you!"
+  },
+  "10": {
+    "text": "Who asked for this pushy display of goodwill? It turns my stomach, in fact!"
+  },
+  "11": {
+    "text": "Don't be so cold, Beako."
+  },
+  "12": {
+    "text": "...Honestly, I'm desperate. I've hit a dead end."
+  },
+  "13": {
+    "text": "I need your help. It's about that curse."
+  },
+  "14": {
+    "text": "Didn't I tell you a curse cannot be undone after it takes effect, I suppose?"
+  },
+  "15": {
+    "text": "I know. I remember that part.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Catch It Early",
+        "quote": "Then could you spot the curse formula before it goes off?"
+      },
+      {
+        "i": 1,
+        "subject": "Avoid the Curse",
+        "quote": "Could I avoid getting cursed in the first place?"
+      }
+    ]
+  },
+  "16": {
+    "text": "I can still find the spell formula before it takes effect, in fact."
+  },
+  "17": {
+    "text": "You can...! How does someone put a curse on you, anyway?"
+  },
+  "18": {
+    "text": "It depends on the curse. There's one rule that always applies, I suppose."
+  },
+  "19": {
+    "text": "One rule they always have to follow?"
+  },
+  "20": {
+    "text": "The curse user must touch their target. That's a requirement, in fact."
+  },
+  "21": {
+    "text": "They have to make contact..."
+  },
+  "22": {
+    "text": "Outside the manor, the only people I've come into contact with are the folks in Arlam Village."
+  },
+  "23": {
+    "text": "So I got cursed in the village. It kicked in at the manor that night, and I died..."
+  },
+  "24": {
+    "text": "That explains why the curse user got Ram last time."
+  },
+  "25": {
+    "text": "I don't know what set it off, but they went for Ram instead. That's how I got away uncursed."
+  },
+  "26": {
+    "text": "It fits. It all fits. I've finally got a lead, damn it!"
+  },
+  "27": {
+    "text": "That's quite an attitude from someone who came to ask for my help, I suppose."
+  },
+  "28": {
+    "text": "If what I told you helped, there's something you ought to say to Betty, in fact."
+  },
+  "29": {
+    "text": "Oh, right!"
+  },
+  "30": {
+    "text": "Subaru excitedly scooped Beatrice up in both hands."
+  },
+  "31": {
+    "text": "You saved me! Thanks to you, I can finally see a way through! I love you, Beako!"
+  },
+  "32": {
+    "text": "Whaaat?! Let go— put me down, I suppose!"
+  },
+  "33": {
+    "text": "Bloomers?!"
+  },
+  "34": {
+    "text": "—Roswaal Manor Entrance Hall, Morning"
+  },
+  "35": {
+    "text": "So, uh, lots happened, but it's a brand-new day and you're looking at a brand-new me!"
+  },
+  "36": {
+    "text": "The lap pillow."
+  },
+  "37": {
+    "text": "It was the lap pillow."
+  },
+  "38": {
+    "text": "Huh?! Wait, does everybody know about that?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask Rem",
+        "quote": "Um, Rem?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask Ram",
+        "quote": "Uh, Ram?"
+      }
+    ]
+  },
+  "39": {
+    "text": "Yes."
+  },
+  "40": {
+    "text": "Don't look at me with such gentle eyes!"
+  },
+  "41": {
+    "text": "Yaaawn... Good morning, Subaru."
+  },
+  "42": {
+    "text": "Emilia-tan?!"
+  },
+  "43": {
+    "text": "Um, this is a little embarrassing. ...Are you feeling better?"
+  },
+  "44": {
+    "text": "It was touch and go until I heard your voice, Emilia-tan. I'm good now."
+  },
+  "45": {
+    "text": "About all that... I'm sor—"
+  },
+  "46": {
+    "text": "...Actually, thank you. For everything."
+  },
+  "47": {
+    "text": "You're very welcome."
+  },
+  "48": {
+    "text": "—Roswaal Manor Kitchen, Morning"
+  },
+  "49": {
+    "text": "Well, Subaru, shall we get started on the morning chores?"
+  },
+  "50": {
+    "text": "Time we got to work, Barusu."
+  },
+  "51": {
+    "text": "Before that, I've got a favor to ask."
+  },
+  "52": {
+    "text": "You want a lap pillow?"
+  },
+  "53": {
+    "text": "Of course he wants a lap pillow."
+  },
+  "54": {
+    "text": "I have more self-control than that!"
+  },
+  "55": {
+    "text": "I actually want to see the village. It's nearby, right? Are we due to go shopping?"
+  },
+  "56": {
+    "text": "We're rather low on spices. I was thinking I'd go to the village tomorrow..."
+  },
+  "57": {
+    "text": "Then how about today? If we're running low, the sooner the better, right?"
+  },
+  "58": {
+    "text": "I don't see why not."
+  },
+  "59": {
+    "text": "Sister?"
+  },
+  "60": {
+    "text": "We have to shop sometime, and there's nothing urgent here."
+  },
+  "61": {
+    "text": "Besides, we've got Barusu to carry the bags."
+  },
+  "62": {
+    "text": "If you say so, Sister."
+  },
+  "63": {
+    "text": "Yes!"
+  },
+  "64": {
+    "text": "I'm coming too. A flower on each arm, Barusu. Aren't you lucky?"
+  },
+  "65": {
+    "text": "...Sure hope neither flower is poisonous..."
+  },
+  "66": {
+    "text": "Subaru gets back on his feet. With a lead on the curse user, he begins to look into the threat to Roswaal Manor..."
+  },
+  "67": {
+    "text": "—Arlam Village Square, Day"
+  },
+  "68": {
+    "text": "Time to cool down. Big arm circles. Cross your arms and take a deep breath. In, out, in, out."
+  },
+  "69": {
+    "text": "We came because your break is almost over, and here you are..."
+  },
+  "70": {
+    "text": "You've gathered quite a crowd."
+  },
+  "71": {
+    "text": "One last thing... Victory!"
+  },
+  "72": {
+    "text": "Victory!"
+  },
+  "73": {
+    "text": "Yeeaah!"
+  },
+  "74": {
+    "text": "Nice work, everyone!"
+  },
+  "75": {
+    "text": "Subaru wiped his sweaty forehead and high-fived the villagers as they chatted."
+  },
+  "76": {
+    "text": "Your arm swings were crisp today!"
+  },
+  "77": {
+    "text": "Yeah!"
+  },
+  "78": {
+    "text": "Ah—?!"
+  },
+  "79": {
+    "text": "I feel young again! Heh heh heh."
+  },
+  "80": {
+    "text": "Muraosa patted Subaru on the shoulder and nodded contentedly."
+  },
+  "81": {
+    "text": "Oh, uh... thank you. You're welcome..."
+  },
+  "82": {
+    "text": "Yes! That's physical contact with everybody."
+  },
+  "83": {
+    "text": "Barusu, what sort of entertainment is this?"
+  },
+  "84": {
+    "text": "Oh, Ram and Rem. That's radio calisthenics."
+  },
+  "85": {
+    "text": "Young or old, anyone can join in. I think that's why it's been a hit for so long!"
+  },
+  "86": {
+    "text": "How would I know?"
+  },
+  "87": {
+    "text": "Rammy's cold."
+  },
+  "88": {
+    "text": "Rammy's mean."
+  },
+  "89": {
+    "text": "Rammy's scary."
+  },
+  "90": {
+    "text": "...Did you teach them to call me that?"
+  },
+  "91": {
+    "text": "Teach them? I was just trying to make you easier to approach."
+  },
+  "92": {
+    "text": "I don't mind, but Rem—"
+  },
+  "93": {
+    "text": "Remmy?"
+  },
+  "94": {
+    "text": "Remmy?"
+  },
+  "95": {
+    "text": "Remmy-remmy?"
+  },
+  "96": {
+    "text": "Well, did you enjoy the village as much as you'd hoped?"
+  },
+  "97": {
+    "text": "I made the most of it. Muraosa tapped me on the shoulder just now, and that completes the set!"
+  },
+  "98": {
+    "text": "Um..."
+  },
+  "99": {
+    "text": "Hm? What's up? If you've got something to say, I'm listening."
+  },
+  "100": {
+    "text": "Um... over there."
+  },
+  "101": {
+    "text": "Over there?"
+  },
+  "102": {
+    "text": "...You can do as you please for a little while longer."
+  },
+  "103": {
+    "text": "If that's what you want, Sister."
+  },
+  "104": {
+    "text": "Yep. I owe you one, bosses!"
+  },
+  "105": {
+    "text": "—Arlam Village Outskirts, Day"
+  },
+  "106": {
+    "text": "Yip, yip!"
+  },
+  "107": {
+    "text": "Oh, right. This event was coming up too."
+  },
+  "108": {
+    "text": "Grrr!"
+  },
+  "109": {
+    "text": "Figures..."
+  },
+  "110": {
+    "text": "She's usually so gentle."
+  },
+  "111": {
+    "text": "She only gets mad at Subaru!"
+  },
+  "112": {
+    "text": "What'd you do, Subaru?"
+  },
+  "113": {
+    "text": "I'd love to know myself. Three times now. Guess we just don't get along."
+  },
+  "114": {
+    "text": "Oh, there's my chance. Pardon me."
+  },
+  "115": {
+    "text": "Heh heh, I've been dying to pet her. Pretty nice fur for a stray, huh?"
+  },
+  "116": {
+    "text": "Oh, a little bald spot on her head. Did you bump it on some—"
+  },
+  "117": {
+    "text": "Chomp!"
+  },
+  "118": {
+    "text": "Ouch! Same spot and everything. Have you been time-looping too?"
+  },
+  "119": {
+    "text": "That's what you get for showing off!"
+  },
+  "120": {
+    "text": "You kept petting her and petting her."
+  },
+  "121": {
+    "text": "Well, she is a girl."
+  },
+  "122": {
+    "text": "We're getting a little off track here... Is nobody worried about me? I'll cry, you know."
+  },
+  "123": {
+    "text": "Ha ha ha!"
+  },
+  "124": {
+    "text": "Ha!"
+  },
+  "125": {
+    "text": "She's looking at me like I'm garbage!"
+  },
+  "126": {
+    "text": "You can avoid it if you're careful enough, in fact."
+  },
+  "20605": {
+    "text": "—"
+  },
+  "61835": {
+    "text": "..."
+  },
+  "62818": {
+    "text": "—"
+  },
+  "69331": {
+    "text": "..."
+  },
+  "40454": {
+    "text": "..."
+  },
+  "39481": {
+    "text": "Grrr...!"
+  }
+}

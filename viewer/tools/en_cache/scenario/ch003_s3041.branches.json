@@ -1,0 +1,18 @@
+{
+  "48:b0:subject": "Ask friends",
+  "48:b0:quote": "It's gotta be Otto or Ricardo and his crew.",
+  "48:b1:subject": "Ask the Cell Boss",
+  "48:b1:quote": "What about the old guy? He stood up for me last time, right at the end...",
+  "52:b0:subject": "Otto",
+  "52:b0:quote": "Otto's probably the guy to ask if I need a crafty plan.",
+  "52:b1:subject": "Ricardo's group",
+  "52:b1:quote": "Ricardo and his crew are the ones I'd want at my back for this.",
+  "67:b0:subject": "Explain yourself",
+  "67:b0:quote": "It all happened so fast, I barely had time to take any of it in...",
+  "67:b1:subject": "Praise Otto",
+  "67:b1:quote": "That's Otto for you... You were actually paying attention.",
+  "121:b0:subject": "Give the gist",
+  "121:b0:quote": "Well, I've got a decent idea of what happened.",
+  "121:b1:subject": "Stick to facts",
+  "121:b1:quote": "No, I can't say anything for sure yet."
+}

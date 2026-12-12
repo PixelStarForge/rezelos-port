@@ -1,0 +1,1046 @@
+{
+  "1": {
+    "text": "Subaru works hard as a servant once more. That night, an unexpected visitor comes to help him study."
+  },
+  "2": {
+    "text": "—Subaru's Room, Night"
+  },
+  "3": {
+    "text": "Another whole day of work, and I've got nothing to show for it."
+  },
+  "4": {
+    "text": "Things are still a little off from what I remember, and I don't have a single lead on the attacker."
+  },
+  "5": {
+    "text": "Let's get the facts straight. The first time, I died in my sleep. I didn't even realize it...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Sudden Illness",
+        "quote": "The second time, I suddenly felt sick at night. If I hadn't been awake, it probably would've ended the same way—"
+      },
+      {
+        "i": 1,
+        "subject": "Rattling Chains",
+        "quote": "And then there's the sound of those chains I heard just before I died last time..."
+      }
+    ]
+  },
+  "6": {
+    "text": "I've got no idea how to stop it. Guess I'll have to ask someone who might know."
+  },
+  "7": {
+    "text": "Oh, Professor Ram is here. Come on in!"
+  },
+  "8": {
+    "text": "I'm sorry it isn't Sister."
+  },
+  "9": {
+    "text": "Sister seemed busy, so I've come to help you study in her place, Subaru."
+  },
+  "10": {
+    "text": "O-Oh."
+  },
+  "11": {
+    "text": "(Well, this is new too. Emilia-tan came in Ram's place before, but...)"
+  },
+  "12": {
+    "text": "How is your studying coming... along? Have you just been doodling?"
+  },
+  "13": {
+    "text": "Hey, I studied too, you know. I can read a fairy tale this long now."
+  },
+  "14": {
+    "text": "Did you finish the whole story?"
+  },
+  "15": {
+    "text": "Yeah. The little differences were fun to spot. A real cultural exchange, you know?"
+  },
+  "16": {
+    "text": "Maybe I should import a few fairy tales from back home, too."
+  },
+  "17": {
+    "text": "Like “The Red Oni Who Cried.”"
+  },
+  "18": {
+    "text": "The red oni who cried...?"
+  },
+  "19": {
+    "text": "Want me to tell it to you?"
+  },
+  "20": {
+    "text": "...Yes, please."
+  },
+  "21": {
+    "text": "All right. A little break from studying. You've got to listen close, though."
+  },
+  "22": {
+    "text": "Once upon a time there lived a red oni and a blue oni. They were the best of friends."
+  },
+  "23": {
+    "text": "The red oni wanted to befriend the villagers. But they were afraid and kept their distance."
+  },
+  "24": {
+    "text": "The blue oni hated seeing his friend so lonely, so he came up with a plan."
+  },
+  "25": {
+    "text": "I'll go on a rampage in the village, Red Oni. Then you come and stop me."
+  },
+  "26": {
+    "text": "Once you do that, the villagers are sure to trust you."
+  },
+  "27": {
+    "text": "The plan worked, and the red oni befriended the humans. But something began to bother him."
+  },
+  "28": {
+    "text": "The blue oni hadn't been back to see him since that day."
+  },
+  "29": {
+    "text": "One day, the red oni went to see his friend. The door was shut tight. All he found was a note."
+  },
+  "30": {
+    "text": "This is what it said."
+  },
+  "31": {
+    "text": "Dear Red Oni, I hope you stay friends with the humans and have a happy life."
+  },
+  "32": {
+    "text": "If we keep seeing each other, the humans might start to think you're a bad oni too."
+  },
+  "33": {
+    "text": "That's why I've decided to go away. But I'll always remember you. Goodbye."
+  },
+  "34": {
+    "text": "Take care of yourself. Your friend, wherever I go, Blue Oni."
+  },
+  "35": {
+    "text": "The red oni read it over and over in silence. Then he wept, and the tears rolled down his face..."
+  },
+  "36": {
+    "text": "The end."
+  },
+  "37": {
+    "text": "...What a sad story."
+  },
+  "38": {
+    "text": "Yeah. Kind of a gentle one, too, if you ask me."
+  },
+  "39": {
+    "text": "None of them behaves sensibly. The red oni, the blue oni, the villagers..."
+  },
+  "40": {
+    "text": "You're right, Rem. It's a fairy tale, though. You've got to let a few things slide."
+  },
+  "41": {
+    "text": "Even so, I love this story about as much as I hate it."
+  },
+  "42": {
+    "text": "What the blue oni did was really cool. It was also incredibly stupid. He gave up everything for nothing."
+  },
+  "43": {
+    "text": "Me, I like to get something back for all the work I put in."
+  },
+  "44": {
+    "text": "Cool...? I can't condone what the blue oni did."
+  },
+  "45": {
+    "text": "He was so pleased with himself that he never thought how badly he'd hurt his friend. It irritates me."
+  },
+  "46": {
+    "text": "What do you think the two oni should've done, Rem?"
+  },
+  "47": {
+    "text": "I think... they should have stayed together..."
+  },
+  "48": {
+    "text": "If you call someone your friend, you ought to know how sad you'd make them by doing such a thing."
+  },
+  "49": {
+    "text": "That's a fair point. You're a kind person, Rem."
+  },
+  "50": {
+    "text": "...I don't think so."
+  },
+  "51": {
+    "text": "Which of those two oni would you want to be friends with, Subaru?"
+  },
+  "52": {
+    "text": "Which of the two?"
+  },
+  "53": {
+    "text": "The red oni who wished for something he couldn't have, or the hopeless blue oni who relished sacrificing himself."
+  },
+  "54": {
+    "text": "Rem held up both index fingers, one for the red oni and one for the blue."
+  },
+  "55": {
+    "text": "Subaru thought for a moment, then wrapped his hand around both fingers."
+  },
+  "56": {
+    "text": "...How greedy."
+  },
+  "57": {
+    "text": "That's a child's answer. You've missed the point of the question altogether."
+  },
+  "58": {
+    "text": "Y-You don't have to go that far..."
+  },
+  "59": {
+    "text": "Why did you tell me a story about oni?"
+  },
+  "60": {
+    "text": "Huh? I don't know. It's just a story that means a lot to me..."
+  },
+  "61": {
+    "text": "Please make absolutely sure you never tell Sister that story."
+  },
+  "62": {
+    "text": "...I'll be going now."
+  },
+  "63": {
+    "text": "Huh? But you barely helped me study..."
+  },
+  "64": {
+    "text": "I think I'd only be getting in your way, Subaru."
+  },
+  "65": {
+    "text": "Yeah, but—"
+  },
+  "66": {
+    "text": "We have an early start tomorrow. Please don't oversleep."
+  },
+  "67": {
+    "text": "What was that about...? Did I step on a land mine or something?"
+  },
+  "68": {
+    "text": "I was hoping I could ask about the fairy tale I just read, too..."
+  },
+  "69": {
+    "text": "An awful witch. A frightful witch. Even her name was too fearsome to say."
+  },
+  "70": {
+    "text": "Everyone called her by the same name. The Witch of Envy..."
+  },
+  "71": {
+    "text": "Well, I've got bigger things to worry about right now..."
+  },
+  "72": {
+    "text": "Subaru keeps at his work despite Rem's looks. The usual shopping trip to Arlam Village comes up, but..."
+  },
+  "73": {
+    "text": "—Roswaal Manor Kitchen, Morning"
+  },
+  "74": {
+    "text": "Mornin', Remmy and Rammy! Let's give it our all today!"
+  },
+  "75": {
+    "text": "...Sigh."
+  },
+  "76": {
+    "text": "Huh? What's up? Something wrong?"
+  },
+  "77": {
+    "text": "Yes, something's wrong."
+  },
+  "78": {
+    "text": "Subaru's mind jumps to the attacker, and he raises his voice without thinking."
+  },
+  "79": {
+    "text": "D-Did something happen?!"
+  },
+  "80": {
+    "text": "...Why are you suddenly shouting?"
+  },
+  "81": {
+    "text": "Huh? Oh, well... If we're in danger, it's my duty as a servant to shield Emilia-tan from harm—"
+  },
+  "82": {
+    "text": "If it were that serious, we wouldn't be standing here chatting, Subaru."
+  },
+  "83": {
+    "text": "Oh. Yeah, that makes sense... So what's wrong, then—"
+  },
+  "84": {
+    "text": "We're running out of ingredients. Someone with two left hands managed to waste quite a lot."
+  },
+  "85": {
+    "text": "Ah, yes. Sorry about that..."
+  },
+  "86": {
+    "text": "So we're going down to the village later to restock. You're carrying the bags, Barusu."
+  },
+  "87": {
+    "text": "—?!"
+  },
+  "88": {
+    "text": "Roger that! ...Wait, I'm going with you, Ram?"
+  },
+  "89": {
+    "text": "Is that a problem?"
+  },
+  "90": {
+    "text": "No, not at all..."
+  },
+  "91": {
+    "text": "(It was Rem both times before. Something else has changed... What the heck is going on?)"
+  },
+  "92": {
+    "text": "Sister, Subaru and I can do the shopping. So—"
+  },
+  "93": {
+    "text": "I'll go with Barusu. Please get dinner started, Rem."
+  },
+  "94": {
+    "text": "But—"
+  },
+  "95": {
+    "text": "Rem."
+  },
+  "96": {
+    "text": "...Very well. If that's what you want, Sister."
+  },
+  "97": {
+    "text": "I'll make sure it goes fine, so don't worry about us, Rem."
+  },
+  "98": {
+    "text": "Yes."
+  },
+  "99": {
+    "text": "Leave it to me! I've got more muscle than I know what to do with. Bring on the heavy stuff!"
+  },
+  "100": {
+    "text": "(Let's hope that change is a good sign...)"
+  },
+  "101": {
+    "text": "—Arlam Village Square, Day"
+  },
+  "102": {
+    "text": "Ram and Subaru go to Arlam Village to buy supplies."
+  },
+  "103": {
+    "text": "The shopping goes smoothly. While Subaru waits for Ram to finish an errand, the village kids swarm him."
+  },
+  "104": {
+    "text": "Subaruuu, let's play hide-and-seek!"
+  },
+  "105": {
+    "text": "Subaru's it!"
+  },
+  "106": {
+    "text": "If you can't find us, you get a hundred whacks!"
+  },
+  "107": {
+    "text": "Whoa, hang on, kids. Hide-and-seek can wait till later."
+  },
+  "108": {
+    "text": "Booo! No fun!"
+  },
+  "109": {
+    "text": "Subaru, you're no fun!"
+  },
+  "110": {
+    "text": "And you're a deadbeat!"
+  },
+  "111": {
+    "text": "What's that got to do with anything?! Sheesh. I'll play a round with you before I go—"
+  },
+  "112": {
+    "text": "The children certainly like you."
+  },
+  "113": {
+    "text": "Oh, Ram! All done with your errand?"
+  },
+  "114": {
+    "text": "Yes. I needed to ask for a little advice and check if anything odd had happened in the village."
+  },
+  "115": {
+    "text": "Got it. Then, uh—"
+  },
+  "116": {
+    "text": "Mind if I hang out with these guys for a bit?"
+  },
+  "117": {
+    "text": "...Do as you please."
+  },
+  "118": {
+    "text": "I owe you one. Okay, kids, one round. I'll count to a hundred, so find yourselves a really good spot!"
+  },
+  "119": {
+    "text": "Yaaay!"
+  },
+  "120": {
+    "text": "What could they possibly see in him?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Act Confident",
+        "quote": "Kids are innocent. Of course they can tell what an honest, upstanding guy I am."
+      },
+      {
+        "i": 1,
+        "subject": "Doubt Yourself",
+        "quote": "What do they see in me? Honestly, I think they're just taking me for a ride."
+      }
+    ]
+  },
+  "121": {
+    "text": "Ha!"
+  },
+  "122": {
+    "text": "Did you just scoff at me?!"
+  },
+  "123": {
+    "text": "Well, getting to know the locals is part of serving Master Roswaal. I suppose it's fine."
+  },
+  "124": {
+    "text": "Ha ha, glad you see it that way."
+  },
+  "125": {
+    "text": "...Barusu."
+  },
+  "126": {
+    "text": "Hm? What's up?"
+  },
+  "127": {
+    "text": "Hm? You're..."
+  },
+  "128": {
+    "text": "A dog...? What's the matter with it?"
+  },
+  "129": {
+    "text": "I think she wants you to pet it. She's really fond of that puppy. Maybe it's hers?"
+  },
+  "130": {
+    "text": "Hmm... Sorry, I don't have anything for it."
+  },
+  "131": {
+    "text": "Whine..."
+  },
+  "132": {
+    "text": "Ha, it lets you pet it without a fuss. It sank its teeth into me without a second thought."
+  },
+  "133": {
+    "text": "...Anyway, what were you about to say earlier, Ram?"
+  },
+  "134": {
+    "text": "I was—"
+  },
+  "135": {
+    "text": "Just as Ram was about to answer, the puppy suddenly bit her hand."
+  },
+  "136": {
+    "text": "Ram, are you all right?!"
+  },
+  "137": {
+    "text": "I-I'm sorry..."
+  },
+  "138": {
+    "text": "I'm fine. It's just a little blood."
+  },
+  "139": {
+    "text": "Don't act tough. It bit me too, and I know how much it hurts. Hang on a second."
+  },
+  "140": {
+    "text": "Subaru soon returned with a first-aid kit."
+  },
+  "141": {
+    "text": "It's a pretty ugly bandage job. Don't judge me too hard."
+  },
+  "142": {
+    "text": "I wasn't expecting expert care from Barusu. It's fine."
+  },
+  "143": {
+    "text": "You could at least try to sound a little more grateful, you know?"
+  },
+  "144": {
+    "text": "Well, it's better than nothing. I might've gotten blood on the groceries we just bought."
+  },
+  "145": {
+    "text": "Hey, what do you think you brought me along for? I'm the one carrying the groceries!"
+  },
+  "146": {
+    "text": "...So you are."
+  },
+  "147": {
+    "text": "Where did you get this bandage?"
+  },
+  "148": {
+    "text": "I borrowed it from old Muraosa. I've got to thank him later..."
+  },
+  "149": {
+    "text": "All right, that should do it."
+  },
+  "150": {
+    "text": "It really is a mess. I look like I'm wearing three gloves on top of each other."
+  },
+  "151": {
+    "text": "I warned you... Oh, crap! It's been way more than a hundred seconds since the kids hid!"
+  },
+  "152": {
+    "text": "Give me exactly a hundred seconds to find them. I'll be right back!"
+  },
+  "153": {
+    "text": "Looks like we'll manage just fine."
+  },
+  "154": {
+    "text": "The Red Oni Who Cried"
+  },
+  "155": {
+    "text": "Subaru goes shopping with Ram in Arlam Village. While they're there, she makes a surprising proposal..."
+  },
+  "156": {
+    "text": "—Arlam Village Square, Day"
+  },
+  "157": {
+    "text": "Those little brats used every inch of their home-field advantage. How childish can you get?!"
+  },
+  "158": {
+    "text": "Wait, that's kind of the point. They're children."
+  },
+  "159": {
+    "text": "Anyway, it took more than a hundred seconds, but I found every last one of them!"
+  },
+  "160": {
+    "text": "Sorry to keep you waiting, Ram!"
+  },
+  "161": {
+    "text": "That was quick. I suppose having the same mental age helps you understand each other."
+  },
+  "162": {
+    "text": "Exactly how old do you think I am?! Call it a skill I picked up years ago!"
+  },
+  "163": {
+    "text": "A skill you picked up...?"
+  },
+  "164": {
+    "text": "Well, I can sort of guess what little kids like them are going to think up."
+  },
+  "165": {
+    "text": "...Wait. That's basically what you said."
+  },
+  "166": {
+    "text": "Whatever! Let's get back to the manor before it gets dark."
+  },
+  "167": {
+    "text": "I can't leave Rem to cook dinner all by herself, and I've got a whole list of things to do."
+  },
+  "168": {
+    "text": "That won't be necessary."
+  },
+  "169": {
+    "text": "Excuse me?"
+  },
+  "170": {
+    "text": "Subaru asked her again. Ram answered in the same flat voice as always."
+  },
+  "171": {
+    "text": "Barusu, you're staying in the village."
+  },
+  "172": {
+    "text": "...Huh?"
+  },
+  "173": {
+    "text": "W-Wait a minute... What exactly do you mean by that—"
+  },
+  "174": {
+    "text": "You're fired. I'll tell Master Roswaal myself."
+  },
+  "175": {
+    "text": "F-Fired?!"
+  },
+  "176": {
+    "text": "Wait, come on! Why all of a sudden? Did I screw something up?"
+  },
+  "177": {
+    "text": "The fact you have to ask is probably the biggest reason."
+  },
+  "178": {
+    "text": "Put it in words I can understand! Tell me what I'm doing wrong, and I'll fix it!"
+  },
+  "179": {
+    "text": "I'm a slow learner and I've got terrible instincts, but I swear I'll work at it!"
+  },
+  "180": {
+    "text": "Rem is seriously wary of you, Barusu."
+  },
+  "181": {
+    "text": "Rem's... wary of me?"
+  },
+  "182": {
+    "text": "She was wary from the start. It's gotten worse since she went to check on your studies last night."
+  },
+  "183": {
+    "text": "When we studied...? We hardly talked about anything—"
+  },
+  "184": {
+    "text": "Please make absolutely sure you never tell Sister that story."
+  },
+  "185": {
+    "text": "Tell me what you talked about with Rem while she was teaching you to read."
+  },
+  "186": {
+    "text": "But she told me not to tell you about it..."
+  },
+  "187": {
+    "text": "Out with it. Otherwise I'll have even more reason to be wary of you myself."
+  },
+  "188": {
+    "text": "...I only told her a story from back home. It's called “The Red Oni Who Cried”..."
+  },
+  "189": {
+    "text": "...And that was it."
+  },
+  "190": {
+    "text": "Sigh... That explains it."
+  },
+  "191": {
+    "text": "It does?! H-How on earth—"
+  },
+  "192": {
+    "text": "...I don't need to tell you that."
+  },
+  "193": {
+    "text": "—?!"
+  },
+  "194": {
+    "text": "Or so I'd like to say. But if you go running off half-cocked, you'll only make more trouble."
+  },
+  "195": {
+    "text": "...Rem and I are oni."
+  },
+  "196": {
+    "text": "Huh...?"
+  },
+  "197": {
+    "text": "Rem probably thought you knew and were trying to get a rise out of her."
+  },
+  "198": {
+    "text": "Why did you tell me a story about oni?"
+  },
+  "199": {
+    "text": "Oh. So that's why she asked me that..."
+  },
+  "200": {
+    "text": "Something rings a bell, I take it."
+  },
+  "201": {
+    "text": "B-But I didn't mean it that way! Believe me, I swear I was just making conversation—"
+  },
+  "202": {
+    "text": "Nothing you say will get through to Rem. If you want to live, leave the manor."
+  },
+  "203": {
+    "text": "N-No, I can't! I can't walk out now—"
+  },
+  "204": {
+    "text": "I don't care what your reasons are, Barusu, and I haven't got time to argue."
+  },
+  "205": {
+    "text": "Leave the manor and live in this village, or stay at the manor and die. Make your choice.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Leave the Manor",
+        "quote": "A-All right..."
+      },
+      {
+        "i": 1,
+        "subject": "Stay at the Manor",
+        "quote": "...I can't. I'm staying at the manor anyway."
+      }
+    ]
+  },
+  "206": {
+    "text": "(I know an attacker is coming. How can I walk away now?)"
+  },
+  "207": {
+    "text": "Ram tells Subaru to leave the manor. Thinking of the attacker, he chooses to stay."
+  },
+  "208": {
+    "text": "—Arlam Village Square, Day"
+  },
+  "209": {
+    "text": "...I'm serious. You really will die."
+  },
+  "210": {
+    "text": "I know. I can see it on your face."
+  },
+  "211": {
+    "text": "I'm probably in serious trouble. But I can't turn tail and run now."
+  },
+  "212": {
+    "text": "The attacker comes tomorrow night. Subaru tells himself he has to save Emilia and the others."
+  },
+  "213": {
+    "text": "Thanks for the warning, but I'm not going to keel over that easily."
+  },
+  "214": {
+    "text": "I'm tougher than I look."
+  },
+  "215": {
+    "text": "If you're that sure, do as you please."
+  },
+  "216": {
+    "text": "Yeah. I will."
+  },
+  "217": {
+    "text": "(I might die, huh...? I've already died twice since I got here. That's no joke.)"
+  },
+  "218": {
+    "text": "(Well... no turning back now. Whatever it takes, I'm catching that attacker!)"
+  },
+  "219": {
+    "text": "...I don't understand."
+  },
+  "220": {
+    "text": "Huh?"
+  },
+  "221": {
+    "text": "You know how much danger you're in. So why are you so set on staying at the manor?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Brush It Off",
+        "quote": "Well, it hasn't been all that long since my life was on the line before."
+      },
+      {
+        "i": 1,
+        "subject": "Speak Seriously",
+        "quote": "I can't give in. Whatever else happens, this is one thing I won't budge on."
+      }
+    ]
+  },
+  "222": {
+    "text": "If you truly mean it, you're an even bigger fool than I thought."
+  },
+  "223": {
+    "text": "You can throw in “pathetic” and “deadbeat” if you want."
+  },
+  "224": {
+    "text": "...Anyway."
+  },
+  "225": {
+    "text": "...Lady Emilia doesn't give you a second thought, Barusu."
+  },
+  "226": {
+    "text": "Gah!"
+  },
+  "227": {
+    "text": "Could you maybe stop tearing out my tender, innocent heart like it's nothing?!"
+  },
+  "228": {
+    "text": "...Anyway!"
+  },
+  "229": {
+    "text": "Even if Rem doesn't trust me now, I know we can get along!"
+  },
+  "230": {
+    "text": "...You decided that all on your own. It's a hopeless delusion."
+  },
+  "231": {
+    "text": "There's nothing wrong with trying to make a dream real! Say whatever you want. I'm going to keep trying."
+  },
+  "232": {
+    "text": "Come to think of it, Rem must have been wary of him the first two times as well."
+  },
+  "233": {
+    "text": "Even so, Subaru couldn't believe things were really that bad between them."
+  },
+  "234": {
+    "text": "I know I can get through to Rem..."
+  },
+  "235": {
+    "text": "...Wait, if you're telling me all this, you can't be all that suspicious of me, can you, Ram?"
+  },
+  "236": {
+    "text": "Couldn't her big sister put in a good word for me?"
+  },
+  "237": {
+    "text": "You've lost your nerve all of a sudden."
+  },
+  "238": {
+    "text": "Hey, this is a try-everything kind of situation."
+  },
+  "239": {
+    "text": "With my life on the line, I can't afford to be picky."
+  },
+  "240": {
+    "text": "I could say something, but Rem probably wouldn't listen."
+  },
+  "241": {
+    "text": "She won't take my words at face value."
+  },
+  "242": {
+    "text": "Ram's voice stayed as flat as ever, but Subaru heard a note of resignation in it."
+  },
+  "243": {
+    "text": "Is that... so?"
+  },
+  "244": {
+    "text": "It looks to me like Rem trusts you and respects you more than anybody."
+  },
+  "245": {
+    "text": "She does trust me, and she does respect me. I'm proud of that."
+  },
+  "246": {
+    "text": "Then why—"
+  },
+  "247": {
+    "text": "It isn't that simple."
+  },
+  "248": {
+    "text": "There's a chance she'd take your words to heart more readily than mine, Barusu."
+  },
+  "249": {
+    "text": "But you said she doesn't trust me..."
+  },
+  "250": {
+    "text": "It's a one-in-ten-thousand chance. One in a hundred million."
+  },
+  "251": {
+    "text": "Still..."
+  },
+  "252": {
+    "text": "Maybe your empty-headed optimism will get through to her, Barusu."
+  },
+  "253": {
+    "text": "And if that ever does happen..."
+  },
+  "254": {
+    "text": "Ram paused for a moment, then looked Subaru straight in the eye."
+  },
+  "255": {
+    "text": "Subaru swallowed and waited for her to go on."
+  },
+  "256": {
+    "text": "Believe in Rem."
+  },
+  "257": {
+    "text": "She's just so earnest it hurts her."
+  },
+  "258": {
+    "text": "Ram..."
+  },
+  "259": {
+    "text": "Of course I will! I believe in Rem."
+  },
+  "260": {
+    "text": "If she's wary of me, then I've got to be the one to trust her first. It's the only way forward."
+  },
+  "261": {
+    "text": "So that's why she was looking at me like that. Ha ha... I really screwed up this time."
+  },
+  "262": {
+    "text": "After Ram fires him, Subaru stays behind in Arlam Village."
+  },
+  "263": {
+    "text": "—Arlam Village Square, Day"
+  },
+  "264": {
+    "text": "So you can make a sensible decision after all."
+  },
+  "265": {
+    "text": "This is a parting gift. Here."
+  },
+  "266": {
+    "text": "...Severance pay, huh?"
+  },
+  "267": {
+    "text": "Something like that. Now, I'm going back to the manor."
+  },
+  "268": {
+    "text": "Do try to make a life for yourself here."
+  },
+  "269": {
+    "text": "...Yeah."
+  },
+  "270": {
+    "text": "You there. A word?"
+  },
+  "271": {
+    "text": "Hm? Something the matter, ma'am? What do you need me for?"
+  },
+  "272": {
+    "text": "That young lady asked me to look after you."
+  },
+  "273": {
+    "text": "What do you mean...? That young lady... you mean Ram?"
+  },
+  "274": {
+    "text": "I didn't ask why, so I couldn't tell you much. But it was a request from the lord's household."
+  },
+  "275": {
+    "text": "I see..."
+  },
+  "276": {
+    "text": "Well, then. Come along with me."
+  },
+  "277": {
+    "text": "H-Hey, ma'am. Where are we going?"
+  },
+  "278": {
+    "text": "The old woman led Subaru to an unoccupied house."
+  },
+  "279": {
+    "text": "...Here we are. This house is empty. You can use it however you like."
+  },
+  "280": {
+    "text": "Huh...?"
+  },
+  "281": {
+    "text": "You're going to live in this village from today, aren't you?"
+  },
+  "282": {
+    "text": "That means you'll need somewhere to stay."
+  },
+  "283": {
+    "text": "Oh, right. I see. That's really kind of you, but...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Show Surprise",
+        "quote": "Can you just decide that on your own, ma'am?"
+      },
+      {
+        "i": 1,
+        "subject": "Make a Dig",
+        "quote": "Looks like a real cozy place to live."
+      }
+    ]
+  },
+  "284": {
+    "text": "Of course it's fine. I'm the village chief, and I look after this house."
+  },
+  "285": {
+    "text": "Wait, then what about the old man they call Muraosa...?"
+  },
+  "286": {
+    "text": "That's my little brother. He isn't the chief or anything of the sort."
+  },
+  "287": {
+    "text": "I never introduced myself, did I? I'm Milde Arlam."
+  },
+  "288": {
+    "text": "...I'm Natsuki Subaru. A deadbeat who got fired from the manor after three days. Thanks for taking me in."
+  },
+  "289": {
+    "text": "You're one of us now. If there's anything you don't know, you come and ask me."
+  },
+  "290": {
+    "text": "...Thank you, ma'am."
+  },
+  "291": {
+    "text": "I don't know what happened, but don't go getting too down. Life can take all sorts of turns."
+  },
+  "292": {
+    "text": "Yeah... I suppose it can."
+  },
+  "293": {
+    "text": "Look at you, sulking while I'm still talking. Here you go."
+  },
+  "294": {
+    "text": "Wha—?!"
+  },
+  "295": {
+    "text": "On her way out, Milde patted Subaru on the backside."
+  },
+  "296": {
+    "text": "Ho ho ho. You can mope all you like. A young man's backside is still a treat."
+  },
+  "297": {
+    "text": "Ma'am... There are other ways to cheer a guy up, you know..."
+  },
+  "298": {
+    "text": "I've got a place to sleep. I owe Ram for thinking of me."
+  },
+  "299": {
+    "text": "But I know an attack is coming. Can I really afford to be away from the manor...?"
+  },
+  "300": {
+    "text": "Then again, ignoring Ram's warning isn't a great idea either."
+  },
+  "301": {
+    "text": "Rem suspects me, huh? I guess being around might just make things messier."
+  },
+  "302": {
+    "text": "But... was leaving the manor really the right call?"
+  },
+  "303": {
+    "text": "Damn it...! What the hell am I doing?!"
+  },
+  "304": {
+    "text": "Hmph. If you've still got enough energy to be sarcastic, you'll be fine."
+  },
+  "305": {
+    "text": "Wait, who are you, exactly?"
+  },
+  "306": {
+    "text": "I'm the village chief."
+  },
+  "307": {
+    "text": "The village chief?! Then Muraosa isn't the chief?"
+  },
+  "308": {
+    "text": "He just looks like a village chief. The villagers thought it was funny, so they started calling him that."
+  },
+  "309": {
+    "text": "You've got to give the children credit for their instincts."
+  },
+  "310": {
+    "text": "Couldn't you stick up for me just a little?!"
+  },
+  "311": {
+    "text": "Roswaal's got chains on his ankles, but they sound different from the ones I heard then..."
+  },
+  "82688": {
+    "text": "—!"
+  },
+  "56587": {
+    "text": "..."
+  },
+  "78038": {
+    "text": "..."
+  },
+  "49804": {
+    "text": "..."
+  },
+  "79435": {
+    "text": "..."
+  },
+  "44391": {
+    "text": "..."
+  },
+  "12221": {
+    "text": "..."
+  },
+  "85977": {
+    "text": "—"
+  },
+  "64568": {
+    "text": "—"
+  },
+  "20779": {
+    "text": "..."
+  },
+  "50920": {
+    "text": "...Mm."
+  },
+  "44713": {
+    "text": "—!"
+  },
+  "20396": {
+    "text": "..."
+  },
+  "19400": {
+    "text": "—"
+  },
+  "32834": {
+    "text": "—"
+  },
+  "19981": {
+    "text": "—"
+  },
+  "35800": {
+    "text": "—"
+  }
+}

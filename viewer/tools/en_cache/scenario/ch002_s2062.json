@@ -1,0 +1,722 @@
+{
+  "1": {
+    "text": "Subaru and Ram head into the forest to look for Rem, who went in alone."
+  },
+  "2": {
+    "text": "—Forest, Day"
+  },
+  "3": {
+    "text": "...You did sound quite brave a moment ago."
+  },
+  "4": {
+    "text": "Hah... hah..."
+  },
+  "5": {
+    "text": "Now that you're doing your best to slow us down, I'm having trouble hiding my disappointment.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Grumble",
+        "quote": "I'm barely back on my feet, I'm running on fumes, and I haven't got enough blood left..."
+      },
+      {
+        "i": 1,
+        "subject": "Crack wise",
+        "quote": "Hey, could you at least try to hide it a little better?"
+      }
+    ]
+  },
+  "6": {
+    "text": "You chose to come anyway, Barusu. You have only yourself to blame."
+  },
+  "7": {
+    "text": "Can't really argue with that."
+  },
+  "8": {
+    "text": "Oh, I never got Emilia-tan to tell me to come back safely!"
+  },
+  "9": {
+    "text": "You never told her you were back, so last night's farewell still counts."
+  },
+  "10": {
+    "text": "I-Is that how it works...?"
+  },
+  "11": {
+    "text": "Besides, you did get a send-off from people besides Lady Emilia."
+  },
+  "12": {
+    "text": "Yeah. A really good one..."
+  },
+  "13": {
+    "text": "Here. Take the finest blade in the village."
+  },
+  "14": {
+    "text": "Thanks."
+  },
+  "15": {
+    "text": "We're counting on you...!"
+  },
+  "16": {
+    "text": "Subaru!"
+  },
+  "17": {
+    "text": "Oh, hey! You're all awake!"
+  },
+  "18": {
+    "text": "Where are you going, Subaru?"
+  },
+  "19": {
+    "text": "Are you going back into the forest?"
+  },
+  "20": {
+    "text": "Don't go again, Subaru!"
+  },
+  "21": {
+    "text": "It's okay. Don't worry. I'm not going anywhere."
+  },
+  "22": {
+    "text": "What's the sword for?"
+  },
+  "23": {
+    "text": "It's a gift. A thank-you from everyone."
+  },
+  "24": {
+    "text": "I wanna give you something too."
+  },
+  "25": {
+    "text": "Me too!"
+  },
+  "26": {
+    "text": "Me too!"
+  },
+  "27": {
+    "text": "Whoa, wait, my pockets aren't that big?!"
+  },
+  "28": {
+    "text": "Let's see... Candy, a nice rock... And what else?"
+  },
+  "29": {
+    "text": "Aaaaah! There's a bug in here!"
+  },
+  "30": {
+    "text": "You sneaky little brats! I'm giving you a piece of my mind when I get back."
+  },
+  "31": {
+    "text": "It means they like you. ...What do they see in him, I wonder?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Answer seriously",
+        "quote": "I've wondered that too. Why me, of all people?"
+      },
+      {
+        "i": 1,
+        "subject": "Play it light",
+        "quote": "In the innocent eyes of children, the true essence of Subaru shines like a star."
+      }
+    ]
+  },
+  "32": {
+    "text": "That must be it, right there."
+  },
+  "33": {
+    "text": "Huh? What'd you say?"
+  },
+  "34": {
+    "text": "Nothing."
+  },
+  "35": {
+    "text": "Anyway, it isn't just me they like. You saw that, too, right?"
+  },
+  "36": {
+    "text": "...I did."
+  },
+  "37": {
+    "text": "Fill 'em up as much as we can!"
+  },
+  "38": {
+    "text": "Whoa, wait! Why are you putting dirt in there?!"
+  },
+  "39": {
+    "text": "To say thank you!"
+  },
+  "40": {
+    "text": "Barusu, enough of—"
+  },
+  "41": {
+    "text": "Rammy!"
+  },
+  "42": {
+    "text": "As Ram grew anxious about Rem, the children crowded around her too."
+  },
+  "43": {
+    "text": "We want to thank Remmy too. Bring her back later, okay?"
+  },
+  "44": {
+    "text": "You promise, Rammy?"
+  },
+  "45": {
+    "text": "...Barusu, I'm using my clairvoyance. Give me a moment."
+  },
+  "46": {
+    "text": "...Barusu. Something is looking right at us."
+  },
+  "47": {
+    "text": "What? Where?!"
+  },
+  "48": {
+    "text": "Over there."
+  },
+  "49": {
+    "text": "Huh?"
+  },
+  "50": {
+    "text": "Raaaargh!"
+  },
+  "51": {
+    "text": "Whoa!"
+  },
+  "52": {
+    "text": "Yelp!"
+  },
+  "53": {
+    "text": "We're not done. Another one's coming!"
+  },
+  "54": {
+    "text": "Raaaargh—yelp?!"
+  },
+  "55": {
+    "text": "Urgh!"
+  },
+  "56": {
+    "text": "Ram's wind magic sliced the Ulgarm in two. Its body flew right past Subaru."
+  },
+  "57": {
+    "text": "Nice... Hey, couldn't you have done that a slightly different way?!"
+  },
+  "58": {
+    "text": "I was busy making it quick and painless, Barusu. I had no concern left to spare for you. Bear with it."
+  },
+  "59": {
+    "text": "Why do they all lose their heads the moment they spot you, though? It doesn't add up."
+  },
+  "60": {
+    "text": "...Do you just look that weak?"
+  },
+  "61": {
+    "text": "You gave it all that thought and that's your answer? Rude."
+  },
+  "62": {
+    "text": "Then maybe you look like easy prey."
+  },
+  "63": {
+    "text": "That's basically the same answer, dear Sister."
+  },
+  "64": {
+    "text": "What is it? If you have something to say, say it plainly.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Hesitate",
+        "quote": "Uh, well, I mean, you know?"
+      },
+      {
+        "i": 1,
+        "subject": "Brush it off",
+        "quote": "It's not like I have anything to ask..."
+      }
+    ]
+  },
+  "65": {
+    "text": "I don't want your awkward sympathy."
+  },
+  "66": {
+    "text": "Well, then..."
+  },
+  "67": {
+    "text": "Can I ask what you meant earlier, when you said you don't have a horn?"
+  },
+  "68": {
+    "text": "It's just what it sounds like. An insult for the fool of an oni who lost her horn."
+  },
+  "69": {
+    "text": "I only had one horn. I lost it in a little bit of trouble."
+  },
+  "70": {
+    "text": "I've relied on Rem to handle things ever since."
+  },
+  "71": {
+    "text": "...I probably shouldn't have asked, huh?"
+  },
+  "72": {
+    "text": "Why?"
+  },
+  "73": {
+    "text": "I don't know what horns mean to oni, but I'm guessing they matter a lot."
+  },
+  "74": {
+    "text": "Maybe I blundered into something I shouldn't have..."
+  },
+  "75": {
+    "text": "It hurt then. I'm at peace now. I gained some things and saved a life by losing that horn."
+  },
+  "76": {
+    "text": "Rem probably doesn't see it that way, though."
+  },
+  "77": {
+    "text": "...Huh?"
+  },
+  "78": {
+    "text": "Oni are normally born with two horns. Twins come into the world with only one horn each."
+  },
+  "79": {
+    "text": "They're hated for it. Custom is to kill twins as soon as they're born. We were allowed to live."
+  },
+  "80": {
+    "text": "An oni's horn awakens her instincts."
+  },
+  "81": {
+    "text": "It devours mana nearby to make her stronger in battle."
+  },
+  "82": {
+    "text": "If she goes too far, however, her own power tears her apart."
+  },
+  "83": {
+    "text": "I don't want to see Rem like that."
+  },
+  "84": {
+    "text": "You're worried about her because you care?"
+  },
+  "85": {
+    "text": "Of course. She's stronger than I am. That's no reason to stop worrying about her."
+  },
+  "86": {
+    "text": "She's better than me at everything she does. But I'm her big sister. Nothing will change that."
+  },
+  "87": {
+    "text": "...All right. I've got an idea. Don't worry. I'll bring Rem back safe!"
+  },
+  "88": {
+    "text": "(If I'm right, they'll come. If I try to tell Ram about Return by Death, it'll draw them in...)"
+  },
+  "89": {
+    "text": "Ram, the truth is, I return by—"
+  },
+  "90": {
+    "text": "...What?!"
+  },
+  "91": {
+    "text": "Heh heh... I took a little gamble. Hurt like hell, too..."
+  },
+  "92": {
+    "text": "...What did you do, Barusu?"
+  },
+  "93": {
+    "text": "The wind shifted. I smell beasts approaching. A lot of them..."
+  },
+  "94": {
+    "text": "And we still haven't found Rem!"
+  },
+  "95": {
+    "text": "Don't worry. We should meet up with her pretty soon."
+  },
+  "96": {
+    "text": "How can you be so sure?"
+  },
+  "97": {
+    "text": "One thing. The Witch's miasma."
+  },
+  "98": {
+    "text": "Rem wants to kill every mabeast here, right? The Witch's miasma draws them straight to me."
+  },
+  "99": {
+    "text": "Rem will follow them right to my doorstep. I call it Operation Decoy: Natsuki Subaru!"
+  },
+  "100": {
+    "text": "Grrrr...!"
+  },
+  "101": {
+    "text": "Right, that's my part. I'm counting on you for all the fighting!"
+  },
+  "102": {
+    "text": "Later, I want you to think about what you just said and die of shame!"
+  },
+  "103": {
+    "text": "Operation Decoy: Natsuki Subaru was meant to draw in both the Ulgarms and Rem. Instead..."
+  },
+  "104": {
+    "text": "—Deep in the Forest, Day"
+  },
+  "106": {
+    "text": "Raaaargh!"
+  },
+  "107": {
+    "text": "Heh heh heh!"
+  },
+  "108": {
+    "text": "Yelp!"
+  },
+  "109": {
+    "text": "Ha ha... Ah ha ha ha! Hah, hah, hah..."
+  },
+  "110": {
+    "text": "More... more, more, more, more..."
+  },
+  "111": {
+    "text": "—Forest, Day"
+  },
+  "112": {
+    "text": "I trusted you when you said you could fight, and look how that went!"
+  },
+  "113": {
+    "text": "I did fight, didn't I?"
+  },
+  "114": {
+    "text": "I simply ran out of strength sooner than I expected."
+  },
+  "115": {
+    "text": "Grrrr...!"
+  },
+  "116": {
+    "text": "Damn it!"
+  },
+  "117": {
+    "text": "Oh, shi—!"
+  },
+  "118": {
+    "text": "Subaru ran with Ram in his arms. His foot came down on empty air."
+  },
+  "119": {
+    "text": "Waaaaaah?! Damn it all!"
+  },
+  "120": {
+    "text": "The slope was steep enough to be a cliff. He drove in the sword and managed to hold on."
+  },
+  "121": {
+    "text": "We were a second away from needing our own funeral..."
+  },
+  "122": {
+    "text": "If we fall all the way down, we're both in trouble. Can you climb, Barusu?"
+  },
+  "123": {
+    "text": "I'd like to grit my teeth and do it. The beasts waiting up there are the problem..."
+  },
+  "124": {
+    "text": "...Ah!"
+  },
+  "125": {
+    "text": "The sword holding their weight snapped in two, and they cried out together."
+  },
+  "126": {
+    "text": "Nooo! The finest blade in the village!"
+  },
+  "127": {
+    "text": "El Fura!"
+  },
+  "128": {
+    "text": "Ngggh! Aaaaaah! We made it! Lady Ram, goddess of perfect timing!"
+  },
+  "129": {
+    "text": "If it weren't for that wind magic... Huh? Ram? Hey, Ram!"
+  },
+  "130": {
+    "text": "Ah... ugh..."
+  },
+  "131": {
+    "text": "Damn it. Come on, no..."
+  },
+  "132": {
+    "text": "Grrrr..."
+  },
+  "133": {
+    "text": "—"
+  },
+  "134": {
+    "text": "Damn it, my timing couldn't be worse...!"
+  },
+  "135": {
+    "text": "Just as he swore, something dropped from the cliff behind them."
+  },
+  "136": {
+    "text": "A girl in a maid's dress, eyes wild, an iron ball dripping with blood in her hands."
+  },
+  "137": {
+    "text": "Rem...!"
+  },
+  "138": {
+    "text": "You're all right! We're saved—"
+  },
+  "139": {
+    "text": "—"
+  },
+  "140": {
+    "text": "...Whoa?!"
+  },
+  "141": {
+    "text": "That was close! Damn it, can you go into oni form and just lose control like that?!"
+  },
+  "142": {
+    "text": "...Uuugh..."
+  },
+  "143": {
+    "text": "Hey, Rem! I'm Natsuki Subaru! Handle with care! Roswaal Manor's up-and-coming apprentice servant!"
+  },
+  "144": {
+    "text": "I caused you and Ram all kinds of trouble. Sometimes we got along, sometimes we fought, but—"
+  },
+  "145": {
+    "text": "Whoa!"
+  },
+  "146": {
+    "text": "Caving someone's head in while he's talking is just bad manners!"
+  },
+  "147": {
+    "text": "Raaaaaargh!"
+  },
+  "148": {
+    "text": "Hmph!"
+  },
+  "149": {
+    "text": "Yelp!"
+  },
+  "150": {
+    "text": "The Ulgarms rushed Rem. Claws and fangs tore at her, but she still fought them off with crushing strength."
+  },
+  "151": {
+    "text": "N-Now's my chance—"
+  },
+  "152": {
+    "text": "Grrrr... Raaaargh!"
+  },
+  "153": {
+    "text": "—?!"
+  },
+  "154": {
+    "text": "Raaaargh!"
+  },
+  "155": {
+    "text": "Ngh!"
+  },
+  "156": {
+    "text": "Subaru wanted to regroup, but he couldn't bring himself to leave Rem as the pack began to overwhelm her."
+  },
+  "157": {
+    "text": "Uuugh?! Hyaaaaah!"
+  },
+  "158": {
+    "text": "Yelp!"
+  },
+  "159": {
+    "text": "Hah, hah, hah...!"
+  },
+  "160": {
+    "text": "Damn it... I can't just stand here..."
+  },
+  "161": {
+    "text": "Come on, Subaru. Take the leap. A man needs guts, a woman needs charm. So..."
+  },
+  "162": {
+    "text": "Quit glaring and smile, Rem! I return by dea—"
+  },
+  "163": {
+    "text": "The beasts had been focused on Rem. Now their fury, and Rem's, turned on Subaru."
+  },
+  "164": {
+    "text": "Grrr... Awooooo!"
+  },
+  "165": {
+    "text": "Raaaargh!"
+  },
+  "166": {
+    "text": "Somehow, Subaru dodged the iron ball and the Ulgarms' claws as he ran with Ram still in his arms."
+  },
+  "167": {
+    "text": "Hah! I'm doing a lot better than I expected!"
+  },
+  "168": {
+    "text": "(But I can't keep this up forever...! There's got to be a way out of this!)"
+  },
+  "169": {
+    "text": "...Her horn."
+  },
+  "170": {
+    "text": "You're awake!"
+  },
+  "171": {
+    "text": "I thought this would be the most dramatic time for it..."
+  },
+  "172": {
+    "text": "Good instincts, Sister. Did you say her horn?"
+  },
+  "173": {
+    "text": "That horn is what's keeping Rem in her oni form..."
+  },
+  "174": {
+    "text": "One solid hit to it should bring her back."
+  },
+  "175": {
+    "text": "You sure?"
+  },
+  "176": {
+    "text": "...Probably. I think. At least, I hope so."
+  },
+  "177": {
+    "text": "That's reassuring?! Well, I'm trusting you..."
+  },
+  "178": {
+    "text": "Rem's horn was only a few inches long. To reach it he'd have to slip past the Ulgarms and her iron ball."
+  },
+  "179": {
+    "text": "And how am I supposed to land a hit on that?!"
+  },
+  "180": {
+    "text": "Find some courage, use your head, and do something."
+  },
+  "181": {
+    "text": "I can think of one way, if I really use my head and my guts. But you'll get mad at me."
+  },
+  "182": {
+    "text": "If it brings my sister to her senses, I won't get mad."
+  },
+  "183": {
+    "text": "Really?"
+  },
+  "184": {
+    "text": "I mean it."
+  },
+  "185": {
+    "text": "Swear on Roswaal?"
+  },
+  "186": {
+    "text": "...You've got some nerve bringing him into this. Yes, I swear on Master Roswaal."
+  },
+  "188": {
+    "text": "Huh—?"
+  },
+  "189": {
+    "text": "Subaru hurled Ram at Rem. Even in her oni form, Rem froze for a moment and caught her sister."
+  },
+  "190": {
+    "text": "—?!"
+  },
+  "191": {
+    "text": "Now!"
+  },
+  "192": {
+    "text": "Daaaaah!"
+  },
+  "193": {
+    "text": "Subaru swung at Rem's horn, but came up half a step short.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Get startled",
+        "quote": "Whoa?!"
+      },
+      {
+        "i": 1,
+        "subject": "Flinch",
+        "quote": "Guh!"
+      }
+    ]
+  },
+  "194": {
+    "text": "Waaaah!"
+  },
+  "195": {
+    "text": "(I chickened out! One more step and I'd have had it!)"
+  },
+  "196": {
+    "text": "—?!"
+  },
+  "197": {
+    "text": "The puppy mabeast's earth magic burst from the ground. A rush of soil flung Subaru into the air."
+  },
+  "198": {
+    "text": "Gaaaah!"
+  },
+  "199": {
+    "text": "Rock fragments battered him all over. Bleeding from fresh cuts, Subaru looked straight down."
+  },
+  "201": {
+    "text": "Smile, Rem."
+  },
+  "202": {
+    "text": "...I'm more oni-inspired than an oni today!"
+  },
+  "204": {
+    "text": "Having Barusu worry about me feels worse."
+  },
+  "205": {
+    "text": "All right! In that case, I'll tell you exactly what I think!"
+  },
+  "206": {
+    "text": "Wait. Could you say something instead of going quiet?"
+  },
+  "207": {
+    "text": "Don't you cringe at your own jokes, I wonder?"
+  },
+  "208": {
+    "text": "And don't pity me either!"
+  },
+  "209": {
+    "text": "If you have the breath for all that, try using it to hurry."
+  },
+  "210": {
+    "text": "That's too reasonable for me to argue with!"
+  },
+  "68220": {
+    "text": "..."
+  },
+  "26365": {
+    "text": "..."
+  },
+  "31576": {
+    "text": "—"
+  },
+  "36653": {
+    "text": "...!"
+  },
+  "14563": {
+    "text": "—"
+  },
+  "38645": {
+    "text": "—"
+  },
+  "72188": {
+    "text": "—!"
+  },
+  "75341": {
+    "text": "Good..."
+  },
+  "22865": {
+    "text": "..."
+  },
+  "43413": {
+    "text": "...Yeah."
+  },
+  "84471": {
+    "text": "—?"
+  },
+  "41445": {
+    "text": "—!"
+  },
+  "58822": {
+    "text": "—?"
+  },
+  "23573": {
+    "text": "—!"
+  },
+  "88252": {
+    "text": "Give Sister... back!"
+  },
+  "79192": {
+    "text": "—"
+  },
+  "45216": {
+    "text": "—!"
+  },
+  "49529": {
+    "text": "Good—"
+  }
+}

@@ -1,0 +1,1313 @@
+{
+  "1": {
+    "text": "This is one of Natsuki Subaru's Memories of Possibility. A story of what might have been..."
+  },
+  "2": {
+    "text": "After seeing a famous troupe perform in the capital, Subaru, Emilia, and Rem took rooms at an inn..."
+  },
+  "3": {
+    "text": "—An inn in the capital, night."
+  },
+  "4": {
+    "text": "That play was sooo good!"
+  },
+  "5": {
+    "text": "Yeah! Especially the ending!"
+  },
+  "6": {
+    "text": "He storms the palace in his prison clothes and clears his name. I got chills!"
+  },
+  "7": {
+    "text": "What did you think, Rem?"
+  },
+  "8": {
+    "text": "Oh, yes! You looked so adorable watching the stage with your eyes all lit up, Subaru."
+  },
+  "9": {
+    "text": "Hey, you're supposed to watch the play..."
+  },
+  "10": {
+    "text": "How about you, Puck?"
+  },
+  "11": {
+    "text": "Hunted for stealing one loaf of bread... I don't think the actor really got how that would feel."
+  },
+  "12": {
+    "text": "A pretty harsh review. I'd expect nothing less from you, Puck."
+  },
+  "13": {
+    "text": "Well, when you've lived as long as I have, you pick up on these things. Yaaawn..."
+  },
+  "14": {
+    "text": "Hmm... I'm getting a little sleepy..."
+  },
+  "15": {
+    "text": "It's late. Shall we go back to our rooms and get some rest?"
+  },
+  "16": {
+    "text": "Good idea... G'night..."
+  },
+  "17": {
+    "text": "Subaru, I'm right next door. If anything happens, please don't hesitate to call for me."
+  },
+  "18": {
+    "text": "Good night, Subaru. Sweet dreams."
+  },
+  "19": {
+    "text": "Good night, Subaru."
+  },
+  "20": {
+    "text": "Yeah, good night. Emilia-tan, Rem."
+  },
+  "21": {
+    "text": "Ahh... That was fun..."
+  },
+  "22": {
+    "text": "I got to admire Emilia-tan's adorable profile through the whole play. Sweet dreams, here I come..."
+  },
+  "23": {
+    "text": "Wait. I guess I can't give Rem a hard time for doing the exact same thing..."
+  },
+  "24": {
+    "text": "Hold it right there, Natsuki Subaru! Sure, we all said good night, but the night's barely even started!"
+  },
+  "25": {
+    "text": "Am I really gonna go to sleep, head back to the manor tomorrow, and go straight back to business as usual?"
+  },
+  "26": {
+    "text": "We finally got to go out together, and Emilia-tan and I haven't gotten half a step closer!"
+  },
+  "27": {
+    "text": "What's the worst that could happen? Shoot your shot! Ask Emilia-tan out for a night on the town."
+  },
+  "28": {
+    "text": "Okay, but how do I ask her?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Keep it light",
+        "quote": "Yo, Emilia-tan! Let's hit the town tonight and have a blast!"
+      },
+      {
+        "i": 1,
+        "subject": "Act suave",
+        "quote": "Lady Emilia, might I escort you through town tonight? Though no sight could possibly rival your beauty..."
+      }
+    ]
+  },
+  "29": {
+    "text": "No, no, that's way too casual! I can already see the blank stare she'd give me. And she'd look super cute doing it!"
+  },
+  "30": {
+    "text": "Hmm..."
+  },
+  "31": {
+    "text": "Who even talks like that?! That's a whole different character!"
+  },
+  "32": {
+    "text": "Hmm..."
+  },
+  "33": {
+    "text": "Well, standing here agonizing won't get me anywhere. Man up, Subaru!"
+  },
+  "34": {
+    "text": "Keep it casual. \"I'm a little hungry. Wanna check out the food stalls with me?\" Something like that—"
+  },
+  "35": {
+    "text": "Excuse me. Are you Natsuki Subaru, sir?"
+  },
+  "36": {
+    "text": "Huh? A guard? Yeah, that's me..."
+  },
+  "37": {
+    "text": "I'm glad I found you. Could I have a moment of your time?"
+  },
+  "38": {
+    "text": "Huh?"
+  },
+  "39": {
+    "text": "Someone is very keen to meet you, sir. Would you mind coming with me?"
+  },
+  "40": {
+    "text": "Someone wants to see me? What for?"
+  },
+  "41": {
+    "text": "I was told to say it's a matter concerning the Royal Selection."
+  },
+  "42": {
+    "text": "Will you come with me, sir?"
+  },
+  "43": {
+    "text": "Guess my date with Emilia-tan will have to wait. All right, lead the way."
+  },
+  "44": {
+    "text": "If it'll help Emilia-tan, I'll walk through fire and flood."
+  },
+  "45": {
+    "text": "—A back alley in the capital, night."
+  },
+  "46": {
+    "text": "I know I said fire and flood, but..."
+  },
+  "47": {
+    "text": "Just up ahead, sir."
+  },
+  "48": {
+    "text": "Okay, I definitely wasn't expecting this."
+  },
+  "49": {
+    "text": "It's just some random back alley. Who picks a place like this for a secret meeting?"
+  },
+  "50": {
+    "text": "I'm sorry, sir. My orders were simply to bring you here."
+  },
+  "51": {
+    "text": "Well, that's helpful. Maybe I should've thought this through—"
+  },
+  "52": {
+    "text": "A-aaagh?!"
+  },
+  "53": {
+    "text": "Wha—?! Was that a scream?!"
+  },
+  "54": {
+    "text": "This just keeps getting worse... Ah, damn it! Hey, Guard!"
+  },
+  "55": {
+    "text": "Yes, sir."
+  },
+  "56": {
+    "text": "Go get help! I'll see what happened!"
+  },
+  "57": {
+    "text": "The scream came from over here..."
+  },
+  "58": {
+    "text": "What's wrong?! What happened?!"
+  },
+  "59": {
+    "text": "Ah! W-wait! It wasn't me! I swear it wasn't! I know how this looks, but..."
+  },
+  "60": {
+    "text": "Otto?! Is that you?"
+  },
+  "61": {
+    "text": "M-Mr. Natsuki?!"
+  },
+  "62": {
+    "text": "What are you doing making all that noise this late? I thought something terri— Huh?"
+  },
+  "63": {
+    "text": "Subaru saw a man lying on the ground, bleeding from his chest. A sword lay beside him."
+  },
+  "64": {
+    "text": "I-is he dead...?"
+  },
+  "65": {
+    "text": "He's dead... right?"
+  },
+  "66": {
+    "text": "M-murder!"
+  },
+  "67": {
+    "text": "No!!"
+  },
+  "68": {
+    "text": "I didn't do it! I was walking by, and I found him like this..."
+  },
+  "69": {
+    "text": "C-calm down! Think straight! I believe you, okay?"
+  },
+  "70": {
+    "text": "I believe you, so right now we just have to—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Run",
+        "quote": "Let's get out of here!"
+      },
+      {
+        "i": 1,
+        "subject": "Inspect the scene",
+        "quote": "We've got a crime scene to investigate."
+      }
+    ]
+  },
+  "71": {
+    "text": "P-please wait, Mr. Natsuki! Running away will make us look even more suspicious!"
+  },
+  "72": {
+    "text": "Y-yeah, good point... Sorry, I panicked. We should take a look around the scene."
+  },
+  "73": {
+    "text": "A slash wound... This sword must be the murder weapon."
+  },
+  "74": {
+    "text": "Y-you probably shouldn't touch that..."
+  },
+  "75": {
+    "text": "What do you think you're doing there?!"
+  },
+  "76": {
+    "text": "Huh?!"
+  },
+  "77": {
+    "text": "What?!"
+  },
+  "78": {
+    "text": "Wh-what is this?!"
+  },
+  "79": {
+    "text": "You came back! Well, as you can see..."
+  },
+  "80": {
+    "text": "You did this! Caught in the act of murder! You're under arrest!"
+  },
+  "81": {
+    "text": "Whoa, whoa, hold on! You've got it all wrong! I didn't do it!"
+  },
+  "82": {
+    "text": "Is that so? Then what's that sword in your hand?!"
+  },
+  "83": {
+    "text": "I-I just picked it up off the ground..."
+  },
+  "84": {
+    "text": "A likely story! And you there must be his accomplice!"
+  },
+  "85": {
+    "text": "N-no! N-nothing of the sort! I was just passing through..."
+  },
+  "86": {
+    "text": "Right! We had nothing to do with it! A guard brought me here in the first place... Where'd he go?!"
+  },
+  "87": {
+    "text": "Enough of this nonsense! More guards are on their way. Don't try anything stupid!"
+  },
+  "88": {
+    "text": "D-damn it! A lawyer! Get me a lawyer!"
+  },
+  "89": {
+    "text": "—Subaru and Otto's pleas fell on deaf ears. Convicted without a proper trial, they were sent to Gilmore Prison..."
+  },
+  "90": {
+    "text": "—Gilmore Prison corridor, day."
+  },
+  "91": {
+    "text": "Bet you three smokes the gray-haired one cries tonight and gets tossed in solitary."
+  },
+  "92": {
+    "text": "You don't get it. Five says it's the one with the nasty look."
+  },
+  "93": {
+    "text": "Damn it. Could you two be any bigger walking clichés?"
+  },
+  "94": {
+    "text": "H-how did it come to this?"
+  },
+  "95": {
+    "text": "Don't worry, Otto. We didn't do anything. They'll let us out any minute."
+  },
+  "96": {
+    "text": "No talking!"
+  },
+  "97": {
+    "text": "Guh! Y-you don't have to punch me out of nowhere!"
+  },
+  "98": {
+    "text": "Shut up, criminal! I hear you two were caught red-handed murdering a nobleman."
+  },
+  "99": {
+    "text": "Vicious criminals like you never get out of Gilmore Prison!"
+  },
+  "100": {
+    "text": "How many times do I have to tell you? We didn't do it!"
+  },
+  "101": {
+    "text": "You think you're in a position to talk back?"
+  },
+  "102": {
+    "text": "Gah!"
+  },
+  "103": {
+    "text": "Mr. Natsuki!"
+  },
+  "104": {
+    "text": "Heh. Next time you make a fuss, I'll send you straight to solitary."
+  },
+  "105": {
+    "text": "Damn it...!"
+  },
+  "106": {
+    "text": "Let's keep our heads down. Like you said, Mr. Natsuki, someone's sure to find out the truth.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Nod",
+        "quote": "Yeah..."
+      },
+      {
+        "i": 1,
+        "subject": "Complain",
+        "quote": "But come on!"
+      }
+    ]
+  },
+  "107": {
+    "text": "The guard's a bully, but I guess now's the time to suck it up..."
+  },
+  "108": {
+    "text": "—Subaru's cell, day."
+  },
+  "109": {
+    "text": "Mr. Natsuki! I'd rather not get dragged into this too!"
+  },
+  "110": {
+    "text": "Ugh... All right, sorry."
+  },
+  "111": {
+    "text": "—Subaru's cell, day."
+  },
+  "112": {
+    "text": "Prisoner No. 459! You're in here!"
+  },
+  "113": {
+    "text": "Yeah, yeah... Ugh, it's cramped, dark, and damp in here."
+  },
+  "114": {
+    "text": "(It would've been easier with Otto, but of course they'd split us up...)"
+  },
+  "115": {
+    "text": "I'm sure No. 231 will take real good care of you."
+  },
+  "116": {
+    "text": "No. 231...?"
+  },
+  "117": {
+    "text": "The cell boss. Got questions? Ask him."
+  },
+  "118": {
+    "text": "Cell boss... Isn't that the guy who ranks highest among the prisoners?"
+  },
+  "119": {
+    "text": "...You're the new guy?"
+  },
+  "120": {
+    "text": "Y-yeah, nice to meet you. I'm Natsuki Subaru—"
+  },
+  "121": {
+    "text": "Save it. Just because we're bunking together doesn't make us friends.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Be friendly",
+        "quote": "We don't have to be friends, but who wants things to be awkward? Let's try to get along!"
+      },
+      {
+        "i": 1,
+        "subject": "Isn't it awkward?",
+        "quote": "Huh? But wouldn't it be awkward if I didn't know what to call you?"
+      }
+    ]
+  },
+  "122": {
+    "text": "No. 231 will do."
+  },
+  "123": {
+    "text": "Wow, you're a ray of sunshine..."
+  },
+  "124": {
+    "text": "I don't care. Just call me No. 231."
+  },
+  "125": {
+    "text": "Wow, you're a ray of sunshine..."
+  },
+  "126": {
+    "text": "(That's a pretty low number. How long has he been here...?)"
+  },
+  "127": {
+    "text": "(Guess the old guy's right. We're not going to be friends.)"
+  },
+  "128": {
+    "text": "Read this."
+  },
+  "129": {
+    "text": "What's this? Wake-up, breakfast, visiting hours... Oh, a daily schedule."
+  },
+  "130": {
+    "text": "Baths every three days. One bar of soap every two months. Don't waste it."
+  },
+  "131": {
+    "text": "Ugh... By \"bath,\" you don't mean they hose us down, do you?"
+  },
+  "132": {
+    "text": "Just make sure you wash. Otherwise, mushrooms will start growing out of your ears."
+  },
+  "133": {
+    "text": "That's horrifying!"
+  },
+  "134": {
+    "text": "Huh? What's that?"
+  },
+  "135": {
+    "text": "It's on the schedule. Time to work. Follow me."
+  },
+  "136": {
+    "text": "O-oh. Right."
+  },
+  "137": {
+    "text": "—After a day of backbreaking labor, Subaru and Otto spend their first night in Gilmore Prison..."
+  },
+  "138": {
+    "text": "—Gilmore Prison mess hall, night."
+  },
+  "139": {
+    "text": "I'm wiped... I've seen it in movies and on TV, but I had no idea laying tar was this brutal."
+  },
+  "140": {
+    "text": "My arms and back are killing me. How did you do, Otto?"
+  },
+  "141": {
+    "text": "Just awful... How did any of this happen to us in the first place?"
+  },
+  "142": {
+    "text": "Squeak, squeak!"
+  },
+  "143": {
+    "text": "Otto... You look like a lunatic talking to rats. Maybe cut it out?"
+  },
+  "144": {
+    "text": "Hm? Did you say something, Mr. Natsuki?"
+  },
+  "145": {
+    "text": "Nope, nothing. I guess we all need an escape from reality..."
+  },
+  "146": {
+    "text": "Man, I'm so beat I've lost my appetite."
+  },
+  "147": {
+    "text": "Still, I've got a feeling I'll regret it later if I don't eat..."
+  },
+  "148": {
+    "text": "What's wrong? If you're not hungry, want me to eat that for you?"
+  },
+  "149": {
+    "text": "Om, mm... gulp."
+  },
+  "150": {
+    "text": "Hey, you bastard!"
+  },
+  "151": {
+    "text": "I was saving that for last, hungry or not! Give it back!"
+  },
+  "152": {
+    "text": "Heh heh... Already ate it. Giving up your dinner meat's a rite of passage for new guys.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Get angry",
+        "quote": "Give me a break! What kind of initiation is that? You expect me to just roll over and take it?!"
+      },
+      {
+        "i": 1,
+        "subject": "Throw a punch",
+        "quote": "Screw you! You don't mess with a guy's dinner!"
+      }
+    ]
+  },
+  "153": {
+    "text": "Oh, you wanna fight back? Guess I better teach you how things work in here."
+  },
+  "154": {
+    "text": "You bastard...!"
+  },
+  "155": {
+    "text": "That's enough."
+  },
+  "156": {
+    "text": "People are eating. Keep it down."
+  },
+  "157": {
+    "text": "B-Boss?! H-he just wouldn't listen..."
+  },
+  "158": {
+    "text": "Boss, huh? All I did was sit here while he stole my meat."
+  },
+  "159": {
+    "text": "I see."
+  },
+  "160": {
+    "text": "Urgh!"
+  },
+  "161": {
+    "text": "M-Mr. Natsuki!"
+  },
+  "162": {
+    "text": "W-why am I the only one getting punched?"
+  },
+  "163": {
+    "text": "You're in here. You follow our rules. Simple as that."
+  },
+  "164": {
+    "text": "Seriously? Don't you think that's a little unfair?!"
+  },
+  "165": {
+    "text": "Looks like you could use another."
+  },
+  "166": {
+    "text": "Whoa there. Sorry, but I reckon that's enough."
+  },
+  "167": {
+    "text": "Oh! You're..."
+  },
+  "168": {
+    "text": "R-Ricardo?!"
+  },
+  "169": {
+    "text": "Well, fancy seeing you boys here! What're you doing in a place like this?"
+  },
+  "170": {
+    "text": "If I knew that, I'd tell you."
+  },
+  "171": {
+    "text": "You're the one who came in yesterday."
+  },
+  "172": {
+    "text": "That's right. Sorry I didn't say hello. I'll apologize for these two as well. Can you let 'em off this time?"
+  },
+  "173": {
+    "text": "...Eat in peace. Don't start trouble. That's all I've got to say."
+  },
+  "174": {
+    "text": "B-Boss...!"
+  },
+  "175": {
+    "text": "Damn it. Of all the guys they could've put me in a cell with..."
+  },
+  "176": {
+    "text": "Mr. Natsuki, are you okay?"
+  },
+  "177": {
+    "text": "Should I take you to the infirmary...?"
+  },
+  "178": {
+    "text": "Hetaro and Tivey too?! I can see how Ricardo ended up here, but you two?"
+  },
+  "179": {
+    "text": "What's that supposed to mean, you can see how I ended up here?!"
+  },
+  "180": {
+    "text": "Since we've met some friendly faces, let's compare notes. Mr. Natsuki and I are here because..."
+  },
+  "181": {
+    "text": "...And that's how it happened. What a rotten night."
+  },
+  "182": {
+    "text": "Even when they questioned us, they ignored everything we said."
+  },
+  "183": {
+    "text": "I see. Sounds like you've gotten yourselves into a real mess."
+  },
+  "184": {
+    "text": "T-that's awful. I'm so sorry..."
+  },
+  "185": {
+    "text": "That guard who took you out there must've been in on it, for sure."
+  },
+  "186": {
+    "text": "Yeah, now that I think about it, he couldn't have been more suspicious. But..."
+  },
+  "187": {
+    "text": "But?"
+  },
+  "188": {
+    "text": "I wanted to play the hero for Emilia-tan, and it got the better of me!"
+  },
+  "189": {
+    "text": "A man's gotta do what a man's gotta do! Gahahaha!"
+  },
+  "190": {
+    "text": "Right... I didn't know what was gonna happen here, but seeing familiar faces does help."
+  },
+  "191": {
+    "text": "Absolutely. If anything like that happens again, we'll be all right with Ricardo here."
+  },
+  "192": {
+    "text": "Anyway, how'd you all end up in here?"
+  },
+  "193": {
+    "text": "Well..."
+  },
+  "194": {
+    "text": "Here's the thing. I don't rightly remember!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Show surprise",
+        "quote": "A crime you know nothing about? Wait, are you in the same boat as us?!"
+      },
+      {
+        "i": 1,
+        "subject": "Sound exasperated",
+        "quote": "What do you mean, you don't remember...?"
+      }
+    ]
+  },
+  "195": {
+    "text": "That's what you'd think, right? But no, you've got it all wrong."
+  },
+  "196": {
+    "text": "Apparently I got in a big brawl at a tavern, but I'd had too much to drink to remember."
+  },
+  "197": {
+    "text": "...Come again?"
+  },
+  "198": {
+    "text": "Big Sis was with him. She and the captain got carried away and practically wrecked the place..."
+  },
+  "199": {
+    "text": "So we're here in Big Sis's place, yes we are."
+  },
+  "200": {
+    "text": "You turned yourselves in for her?! And Mimi got off scot-free?!"
+  },
+  "201": {
+    "text": "If Big Sis came in here, things would just get more complicated."
+  },
+  "202": {
+    "text": "And even though we weren't there, I still feel like we should've stopped her."
+  },
+  "203": {
+    "text": "Brotherly love... I suppose?"
+  },
+  "204": {
+    "text": "I don't think that's what this is..."
+  },
+  "205": {
+    "text": "Anyway, the young miss has things in hand. We'll be out soon. Just gotta hold out a few days!"
+  },
+  "206": {
+    "text": "Right. I'm sure Roswaal will pull some strings and get us out soon, too..."
+  },
+  "207": {
+    "text": "I hope so. For now, let's trust that justice will prevail and make it through this together!"
+  },
+  "208": {
+    "text": "Gahahaha! Well, about that!"
+  },
+  "209": {
+    "text": "We'll estimate the time of death based on how much his blood has clotted!"
+  },
+  "210": {
+    "text": "Th-that sounded awfully clever! Can you actually do that?!"
+  },
+  "211": {
+    "text": "Sorry, no. I'm still freaking out, too."
+  },
+  "212": {
+    "text": "—Subaru's first night in Gilmore Prison. When another inmate steals his meat, Subaru loses it and throws a punch."
+  },
+  "213": {
+    "text": "—Gilmore Prison mess hall, night."
+  },
+  "214": {
+    "text": "C-calm down, Mr. Natsuki. This could get ugly."
+  },
+  "215": {
+    "text": "Watch yourself, new guy. We do things a certain way around here!"
+  },
+  "216": {
+    "text": "You stole my food. Don't act like you're the one in the right!"
+  },
+  "217": {
+    "text": "Gah! What the hell was that for?!"
+  },
+  "218": {
+    "text": "Oof! I-I barely bumped into you!"
+  },
+  "219": {
+    "text": "Urgh!"
+  },
+  "220": {
+    "text": "Whoa! Hey, you spilled my dinner! What're you gonna do about it?!"
+  },
+  "221": {
+    "text": "I-it wasn't me! It was that guy...!"
+  },
+  "222": {
+    "text": "Hey, what's going on?"
+  },
+  "223": {
+    "text": "A fight?! Lemme in!"
+  },
+  "224": {
+    "text": "Take that!"
+  },
+  "225": {
+    "text": "Now you've done it!"
+  },
+  "226": {
+    "text": "Oh, crap. How'd this turn into a full-on brawl?!"
+  },
+  "227": {
+    "text": "Why is everyone so eager to throw themselves into it?"
+  },
+  "228": {
+    "text": "Wait... did I start this?!"
+  },
+  "229": {
+    "text": "Of course you started it, Mr. Natsuki. How do you plan to stop it?"
+  },
+  "230": {
+    "text": "No, no, no! How was I supposed to see this coming?!"
+  },
+  "231": {
+    "text": "Even if I'd let it slide, these guys would've started swinging!"
+  },
+  "232": {
+    "text": "Woooooo!"
+  },
+  "233": {
+    "text": "Right there! Come on, put some muscle into it!"
+  },
+  "234": {
+    "text": "The guard's cheering them on?! What the hell?!"
+  },
+  "235": {
+    "text": "I-I think we should step back before we get dragged into it..."
+  },
+  "236": {
+    "text": "What is the meaning of this?!"
+  },
+  "237": {
+    "text": "Oh, crap!"
+  },
+  "238": {
+    "text": "Hm?"
+  },
+  "239": {
+    "text": "Scum. You seem to have an awful lot of energy to spare."
+  },
+  "240": {
+    "text": "Who's this guy acting like he owns the place?"
+  },
+  "241": {
+    "text": "He does run the place. That's Godoloph, the warden."
+  },
+  "242": {
+    "text": "...Huh? Did he just look right at me?"
+  },
+  "243": {
+    "text": "I take it we owe this to our spirited new arrivals."
+  },
+  "244": {
+    "text": "It's been a while. Perhaps we should put one on."
+  },
+  "245": {
+    "text": "Oh, hell..."
+  },
+  "246": {
+    "text": "He doesn't mean..."
+  },
+  "247": {
+    "text": "A gladiator match between prisoners. A Sparka!"
+  },
+  "248": {
+    "text": "What?!"
+  },
+  "249": {
+    "text": "He's making prisoners fight each other? Is he out of his mind?"
+  },
+  "250": {
+    "text": "I wouldn't think it's all that unusual in prison."
+  },
+  "251": {
+    "text": "Huh. How'd you know that? Got a record?"
+  },
+  "252": {
+    "text": "What kind of person do you take me for?! I've only heard about it!"
+  },
+  "253": {
+    "text": "Oi! You heard him! Get ready, now!"
+  },
+  "254": {
+    "text": "At the guard's order, the prisoners pushed the tables and chairs aside and formed a ring."
+  },
+  "255": {
+    "text": "It's been some time, so I'll explain the rules for our newcomers."
+  },
+  "256": {
+    "text": "If you're chosen, beat your opponent until they can't stand! That's it!"
+  },
+  "257": {
+    "text": "What is this, Fight Club?"
+  },
+  "258": {
+    "text": "Now then, let's choose the two gladiators who'll have the honor of fighting first tonight."
+  },
+  "259": {
+    "text": "There's no way he's picking me... Right?"
+  },
+  "260": {
+    "text": "Better make myself as small as I can, just in case."
+  },
+  "261": {
+    "text": "First up, that newcomer over there. You're in!"
+  },
+  "262": {
+    "text": "You with the nasty look! Are you deaf?!"
+  },
+  "263": {
+    "text": "...Otto, he's calling you."
+  },
+  "264": {
+    "text": "Don't pin this on me! You're the only newcomer who looks at people like that, Mr. Natsuki!"
+  },
+  "265": {
+    "text": "What's the holdup? No. 459, get out here!"
+  },
+  "266": {
+    "text": "Damn it. Why'd he have to pick me, of all people?"
+  },
+  "267": {
+    "text": "Now, for his opponent... You there, the big one!"
+  },
+  "268": {
+    "text": "Huh? Me?"
+  },
+  "269": {
+    "text": "C-cut me a break..."
+  },
+  "270": {
+    "text": "What are you waiting for?! Get out here!"
+  },
+  "271": {
+    "text": "Ngh... Damn it! Just my luck."
+  },
+  "272": {
+    "text": "Damn it!"
+  },
+  "273": {
+    "text": "Show them what you're made of! Get him!"
+  },
+  "274": {
+    "text": "His face! Aim for his face!"
+  },
+  "275": {
+    "text": "Huh? Those voices..."
+  },
+  "276": {
+    "text": "Huh?"
+  },
+  "277": {
+    "text": "Oh, it's you?!"
+  },
+  "278": {
+    "text": "...Tch. Small world.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "It's you guys!",
+        "quote": "Well, well! If it isn't Ton, Chin, and Kan, joined at the hip as ever."
+      },
+      {
+        "i": 1,
+        "subject": "Who are you again?",
+        "quote": "Uh... and you are?"
+      }
+    ]
+  },
+  "279": {
+    "text": "What kind of stupid nickname is that?! My name's Gaston! Remember it!"
+  },
+  "280": {
+    "text": "Huh... So what are all three of you doing here?"
+  },
+  "281": {
+    "text": "None of your business! We've got our reasons!"
+  },
+  "282": {
+    "text": "Aha, I get it. You were shaking people down again, weren't you?"
+  },
+  "283": {
+    "text": "You're in prison too! Don't get all smug with me!"
+  },
+  "284": {
+    "text": "Nothing good ever happens when I run into you!"
+  },
+  "285": {
+    "text": "Oh, this is interesting. It seems there's some history here."
+  },
+  "286": {
+    "text": "Let's make it worth your while. The winner will get a prize on top of the glory."
+  },
+  "287": {
+    "text": "Bring the serving cart from my quarters!"
+  },
+  "288": {
+    "text": "Y-yes, sir!"
+  },
+  "289": {
+    "text": "I-it's here, sir!"
+  },
+  "290": {
+    "text": "Wh-what is that? It smells incredible."
+  },
+  "291": {
+    "text": "That's what he's been eating this whole time...?"
+  },
+  "292": {
+    "text": "Prime meat, aged thirty days. Even if you ever get out, you'll never get a taste of this on the outside."
+  },
+  "293": {
+    "text": "So if I win, I get to eat that?"
+  },
+  "294": {
+    "text": "Now, begin! Let's see a fight that'll get the blood pumping!"
+  },
+  "295": {
+    "text": "Wooooooo!"
+  },
+  "296": {
+    "text": "Damn it! Guess I've gotta do this!"
+  },
+  "297": {
+    "text": "Looks like I've got no choice...!"
+  },
+  "298": {
+    "text": "HYAAAH!"
+  },
+  "299": {
+    "text": "Guh! You bastard!"
+  },
+  "300": {
+    "text": "Gah!"
+  },
+  "301": {
+    "text": "Hmph!"
+  },
+  "302": {
+    "text": "Whoa! That was close..."
+  },
+  "303": {
+    "text": "Here's one back!"
+  },
+  "304": {
+    "text": "Gwoh!"
+  },
+  "305": {
+    "text": "Whoa, whoa...!"
+  },
+  "306": {
+    "text": "Hah! Hah! Hah!!"
+  },
+  "307": {
+    "text": "Wait... calm down... You're gonna kill me!"
+  },
+  "308": {
+    "text": "Come on! Stand your ground and trade punches! This is boring!"
+  },
+  "309": {
+    "text": "Nice moves, new guy!"
+  },
+  "310": {
+    "text": "Get him! Get him!"
+  },
+  "311": {
+    "text": "Hah... hah... You're better than you look...!"
+  },
+  "312": {
+    "text": "Y-you're wobbling on your feet. About ready to give out?"
+  },
+  "313": {
+    "text": "Neither of us has much left..."
+  },
+  "314": {
+    "text": "Then let's settle it with the next one...!"
+  },
+  "315": {
+    "text": "Raaaaaagh!"
+  },
+  "316": {
+    "text": "Hyaaaah!"
+  },
+  "317": {
+    "text": "They put everything into one last swing. Their fists crossed and struck each other square in the face."
+  },
+  "318": {
+    "text": "Guh..."
+  },
+  "319": {
+    "text": "Got you... with a cross-counter...!"
+  },
+  "320": {
+    "text": "Th-they're both down?! Is it a double knockout?"
+  },
+  "321": {
+    "text": "Ugh... uhhh..."
+  },
+  "322": {
+    "text": "N-no! First one back on his feet wins!"
+  },
+  "323": {
+    "text": "Get up! Get up, Gaston!"
+  },
+  "324": {
+    "text": "Come on! Dig deep!"
+  },
+  "325": {
+    "text": "Mr. Natsuki! Please, get up! On your feet!"
+  },
+  "326": {
+    "text": "Nghaaa!"
+  },
+  "327": {
+    "text": "H-he's up! The new guy wins!"
+  },
+  "328": {
+    "text": "Mr. Natsuki!"
+  },
+  "329": {
+    "text": "WOOOOOO!!!"
+  },
+  "330": {
+    "text": "Gaston!"
+  },
+  "331": {
+    "text": "Are you okay? Stay with us!"
+  },
+  "332": {
+    "text": "Hah... hah... Yeah, I'm okay..."
+  },
+  "333": {
+    "text": "You're... pretty tough, you know that?"
+  },
+  "334": {
+    "text": "So are you... Next time, who knows how it'd go."
+  },
+  "335": {
+    "text": "Heh... Hahaha..."
+  },
+  "336": {
+    "text": "Tch. Just when it was getting interesting. All that size and still useless when cornered."
+  },
+  "337": {
+    "text": "That was incredible, Mr. Natsuki! I got pretty fired up myself."
+  },
+  "338": {
+    "text": "Same here. Sorry about earlier. I had you figured wrong."
+  },
+  "339": {
+    "text": "Thanks. I still remember what happened to my meat, but I'm sorry I hit you."
+  },
+  "340": {
+    "text": "Well done, No. 459. To reward your efforts, you may partake of the same dinner as I."
+  },
+  "341": {
+    "text": "Look at that thick cut. It's a bit cool now, but the aroma is still irresistible, isn't it?"
+  },
+  "342": {
+    "text": "Th-that looks good..."
+  },
+  "343": {
+    "text": "I'd like to eat something like that once before I die."
+  },
+  "344": {
+    "text": "Feels kind of bad that I'm the only one getting any."
+  },
+  "345": {
+    "text": "Don't give it a second thought. It's the winner's rightful prize."
+  },
+  "346": {
+    "text": "Here. Take it."
+  },
+  "347": {
+    "text": "Godoloph picked the thick cut of meat off the plate he'd offered Subaru and tossed it onto the floor."
+  },
+  "348": {
+    "text": "What's wrong? Won't you eat it? ...Ah, is it too tough?"
+  },
+  "349": {
+    "text": "What a nuisance. I'll do you a favor and tenderize it myself."
+  },
+  "350": {
+    "text": "With that, Godoloph ground the meat beneath his boot."
+  },
+  "351": {
+    "text": "You bastard!"
+  },
+  "352": {
+    "text": "Why so angry? Have you misunderstood something?"
+  },
+  "353": {
+    "text": "I grant you your privileges, and I can take them away whenever I please."
+  },
+  "354": {
+    "text": "Aren't you going to call me a bastard? Spineless wretch."
+  },
+  "355": {
+    "text": "That's enough for tonight. Hmph. This barely relieved my boredom."
+  },
+  "356": {
+    "text": "Come on, break it up! Disperse! Make way for the warden!"
+  },
+  "357": {
+    "text": "I knew the guards were rotten. Guess it goes all the way to the top."
+  },
+  "358": {
+    "text": "That was rough... Try not to let it get to you."
+  },
+  "359": {
+    "text": "Yeah. Best to forget about it and move on."
+  },
+  "360": {
+    "text": "Thanks. I didn't picture you being the one to cheer me up."
+  },
+  "361": {
+    "text": "Guess that's how life goes. Let's get along from now on, eh?"
+  },
+  "362": {
+    "text": "Yeah. Sounds good!"
+  },
+  "363": {
+    "text": "That Godoloph fellow really is a terrible man, though."
+  },
+  "364": {
+    "text": "You said it. We need to stay out of his sights from now on."
+  },
+  "365": {
+    "text": "As soon as they clear our names, we're out of here. We just have to hold out till then."
+  },
+  "366": {
+    "text": "Well now, there sure was a big crowd here."
+  },
+  "367": {
+    "text": "Um, what was everyone doing...?"
+  },
+  "368": {
+    "text": "Something must've happened, yes indeed."
+  },
+  "369": {
+    "text": "So that's where the guard who was meant to check our work went. What a pain!"
+  },
+  "370": {
+    "text": "Huh. Those voices sound familiar."
+  },
+  "371": {
+    "text": "Oh! If it ain't you, kid! Fancy meeting you here!"
+  },
+  "372": {
+    "text": "Ricardo?! What?"
+  },
+  "373": {
+    "text": "It's been a while, Mr. Otto..."
+  },
+  "374": {
+    "text": "It certainly has, yes it has."
+  },
+  "375": {
+    "text": "Hetaro! Tivey! It's good to see you, too."
+  },
+  "376": {
+    "text": "Hey, this is prison. This isn't a reunion party. What are the three of you doing here?"
+  },
+  "377": {
+    "text": "That's my line! What are you two doing in here?"
+  },
+  "378": {
+    "text": "Let's compare notes. I can tell you why we're here and what happened with the Sparka..."
+  },
+  "379": {
+    "text": "A gladiator match, huh? That's rough, lad."
+  },
+  "380": {
+    "text": "How could he break his promise after you won...?"
+  },
+  "381": {
+    "text": "That's cruel, yes it is.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Stay positive",
+        "quote": "Still, it's good to see a familiar face, even in a place like this."
+      },
+      {
+        "i": 1,
+        "subject": "Stay cautious",
+        "quote": "Yeah. We can't risk getting singled out again. Otto and I were just saying we need to watch ourselves."
+      }
+    ]
+  },
+  "382": {
+    "text": "Aye! Sounds like you boys got yourselves in a mess. We'll lend you a hand!"
+  },
+  "383": {
+    "text": "Ricardo... Yeah, I'm counting on you!"
+  },
+  "384": {
+    "text": "Sounds like you boys got yourselves in a mess. We'd better work together to get through it!"
+  },
+  "385": {
+    "text": "We met in that alley in the capital! Don't play dumb. I'm Gaston. Remember it!"
+  },
+  "386": {
+    "text": "Heh heh heh... A pair of wimps for newcomers this time, eh?"
+  },
+  "387": {
+    "text": "You bastard! You punched me...!"
+  },
+  "388": {
+    "text": "I sure did! What's wrong with punching a guy who steals your dinner?!"
+  },
+  "45197": {
+    "text": "—"
+  },
+  "25519": {
+    "text": "Gulp..."
+  },
+  "26361": {
+    "text": "—"
+  },
+  "23309": {
+    "text": "—"
+  },
+  "79233": {
+    "text": "—"
+  },
+  "22187": {
+    "text": "—"
+  },
+  "58238": {
+    "text": "Ah!!"
+  },
+  "54885": {
+    "text": "Hmph!"
+  },
+  "39425": {
+    "text": "..."
+  },
+  "41844": {
+    "text": "Gulp..."
+  },
+  "84187": {
+    "text": "That hurts!"
+  },
+  "22982": {
+    "text": "Ngh..."
+  },
+  "34792": {
+    "text": "..."
+  },
+  "21693": {
+    "text": "Wha—?!"
+  },
+  "29440": {
+    "text": "—"
+  },
+  "72504": {
+    "text": "The Royal Selection...!"
+  },
+  "63153": {
+    "text": "—"
+  }
+}

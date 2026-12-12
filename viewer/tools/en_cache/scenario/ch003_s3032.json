@@ -1,0 +1,356 @@
+{
+  "1": {
+    "text": "Now that he knows he may be caught in a struggle for power, Subaru focuses on keeping himself safe."
+  },
+  "2": {
+    "text": "—Gilmore Prison Hallway, Day"
+  },
+  "3": {
+    "text": "Moderates and hard-liners at each other's throats, huh..."
+  },
+  "4": {
+    "text": "So the one who framed Otto and me is outside, and the guard who killed me is just their lackey."
+  },
+  "5": {
+    "text": "I'd love to get a hit in, but he might have friends. And I'm in way over my head here..."
+  },
+  "6": {
+    "text": "If I were free, I could do something. In here, they've got every advantage..."
+  },
+  "7": {
+    "text": "Otto seems safe. Maybe I should do what Ram says and keep my head down until it blows over."
+  },
+  "8": {
+    "text": "Damn it. When I get out of here, there'll be hell to pay... once Rozzie gets his hands on them!"
+  },
+  "9": {
+    "text": "...Man, I'm pathetic."
+  },
+  "10": {
+    "text": "—Subaru's Cell, Day"
+  },
+  "11": {
+    "text": "First, I gotta figure out how to stay out of solitary."
+  },
+  "12": {
+    "text": "But if I'm their target, keeping my head down isn't gonna work by itself."
+  },
+  "13": {
+    "text": "It's always happened on day seven. Doesn't mean I'm safe on day eight. What the hell do I do?"
+  },
+  "14": {
+    "text": "—There might be one way."
+  },
+  "15": {
+    "text": "(Maybe I could talk the old guy into helping protect me from the guards...)"
+  },
+  "16": {
+    "text": "(But thinking back to how I ended up in solitary last time...)"
+  },
+  "17": {
+    "text": "Staaare..."
+  },
+  "18": {
+    "text": "...What is it? Why the hell are you staring at me?"
+  },
+  "19": {
+    "text": "Huh? No reason. Must be your imagination."
+  },
+  "20": {
+    "text": "Smart-mouthed kid. Guess knocking you one last time didn't teach you anything."
+  },
+  "21": {
+    "text": "Last time... Right, you punched me in the dining hall. That did happen."
+  },
+  "22": {
+    "text": "(Feels like ten days ago to me, thanks to the loops. Bit late to get worked up about it now...)"
+  },
+  "23": {
+    "text": "That was two days ago. Already forgot being punched? You've either got no brains or a lot of nerve."
+  },
+  "24": {
+    "text": "None of your business! Leave me alone!"
+  },
+  "25": {
+    "text": "Though if you were just stupid, nobody would come to visit you day after day."
+  },
+  "26": {
+    "text": "Oh..."
+  },
+  "27": {
+    "text": "You've got devoted people in your life. Most men who wind up in here never see a visitor."
+  },
+  "28": {
+    "text": "That's the kind of place this is. Every inmate's a damn fool who went down the wrong road."
+  },
+  "29": {
+    "text": "I told you, I didn't do it. ...And when you say every inmate..."
+  },
+  "30": {
+    "text": "Of course I include myself. Just take care your people don't get fed up with you."
+  },
+  "31": {
+    "text": "...I'll keep that in mind. I really don't deserve friends like them."
+  },
+  "32": {
+    "text": "They bring me something every day, too. I owe them so much."
+  },
+  "33": {
+    "text": "That's something baked I smell."
+  },
+  "34": {
+    "text": "Huh? Oh, yeah. She called it a tart. An Appa one. See?"
+  },
+  "35": {
+    "text": "A tart, hm. Someone you know can cook."
+  },
+  "36": {
+    "text": "You can tell?"
+  },
+  "37": {
+    "text": "From the smell. Just right for bringing out the fruit's sweetness."
+  },
+  "38": {
+    "text": "Huh. Would you mind if I said I'm surprised you know so much?"
+  },
+  "39": {
+    "text": "I make them myself. Of course I know."
+  },
+  "40": {
+    "text": "Whoa! You make them?! Y-You do...?"
+  },
+  "41": {
+    "text": "What? Something strange about me baking?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Deny it",
+        "quote": "I wouldn't call it weird, exactly..."
+      },
+      {
+        "i": 1,
+        "subject": "Be honest",
+        "quote": "Honestly? It's a close call..."
+      }
+    ]
+  },
+  "42": {
+    "text": "Well, that's a shock. Don't tell me that's what you got locked up for..."
+  },
+  "43": {
+    "text": "If a man who looks like me can't bake without breaking the law, the kingdom's really gone too far."
+  },
+  "44": {
+    "text": "Anyway... Want to try a bit?"
+  },
+  "45": {
+    "text": "—You serious? Didn't someone bring that for you?"
+  },
+  "46": {
+    "text": "She wouldn't mind if I shared it. If you've got anything to say about it, I'll pass it along."
+  },
+  "47": {
+    "text": "Ah, come on, don't be shy! Here. Take it and eat!"
+  },
+  "48": {
+    "text": "...All right. Mmph... Mmm..."
+  },
+  "49": {
+    "text": "How is it?"
+  },
+  "50": {
+    "text": "...Good. Can't remember the last time I ate something this good."
+  },
+  "51": {
+    "text": "Glad to hear it. Rem'll be really happy..."
+  },
+  "52": {
+    "text": "...It's really good."
+  },
+  "53": {
+    "text": "Hey...?"
+  },
+  "54": {
+    "text": "Takes me right back home... I used to make Orage tarts. Takes me back to when I still made them..."
+  },
+  "55": {
+    "text": "...Yeah? Hey. Want another piece?"
+  },
+  "56": {
+    "text": "...I will, thanks."
+  },
+  "57": {
+    "text": "Yeah, help yourself. ...Enjoy."
+  },
+  "58": {
+    "text": "(Maybe I had him wrong. You really don't know someone till you talk to them.)"
+  },
+  "59": {
+    "text": "Ram's story makes it clear that Subaru is in too deep. He does everything he can to stay out of sight."
+  },
+  "60": {
+    "text": "—Gilmore Prison Yard, Day"
+  },
+  "61": {
+    "text": "All right, get to work!"
+  },
+  "62": {
+    "text": "We need a little break from time to time, know what I mean?"
+  },
+  "63": {
+    "text": "What's the hold-up, Prisoner No. 459? Move those hands!"
+  },
+  "64": {
+    "text": "Yes, yes, yes!"
+  },
+  "65": {
+    "text": "(Don't let your mind go there right now...)"
+  },
+  "66": {
+    "text": "(Just keep your head down and hold out till everybody comes to get you...)"
+  },
+  "67": {
+    "text": "—Gilmore Prison Yard, Day"
+  },
+  "68": {
+    "text": "Hey, newbie. Put the tools away for us."
+  },
+  "69": {
+    "text": "You go tattling to anybody and you'll be sorry."
+  },
+  "70": {
+    "text": "...Got it."
+  },
+  "71": {
+    "text": "(Hold it in. Don't make a scene. Long as I get the last laugh, I can put up with this.)"
+  },
+  "72": {
+    "text": "Yeah, but..."
+  },
+  "73": {
+    "text": "—Give me those."
+  },
+  "74": {
+    "text": "Huh? Oh, it's you..."
+  },
+  "75": {
+    "text": "For the tart."
+  },
+  "76": {
+    "text": "Didn't know you were the type to repay a favor... Honestly, I owe you one."
+  },
+  "77": {
+    "text": "We take turns putting the tools away. Pretty brazen, breaking the rules just because you're new."
+  },
+  "78": {
+    "text": "I'll tell the guards about this later.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Stop him",
+        "quote": "Please don't do that."
+      },
+      {
+        "i": 1,
+        "subject": "Hedge",
+        "quote": "Uh, I don't know about that..."
+      }
+    ]
+  },
+  "79": {
+    "text": "Why? Are you afraid they'll come after you?"
+  },
+  "80": {
+    "text": "Something like that... Please don't tell them. I can put up with it."
+  },
+  "81": {
+    "text": "...How meek of you. What happened to all that swagger on your first day?"
+  },
+  "82": {
+    "text": "I realized I wouldn't last long if I picked a fight every time someone started on me."
+  },
+  "83": {
+    "text": "I thought you had some backbone. Looks like I was wrong about you."
+  },
+  "84": {
+    "text": "What...?"
+  },
+  "85": {
+    "text": "A lot of excuses to cover for getting scared."
+  },
+  "86": {
+    "text": "Broken in a few days? You never had much resolve. Wouldn't surprise me if you did kill that man."
+  },
+  "87": {
+    "text": "G-Grr... That's... That's..."
+  },
+  "88": {
+    "text": "That's what?"
+  },
+  "89": {
+    "text": "—I haven't given up. It's the opposite. I won't ever give up."
+  },
+  "90": {
+    "text": "The people I care about are fighting for me. The least I can do for them is stay alive one more day in this prison."
+  },
+  "91": {
+    "text": "I'll bow my head and swallow my anger if I have to. Don't you dare call that being scared!"
+  },
+  "92": {
+    "text": "Hah, hah..."
+  },
+  "93": {
+    "text": "—I see. Good, then. I jumped to conclusions. Forgive me."
+  },
+  "94": {
+    "text": "H-Huh...?"
+  },
+  "95": {
+    "text": "As long as they haven't broken you. Hold on to that resolve."
+  },
+  "96": {
+    "text": "And if things get too hard anyway, you can count on me."
+  },
+  "97": {
+    "text": "Wh-What are you even saying? You just called me spineless. You punched me my first day here..."
+  },
+  "98": {
+    "text": "If I hadn't hit you, somebody else would've beaten you half to death. That's how things go here."
+  },
+  "99": {
+    "text": "—! Is that why you hit me?!"
+  },
+  "100": {
+    "text": "Who knows? Get back to work already. At this rate we'll never finish."
+  },
+  "101": {
+    "text": "...Yeah, all right. I'll keep all that in mind."
+  },
+  "102": {
+    "text": "You don't want me to tell them, do you? Think they'll come after you?"
+  },
+  "103": {
+    "text": "And with a review that serious, you must be damn good at baking..."
+  },
+  "104": {
+    "text": "Well, most of the people who tried my baking did like it."
+  },
+  "40936": {
+    "text": "——."
+  },
+  "41078": {
+    "text": "——."
+  },
+  "34259": {
+    "text": "——."
+  },
+  "47000": {
+    "text": "——."
+  },
+  "37409": {
+    "text": "——."
+  },
+  "83458": {
+    "text": "——."
+  }
+}

@@ -1,0 +1,878 @@
+{
+  "1": {
+    "text": "—Learning that Rem was his attacker has shattered Subaru. His fourth first morning begins..."
+  },
+  "2": {
+    "text": "—Roswaal Manor, Guest Room — Morning"
+  },
+  "3": {
+    "text": "...Gasp!"
+  },
+  "4": {
+    "text": "Sir, are you awake?"
+  },
+  "5": {
+    "text": "Morning, sir. You up?"
+  },
+  "6": {
+    "text": "U-Uaah... Aaaaaaaah!"
+  },
+  "7": {
+    "text": "Subaru, Ram and Rem were reeeally worried."
+  },
+  "8": {
+    "text": "They thought they must've done something wrong. I've never seen them so down."
+  },
+  "9": {
+    "text": "Nothing happened. ...Nothing ever happened between me and those two."
+  },
+  "10": {
+    "text": "Subaru...? Are you all right? If something's wrong, you can tell me."
+  },
+  "11": {
+    "text": "(If I could just tell Emilia I can't take any more... That I'm at my limit...)"
+  },
+  "12": {
+    "text": "That's... right..."
+  },
+  "13": {
+    "text": "What is it?"
+  },
+  "14": {
+    "text": "(All this time I've been trying to change everything by myself. But...)"
+  },
+  "15": {
+    "text": "Subaru, are you really all right?"
+  },
+  "16": {
+    "text": "—Emilia, I want you to hear me out."
+  },
+  "17": {
+    "text": "...Yes, go ahead."
+  },
+  "18": {
+    "text": "Emilia. I've already Returned by Dea—"
+  },
+  "20": {
+    "text": "—!!"
+  },
+  "21": {
+    "text": "Gaaaah...!"
+  },
+  "22": {
+    "text": "—Baru. Subaru."
+  },
+  "23": {
+    "text": "Hah, hah, hah... Huh?"
+  },
+  "24": {
+    "text": "Subaru, what came over you all of a sudden?"
+  },
+  "25": {
+    "text": "Uh... I..."
+  },
+  "26": {
+    "text": "(...I can move. I can talk. My heart doesn't hurt.)"
+  },
+  "27": {
+    "text": "(—But the terror's still there. It won't go away.)"
+  },
+  "28": {
+    "text": "Wh-What's wrong? You've really been acting strange. Subaru, if there's something I can do..."
+  },
+  "29": {
+    "text": "—I have a favor to ask.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Leave me alone",
+        "quote": "Just... leave me alone."
+      },
+      {
+        "i": 1,
+        "subject": "Hide me",
+        "quote": "I need you to hide me."
+      }
+    ]
+  },
+  "30": {
+    "text": "—Subaru learns he cannot speak of Return by Death. Left utterly alone, he finds help in an unlikely place..."
+  },
+  "31": {
+    "text": "—Roswaal Manor, Guest Room — Morning"
+  },
+  "32": {
+    "text": "(I'm not allowed to tell anyone about Return by Death.)"
+  },
+  "33": {
+    "text": "I've died three times at this manor. I never made it to a fourth death in the capital."
+  },
+  "34": {
+    "text": "(If I die one more time, I might not come back...)"
+  },
+  "35": {
+    "text": "You've got a rather pathetic look on your face, I suppose.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Sound curt",
+        "quote": "...What are you here for?"
+      },
+      {
+        "i": 1,
+        "subject": "Stay calm",
+        "quote": "...So it's you this time."
+      }
+    ]
+  },
+  "36": {
+    "text": "Honestly. Your foolishness is beyond saving, in fact."
+  },
+  "37": {
+    "text": "I'm not in the mood for a lecture."
+  },
+  "38": {
+    "text": "...Bubby and that girl asked me to come check on you, in fact."
+  },
+  "39": {
+    "text": "Puck and... Emilia?"
+  },
+  "40": {
+    "text": "You're acting so strangely they think Betty did something to you when you first woke up, I suppose."
+  },
+  "41": {
+    "text": "How insulting, in fact."
+  },
+  "42": {
+    "text": "...I understand. I'm fine now. You came to apologize. That's enough for me."
+  },
+  "43": {
+    "text": "Why would Betty have to apologize, I suppose?!"
+  },
+  "44": {
+    "text": "I can't leave until you've taken that back, in fact."
+  },
+  "45": {
+    "text": "—Hmm?"
+  },
+  "46": {
+    "text": "You've got more than a miserable look on your face. The smell is much stronger, I suppose."
+  },
+  "47": {
+    "text": "—Huh?"
+  },
+  "48": {
+    "text": "The Witch's scent, in fact. It's enough to make my nose curl, I suppose."
+  },
+  "49": {
+    "text": "The Witch...?"
+  },
+  "50": {
+    "text": "The Witch of Envy?"
+  },
+  "51": {
+    "text": "Who else could you possibly mean by \"the Witch\" in this day and age, I suppose?"
+  },
+  "52": {
+    "text": "Why can you smell her on me?"
+  },
+  "53": {
+    "text": "Who knows? Anyone who gets special attention from the Witch is trouble, I suppose.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Special treatment?",
+        "quote": "Getting special treatment from someone I've never even met is pretty creepy."
+      },
+      {
+        "i": 1,
+        "subject": "A troublemaker?",
+        "quote": "A troublemaker? I don't remember doing anything to deserve that..."
+      }
+    ]
+  },
+  "54": {
+    "text": "If there's nothing else, I'm going. I'll tell Bubby we spoke, I suppose."
+  },
+  "55": {
+    "text": "Wait. You do feel a little bad for me, right?"
+  },
+  "56": {
+    "text": "...I do not, in fact."
+  },
+  "57": {
+    "text": "I'll tell Puck."
+  },
+  "58": {
+    "text": "Perhaps a veeery little bit, I suppose."
+  },
+  "59": {
+    "text": "If you feel bad and you want me to forgive you, just do one thing for me."
+  },
+  "60": {
+    "text": "...Let's hear it, in fact."
+  },
+  "61": {
+    "text": "The fifth morning. That's the day after tomorrow. Will you protect me until then?"
+  },
+  "62": {
+    "text": "I've no interest in taking on your troubles, I suppose."
+  },
+  "63": {
+    "text": "This manor is indispensable to Betty, in fact."
+  },
+  "64": {
+    "text": "...I don't plan to start anything. I just don't want anyone to come after me."
+  },
+  "65": {
+    "text": "That's a lofty resolve for someone asking another person to do the work, I suppose."
+  },
+  "66": {
+    "text": "This time, I can't argue with you."
+  },
+  "67": {
+    "text": "I know how pathetic I sound. Please."
+  },
+  "68": {
+    "text": "Give me your hand, in fact."
+  },
+  "69": {
+    "text": "Huh?"
+  },
+  "70": {
+    "text": "...Mm!"
+  },
+  "71": {
+    "text": "—I hear thy wish. In the name of Beatrice, this contract is now sealed."
+  },
+  "72": {
+    "text": "Temporary or otherwise, a contract's a contract. I'll grant your baffling request, I suppose."
+  },
+  "73": {
+    "text": "Seriously...? I nearly got all choked up in front of a little girl."
+  },
+  "74": {
+    "text": "Don't call me a little girl, in fact. And tell Bubby on me and I won't forgive you, I suppose."
+  },
+  "75": {
+    "text": "It matters that much to you?"
+  },
+  "76": {
+    "text": "You're almost oni-tier desperate there."
+  },
+  "77": {
+    "text": "Hmph!"
+  },
+  "78": {
+    "text": "—With his contract with Beatrice in place, Subaru awaits the fifth morning in the Forbidden Library."
+  },
+  "79": {
+    "text": "Hah, hah, hah, hah...!"
+  },
+  "80": {
+    "text": "Eeeek?!"
+  },
+  "81": {
+    "text": "Filthy Witch Cultist...!"
+  },
+  "82": {
+    "text": "No, I'm nothing like that...!"
+  },
+  "83": {
+    "text": "Stooooop!"
+  },
+  "84": {
+    "text": "Ngh... Ah... —Zzz..."
+  },
+  "85": {
+    "text": "—Roswaal Manor, Forbidden Library — Night"
+  },
+  "86": {
+    "text": "—You can't sleep forever, I suppose."
+  },
+  "87": {
+    "text": "Bombardier!"
+  },
+  "88": {
+    "text": "I came at the promised hour, reluctant as I was. You seem awfully carefree, in fact."
+  },
+  "89": {
+    "text": "I fell asleep on the fourth night of all nights. How much of a death wish do I have?"
+  },
+  "90": {
+    "text": "That muttering is loud, I suppose. Go and find yourself a chair."
+  },
+  "91": {
+    "text": "The Forbidden Library? Did you carry me here in my sleep?"
+  },
+  "92": {
+    "text": "I'm not spending my evening in a room that reeks of you, I suppose."
+  },
+  "93": {
+    "text": "The Forbidden Library is the only place Betty belongs, in fact. Try to behave yourself."
+  },
+  "94": {
+    "text": "Beatrice. There's no way you were holding my hand while I slept, right?"
+  },
+  "95": {
+    "text": "No way whatsoever, in fact. I wouldn't do that even if Bubby asked, I suppose."
+  },
+  "96": {
+    "text": "Wow, definite answer..."
+  },
+  "97": {
+    "text": "You say behave myself, but are you really okay with—"
+  },
+  "98": {
+    "text": "Enough questions, in fact. Sit quietly for a while, I suppose.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Quietly accept",
+        "quote": "All right..."
+      },
+      {
+        "i": 1,
+        "subject": "Complain",
+        "quote": "Come on, can't we talk for just a second...?"
+      }
+    ]
+  },
+  "99": {
+    "text": "That's better."
+  },
+  "100": {
+    "text": "You're too loud, in fact."
+  },
+  "101": {
+    "text": "My bad. I'll sit quietly."
+  },
+  "102": {
+    "text": "—They're calling."
+  },
+  "103": {
+    "text": "Huh...?"
+  },
+  "104": {
+    "text": "Someone's calling for me, I suppose."
+  },
+  "105": {
+    "text": "Beatrice releases the barrier and makes for the door, paying no attention to Subaru."
+  },
+  "106": {
+    "text": "Whoa...!!"
+  },
+  "107": {
+    "text": "Oh, you're still here, in fact. I forgot about you, I suppose."
+  },
+  "108": {
+    "text": "H-Hey, wait! If we go out now..."
+  },
+  "109": {
+    "text": "You can stay behind. You'll be safe as long as you're here, I suppose."
+  },
+  "110": {
+    "text": "His face hot with anger, Subaru knocks his chair aside and reaches for the door."
+  },
+  "111": {
+    "text": "He hesitates a few seconds. Then..."
+  },
+  "112": {
+    "text": "Aw, damn it! What's going on?!"
+  },
+  "113": {
+    "text": "He curses to give himself courage, throws open the door, and steps outside."
+  },
+  "114": {
+    "text": "—Roswaal Manor, Hallway — Early Morning"
+  },
+  "115": {
+    "text": "Does this... mean I got through it? The fourth night...?!"
+  },
+  "116": {
+    "text": "Ha... Haha... Ahahaha."
+  },
+  "117": {
+    "text": "I thought it was so far out of reach, and it was that easy. Hahahaha..."
+  },
+  "118": {
+    "text": "—Subaru?"
+  },
+  "119": {
+    "text": "Emilia...?"
+  },
+  "120": {
+    "text": "Subaru, where were you?"
+  },
+  "121": {
+    "text": "Oh, well, I..."
+  },
+  "122": {
+    "text": "But... No, never mind. Just... come with me."
+  },
+  "123": {
+    "text": "Huh? Where are we going...? Emilia-tan?"
+  },
+  "124": {
+    "text": "Why do you look like that? Everything's going to be fine now... Right?"
+  },
+  "125": {
+    "text": "I'm safe. You're safe... Oh, yeah. We can go to the village together, and then..."
+  },
+  "126": {
+    "text": "There's so much I want to do. So much I want to say. There was so much..."
+  },
+  "127": {
+    "text": "—Subaru."
+  },
+  "128": {
+    "text": "Emilia...?"
+  },
+  "129": {
+    "text": "Aaaaaaah!"
+  },
+  "130": {
+    "text": "?!"
+  },
+  "132": {
+    "text": "...All right. I understand."
+  },
+  "133": {
+    "text": "—Desperate to escape the terror etched into him, Subaru turns to Emilia for help..."
+  },
+  "134": {
+    "text": "—Emilia's Room — Morning"
+  },
+  "135": {
+    "text": "There, it's all right now. I put a barrier around the room. No one can hurt you here."
+  },
+  "136": {
+    "text": "If you stay here, you'll be safe through the morning five days from now, like you asked."
+  },
+  "137": {
+    "text": "Thank you..."
+  },
+  "138": {
+    "text": "Subaru, could you tell me now? What's frightening you so much?"
+  },
+  "139": {
+    "text": "...I can't say."
+  },
+  "140": {
+    "text": "(If I could, I'd tell her everything and get it off my chest...)"
+  },
+  "141": {
+    "text": "Subaru..."
+  },
+  "142": {
+    "text": "...Okay. I won't ask again. I'll protect you, Subaru. You can rest easy."
+  },
+  "143": {
+    "text": "To be honest, I don't really recommend it."
+  },
+  "144": {
+    "text": "Puck?"
+  },
+  "145": {
+    "text": "A young girl sharing a room day and night with some boy she barely knows? I can't say I approve."
+  },
+  "146": {
+    "text": "You know he's a good boy, Puck. There is no need to worry about that."
+  },
+  "147": {
+    "text": "Hmm... I figured you'd say that, Lia. It's not my only concern, though...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask directly",
+        "quote": "...Puck, is it the Witch's scent that's bothering you?"
+      },
+      {
+        "i": 1,
+        "subject": "Hint at it",
+        "quote": "Hey, uh... do I smell suspicious or anything?"
+      }
+    ]
+  },
+  "148": {
+    "text": "Huh?"
+  },
+  "149": {
+    "text": "I can't speak to the smell. Where did you hear about that, Subaru?"
+  },
+  "150": {
+    "text": "Somebody told me once that I smelled like the Witch."
+  },
+  "151": {
+    "text": "Hey, what does it mean to smell like the Witch?"
+  },
+  "152": {
+    "text": "I don't know for certain. But if that's the way they described it, I do have a guess."
+  },
+  "153": {
+    "text": "Basically, I'd say it's the miasma given off by a person the Witch of Envy has taken an interest in."
+  },
+  "154": {
+    "text": "Taken an interest in me...? Why would she? I've never even seen her face."
+  },
+  "155": {
+    "text": "I don't know why, either."
+  },
+  "156": {
+    "text": "In any case, you don't have any strange smell, Subaru. I can't sense one, at least."
+  },
+  "157": {
+    "text": "So please stay here. Don't feel like you're in the way."
+  },
+  "158": {
+    "text": "Subaru saved me. Now he's trusting me to help him, and I want to do everything I can."
+  },
+  "159": {
+    "text": "How can I expect to win the Royal Selection if I can't help one person who helped me?"
+  },
+  "160": {
+    "text": "...Oh, all right. There's no arguing when you dig your heels in, Lia."
+  },
+  "161": {
+    "text": "—Emilia's Room — Day"
+  },
+  "162": {
+    "text": "Aaaaaah!!"
+  },
+  "163": {
+    "text": "Hah... Hah... Hah..."
+  },
+  "164": {
+    "text": "Subaru! Are you all right?"
+  },
+  "165": {
+    "text": "Hah... Hah... Y-Yeah. It was a dream... Hah..."
+  },
+  "166": {
+    "text": "Did you have a nightmare?"
+  },
+  "167": {
+    "text": "Yeah... Haha... I've gone way past pathetic, huh?"
+  },
+  "168": {
+    "text": "That's not true. You're covered in sweat. Do you want some water?"
+  },
+  "169": {
+    "text": "Y-Yeah..."
+  },
+  "170": {
+    "text": "Here you go."
+  },
+  "171": {
+    "text": "Than—!"
+  },
+  "172": {
+    "text": "Subaru misses the glass Emilia holds out. It falls and shatters on the floor."
+  },
+  "173": {
+    "text": "Eek!"
+  },
+  "174": {
+    "text": "S-Sorry!"
+  },
+  "175": {
+    "text": "No, I let go too soon. Are you all right? Did you get cut?"
+  },
+  "176": {
+    "text": "Y-Yeah, I'm fine."
+  },
+  "177": {
+    "text": "Wait here. I'll get a cloth and another glass."
+  },
+  "178": {
+    "text": "Damn it...! What am I doing...?"
+  },
+  "179": {
+    "text": "I got scared, I ran away, I got her to hide me..."
+  },
+  "180": {
+    "text": "I'm making her worry so much..."
+  },
+  "181": {
+    "text": "And I can't do anything."
+  },
+  "182": {
+    "text": "I'm sure Emilia's waiting for me to tell her what's going on."
+  },
+  "183": {
+    "text": "Why?! Why can't I say it?!"
+  },
+  "184": {
+    "text": "What did I ever do to deserve this?!"
+  },
+  "185": {
+    "text": "I want to tell her. I want to be saved. I don't want to die..."
+  },
+  "186": {
+    "text": "Somebody, please help me—"
+  },
+  "187": {
+    "text": "—Subaru remains under Emilia's protection. The terror still gripping him begins to wear him down..."
+  },
+  "188": {
+    "text": "—Roswaal Manor, Hallway — Day"
+  },
+  "189": {
+    "text": "—Lady Emilia."
+  },
+  "190": {
+    "text": "Is something wrong, you two?"
+  },
+  "191": {
+    "text": "How much longer do you intend to shelter our guest?"
+  },
+  "192": {
+    "text": "It appears that your other obligations are going unattended, Lady Emilia."
+  },
+  "193": {
+    "text": "But I can't just abandon Subaru."
+  },
+  "194": {
+    "text": "Why are you going so far for him?"
+  },
+  "195": {
+    "text": "He saved me. If he hadn't been there, things would've turned out terribly for me."
+  },
+  "196": {
+    "text": "We understand why you feel that way, but..."
+  },
+  "197": {
+    "text": "He could quite easily be a spy sent by a rival camp. Please think about your position."
+  },
+  "198": {
+    "text": "I know you're worried. But I don't think Subaru is the kind of person who could lie like that."
+  },
+  "199": {
+    "text": "I haven't known him very long, but I believe him."
+  },
+  "200": {
+    "text": "But—"
+  },
+  "201": {
+    "text": "It means a great deal to me that you're both worried about me."
+  },
+  "202": {
+    "text": "But a little longer... Please give me a little more time."
+  },
+  "203": {
+    "text": "I'm sure you'll both understand."
+  },
+  "204": {
+    "text": "Sister, what should we do?"
+  },
+  "205": {
+    "text": "I suppose there's no helping it. We can keep an eye on him ourselves."
+  },
+  "206": {
+    "text": "You're right. We'll watch him very closely... Hmm?"
+  },
+  "207": {
+    "text": "Hah, hah, hah... Y-You two... Please..."
+  },
+  "208": {
+    "text": "Lady Emilia? Is something wrong?"
+  },
+  "209": {
+    "text": "S-Subaru... Something's wrong with Subaru!"
+  },
+  "210": {
+    "text": "—Emilia's Room — Day"
+  },
+  "211": {
+    "text": "Ugh... Ngh..."
+  },
+  "212": {
+    "text": "I don't think he slept last night either. He looked unwell first thing this morning..."
+  },
+  "213": {
+    "text": "Rem, how is he?"
+  },
+  "214": {
+    "text": "His fever is high, but I don't believe his life is in danger."
+  },
+  "215": {
+    "text": "With rest and proper food, he ought to recover quickly."
+  },
+  "216": {
+    "text": "I see..."
+  },
+  "217": {
+    "text": "...That's far enough."
+  },
+  "218": {
+    "text": "Lady Emilia, we'll take over nursing him from here."
+  },
+  "219": {
+    "text": "Oh, but..."
+  },
+  "220": {
+    "text": "Forgive me, but have you ever tended to someone who was ill?"
+  },
+  "221": {
+    "text": "Well, no, I haven't. But I'll do my very best!"
+  },
+  "222": {
+    "text": "And if you make a mistake and make things worse for him?"
+  },
+  "223": {
+    "text": "I cannot ask you to take on that responsibility, Lady Emilia."
+  },
+  "224": {
+    "text": "Rem, fetch hot water and a cloth right away. Get an ice bag ready too."
+  },
+  "225": {
+    "text": "Understood, Sister."
+  },
+  "226": {
+    "text": "Lady Emilia, please leave the room at once."
+  },
+  "227": {
+    "text": "It's probably nothing serious, but the illness could spread. Even a simple cold is quite contagious."
+  },
+  "228": {
+    "text": "But if that's how it is, then you two are also..."
+  },
+  "229": {
+    "text": "Please remember your position."
+  },
+  "230": {
+    "text": "...All right. But if anything happens, call me immediately."
+  },
+  "231": {
+    "text": "Subaru seemed terribly afraid. I don't want him to be left alone."
+  },
+  "232": {
+    "text": "Of course. Should you be needed, we'll come for you, Lady Emilia."
+  },
+  "233": {
+    "text": "Yes, please do."
+  },
+  "234": {
+    "text": "Ngh... No, stop... Aaah!"
+  },
+  "235": {
+    "text": "What a noisy patient."
+  },
+  "236": {
+    "text": "He looks like he's suffering... Could it be a nightmare?"
+  },
+  "237": {
+    "text": "Even I can't do anything about his dreams."
+  },
+  "238": {
+    "text": "Rem? What's the matter? Why are you holding his hand all of a sudden?"
+  },
+  "239": {
+    "text": "I thought it might make him feel a little better."
+  },
+  "240": {
+    "text": "...You're too kind for your own good, Rem."
+  },
+  "241": {
+    "text": "Hardly as kind as you, Sister."
+  },
+  "242": {
+    "text": "Besides, it's hard to imagine a spy letting his guard down like this..."
+  },
+  "243": {
+    "text": "Quite. Even a fool has limits."
+  },
+  "244": {
+    "text": "If he really is an assassin from a rival camp, a fool like him makes me feel sorry for them."
+  },
+  "245": {
+    "text": "Sister?"
+  },
+  "246": {
+    "text": "If holding his hand helps him and gives Lady Emilia some peace of mind, it's a small price to pay."
+  },
+  "247": {
+    "text": "Yes, Sister."
+  },
+  "248": {
+    "text": "Ngh... Ugh...! Ah... Mm..."
+  },
+  "249": {
+    "text": "U-Uh... Zzz... Zzz..."
+  },
+  "250": {
+    "text": "Honestly, could he be any simpler?"
+  },
+  "251": {
+    "text": "...Indeed."
+  },
+  "252": {
+    "text": "A smell...? I don't think you have one."
+  },
+  "253": {
+    "text": "I mean... the smell of the Witch, or something like that."
+  },
+  "254": {
+    "text": "What makes you think that?"
+  },
+  "255": {
+    "text": "How should I know, in fact?"
+  },
+  "256": {
+    "text": "Betty's leaving. I'll tell Bubby we spoke, I suppose."
+  },
+  "257": {
+    "text": "You fell to pieces in a day or two, I suppose."
+  },
+  "34335": {
+    "text": "...!!"
+  },
+  "59820": {
+    "text": "..."
+  },
+  "36160": {
+    "text": "..."
+  },
+  "59421": {
+    "text": "—"
+  },
+  "10262": {
+    "text": "——?"
+  },
+  "32694": {
+    "text": "Ngh...!"
+  },
+  "82010": {
+    "text": "...Sigh..."
+  },
+  "87990": {
+    "text": "..."
+  },
+  "60149": {
+    "text": "..."
+  },
+  "25599": {
+    "text": "...?!"
+  },
+  "46613": {
+    "text": "Ah—"
+  },
+  "66394": {
+    "text": "..."
+  },
+  "23714": {
+    "text": "..."
+  },
+  "43688": {
+    "text": "—"
+  },
+  "74454": {
+    "text": "——."
+  },
+  "88334": {
+    "text": "Uh..."
+  },
+  "59267": {
+    "text": "——"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "1": {
+    "text": "After wiping out the mabeasts, Subaru falls asleep. When he wakes up, the person at his side is..."
+  },
+  "2": {
+    "text": "—Roswaal Manor Guest Room, Morning"
+  },
+  "3": {
+    "text": "...Hm? Where am I...?"
+  },
+  "4": {
+    "text": "You slept a long time. Our lowest servant certainly has it good."
+  },
+  "5": {
+    "text": "Ram..."
+  },
+  "6": {
+    "text": "Uh... can you tell me what happened? I don't remember anything after Roswaal showed up."
+  },
+  "7": {
+    "text": "Rem's all right, isn't she?"
+  },
+  "8": {
+    "text": "Master Roswaal wiped out the rest of the mabeasts. Rem is fine now.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Feel relieved",
+        "quote": "Thank goodness... Guess that pathetic last-ditch effort was worth something after all."
+      },
+      {
+        "i": 1,
+        "subject": "Be impressed",
+        "quote": "Thank goodness... Man, though, Roswaal was insanely strong."
+      }
+    ]
+  },
+  "9": {
+    "text": "Heh... When have you ever managed to look dignified, Barusu?"
+  },
+  "10": {
+    "text": "Ha ha, fair enough..."
+  },
+  "11": {
+    "text": "Dignified or ridiculous, who cares? We're sitting here laughing. That's enough for me."
+  },
+  "12": {
+    "text": "...Barusu."
+  },
+  "13": {
+    "text": "Of course. There's no mage on the continent as accomplished as Master Roswaal."
+  },
+  "14": {
+    "text": "I need to make sure I thank Roswaal later, too..."
+  },
+  "15": {
+    "text": "...Barusu."
+  },
+  "16": {
+    "text": "Hm?"
+  },
+  "17": {
+    "text": "I'm about to thank you."
+  },
+  "18": {
+    "text": "It'll probably be the only time in my life. Clean out your ears and listen carefully."
+  },
+  "19": {
+    "text": "The only time in your life? That's a big claim..."
+  },
+  "20": {
+    "text": "Thank you for staying by Rem's side. You're the reason we're still here together, Barusu."
+  },
+  "21": {
+    "text": "Honestly, being there was about all I did."
+  },
+  "22": {
+    "text": "Well, I did put my faith in you two. If that counts."
+  },
+  "23": {
+    "text": "Put your faith in us..."
+  },
+  "24": {
+    "text": "Rem was suspicious of you, Barusu. You're not so thick that you missed that altogether, are you?"
+  },
+  "25": {
+    "text": "Oh, I'm pretty thick. I wouldn't have noticed if you hadn't pointed it out."
+  },
+  "26": {
+    "text": "Good grief. You're an incorrigible optimist."
+  },
+  "27": {
+    "text": "That's all I've got going for me. And I'm downright oni-inspired at it."
+  },
+  "28": {
+    "text": "Oni... inspired?"
+  },
+  "29": {
+    "text": "Like divinely inspired, but with an oni! My new favorite phrase!"
+  },
+  "30": {
+    "text": "Ha!"
+  },
+  "31": {
+    "text": "That bad, huh?! Rem laughed a little, at least!"
+  },
+  "32": {
+    "text": "You're asking the wrong person if you expect Rem's kindness from me."
+  },
+  "33": {
+    "text": "You did say you'd take her place. Would it hurt to act a little more like her?"
+  },
+  "34": {
+    "text": "Rem is so sweet and sincere that I could never do her justice."
+  },
+  "35": {
+    "text": "No wonder you're related..."
+  },
+  "36": {
+    "text": "...After all this, I think I'd like to act more like a big sister."
+  },
+  "37": {
+    "text": "I knew Rem had a habit of pushing herself too hard. I thought she'd grow out of it eventually."
+  },
+  "38": {
+    "text": "Then I watched you flail about, refusing to give up, and thought maybe I ought to reconsider..."
+  },
+  "39": {
+    "text": "...That's how I felt."
+  },
+  "40": {
+    "text": "You and Rem will work it out. I believe in you both."
+  },
+  "41": {
+    "text": "He didn't know what had happened. The years that had passed might have driven a deep wedge between them."
+  },
+  "42": {
+    "text": "But Subaru was sure Ram could cross that divide without a second thought."
+  },
+  "43": {
+    "text": "—Ram's Room, Evening"
+  },
+  "44": {
+    "text": "Sister, how is Subaru doing...?"
+  },
+  "45": {
+    "text": "He's fine. Full of energy."
+  },
+  "46": {
+    "text": "Thank goodness... Well, um..."
+  },
+  "47": {
+    "text": "What did you want to talk to me about, Sister?"
+  },
+  "48": {
+    "text": "Rem..."
+  },
+  "49": {
+    "text": "Y-Yes!"
+  },
+  "50": {
+    "text": "I want you to let me spoil you a little more."
+  },
+  "51": {
+    "text": "...What?"
+  },
+  "52": {
+    "text": "I've done some thinking. Clearly the problem is that you're too good a little sister."
+  },
+  "53": {
+    "text": "...No, that's not quite it."
+  },
+  "54": {
+    "text": "You need to learn to lean on me instead of taking everything on yourself. Consider this a lesson."
+  },
+  "55": {
+    "text": "Your lesson is... letting you spoil me?"
+  },
+  "56": {
+    "text": "I don't think you'd let me do it unless I called it a lesson."
+  },
+  "57": {
+    "text": "If you're going to take my place, then I'll take yours too."
+  },
+  "58": {
+    "text": "If you're going to push yourself when I leave you alone, it's my job to take care of you afterward."
+  },
+  "59": {
+    "text": "Sister..."
+  },
+  "60": {
+    "text": "Her old guilt had never left her. It still tormented Rem."
+  },
+  "61": {
+    "text": "But seeing Ram push herself this time made Rem wonder if things could stay as they were."
+  },
+  "62": {
+    "text": "B-But what am I meant to do if I'm letting you spoil me...?"
+  },
+  "63": {
+    "text": "Ask for something just because you want it."
+  },
+  "64": {
+    "text": "There must be one or two things you'd like me to do for you."
+  },
+  "65": {
+    "text": "I-I couldn't..."
+  },
+  "66": {
+    "text": "I'd be hurt if you said there weren't any, you know."
+  },
+  "67": {
+    "text": "Well, in that case..."
+  },
+  "68": {
+    "text": "Is this really all you want?"
+  },
+  "69": {
+    "text": "Y-Yes... I saw Lady Emilia do this for Subaru before..."
+  },
+  "70": {
+    "text": "And the look on his face was just so..."
+  },
+  "71": {
+    "text": "So...?"
+  },
+  "72": {
+    "text": "...Undignified."
+  },
+  "73": {
+    "text": "I see."
+  },
+  "74": {
+    "text": "I thought that being able to let someone see you like that must be what letting them spoil you means."
+  },
+  "75": {
+    "text": "You're so earnest, Rem."
+  },
+  "76": {
+    "text": "I'm sorry... This is a little embarrassing, though."
+  },
+  "77": {
+    "text": "You needed a drastic lesson. A little embarrassment is fine."
+  },
+  "78": {
+    "text": "Ram kept Rem from sitting up and gently stroked a hand through her blue hair."
+  },
+  "79": {
+    "text": "Little by little, I want you to learn to love the Rem who means so much to me."
+  },
+  "80": {
+    "text": "Yes..."
+  },
+  "81": {
+    "text": "A simple “yeah” will do."
+  },
+  "82": {
+    "text": "...Y-Yeah."
+  },
+  "83": {
+    "text": "The sisters spent a little while longer together, awkward but tender."
+  },
+  "84060": {
+    "text": "—"
+  },
+  "89341": {
+    "text": "—"
+  }
+}

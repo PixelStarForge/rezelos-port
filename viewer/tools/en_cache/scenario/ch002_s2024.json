@@ -1,0 +1,623 @@
+{
+  "1": {
+    "text": "—Hearing why Emilia entered the Royal Selection renews Subaru's resolve. Yet events keep straying off course..."
+  },
+  "2": {
+    "text": "—Roswaal Manor, Bath — Night"
+  },
+  "3": {
+    "text": "(I meant to stick as closely as I could to what happened before...)"
+  },
+  "4": {
+    "text": "It's nothing like last time..."
+  },
+  "5": {
+    "text": "It's like making the perfect cheat sheet, then sitting down to find it's the wrong damn exam..."
+  },
+  "6": {
+    "text": "I am glad I've gotten closer to Emilia-tan, though..."
+  },
+  "7": {
+    "text": "Well, hello. Might I joooin you?"
+  },
+  "8": {
+    "text": "No, thank you."
+  },
+  "9": {
+    "text": "It's my manor, and this is my bath. I think I'll do as I pleeease."
+  },
+  "10": {
+    "text": "Then why ask? Get in if you want."
+  },
+  "11": {
+    "text": "Oh, how haaarsh. And you're missing my point. This bath is indeed mine..."
+  },
+  "12": {
+    "text": "But you're my servant. Couldn't we say you also belong to me?"
+  },
+  "13": {
+    "text": "Chomp."
+  },
+  "14": {
+    "text": "Didn't hesitate, did you?"
+  },
+  "15": {
+    "text": "This isn't how I thought this would go, either..."
+  },
+  "16": {
+    "text": "I don't know what's eating at you, but things rarely go to plan, you knooow."
+  },
+  "17": {
+    "text": "By the way, how do you think you'll get on with Ram and Rem?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Answer honestly",
+        "quote": "I don't know Rem that well yet, but Ram and I get along."
+      },
+      {
+        "i": 1,
+        "subject": "Keep it vague",
+        "quote": "Oh, you know. All right, I guess?"
+      }
+    ]
+  },
+  "18": {
+    "text": "Is that so?"
+  },
+  "19": {
+    "text": "If anything, Ram's a bit too familiar with me. How does she get away with that as a maid?"
+  },
+  "20": {
+    "text": "Oh, Rem makes up for anything Ram lacks. Sisters look out for each other."
+  },
+  "21": {
+    "text": "And those two are veeery good at that, I'd say."
+  },
+  "22": {
+    "text": "Rem keeps picking up the slack. Ram's basically a downgrade from her sister."
+  },
+  "23": {
+    "text": "Then she says she's better because she's older. I can't believe the nerve on her."
+  },
+  "24": {
+    "text": "As for nerve, I'd say you've got quiiite a lot yourself."
+  },
+  "25": {
+    "text": "—Roswaal Manor, Bath — Night"
+  },
+  "26": {
+    "text": "Damn, I got lightheaded in there. That Roswaal..."
+  },
+  "27": {
+    "text": "Whoa! Waaaah?!"
+  },
+  "28": {
+    "text": "Put that little thing away."
+  },
+  "29": {
+    "text": "What are you doing here?!"
+  },
+  "30": {
+    "text": "I'm only waiting to help Master Roswaal get dressed."
+  },
+  "31": {
+    "text": "Unfortunately for you, I've already bathed, so I won't be changing."
+  },
+  "32": {
+    "text": "I wasn't thinking about that! You're spoiling him, anyway. He can dress himself."
+  },
+  "33": {
+    "text": "I won't have you insulting Master Roswaal in front of me. Next time, I'll make you stop."
+  },
+  "34": {
+    "text": "Better quit before I make this worse..."
+  },
+  "35": {
+    "text": "By the way, Barusu, do you have plans after this?"
+  },
+  "36": {
+    "text": "What plans? I'm going to bed. I mean, I'll stretch after my bath, but that's it."
+  },
+  "37": {
+    "text": "I'll come by later, then. Wait in your room."
+  },
+  "38": {
+    "text": "—Huh?"
+  },
+  "39": {
+    "text": "—Subaru can't make events repeat. Then Ram tells him to wait in his room..."
+  },
+  "40": {
+    "text": "—Subaru's Room — Night"
+  },
+  "41": {
+    "text": "She didn't mean anything by it. She didn't. Clear your mind. You've sworn your heart to Emilia-tan."
+  },
+  "42": {
+    "text": "Calm down. Calm down. When this happens, you're supposed to count something.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Count Emilias",
+        "quote": "One Emilia-tan, two Emilia-tans, three Emilia-tans..."
+      },
+      {
+        "i": 1,
+        "subject": "Count Pucks",
+        "quote": "One Puck, two Pucks, three Pucks..."
+      }
+    ]
+  },
+  "43": {
+    "text": "Am I in heaven?!"
+  },
+  "44": {
+    "text": "You're making a racket, Barusu. It's nighttime. Be quiet."
+  },
+  "45": {
+    "text": "Eep!"
+  },
+  "46": {
+    "text": "Come over here, Barusu."
+  },
+  "47": {
+    "text": "W-Wait! I've already given my heart to a girl named Emilia-tan—"
+  },
+  "48": {
+    "text": "What are you talking about? Sit down already. I'm teaching you to read and write."
+  },
+  "49": {
+    "text": "First I've heard of it! Why all of a sudden, though?"
+  },
+  "50": {
+    "text": "I watched you work today and realized you can't read or write. So I'm going to teach you."
+  },
+  "51": {
+    "text": "Until you can read and write, I can't send you shopping or leave you notes."
+  },
+  "52": {
+    "text": "We'll start with an easy book of children's stories. I'll study with you every night from now on."
+  },
+  "53": {
+    "text": "Why are you being so nice to me?"
+  },
+  "54": {
+    "text": "Isn't it obvious? So I can put my feet up..."
+  },
+  "55": {
+    "text": "Well, to make my life easier."
+  },
+  "56": {
+    "text": "That's the same answer. You really don't budge an inch, do you?"
+  },
+  "57": {
+    "text": "Of course. The more Barusu can do, the less work there is for me."
+  },
+  "58": {
+    "text": "And the less I have to do, the less Rem has to do. Everyone wins."
+  },
+  "59": {
+    "text": "Except I'll be buried in work!"
+  },
+  "60": {
+    "text": "We'll start with the basic I script. You can learn Ro and Ha after you've mastered I."
+  },
+  "61": {
+    "text": "There are three kinds?! I'm already losing heart."
+  },
+  "62": {
+    "text": "Still, learning letters, huh? Scribble, scribble..."
+  },
+  "63": {
+    "text": "We've no time for you to doodle."
+  },
+  "64": {
+    "text": "We start early tomorrow, and we only have so much time. Also, I'm sleepy."
+  },
+  "65": {
+    "text": "I kind of like how you slipped your real reason in right at the end, boss."
+  },
+  "66": {
+    "text": "I also consider my honesty a virtue. Now, let's begin. First, this letter..."
+  },
+  "67": {
+    "text": "—Subaru's Room — Night"
+  },
+  "68": {
+    "text": "I'll be staring at these letters till they stop looking like letters..."
+  },
+  "69": {
+    "text": "You said it was to make your life easier, but it made me happy anyway. I didn't think you liked me much."
+  },
+  "70": {
+    "text": "I'll probably keep causing trouble, but I'll pull my weight as soon as I can—"
+  },
+  "71": {
+    "text": "Zzz... Mm..."
+  },
+  "72": {
+    "text": "And there's the punch line!"
+  },
+  "73": {
+    "text": "—Subaru works hard at his new job. He hopes to get along better with Rem and Ram, too..."
+  },
+  "74": {
+    "text": "—Roswaal Manor, Dressing Room — Day"
+  },
+  "75": {
+    "text": "Subaru takes the altered uniform and slips it on. It fits perfectly."
+  },
+  "76": {
+    "text": "Is everything to your liking?"
+  },
+  "77": {
+    "text": "It couldn't fit better. This is incredible..."
+  },
+  "78": {
+    "text": "Ram told me your uniform was ready, Subaru. Is that right?"
+  },
+  "79": {
+    "text": "Emilia-tan, check it out. Fits like it was made for me, doesn't it?"
+  },
+  "80": {
+    "text": "It does. It looks reeeally good on you. Rem's work always turns out beautifully."
+  },
+  "81": {
+    "text": "Thank you for the kind words."
+  },
+  "82": {
+    "text": "Yeah, so perfect I didn't get to show off my sewing skills."
+  },
+  "83": {
+    "text": "Skills...? What does that mean?"
+  },
+  "84": {
+    "text": "What you're good at! I thought I was finally going to get to show you my stuff."
+  },
+  "85": {
+    "text": "Um... So you know how to sew, Subaru?"
+  },
+  "86": {
+    "text": "Sure. I'm your personal butler, Emilia-tan. Just say the word if you need something mended."
+  },
+  "87": {
+    "text": "All right. Perhaps I will ask you the next time I need something."
+  },
+  "88": {
+    "text": "At your service!"
+  },
+  "89": {
+    "text": "Oh, I've been wondering. Are all these clothes yours, Emilia-tan?"
+  },
+  "90": {
+    "text": "Yes. Everything from here to over there."
+  },
+  "91": {
+    "text": "Hmm... Every last one of them picks up on what makes Emilia-tan so cute!"
+  },
+  "92": {
+    "text": "Only a real expert could've pulled off something like this."
+  },
+  "93": {
+    "text": "Did you pick these yourself? Or was it Rem and Ram?"
+  },
+  "94": {
+    "text": "I leave all the clothes to Puck. I have no idea how to pick them."
+  },
+  "95": {
+    "text": "Puck, you genius! Good job!"
+  },
+  "96": {
+    "text": "If all those are Emilia-tan's, the rest are Roswaal's. Where do you and Ram keep your clothes, Rem?"
+  },
+  "97": {
+    "text": "My sister and I are perfectly happy with our uniforms."
+  },
+  "98": {
+    "text": "Come on. Don't you want to wear something nice on your days off?"
+  },
+  "99": {
+    "text": "Our work doesn't allow for days off, so we have no need for that."
+  },
+  "100": {
+    "text": "They're practical. Our clothes make our position clear, so we don't need to explain ourselves."
+  },
+  "101": {
+    "text": "Who cares about practical? What I'm saying is, when you're already pretty..."
+  },
+  "102": {
+    "text": "...you owe it to everybody to dress up and give them something to look at."
+  },
+  "103": {
+    "text": "I'm sure that applies to my sister. I doubt anyone would care if I dressed up.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask Emilia",
+        "quote": "You think so? What do you think, Emilia-tan?"
+      },
+      {
+        "i": 1,
+        "subject": "Speak for myself",
+        "quote": "You think so? I bet everyone would love it. I know I would."
+      }
+    ]
+  },
+  "104": {
+    "text": "Everyone else aside, I don't see what good there is in making you happy, Subaru."
+  },
+  "105": {
+    "text": "It might put a spring in my step and make me better at my job."
+  },
+  "106": {
+    "text": "That might be reeeally important."
+  },
+  "107": {
+    "text": "Right?"
+  },
+  "108": {
+    "text": "I'm afraid I don't understand what would motivate you to that extent, Subaru."
+  },
+  "109": {
+    "text": "I'm curious, too. Why wear the same thing every day? Try a new outfit or a new haircut."
+  },
+  "110": {
+    "text": "Is there a problem with me being like my sister?"
+  },
+  "111": {
+    "text": "I have other duties to attend to, so..."
+  },
+  "112": {
+    "text": "Huh? H-Hang on a second!"
+  },
+  "113": {
+    "text": "Do you think I upset her...?"
+  },
+  "114": {
+    "text": "Rem looks up to Ram a whole lot, you know..."
+  },
+  "115": {
+    "text": "I see... I guess dressing alike is her way of showing it."
+  },
+  "116": {
+    "text": "I might've said more than I should have, too..."
+  },
+  "117": {
+    "text": "You didn't do anything wrong, Emilia-tan. I'll go apologize!"
+  },
+  "118": {
+    "text": "All right. And Subaru, good luck with work."
+  },
+  "119": {
+    "text": "Yeah! I'll work my butt off!"
+  },
+  "120": {
+    "text": "The next day..."
+  },
+  "121": {
+    "text": "—Roswaal Manor, Kitchen — Day"
+  },
+  "122": {
+    "text": "Just watch, potato. This time, I'm peeling you nice and clean, and only the skin— Owww!"
+  },
+  "123": {
+    "text": "You don't know how to use the knife, Barusu."
+  },
+  "124": {
+    "text": "I know! Hold the knife still and turn the vegetable, right?"
+  },
+  "125": {
+    "text": "You're making me blush, staring at me like that... What is it?"
+  },
+  "126": {
+    "text": "...Oh, no. I was just..."
+  },
+  "127": {
+    "text": "You look a mess, Barusu. Where do I even begin with that dreadful haircut?"
+  },
+  "128": {
+    "text": "I cut it myself. I thought it came out pretty well."
+  },
+  "129": {
+    "text": "—Roswaal Manor, Garden — Day"
+  },
+  "130": {
+    "text": "Rem takes care of everyone's hair at the manor, by the way."
+  },
+  "131": {
+    "text": "She does my hair and even helps me dress in the morning. Isn't she wonderful?"
+  },
+  "132": {
+    "text": "How about doing something for your sister for once?!"
+  },
+  "133": {
+    "text": "It's always lively around here now that Subaru's come to live with us."
+  },
+  "134": {
+    "text": "Lady Emilia, is something the matter?"
+  },
+  "135": {
+    "text": "I just came to get some air. I heard your voices while I was taking a break."
+  },
+  "136": {
+    "text": "How's Subaru doing?"
+  },
+  "137": {
+    "text": "—Honestly, we'd get more work done without him."
+  },
+  "138": {
+    "text": "Maybe a little too honest there?"
+  },
+  "139": {
+    "text": "Rem? Is everything all right? Is there something on Subaru's face?"
+  },
+  "140": {
+    "text": "No, nothing like that—"
+  },
+  "141": {
+    "text": "Rem seems concerned about Barusu's appearance."
+  },
+  "142": {
+    "text": "His appearance? Is there anything wrong with it? I don't see it..."
+  },
+  "143": {
+    "text": "You never notice that kind of thing, Lia."
+  },
+  "144": {
+    "text": "Look at his bangs, for example. They aren't even close to straight."
+  },
+  "145": {
+    "text": "Puck?! You come out of nowhere and start picking me apart?"
+  },
+  "146": {
+    "text": "I'd say he falls just short of the bare minimum for a servant at the manor."
+  },
+  "147": {
+    "text": "Oof... I-It's that bad?!"
+  },
+  "148": {
+    "text": "I-It's all right, Subaru."
+  },
+  "149": {
+    "text": "The way Puck put it, you only have a little way to go..."
+  },
+  "150": {
+    "text": "Rem, tidy up Barusu's hair for him."
+  },
+  "151": {
+    "text": "Sister?"
+  },
+  "152": {
+    "text": "It's been bothering you, hasn't it?"
+  },
+  "153": {
+    "text": "...It does. A comb and a little trim at the ends would already make it look better."
+  },
+  "154": {
+    "text": "If only you could do something about his eyes while you're at it."
+  },
+  "155": {
+    "text": "Now you're asking the impossible!"
+  },
+  "156": {
+    "text": "Besides, a girl playing with my hair's gonna make me all flustered. How am I supposed to work?"
+  },
+  "157": {
+    "text": "Rem, if you don't want to, just say so. I mean, I'd rather you wanted to, but still."
+  },
+  "158": {
+    "text": "No, it isn't that. The truth is, it does bother me a little. A fair bit. Quite a lot, really."
+  },
+  "159": {
+    "text": "Okay, I get that it bothers you a lot!"
+  },
+  "160": {
+    "text": "—Roswaal Manor, Bath — Night"
+  },
+  "161": {
+    "text": "Whew. Cleaning a bath this big is a job all on its own."
+  },
+  "162": {
+    "text": "Um, Subaru..."
+  },
+  "163": {
+    "text": "Oh, Rem. Are you here to help?"
+  },
+  "164": {
+    "text": "No. It's about what we were discussing at lunch..."
+  },
+  "165": {
+    "text": "Lunch...? Oh, the haircut. I thought it was a joke. Are you really going to cut it for me?"
+  },
+  "166": {
+    "text": "No. It occurred to me that I'd overstepped..."
+  },
+  "167": {
+    "text": "I'm sorry. We may work together, but you saved Lady Emilia. I can't presume to be your equal."
+  },
+  "168": {
+    "text": "Is that how you see it? Sorry for putting you in that position."
+  },
+  "169": {
+    "text": "No, I'm the one who spoke out of turn. Please forget what I said."
+  },
+  "170": {
+    "text": "Hmm... People aren't built to forget things that easily."
+  },
+  "171": {
+    "text": "Okay, one condition. If you can agree to it, I'll forget the whole thing."
+  },
+  "172": {
+    "text": "A condition...? Very well. Whatever it may be, I'll hear it."
+  },
+  "173": {
+    "text": "Trim the ends a little and run a comb through it, and I'll forgive you."
+  },
+  "174": {
+    "text": "...It stings a little when you go for silence as your answer."
+  },
+  "175": {
+    "text": "Lady Emilia said the same thing. You're very easy to please, Subaru."
+  },
+  "176": {
+    "text": "Huh. This was supposed to be the scene where you fall for me all over again."
+  },
+  "177": {
+    "text": "My sister warned me about the way you look at women when you're alone with them..."
+  },
+  "178": {
+    "text": "So, to be honest, I'd steeled myself for what you might ask for."
+  },
+  "179": {
+    "text": "That's one hell of a smear campaign!"
+  },
+  "180": {
+    "text": "I accept your terms, Subaru. I'll play along with your little scheme."
+  },
+  "181": {
+    "text": "Okay, then. After I keep my promise to Emilia-tan, it's a deal."
+  },
+  "182": {
+    "text": "A promise to Lady Emilia...?"
+  },
+  "183": {
+    "text": "Well, I haven't made the promise yet."
+  },
+  "184": {
+    "text": "I'd like to see what you look like in different outfits too, Rem."
+  },
+  "185": {
+    "text": "Even you think so, Lady Emilia...?"
+  },
+  "186": {
+    "text": "Exactly. It'd give everyone a little extra motivation."
+  },
+  "187": {
+    "text": "H-Hell on a bed of fluff...!"
+  },
+  "188": {
+    "text": "Hmm."
+  },
+  "71434": {
+    "text": "——."
+  },
+  "21050": {
+    "text": "——"
+  },
+  "27977": {
+    "text": "——."
+  },
+  "14259": {
+    "text": "——."
+  },
+  "47348": {
+    "text": "——"
+  },
+  "58403": {
+    "text": "——"
+  },
+  "17568": {
+    "text": "——"
+  }
+}

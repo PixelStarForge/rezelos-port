@@ -1,0 +1,761 @@
+{
+  "1": {
+    "text": "—Subaru dies to the sound of chains. When he wakes, he suspects someone means to attack the manor..."
+  },
+  "2": {
+    "text": "—Roswaal Manor, Guest Room — Morning"
+  },
+  "3": {
+    "text": "Aaaaaah!!"
+  },
+  "4": {
+    "text": "Ah! Wha—?! Aaaaaaaah!"
+  },
+  "5": {
+    "text": "Hah... Hah... Hah...!"
+  },
+  "6": {
+    "text": "M-My left hand...?!"
+  },
+  "7": {
+    "text": "It's still there..."
+  },
+  "8": {
+    "text": "I came back again... Or I guess I managed to come back again."
+  },
+  "9": {
+    "text": "Ah, sorry. Good morning."
+  },
+  "10": {
+    "text": "So you don't remember me after all..."
+  },
+  "11": {
+    "text": "Sorry for the trouble. Natsuki Subaru, reporting for duty again!"
+  },
+  "12": {
+    "text": "By the way, what's the date? And the time?"
+  },
+  "13": {
+    "text": "—Roswaal Manor, Forbidden Library — Morning"
+  },
+  "14": {
+    "text": "My third first day at Roswaal Manor..."
+  },
+  "15": {
+    "text": "That cold... The first time, whatever drained my strength must've killed me in my sleep."
+  },
+  "16": {
+    "text": "But the second time..."
+  },
+  "17": {
+    "text": "That sound of chains..."
+  },
+  "18": {
+    "text": "There was an attacker. I still don't know if the one with the chain is what made me sick."
+  },
+  "19": {
+    "text": "So what does the enemy want...?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Emilia",
+        "quote": "The obvious answer is Emilia, right?"
+      },
+      {
+        "i": 1,
+        "subject": "Roswaal",
+        "quote": "Maybe Roswaal's the real target."
+      }
+    ]
+  },
+  "20": {
+    "text": "If that's how it is, I know what I have to do. I want to protect Emilia."
+  },
+  "21": {
+    "text": "If they killed me too, maybe everyone here is a target. It could be the Royal Selection again, like at the loot house."
+  },
+  "22": {
+    "text": "Even if I'm right, I've got no evidence to show anybody, and no idea how to stop it."
+  },
+  "23": {
+    "text": "I didn't see their face or their weapon. I died for absolutely nothing..."
+  },
+  "24": {
+    "text": "You barge in and mutter to yourself, I suppose. You can shut up or I can throw you out.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Play it cool",
+        "quote": "My bad, my bad. Go easy on me, though. We're friends, aren't we?"
+      },
+      {
+        "i": 1,
+        "subject": "Beg for mercy",
+        "quote": "I'm so sorry! Just please don't blast me across the room!"
+      }
+    ]
+  },
+  "25": {
+    "text": "What could Betty possibly be to you, I suppose? We've only met twice, in fact."
+  },
+  "26": {
+    "text": "I'll stay out of your way. How about some tea and a minute to sit down?"
+  },
+  "27": {
+    "text": "I'm not giving you tea, I suppose. Ugh, you're an awful nuisance, in fact."
+  },
+  "28": {
+    "text": "What book are you reading?"
+  },
+  "29": {
+    "text": "It tells you how to get rid of unwanted insects in your room, I suppose."
+  },
+  "30": {
+    "text": "There are bugs in the library? That's awful. What kind?"
+  },
+  "31": {
+    "text": "Big and dark, with a nasty glare and a foul mouth, in fact. And a great deal of nerve, I suppose.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Show interest",
+        "quote": "That's one distinctive bug you've got there."
+      },
+      {
+        "i": 1,
+        "subject": "Show disgust",
+        "quote": "Just hearing about it is ticking me off."
+      }
+    ]
+  },
+  "32": {
+    "text": "Time for you to go. Your hands have stopped shaking. You can hide how scared you are now, I suppose."
+  },
+  "33": {
+    "text": "...You could tell?"
+  },
+  "34": {
+    "text": "Were you trying to hide it, I suppose? I don't appreciate being used whenever it suits you."
+  },
+  "35": {
+    "text": "You're all heart, you know that?"
+  },
+  "36": {
+    "text": "But you helped me. I'll come by again."
+  },
+  "37": {
+    "text": "I really wish you wouldn't, I suppose. So don't come back, in fact."
+  },
+  "38": {
+    "text": "Shoo. Shoo..."
+  },
+  "39": {
+    "text": "Shoo? Wait, when you said \"insect,\" did you mean me?!"
+  },
+  "40": {
+    "text": "Now get out, in fact!"
+  },
+  "41": {
+    "text": "Aaaah?!"
+  },
+  "42": {
+    "text": "—Feeling a little steadier after talking to Beatrice, Subaru sees just how close Emilia and Puck are."
+  },
+  "43": {
+    "text": "—Roswaal Manor, Garden — Morning"
+  },
+  "44": {
+    "text": "Without that flower bed, I'd have died on impact."
+  },
+  "45": {
+    "text": "Um, is it all right to ask if you're okay?"
+  },
+  "46": {
+    "text": "—!!"
+  },
+  "47": {
+    "text": "Emilia-tan, your kindness is the only thing that heals me. I mean that from the bottom of my heart."
+  },
+  "48": {
+    "text": "That soil... Rem spread manure over it yesterday to fertilize it...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Three-second rule",
+        "quote": "Aaaagh! Three-second rule! Doesn't count! Right?!"
+      },
+      {
+        "i": 1,
+        "subject": "Safe!",
+        "quote": "It only looked like it went into the dirt! It was floating just above it, so I'm good!"
+      }
+    ]
+  },
+  "49": {
+    "text": "...Some people say stepping in that stuff brings good luck. So if you think about it like that..."
+  },
+  "50": {
+    "text": "Emilia-tan's already gone into consolation mode..."
+  },
+  "51": {
+    "text": "Hehe... Puck, wake up."
+  },
+  "52": {
+    "text": "Mmm. Morning, Lia."
+  },
+  "53": {
+    "text": "Good morning, Puck. Sorry to ask as soon as you're up, but could you wash Subaru off?"
+  },
+  "54": {
+    "text": "Subaru?"
+  },
+  "55": {
+    "text": "...Ugh, please do..."
+  },
+  "56": {
+    "text": "Okay, let's get you washed. Here we go!"
+  },
+  "57": {
+    "text": "Whoa?! Glub-blub-blub!"
+  },
+  "58": {
+    "text": "See? You're all clean. Isn't that nice?"
+  },
+  "59": {
+    "text": "Glub, glub-blub..."
+  },
+  "60": {
+    "text": "I thought I was gonna die. Couldn't you do that any other way? Were you enjoying yourself?"
+  },
+  "61": {
+    "text": "Of course I wasn't! Hmph."
+  },
+  "62": {
+    "text": "Were too! Take that!"
+  },
+  "63": {
+    "text": "Mrow! You'll pay for that...! Puck punch!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Tickle his sides",
+        "quote": "Then behold my secret finishing move! The Kitty Tickle Attack!"
+      },
+      {
+        "i": 1,
+        "subject": "Scratch his chin",
+        "quote": "In that case, prepare for my ultimate attack! The Under-Chin Scritch!"
+      }
+    ]
+  },
+  "64": {
+    "text": "Mrow-row-row! That tickles!"
+  },
+  "65": {
+    "text": "Pfft..."
+  },
+  "66": {
+    "text": "Cut that out! Tail punch!"
+  },
+  "67": {
+    "text": "Pffagh?!"
+  },
+  "68": {
+    "text": "And the finishing move: paw pads to the face!"
+  },
+  "69": {
+    "text": "Ahahaha!"
+  },
+  "70": {
+    "text": "\"Huh?\" \"Hmm?\""
+  },
+  "71": {
+    "text": "I'm sorry, I can't! Ahaha, hehe! What are you two even doing? Oh, my sides. You're killing me!"
+  },
+  "72": {
+    "text": "...Heh."
+  },
+  "73": {
+    "text": "I'd say I recovered from that awful first impression! Thanks for the assist, Dad!"
+  },
+  "74": {
+    "text": "Who's Dad? I'm not giving up my daughter that easily."
+  },
+  "75": {
+    "text": "Stop! You're both ridiculous. Ahahaha! Ahahahaha!"
+  },
+  "76": {
+    "text": "Lia has the best smile."
+  },
+  "77": {
+    "text": "Couldn't... agree more.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Like a star",
+        "quote": "Emilia-tan, your smile is the brightest star in my sky!"
+      },
+      {
+        "i": 1,
+        "subject": "Like a flower",
+        "quote": "Emilia-tan, your smile is like a flower in full bloom!"
+      }
+    ]
+  },
+  "78": {
+    "text": "Oh, Subaru, you too?"
+  },
+  "79": {
+    "text": "And what's that \"tan\"? Where did that come from?"
+  },
+  "80": {
+    "text": "Hmm? It's what you call a pet name."
+  },
+  "81": {
+    "text": "Just like Puck calls you Lia. It's a way to show how close you are to someone."
+  },
+  "82": {
+    "text": "...I don't remember us getting that close, Subaru."
+  },
+  "83": {
+    "text": "Ouch...! That one stung a little, but I won't give up!"
+  },
+  "84": {
+    "text": "Think of it as getting an advance on our friendship."
+  },
+  "85": {
+    "text": "It means I want us to get close enough for pet names. Okay?"
+  },
+  "86": {
+    "text": "Hmm... All right. I'll accept that explanation."
+  },
+  "87": {
+    "text": "Huh?"
+  },
+  "88": {
+    "text": "No, don't look at me right now."
+  },
+  "89": {
+    "text": "I thought she'd hate it, but she's into it? What do you make of that, our expert commentator, Puck?"
+  },
+  "90": {
+    "text": "My girl's short on friends. She's dying for things like pet names. Easy to win over, really."
+  },
+  "91": {
+    "text": "Our leading lady's easy to win over?!"
+  },
+  "92": {
+    "text": "Sister, Sister. We left him alone for a moment and our guest turned into a drowned rat."
+  },
+  "93": {
+    "text": "Rem, Rem. We left him alone for a moment and our guest turned into a filthy old rag."
+  },
+  "94": {
+    "text": "I know I'm a drowned rat. You don't have to tell me."
+  },
+  "95": {
+    "text": "Master Roswaal, the lord of the manor, has returned. Please come inside."
+  },
+  "96": {
+    "text": "Thank you, Ram."
+  },
+  "97": {
+    "text": "Here it comes. My third first-meeting event."
+  },
+  "98": {
+    "text": "—Roswaal Manor, Dining Room — Morning"
+  },
+  "99": {
+    "text": "(For now, all I know for sure is that someone attacks on the fourth night.)"
+  },
+  "100": {
+    "text": "(I can't tell Roswaal without explaining how I know. They might think I'm working with the attacker.)"
+  },
+  "101": {
+    "text": "(If I at least knew what the attacker looked like, it'd be different...)"
+  },
+  "102": {
+    "text": "(Okay. These next four days, I'll focus on finding out who's behind it. For that, I need to...)"
+  },
+  "103": {
+    "text": "Goo on, tell us anything your heart desires!"
+  },
+  "104": {
+    "text": "—In that case...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Third time's the charm",
+        "quote": "Give me a job here at the manor!"
+      },
+      {
+        "i": 1,
+        "subject": "Follow your desires",
+        "quote": "I'm a man, after all. Time to say what I really want..."
+      }
+    ]
+  },
+  "105": {
+    "text": "Oh, reeeally?"
+  },
+  "106": {
+    "text": "And what might those desires be?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Eat and sleep",
+        "quote": "Let me stay here as a houseguest and do nothing but eat and sleep!"
+      },
+      {
+        "i": 1,
+        "subject": "Money!",
+        "quote": "Money! Give me that sweet, sweet cash!"
+      }
+    ]
+  },
+  "107": {
+    "text": "...Yaaawn..."
+  },
+  "108": {
+    "text": "—Subaru accepts a hefty sum as his reward and leaves Roswaal Manor, a plan forming in his mind..."
+  },
+  "109": {
+    "text": "—Outside Roswaal Manor — Morning"
+  },
+  "110": {
+    "text": "Uh, sorry to make you go to the trouble of arranging a dragon carriage, too."
+  },
+  "111": {
+    "text": "Oh, think of it as paaart of your reward."
+  },
+  "112": {
+    "text": "Part of my reward, or part of the hush money?"
+  },
+  "113": {
+    "text": "Don't worry. Believe it or not, I can keep a secret."
+  },
+  "114": {
+    "text": "Oooh. When you say it so plainly, I feel silly for having been so tactful."
+  },
+  "115": {
+    "text": "Subaru, do you have everything? A handkerchief? Water? Lagmite ore? And, and..."
+  },
+  "116": {
+    "text": "Will you be able to sleep on your own without getting lonely?"
+  },
+  "117": {
+    "text": "Wow, I'm getting the full mom treatment here!"
+  },
+  "118": {
+    "text": "Uh, you two took good care of me as well. Thanks for the great breakfast, especially, Remmy."
+  },
+  "119": {
+    "text": "As for Rammy... Rammy... R-Rammy..."
+  },
+  "120": {
+    "text": "A-Anyway, thanks!"
+  },
+  "121": {
+    "text": "Sister, Sister. Our guest didn't even bother to come up with something nice to say."
+  },
+  "122": {
+    "text": "Rem, Rem. Our guest doesn't appear clever enough to come up with something nice to say."
+  },
+  "123": {
+    "text": "I don't think that's entirely my fault!"
+  },
+  "124": {
+    "text": "But I'm sure I was a lot of trouble while I was out cold. Thanks. Really."
+  },
+  "125": {
+    "text": "Please, sir. I only did my job."
+  },
+  "126": {
+    "text": "No thanks necessary, sir. My biggest headache is about to go away."
+  },
+  "127": {
+    "text": "Was I really that much of a nuisance?!"
+  },
+  "128": {
+    "text": "Subaru."
+  },
+  "129": {
+    "text": "You helped me get my insignia back, and I got you hurt badly. I've put you through so much..."
+  },
+  "130": {
+    "text": "You didn't put me through anything. It was my choice."
+  },
+  "131": {
+    "text": "...You're a funny one."
+  },
+  "132": {
+    "text": "Let me say it properly this time. Thank you, Subaru."
+  },
+  "133": {
+    "text": "If you're ever in trouble, you can always count on me."
+  },
+  "134": {
+    "text": "Yeah! When I need help, I'll ask! I'll be back on a white horse to sweep you away before too long, Emilia-tan!"
+  },
+  "135": {
+    "text": "—In the Dragon Carriage — Morning"
+  },
+  "136": {
+    "text": "All right..."
+  },
+  "137": {
+    "text": "There's still a while to go before we reach the capital. Time to sort out what I know."
+  },
+  "138": {
+    "text": "Last time, someone killed me. That means there's going to be an attack on the fifth day."
+  },
+  "139": {
+    "text": "If I just leave, Emilia's still going to be in danger."
+  },
+  "140": {
+    "text": "What's my best shot at saving Emilia-tan...?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ton, Chin, and Kan",
+        "quote": "Right, Ton, Chin, and Kan from back then."
+      },
+      {
+        "i": 1,
+        "subject": "Reinhard",
+        "quote": "Right! Reinhard!"
+      }
+    ]
+  },
+  "141": {
+    "text": "No, no, that's not it. The guy who saved me from Ton, Chin and Kan. Reinhard!"
+  },
+  "142": {
+    "text": "That's what best friends are for. Driver, step on it! We're headed to the capital!"
+  },
+  "143": {
+    "text": "I've got Reinhard to turn to when I'm in a jam!"
+  },
+  "144": {
+    "text": "...Yaaawn..."
+  },
+  "145": {
+    "text": "—The first two loops turned out differently. To find out why, Subaru takes a job at the manor again."
+  },
+  "146": {
+    "text": "—Roswaal Manor, Dressing Room — Morning"
+  },
+  "147": {
+    "text": "(I want to find the attacker. But I can't ignore how different the first and second loops were.)"
+  },
+  "148": {
+    "text": "(Same route, same ending. That's how time loops work. Why isn't it happening?)"
+  },
+  "149": {
+    "text": "(I thought about gathering information as a guest, but this problem is too serious to ignore.)"
+  },
+  "150": {
+    "text": "(I'll work here again, watch what's happening, and find out all I can about the attacker!)"
+  },
+  "151": {
+    "text": "Gotta look the part first! Better get changed!"
+  },
+  "152": {
+    "text": "Though I don't see a butler's uniform that fits me. Uh, in that case..."
+  },
+  "153": {
+    "text": "I suppose we'll have to alter one. Rem, see to it later."
+  },
+  "154": {
+    "text": "Of course, Sister."
+  },
+  "155": {
+    "text": "Um, what should I do in the meantime...?"
+  },
+  "156": {
+    "text": "...You're going to help me with my work. Follow me."
+  },
+  "157": {
+    "text": "Yes, ma'am! Understood!"
+  },
+  "158": {
+    "text": "—Roswaal Manor, Kitchen — Day"
+  },
+  "159": {
+    "text": "Hold the knife still, turn the potato... Hold the knife still, turn the potato... Hold the knife still..."
+  },
+  "160": {
+    "text": "Okay, I think I've got this— Owww!"
+  },
+  "161": {
+    "text": "You've grasped the idea, and yet you still manage to be hopelessly clumsy."
+  },
+  "162": {
+    "text": "Ugh... Another potato wasted..."
+  },
+  "163": {
+    "text": "What's up, Remmy? Wait, is my hair really that bad?"
+  },
+  "164": {
+    "text": "—No. It isn't anything to get concerned about."
+  },
+  "165": {
+    "text": "More importantly, what is \"Remmy\"?"
+  },
+  "166": {
+    "text": "A pet name, a pet name. We're going to work together from now on. Might as well get along, right?"
+  },
+  "167": {
+    "text": "—You didn't like it?"
+  },
+  "168": {
+    "text": "—No. As long as Master Roswaal and Lady Emilia aren't present, you may call me what you like, Subaru."
+  },
+  "169": {
+    "text": "It's no good in front of them?"
+  },
+  "170": {
+    "text": "If the servants act too familiar, it might look as though we don't take our work seriously."
+  },
+  "171": {
+    "text": "Okay, how about I save Remmy for when we're alone together?"
+  },
+  "172": {
+    "text": "That makes me uncomfortable. Please refrain from using pet names after all."
+  },
+  "173": {
+    "text": "I-I was joking!"
+  },
+  "174": {
+    "text": "Barusu, hand me the salt."
+  },
+  "175": {
+    "text": "Subaru reaches toward two jars on the shelf, his hand wavering between them."
+  },
+  "176": {
+    "text": "Oh, um... This jar, right?"
+  },
+  "177": {
+    "text": "—That's sugar. Don't tell me you can't read the labels."
+  },
+  "178": {
+    "text": "That's the truth. I can manage the easy stuff, at least."
+  },
+  "179": {
+    "text": "I see... That's going to get in the way of your work."
+  },
+  "180": {
+    "text": "I'll teach you. Wait in your room tonight."
+  },
+  "181": {
+    "text": "Sister—"
+  },
+  "182": {
+    "text": "Surely a servant of Master Roswaal should know how to read and write?"
+  },
+  "183": {
+    "text": "Thanks, big sis! I'm counting on you!"
+  },
+  "184": {
+    "text": "—Subaru's Room — Night"
+  },
+  "185": {
+    "text": "Copy the letters from here to here a thousand times each."
+  },
+  "186": {
+    "text": "Wait, are you trying to run a boot camp?!"
+  },
+  "187": {
+    "text": "Tell me when you're done. I'll be asleep until then."
+  },
+  "188": {
+    "text": "Why'd you go to the trouble of coming over to teach me, then?!"
+  },
+  "189": {
+    "text": "Zzz... Mm..."
+  },
+  "190": {
+    "text": "How do you fall asleep that fast?!"
+  },
+  "191": {
+    "text": "Copying complete!"
+  },
+  "192": {
+    "text": "Look, Ram! The fruits of my labor! I did decide to cut the number of copies by ninety percent, but—"
+  },
+  "193": {
+    "text": "Wait, she's gone?!"
+  },
+  "194": {
+    "text": "Ugh, at least tell me if you're calling it a night— Huh?"
+  },
+  "195": {
+    "text": "She left a note... I can read it. Uh, it says..."
+  },
+  "196": {
+    "text": "\"Got bored.\"",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Thank Ram",
+        "quote": "Thanks for all your hard work, Sister! I humbly ask for your continued guidance and instruction!"
+      },
+      {
+        "i": 1,
+        "subject": "Celebrate",
+        "quote": "Heh heh! How do you like that? I can read it, damn it!"
+      }
+    ]
+  },
+  "197": {
+    "text": "What does that even mean?!"
+  },
+  "198": {
+    "text": "Ah... All of a sudden I'm exhausted..."
+  },
+  "199": {
+    "text": "What am I even doing? Did I make the right choice?"
+  },
+  "200": {
+    "text": "Technically, it didn't go like the first or the second time. Maybe a little closer to the second."
+  },
+  "201": {
+    "text": "...Damn it, thinking about it isn't getting me anywhere."
+  },
+  "202": {
+    "text": "—I've got another early morning. Might as well get some sleep..."
+  },
+  "203": {
+    "text": "How's some lazy little test like that supposed to tell you what I've learned?!"
+  },
+  "204": {
+    "text": "You're being so humble that it's unsettling, I suppose. I've only thrown you out once, in fact."
+  },
+  "205": {
+    "text": "He is the lord of the domain. Maybe someone's got a grudge against him."
+  },
+  "37966": {
+    "text": "..."
+  },
+  "28377": {
+    "text": "...?"
+  },
+  "63249": {
+    "text": "...Sigh..."
+  },
+  "83554": {
+    "text": "...!"
+  },
+  "78575": {
+    "text": "——"
+  },
+  "61260": {
+    "text": "——"
+  },
+  "75421": {
+    "text": "——"
+  },
+  "17448": {
+    "text": "..."
+  }
+}

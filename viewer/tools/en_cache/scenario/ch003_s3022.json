@@ -1,0 +1,335 @@
+{
+  "1": {
+    "text": "Subaru keeps an eye on the Cell Boss. The days pass, and he reaches day seven, the day he died last time."
+  },
+  "2": {
+    "text": "—Gilmore Prison Visiting Room, Day"
+  },
+  "3": {
+    "text": "That uniform suits you. Finally found a place to call home, have you?"
+  },
+  "4": {
+    "text": "I'm not really in a laughing mood, so can I skip the comeback?"
+  },
+  "5": {
+    "text": "...Still, I am kinda surprised. Didn't think you'd come visit me, Ram."
+  },
+  "6": {
+    "text": "(This didn't happen last time... Did something change?)"
+  },
+  "7": {
+    "text": "Rem told me you insist you were framed every time she visits. I was curious, that's all."
+  },
+  "8": {
+    "text": "Besides, Rem is with Lady Emilia right now and can't get away."
+  },
+  "9": {
+    "text": "Did something happen to Emilia?!"
+  },
+  "10": {
+    "text": "Don't be stupid. If anything had happened to Lady Emilia, I wouldn't be here."
+  },
+  "11": {
+    "text": "Yeah, I mean, that's fair..."
+  },
+  "12": {
+    "text": "There has been some suspicious activity in the capital, though."
+  },
+  "13": {
+    "text": "Suspicious... Ricardo's group said Anastasia mentioned something like that too."
+  },
+  "14": {
+    "text": "That's part of why the new investigation into your case hasn't gone anywhere, Barusu."
+  },
+  "15": {
+    "text": "I see... Nothing definite, but you're all on alert..."
+  },
+  "16": {
+    "text": "It feels as if we're a step behind. Have you noticed anything yourself, Barusu?"
+  },
+  "17": {
+    "text": "(She picked up on my SOS and came to see if I knew anything? That's Sister for you.)"
+  },
+  "18": {
+    "text": "(But...)"
+  },
+  "19": {
+    "text": "I think something's off too. I just don't know what."
+  },
+  "20": {
+    "text": "You're slow.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Hold back sarcasm",
+        "quote": "I'm biting my tongue so I don't tell you you're just as clueless as I am...!"
+      },
+      {
+        "i": 1,
+        "subject": "Get discouraged",
+        "quote": "What do you want from me...? I'm still trying to get used to being in prison. It's a lot."
+      }
+    ]
+  },
+  "21": {
+    "text": "You said it out loud. That's hardly holding back."
+  },
+  "22": {
+    "text": "Hah!"
+  },
+  "23": {
+    "text": "Well, never mind. I already knew better than to expect anything from you, Barusu."
+  },
+  "24": {
+    "text": "As I said, it'll be a while before we can get you out of here, Barusu. Prepare yourself."
+  },
+  "25": {
+    "text": "Okay... Anyway, thanks for coming."
+  },
+  "26": {
+    "text": "And about the treats Rem baked for you—"
+  },
+  "27": {
+    "text": "Oh, she made some today too?! She really didn't have to..."
+  },
+  "28": {
+    "text": "I got hungry and ate them on the way. There's nothing left for you, Barusu."
+  },
+  "29": {
+    "text": "What are you, an oni?! Oh, right. You are!"
+  },
+  "30": {
+    "text": "Apart from Ram's visit, nothing has changed, and Subaru has no leads. All he can do is try to survive."
+  },
+  "31": {
+    "text": "—Subaru's Cell, Night"
+  },
+  "32": {
+    "text": "(Seventh night... Last time, this is when they put me in solitary and killed me...)"
+  },
+  "33": {
+    "text": "(I still don't know why I was killed, or who did it...)"
+  },
+  "34": {
+    "text": "Calm down... The old guy's right here, and there are prisoners in the next cell."
+  },
+  "35": {
+    "text": "The killer can't make a move with everyone watching..."
+  },
+  "36": {
+    "text": "As long as I keep quiet in the corner and stay out of solitary..."
+  },
+  "37": {
+    "text": "Is that a guard doing his rounds? Crap, he caught me looking..."
+  },
+  "38": {
+    "text": "What's the matter, Prisoner No. 459? Curled up in the corner with a stomachache?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Act cheerful",
+        "quote": "Nope, I'm fine! Never felt better! Yep, fit as a fiddle!"
+      },
+      {
+        "i": 1,
+        "subject": "Keep it casual",
+        "quote": "Huh? Oh, no, I'm fine."
+      }
+    ]
+  },
+  "39": {
+    "text": "You're putting on one hell of a brave face. Come here. I'll take a look."
+  },
+  "40": {
+    "text": "Is that so? Come here. I'll see for myself."
+  },
+  "41": {
+    "text": "Huh...?"
+  },
+  "42": {
+    "text": "Move it!"
+  },
+  "43": {
+    "text": "O-Okay, okay! I'm coming!"
+  },
+  "44": {
+    "text": "(What's gotten into him? Damn it, I can't go against him, but...)"
+  },
+  "45": {
+    "text": "...Can't sleep? You look awful."
+  },
+  "46": {
+    "text": "I was born looking like this... A-Are we done?"
+  },
+  "47": {
+    "text": "No. Can't sleep with No. 231 in the cell, can you? I'll get you a private room."
+  },
+  "48": {
+    "text": "What?! W-Wait a second! Y-You mean..."
+  },
+  "49": {
+    "text": "No need to be shy! Out you go."
+  },
+  "50": {
+    "text": "N-No, wait! Come on, just let it slide!"
+  },
+  "51": {
+    "text": "Let what slide? I'm offering to take you to a nice, comfy room."
+  },
+  "52": {
+    "text": "H-Hey, you could help me instead of just watching!"
+  },
+  "53": {
+    "text": "Ha ha ha! He knows his place. He doesn't get in the way of what we do."
+  },
+  "54": {
+    "text": "You got unlucky. Accept it."
+  },
+  "55": {
+    "text": "Wh—!"
+  },
+  "56": {
+    "text": "Sometimes the prisoners need an example. And we guards need a little fun. You get what I'm saying, yeah?"
+  },
+  "57": {
+    "text": "Y-You bastards...!"
+  },
+  "58": {
+    "text": "Out, now! Or want me to put you down and carry you there?"
+  },
+  "59": {
+    "text": "—Gilmore Prison Solitary Confinement, Night"
+  },
+  "60": {
+    "text": "Damn it! How did this happen again?!"
+  },
+  "61": {
+    "text": "Did I do something? No... He made up an excuse to throw me in solitary!"
+  },
+  "62": {
+    "text": "All that talk about making an example of me was a lie. This was planned!"
+  },
+  "63": {
+    "text": "I'm in solitary again. If this goes on, I'm gonna...!"
+  },
+  "64": {
+    "text": "Locked up in a place like this, I'm a rat in a trap!"
+  },
+  "65": {
+    "text": "There has to be something. Some way to turn this around...!"
+  },
+  "66": {
+    "text": "Y-You're the one from before..."
+  },
+  "67": {
+    "text": "Agh?! G-Gaaaaagh...!"
+  },
+  "68": {
+    "text": "This is bad...! I'll be paralyzed in a second, and then, all over again...!"
+  },
+  "69": {
+    "text": "Before the collar could paralyze him, Subaru seized the iron bars in the window of his cell."
+  },
+  "70": {
+    "text": "He remembered hearing that metal could carry current away from the body in a lightning strike."
+  },
+  "71": {
+    "text": "Something he'd picked up from a kids' educational show had come in handy. He had no time to be glad of it."
+  },
+  "72": {
+    "text": "A-Aaaah! Gaaagh! Aaaah!"
+  },
+  "73": {
+    "text": "(It hurts! Please, let it end...! Don't think. Don't think about anything...!)"
+  },
+  "74": {
+    "text": "He could smell burning all over. He had no idea what that meant he looked like now."
+  },
+  "75": {
+    "text": "He shut out every thought, gritting his teeth and holding on."
+  },
+  "76": {
+    "text": "(It hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts!)"
+  },
+  "77": {
+    "text": "Aaaah! Aaah! B-Bleurgh!"
+  },
+  "78": {
+    "text": "Tch! Don't make a mess!"
+  },
+  "79": {
+    "text": "Damn you, making work for me. I've got things to do tonight. Don't make me wait."
+  },
+  "80": {
+    "text": "Ah...! Y-You... It's you...!"
+  },
+  "81": {
+    "text": "Heh. I don't know how you took that, but you can barely move now, can you?"
+  },
+  "82": {
+    "text": "Hah... Are you... gonna kill me with that knife...?"
+  },
+  "83": {
+    "text": "Yep. You held out all that time, and here we are anyway. All that effort for nothing."
+  },
+  "84": {
+    "text": "W-What did I ever do to you...?!"
+  },
+  "85": {
+    "text": "You went and said too much, and now I've got extra work."
+  },
+  "86": {
+    "text": "You... You can't—"
+  },
+  "87": {
+    "text": "Subaru forced his battered body into one last attempt to fight back."
+  },
+  "88": {
+    "text": "He charged with everything he had. The guard barely moved. Then heat bloomed in his numb belly."
+  },
+  "89": {
+    "text": "Gah...!"
+  },
+  "90": {
+    "text": "I'd rather take my time with you, but I'm busy tonight. I'll put you out of your misery quick."
+  },
+  "91": {
+    "text": "(Ah... No, no, no... I don't wanna die. I don't wanna die. I don't wanna die. I don't wanna die.)"
+  },
+  "92": {
+    "text": "Don't cry. You're burned black. You weren't going to make it anyway. Killing you quickly is a kindness."
+  },
+  "93": {
+    "text": "Gaaah!"
+  },
+  "94": {
+    "text": "I'm kind, aren't I?"
+  },
+  "95": {
+    "text": "A-Ah...!"
+  },
+  "96": {
+    "text": "The knife pierced Subaru's heart. He lay still, covered in blood and vomit."
+  },
+  "97": {
+    "text": "Say it. Say I'm kind."
+  },
+  "98": {
+    "text": "I assumed... No, I was certain you had a criminal record, Barusu."
+  },
+  "99": {
+    "text": "Me? What part of me isn't goodness through and through?!"
+  },
+  "38114": {
+    "text": "—!"
+  },
+  "31446": {
+    "text": "——"
+  },
+  "74534": {
+    "text": "—!"
+  },
+  "30225": {
+    "text": "—Ah."
+  }
+}

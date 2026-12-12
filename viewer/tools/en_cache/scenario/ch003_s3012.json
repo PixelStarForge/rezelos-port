@@ -1,0 +1,404 @@
+{
+  "1": {
+    "text": "Subaru and Otto reunite with Ricardo, Tivey, and Hetaro and vow to endure prison. But..."
+  },
+  "2": {
+    "text": "—Gilmore Prison Visiting Room, Day"
+  },
+  "3": {
+    "text": "Subaru!"
+  },
+  "4": {
+    "text": "Subaru!"
+  },
+  "5": {
+    "text": "Emilia-tan, Rem! You both came!"
+  },
+  "6": {
+    "text": "Of course we did. I was so, so surprised when I heard you'd been arrested out of nowhere."
+  },
+  "7": {
+    "text": "I don't care what anyone says. I know you'd never do something like this!"
+  },
+  "8": {
+    "text": "Th-Thanks, Emilia-tan...! Sniff... Nobody else believes me."
+  },
+  "9": {
+    "text": "A thousand judges could find me guilty, and just hearing you say that would save me, Emilia-tan!"
+  },
+  "10": {
+    "text": "That's no good. We have to make sure everybody knows you're innocent!"
+  },
+  "11": {
+    "text": "On the way here, I handed out flyers saying, \"Look what a good boy Subaru is.\""
+  },
+  "12": {
+    "text": "F-Flyers...?"
+  },
+  "13": {
+    "text": "Here. I did a really good job drawing it, didn't I?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Mumble a reply",
+        "quote": "Y-Yeah..."
+      },
+      {
+        "i": 1,
+        "subject": "Fake a compliment",
+        "quote": "Y-Yeah, you nailed it! You got my eyes just right!"
+      }
+    ]
+  },
+  "14": {
+    "text": "You handed these out...?"
+  },
+  "15": {
+    "text": "Subaru, Rem will wait for you for ten years! Twenty, even!"
+  },
+  "16": {
+    "text": "Come on, Rem! You're supposed to believe I'm innocent too!"
+  },
+  "17": {
+    "text": "Of course! Rem will always believe in you, Subaru!"
+  },
+  "18": {
+    "text": "Are we even having the same conversation?!"
+  },
+  "19": {
+    "text": "Oh! And I baked some treats for you. Please have some if you like!"
+  },
+  "20": {
+    "text": "Oh, seriously?! Prison food is just as bland as you'd think. I'll gladly take them."
+  },
+  "21": {
+    "text": "...Hey, Subaru. Is there anything else you're having trouble with?"
+  },
+  "22": {
+    "text": "Roswaal and Ram are looking into the case, but I think it's going to take a little longer."
+  },
+  "23": {
+    "text": "I thought bringing you something might at least cheer you up a little..."
+  },
+  "24": {
+    "text": "Emilia-tan... Just knowing you care has filled my heart to bursting...!"
+  },
+  "25": {
+    "text": "Enough of that. Is there anything you want? Something you'd like to do when you get out?"
+  },
+  "26": {
+    "text": "Shot down! Well, they only just locked me up. I still don't know my way around."
+  },
+  "27": {
+    "text": "I might want some extra soap, before mushrooms start growing out of my ears..."
+  },
+  "28": {
+    "text": "Then again, if I'm the only guy with nice soap, who knows what creeps I'll attract?"
+  },
+  "29": {
+    "text": "If I had to pick one thing, I'd like to go somewhere with a ton of space when I get out."
+  },
+  "30": {
+    "text": "A lot of space?"
+  },
+  "31": {
+    "text": "Yeah... The cell's dark and cramped. I wanna be out in the open and feel the sun all over, you know?"
+  },
+  "32": {
+    "text": "Once you're safely out of here, Subaru, perhaps we could all take a trip somewhere."
+  },
+  "33": {
+    "text": "That sounds nice. I'll look for a good place."
+  },
+  "34": {
+    "text": "Yeah! With a release-day vacation to look forward to, Prisoner Natsuki Subaru is ready to serve another day!"
+  },
+  "35": {
+    "text": "Take care of yourself, okay? We're doing everything we can to get you out soon!"
+  },
+  "36": {
+    "text": "You got it!"
+  },
+  "37": {
+    "text": "Subaru waits for Emilia and the others to free him. They struggle to prove his innocence, and the days slip by..."
+  },
+  "38": {
+    "text": "—Gilmore Prison Visiting Room, Day"
+  },
+  "39": {
+    "text": "Day four, huh...? You come every day and bring me stuff, too. Thanks, Rem."
+  },
+  "40": {
+    "text": "Oh, please. It's the least Rem can do."
+  },
+  "41": {
+    "text": "Speaking of your release-day trip, how about the place on this postcard?"
+  },
+  "42": {
+    "text": "The postcard Rem holds out shows blue skies and a white sandy beach."
+  },
+  "43": {
+    "text": "Whoa! Is that the ocean?!"
+  },
+  "44": {
+    "text": "The ocean? No, this is a cove near the Great Waterfall. It's a quiet spot with no mabeasts."
+  },
+  "45": {
+    "text": "R-Right, of course. Water at the edge of the world. Got it."
+  },
+  "46": {
+    "text": "Nice spot, though. Looks like it'd be fun to swim there."
+  },
+  "47": {
+    "text": "Yes! I'm sure we'll have a wonderful time. Rem's looking forward to it already!"
+  },
+  "48": {
+    "text": "Oh, there's the roll-call bell..."
+  },
+  "49": {
+    "text": "Subaru... Please don't push yourself too hard."
+  },
+  "50": {
+    "text": "Yeah, I know... If I wreck myself in here, there goes our trip."
+  },
+  "51": {
+    "text": "—Gilmore Prison Yard, Day"
+  },
+  "52": {
+    "text": "Day five...! Hah, hah, hah...!"
+  },
+  "53": {
+    "text": "Prisoner No. 459! Don't stop painting! You miss a single spot and I'll make you sorry!"
+  },
+  "54": {
+    "text": "Damn it...!"
+  },
+  "55": {
+    "text": "—Gilmore Prison Dining Hall, Night"
+  },
+  "56": {
+    "text": "Day six...!"
+  },
+  "57": {
+    "text": "Ohhh, I see... You had that many children? Congratulations..."
+  },
+  "58": {
+    "text": "Squeak!"
+  },
+  "59": {
+    "text": "...Looks like that lad's losing it. He's been talking to that rat all this time."
+  },
+  "60": {
+    "text": "Poor guy..."
+  },
+  "61": {
+    "text": "It's taking us an awfully long time to get out too, same as you lads."
+  },
+  "62": {
+    "text": "When the young miss visited, she said something rather fishy was going on, yes, yes."
+  },
+  "63": {
+    "text": "So we might've been dragged into the same kind of mess as you two, eh?"
+  },
+  "64": {
+    "text": "If it weren't for this collar, I'd just bust my way out."
+  },
+  "65": {
+    "text": "Are these collars really that much trouble?"
+  },
+  "66": {
+    "text": "What, lad? First time you've had to deal with one?"
+  },
+  "67": {
+    "text": "If you disobey them, it zaps you until you can't move."
+  },
+  "68": {
+    "text": "Damn. I thought it was just a regular collar."
+  },
+  "69": {
+    "text": "They can turn the shock up and electrocute you, depending on who you are. Yes, they can."
+  },
+  "70": {
+    "text": "A shock strong enough to put me down would probably kill you, lad."
+  },
+  "71": {
+    "text": "Oh, that sounds just great!"
+  },
+  "72": {
+    "text": "Ha ha ha! That really happens? How surprising..."
+  },
+  "73": {
+    "text": "Squeak, squeak!"
+  },
+  "74": {
+    "text": "...He really does have it rough."
+  },
+  "75": {
+    "text": "—Subaru's Cell, Night"
+  },
+  "76": {
+    "text": "Day seven... I'm still stuck in here..."
+  },
+  "77": {
+    "text": "Damn it... I'm innocent... I didn't kill anybody...!"
+  },
+  "78": {
+    "text": "Why the hell am I supposed to rot in here, then?!"
+  },
+  "79": {
+    "text": "I'm innocent!"
+  },
+  "80": {
+    "text": "Be quiet. You're making a fool of yourself."
+  },
+  "81": {
+    "text": "Making a fool of myself...? All I'm saying is I didn't do the thing they locked me up for!"
+  },
+  "82": {
+    "text": "I don't care. You're in here. That's all that matters to me. You're here to pay for your crimes."
+  },
+  "83": {
+    "text": "I'm telling you, I don't know a damn thing about the crime I'm supposed to pay for!"
+  },
+  "84": {
+    "text": "Think that excuse works in here? You answer to me and the guards. Follow the rules and shut up."
+  },
+  "85": {
+    "text": "...What if I say no?"
+  },
+  "86": {
+    "text": "Then I'll shut you up by force."
+  },
+  "87": {
+    "text": "Guh...!"
+  },
+  "88": {
+    "text": "Oh, you asked for it...! You don't get to beat on me for free today!"
+  },
+  "89": {
+    "text": "Hard to take you seriously with your knees shaking like that."
+  },
+  "90": {
+    "text": "Damn you, you bastard...!"
+  },
+  "91": {
+    "text": "What's all this racket?! Shut it, both of you!"
+  },
+  "92": {
+    "text": "Urgh!"
+  },
+  "93": {
+    "text": "The guard worked a small device. A jolt shot through the collar they'd put on Subaru when he arrived."
+  },
+  "94": {
+    "text": "A-a-aagh...!"
+  },
+  "95": {
+    "text": "Th-That's what Ricardo and the others were talking about...!"
+  },
+  "96": {
+    "text": "Prisoner No. 459, can't you get along with No. 231?"
+  },
+  "97": {
+    "text": "I'm sick of hearing you shout about being innocent. I know a cell that'll suit you perfectly. I'll show you myself."
+  },
+  "98": {
+    "text": "H-Huh...?"
+  },
+  "99": {
+    "text": "When his hopes of release fade, Subaru fights the Cell Boss and winds up in solitary."
+  },
+  "100": {
+    "text": "—Gilmore Prison Solitary Confinement, Night"
+  },
+  "101": {
+    "text": "What is this place...? It's damp and smells like piss..."
+  },
+  "102": {
+    "text": "It's cold, too. This place is so small I can't even stretch out to sleep."
+  },
+  "103": {
+    "text": "You need to piss, use that bucket."
+  },
+  "104": {
+    "text": "Your meals come through here. If you're asleep at mealtime, you'll be eating off the floor."
+  },
+  "105": {
+    "text": "Then again, you won't be sleeping well in here! Ha ha ha ha!"
+  },
+  "106": {
+    "text": "...So this is solitary. One day cooped up in here and I'd go out of my mind..."
+  },
+  "107": {
+    "text": "At least there's a window. For all the good it does with those iron bars..."
+  },
+  "108": {
+    "text": "Damn it...! Why is this happening?! What the hell did I do?!"
+  },
+  "109": {
+    "text": "Emilia... Damn it, I'm pathetic!"
+  },
+  "110": {
+    "text": "Subaru had been trying to sleep for hours when a distant noise made him open his eyes."
+  },
+  "111": {
+    "text": "What was that...? I could've sworn I heard someone screaming..."
+  },
+  "112": {
+    "text": "Did I just imagine it?"
+  },
+  "113": {
+    "text": "G-Guh! Aaargh...! What... out of nowhere...!"
+  },
+  "114": {
+    "text": "I... was keeping... quiet...!"
+  },
+  "115": {
+    "text": "Aaaagh! Aaah, ah! Urgh, aaaaah!"
+  },
+  "116": {
+    "text": "The sudden shock was far worse than before. His insides convulsed. His blood burned as he writhed."
+  },
+  "117": {
+    "text": "(Something smells burned...)"
+  },
+  "118": {
+    "text": "(It's me... My body's burn... Hey... Why...?)"
+  },
+  "119": {
+    "text": "(Someone's there...? Are they... watching... me...?)"
+  },
+  "120": {
+    "text": "H-Hel...p..."
+  },
+  "121": {
+    "text": "The collar... It's brok... Why...?"
+  },
+  "122": {
+    "text": "Aaah... G-Gahhh...!"
+  },
+  "123": {
+    "text": "The nausea was too much. He threw up everything in his stomach."
+  },
+  "124": {
+    "text": "In that moment he understood. That person was watching him. Waiting for him to die."
+  },
+  "125": {
+    "text": "Before he could get angry, everything went dark. His eyes burned. They were open, but he couldn't see."
+  },
+  "126": {
+    "text": "His blood felt like it was boiling. His skin prickled. Pain, heat, burning all over. Please, please, just make it stop—"
+  },
+  "127": {
+    "text": "Before he went numb, the current stopped his heart. His last shred of awareness went with it."
+  },
+  "128": {
+    "text": "Those are your eyebrows, though..."
+  },
+  "26213": {
+    "text": "—Ah."
+  },
+  "15771": {
+    "text": "—!"
+  }
+}

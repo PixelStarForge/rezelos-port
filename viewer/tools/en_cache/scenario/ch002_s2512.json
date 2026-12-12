@@ -1,0 +1,218 @@
+{
+  "1": {
+    "text": "Ram returns to the manor with Subaru, unable to shake a feeling of dread."
+  },
+  "2": {
+    "text": "—Roswaal Manor Entrance, Evening"
+  },
+  "3": {
+    "text": "Hah... Hah...! S-So heavy...!"
+  },
+  "4": {
+    "text": "That's the weight of all the food you've wasted, Barusu. I hope it sinks in."
+  },
+  "5": {
+    "text": "I haven't wasted that much! The kitchen's just ahead... Come on, Subaru! Show some grit!"
+  },
+  "6": {
+    "text": "Welcome back, both of you."
+  },
+  "7": {
+    "text": "That voice—!"
+  },
+  "8": {
+    "text": "That's quite a load. It must've been hard carrying it all the way here."
+  },
+  "9": {
+    "text": "Emilia-tan! Oh, it was nothing! This much is a piece of cake!"
+  },
+  "10": {
+    "text": "As Subaru chatted with Emilia, Ram noticed someone watching him."
+  },
+  "11": {
+    "text": "Across the room, Rem's piercing gaze stayed on Subaru. Ram could see how deeply she doubted him."
+  },
+  "12": {
+    "text": "(Rem suspects Barusu. But the way I see it...)"
+  },
+  "13": {
+    "text": "I know I can get through to Rem..."
+  },
+  "14": {
+    "text": "(He said he'd put his faith in Rem. He didn't even try to prove his own innocence.)"
+  },
+  "15": {
+    "text": "(And he's only known her for a few days...)"
+  },
+  "16": {
+    "text": "(There's no telling what Rem might do if something pushes her.)"
+  },
+  "17": {
+    "text": "I doubt I'll be able to tend to Master Roswaal tonight..."
+  },
+  "18": {
+    "text": "Now that Subaru knows Rem suspects him, he needs a way out of this mess. He still has no leads."
+  },
+  "19": {
+    "text": "—Subaru's Room, Night"
+  },
+  "20": {
+    "text": "Ugh, I'm beat... Another day of work and I'm dead on my feet..."
+  },
+  "21": {
+    "text": "I want to dive straight into bed and pass out, but... I can't do that yet."
+  },
+  "22": {
+    "text": "Work has kept me so busy I haven't found a thing about the attacker."
+  },
+  "23": {
+    "text": "And I've still got the whole problem of Rem being suspicious of me..."
+  },
+  "24": {
+    "text": "What if I just told her about the attacker and hoped for the best?"
+  },
+  "25": {
+    "text": "But hearing that kind of thing from a guy she doesn't trust would only put her on guard..."
+  },
+  "26": {
+    "text": "I need some proof about the attacker first. Then maybe I can earn her trust."
+  },
+  "27": {
+    "text": "I can't just sit here going in circles! That does it—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Search the Manor",
+        "quote": "I should check the manor for anything suspicious again. Better to get moving than sit here."
+      },
+      {
+        "i": 1,
+        "subject": "Ask for Help",
+        "quote": "I'll ask someone for help. Maybe that'll open up a way forward."
+      }
+    ]
+  },
+  "28": {
+    "text": "...Wait. If I go snooping around, Rem might trust me even less."
+  },
+  "29": {
+    "text": "In that case..."
+  },
+  "30": {
+    "text": "...Beatrice is my only shot."
+  },
+  "31": {
+    "text": "If I'm asking Beatrice for help, I should find out what did me in last time, too..."
+  },
+  "32": {
+    "text": "Anyway, I can't sit on my hands. The attacker will be here tomorrow night."
+  },
+  "33": {
+    "text": "—Roswaal Manor, Forbidden Library, Night"
+  },
+  "34": {
+    "text": "Hey, Beako! I came to see you!"
+  },
+  "35": {
+    "text": "...Betty has no interest in seeing your face, I suppose."
+  },
+  "36": {
+    "text": "Come on, don't be like that. There's something I wanted to ask you."
+  },
+  "37": {
+    "text": "Something to ask me?"
+  },
+  "38": {
+    "text": "Is there magic that weakens someone, then kills them in their sleep... or something like that?"
+  },
+  "39": {
+    "text": "...If all you're asking is whether such a thing exists, yes, it does, I suppose."
+  },
+  "40": {
+    "text": "It really does..."
+  },
+  "41": {
+    "text": "It's closer to a curse than magic, I suppose. Curse users specialize in many spells like that."
+  },
+  "42": {
+    "text": "Curse users...?"
+  },
+  "43": {
+    "text": "Curses are an offshoot of magic and spirit arts, originating up north in Gusteko, I suppose."
+  },
+  "44": {
+    "text": "Most of them are hopeless at it, in fact. They can barely control their curses."
+  },
+  "45": {
+    "text": "If you want the same effect, there are easier ways than a curse, I suppose."
+  },
+  "46": {
+    "text": "What easier ways?"
+  },
+  "47": {
+    "text": "You've experienced one of them firsthand, in fact."
+  },
+  "48": {
+    "text": "Wait, you don't mean...!"
+  },
+  "49": {
+    "text": "Subaru recalled the first day, when Beatrice had made him feel as if his whole body was on fire."
+  },
+  "50": {
+    "text": "I could've died when you yanked all that mana out of me?!"
+  },
+  "51": {
+    "text": "Mana is life itself, in fact. Keep draining it by force, and the person can weaken until they die."
+  },
+  "52": {
+    "text": "You weren't the one who killed me, were you...?"
+  },
+  "53": {
+    "text": "Alas, Betty is very busy. Going to the trouble of killing you would be a waste of my time, in fact."
+  },
+  "54": {
+    "text": "Can anyone do that mana-slurpy thing?"
+  },
+  "55": {
+    "text": "That description is deeply offensive, I suppose."
+  },
+  "56": {
+    "text": "...At the manor, only Betty and dear Brother can manage it. Even Roswaal cannot, in fact."
+  },
+  "57": {
+    "text": "Huh. That's a rarer skill than I thought."
+  },
+  "58": {
+    "text": "By the way, can you tell if I'm cursed right now?"
+  },
+  "59": {
+    "text": "I sense no trace of a curse, I suppose."
+  },
+  "60": {
+    "text": "I see... Well, that's a relief. Thanks."
+  },
+  "61": {
+    "text": "If that's all you came for, get out now, in fact."
+  },
+  "62": {
+    "text": "Yeah, okay. You really helped me out."
+  },
+  "63": {
+    "text": "A curse user, huh...? I'll track you down before tomorrow night, one way or another."
+  },
+  "64": {
+    "text": "Given the circumstances, I've got to be careful about who I ask for help..."
+  },
+  "65": {
+    "text": "Someone who isn't likely to set Rem off. That leaves—"
+  },
+  "16392": {
+    "text": "—"
+  },
+  "55782": {
+    "text": "—"
+  },
+  "38373": {
+    "text": "—"
+  }
+}

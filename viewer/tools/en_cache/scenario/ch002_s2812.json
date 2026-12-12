@@ -1,0 +1,599 @@
+{
+  "1": {
+    "text": "—Subaru finishes his work in the fields and goes home. As if on cue, someone comes to visit."
+  },
+  "2": {
+    "text": "—Subaru's house, evening."
+  },
+  "3": {
+    "text": "Hm? Who's that? It's dark already. It can't be the kids..."
+  },
+  "4": {
+    "text": "Subaru?"
+  },
+  "5": {
+    "text": "Petra? Is that you?"
+  },
+  "6": {
+    "text": "What's up? You shouldn't be walking around this late."
+  },
+  "7": {
+    "text": "I brought you something. Mom made too much, so she said to give you some for dinner."
+  },
+  "8": {
+    "text": "Petra held out an assortment of dishes. Subaru's eyes lit up."
+  },
+  "9": {
+    "text": "Oh, that looks great! You're a lifesaver, Petra!"
+  },
+  "10": {
+    "text": "Are you about to eat?"
+  },
+  "11": {
+    "text": "Yeah, perfect timing. Want to join me? I've got a Natsuki Subaru special—"
+  },
+  "12": {
+    "text": "I just ate dinner, so no thanks."
+  },
+  "13": {
+    "text": "Oh, right. Of course."
+  },
+  "14": {
+    "text": "Mom will worry if I'm gone too long, so I'll get to the point."
+  },
+  "15": {
+    "text": "The point?"
+  },
+  "16": {
+    "text": "I've got a favor to ask. I know you're good at sewing."
+  },
+  "17": {
+    "text": "Did you know Sera's getting married soon?"
+  },
+  "18": {
+    "text": "Yeah, to Roberto. I only just heard today."
+  },
+  "19": {
+    "text": "Well, I asked Sera what she was going to wear..."
+  },
+  "20": {
+    "text": "She said she'd wear the village dress!"
+  },
+  "21": {
+    "text": "But the village has used that dress forever. It's all worn out..."
+  },
+  "22": {
+    "text": "A wedding's a really important day, isn't it?"
+  },
+  "23": {
+    "text": "I want Sera to wear a beautiful wedding dress!"
+  },
+  "24": {
+    "text": "But a new dress would be expensive, right? They were talking about that today."
+  },
+  "25": {
+    "text": "That's why I want to make the old village gown pretty again."
+  },
+  "26": {
+    "text": "It's too hard to do by myself, though. I was hoping you might help me."
+  },
+  "27": {
+    "text": "Can I ask you to do that?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Agree right away",
+        "quote": "I get it now. If there's anything I can do to help, count me in."
+      },
+      {
+        "i": 1,
+        "subject": "Think it over",
+        "quote": "Alter a wedding dress, huh...? That's a pretty big job."
+      }
+    ]
+  },
+  "28": {
+    "text": "Really?! Oh, good!"
+  },
+  "29": {
+    "text": "Okay. I'm working in the fields till noon tomorrow. Let's start after that."
+  },
+  "30": {
+    "text": "Okay! Thanks, Subaru!"
+  },
+  "31": {
+    "text": "—Subaru agrees to help Petra with Sera's dress. They begin planning around his work in the fields."
+  },
+  "32": {
+    "text": "—Subaru's house, day."
+  },
+  "33": {
+    "text": "Whew. Field work really is hard. Half a day and my legs and back are giving out."
+  },
+  "34": {
+    "text": "Good work today, Subaru. Um... are you okay?"
+  },
+  "35": {
+    "text": "Yeah, I don't have to run anywhere, so I'll live. Anyway, is this the wedding dress?"
+  },
+  "36": {
+    "text": "Petra had brought the gown passed down through generations of brides in Arlam Village."
+  },
+  "37": {
+    "text": "The seams were sound. The dress was plain, though, and had seen better days."
+  },
+  "38": {
+    "text": "Yeah. Don't tell anybody it's here, okay?"
+  },
+  "39": {
+    "text": "You snuck it out, didn't you...?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Tease Petra",
+        "quote": "Who knew you had such a mischievous side, Petra?"
+      },
+      {
+        "i": 1,
+        "subject": "Worry about it",
+        "quote": "Are you sure about this? It's the whole village's wedding dress, right?"
+      }
+    ]
+  },
+  "40": {
+    "text": "J-just for a bit. I'll put it right back."
+  },
+  "41": {
+    "text": "(This is starting to look like a major project. She's really put her heart into it.)"
+  },
+  "42": {
+    "text": "(I can't just alter the gown without asking, but I don't want to hurt Petra's feelings either.)"
+  },
+  "43": {
+    "text": "(Guess I'll find some way to get everybody on the same page!)"
+  },
+  "44": {
+    "text": "You said you wanted to redo it. Do you have a look in mind, Petra?"
+  },
+  "45": {
+    "text": "Um, like this, if we can..."
+  },
+  "46": {
+    "text": "Petra showed Subaru a sketch of how she wanted the dress to look."
+  },
+  "47": {
+    "text": "Oh, you drew it already. That's cute. You've got talent!"
+  },
+  "48": {
+    "text": "Hee hee hee... But can we do it?"
+  },
+  "49": {
+    "text": "It won't look exactly like your drawing, but I think we can get pretty close."
+  },
+  "50": {
+    "text": "Really?!"
+  },
+  "51": {
+    "text": "Yeah. We'll have to redo a few parts and add others, though. That means we'll need some new fabric."
+  },
+  "52": {
+    "text": "We won't get far with just the dress itself..."
+  },
+  "53": {
+    "text": "I guess it is hard, huh?"
+  },
+  "54": {
+    "text": "I thought we could put in lots of pleats with shiny lusilk."
+  },
+  "55": {
+    "text": "But no shops in the village sell lusilk..."
+  },
+  "56": {
+    "text": "What about the other towns?"
+  },
+  "57": {
+    "text": "No. I think we'd have to go all the way to the capital."
+  },
+  "58": {
+    "text": "The capital, huh? How far is that from here?"
+  },
+  "59": {
+    "text": "As they put their heads together over the problem, they heard voices outside."
+  },
+  "60": {
+    "text": "Hey! Come on, let's get going!"
+  },
+  "61": {
+    "text": "Don't be in such a hurry!"
+  },
+  "62": {
+    "text": "Hm? What's all the noise outside?"
+  },
+  "63": {
+    "text": "Oh! Mom said the traveling merchants were coming today!"
+  },
+  "64": {
+    "text": "Perfect timing! That's just what we needed!"
+  },
+  "65": {
+    "text": "Do you think they'd have anything as fancy as lusilk?"
+  },
+  "66": {
+    "text": "They might've got some in by chance. We've got nothing to lose. Let's go."
+  },
+  "67": {
+    "text": "Right."
+  },
+  "68": {
+    "text": "—Just as Subaru and Petra run into trouble sourcing fabric, the merchants arrive. The two head for the square."
+  },
+  "69": {
+    "text": "—Arlam Village square, day."
+  },
+  "70": {
+    "text": "Wow, food, household goods... There are merchants selling all kinds of things."
+  },
+  "71": {
+    "text": "Come and take a look! It's my first time in Arlam Village, so I'll give you a deal!"
+  },
+  "72": {
+    "text": "Oh!"
+  },
+  "73": {
+    "text": "Subaru, there's fabric over here!"
+  },
+  "74": {
+    "text": "So there is. Let's see..."
+  },
+  "75": {
+    "text": "Welcome! I've brought a good selection for you to look through."
+  },
+  "76": {
+    "text": "Subaru, look at this!"
+  },
+  "77": {
+    "text": "Oh, did you find something?"
+  },
+  "78": {
+    "text": "Yeah! It looks and feels like the dress. It's just what I pictured!"
+  },
+  "79": {
+    "text": "Yeah, that could work. We're off to a good start."
+  },
+  "80": {
+    "text": "Yeah, but..."
+  },
+  "81": {
+    "text": "Oh, crap. It costs that much?!"
+  },
+  "82": {
+    "text": "I knew it would be expensive, but I don't have anywhere near that much saved up."
+  },
+  "83": {
+    "text": "Still, if we use this..."
+  },
+  "84": {
+    "text": "(It'd wipe out my severance from Ram. Would it even cover it?)"
+  },
+  "85": {
+    "text": "(But if I blow everything I have on this, I could be in real trouble. In that case...)"
+  },
+  "86": {
+    "text": "Petra, leave this to me."
+  },
+  "87": {
+    "text": "Huh, but... are you sure, Subaru? What about—"
+  },
+  "88": {
+    "text": "I'll show you how a grown-up gets things done."
+  },
+  "89": {
+    "text": "Hey, any chance of a discount on this fabric?"
+  },
+  "90": {
+    "text": "What a nasty loo—er, fine eye you have, sir! How about this much?"
+  },
+  "91": {
+    "text": "They called me Subaru the Haggler back home. One good glare and... could you make that half?"
+  },
+  "92": {
+    "text": "What kind of haggling is that?!"
+  },
+  "93": {
+    "text": "If I sold lusilk this good for that price, the textile guild would ban me for life."
+  },
+  "94": {
+    "text": "How about thirty percent off, then?"
+  },
+  "95": {
+    "text": "Out of the question. I can't go any lower than the price I gave you!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Beg for it",
+        "quote": "Come on, there's gotta be something you can do. I'm begging you!"
+      },
+      {
+        "i": 1,
+        "subject": "Tell a sob story",
+        "quote": "My little sister's burning up with fever! She just wants to touch this fabric once in her life...!"
+      }
+    ]
+  },
+  "96": {
+    "text": "Praying won't help. I can't do it."
+  },
+  "97": {
+    "text": "I've saved a little money, too! Could you take this as well and maybe...?!"
+  },
+  "98": {
+    "text": "No. When I say I can't, I can't."
+  },
+  "99": {
+    "text": "Could we help you with your work, then?"
+  },
+  "100": {
+    "text": "That's it, Petra! I'll work my butt off!"
+  },
+  "101": {
+    "text": "I'll draw customers in with my smile. You'll be rolling in money!"
+  },
+  "102": {
+    "text": "With a glare like that, wouldn't you scare them away instead?!"
+  },
+  "103": {
+    "text": "Er, I can't do business like this. Could you two please move along?"
+  },
+  "104": {
+    "text": "Damn. He looks like a pushover, but he's stubborn."
+  },
+  "105": {
+    "text": "Subaru, it's okay..."
+  },
+  "106": {
+    "text": "Petra... but..."
+  },
+  "107": {
+    "text": "...It's okay."
+  },
+  "108": {
+    "text": "Let's pick something else. I knew we were aiming too high."
+  },
+  "109": {
+    "text": "I guess it's too much for us after all."
+  },
+  "110": {
+    "text": "Too much for us, huh..."
+  },
+  "111": {
+    "text": "Nope. I haven't played all my cards yet!"
+  },
+  "112": {
+    "text": "Subaru pulled a pouch full of gold coins from his coat and held it out to the merchant."
+  },
+  "113": {
+    "text": "Sell us the fabric. This ought to cover it, right?"
+  },
+  "114": {
+    "text": "What?! Ah... yes! That's enough! Thank you very much!"
+  },
+  "115": {
+    "text": "Subaru?!"
+  },
+  "116": {
+    "text": "We got the fabric in the end. Problem solved!"
+  },
+  "117": {
+    "text": "But it cost so much. You'll have nothing left, Subaru."
+  },
+  "118": {
+    "text": "Go on, let me do this for you. Think of it as investing in a future Paris Fashion Week designer!"
+  },
+  "119": {
+    "text": "Besides, I want to see Sera looking her best on her wedding day, too. We need this fabric for that!"
+  },
+  "120": {
+    "text": "Isn't that a good enough reason?"
+  },
+  "121": {
+    "text": "Well... yes, but..."
+  },
+  "122": {
+    "text": "At least use what I've saved, too."
+  },
+  "123": {
+    "text": "This is the part where a sophisticated lady lets a man have his moment, you know."
+  },
+  "124": {
+    "text": "We might still need something else. Hang on to it for now."
+  },
+  "125": {
+    "text": "Subaru... thank you."
+  },
+  "126": {
+    "text": "Don't worry about it. It's my money. I'll spend it how I want. That's all there is to it!"
+  },
+  "127": {
+    "text": "Er, sorry for overhearing, but is someone getting married?"
+  },
+  "128": {
+    "text": "Yeah. There's a wedding coming up soon."
+  },
+  "129": {
+    "text": "I see. So that's why you went that far..."
+  },
+  "130": {
+    "text": "My name is Otto Suwen. Is there anything else you need?"
+  },
+  "131": {
+    "text": "I'm grateful for your business. I'll give you a good price on whatever else you need."
+  },
+  "132": {
+    "text": "Oh, now you change your tune when you see some money? I'm flat broke after that last sale."
+  },
+  "133": {
+    "text": "Wait, though. There's still a wedding to get ready for. If he'll cut us a deal, I could introduce him to Milde."
+  },
+  "134": {
+    "text": "Okay, I'll get the real village chief. Wait here."
+  },
+  "135": {
+    "text": "—Arlam Village square, evening."
+  },
+  "136": {
+    "text": "Subaru brought Milde over. She and Otto struck a deal in no time."
+  },
+  "137": {
+    "text": "That's quite a favor you're doing us at that price."
+  },
+  "138": {
+    "text": "Everything was getting a bit worn out. I'd been meaning to replace it."
+  },
+  "139": {
+    "text": "No, no, I'm the one who should be thanking you!"
+  },
+  "140": {
+    "text": "I'll come back another day to go over the arrangements with you."
+  },
+  "141": {
+    "text": "I'll be counting on you."
+  },
+  "142": {
+    "text": "As Otto turned to leave, Milde reached out a hand."
+  },
+  "143": {
+    "text": "Eeeek?! H-hey, what are you doing?!"
+  },
+  "144": {
+    "text": "Ho ho. You've got a nice backside."
+  },
+  "145": {
+    "text": "Nobody's safe around you!"
+  },
+  "146": {
+    "text": "W-well, I'll be going, then—"
+  },
+  "147": {
+    "text": "Now, you two. Thanks for finding me such a decent merchant. It was a big help."
+  },
+  "148": {
+    "text": "That aside..."
+  },
+  "149": {
+    "text": "What's this about altering the wedding dress?"
+  },
+  "150": {
+    "text": "Th-that's..."
+  },
+  "151": {
+    "text": "Sera told you she was happy with it. If you ignore what she wants, whose wedding is it, anyway?"
+  },
+  "152": {
+    "text": "...I'm sorry."
+  },
+  "153": {
+    "text": "Um, I was going to talk to you about it properly before we started..."
+  },
+  "154": {
+    "text": "I should hope so."
+  },
+  "155": {
+    "text": "Go easy on Petra, will you? She's trying so hard because she wants Sera to have a beautiful dress."
+  },
+  "156": {
+    "text": "Sera said she was fine with the dress, but Roberto was worried about it."
+  },
+  "157": {
+    "text": "Petra does care what they think. She's not doing it just because she wants to."
+  },
+  "158": {
+    "text": "I'll see it through with her. Could you let her do it?"
+  },
+  "159": {
+    "text": "You'll see it through, will you?"
+  },
+  "160": {
+    "text": "Please, let me do it!"
+  },
+  "161": {
+    "text": "A wedding's a day she'll remember her whole life. I want it to be wonderful for her!"
+  },
+  "162": {
+    "text": "Have you decided how you'd alter it?"
+  },
+  "163": {
+    "text": "Um... something like this..."
+  },
+  "164": {
+    "text": "Petra showed Milde the same sketch of the finished gown she'd shown Subaru."
+  },
+  "165": {
+    "text": "Oh? That's quite elegant. Not bad at all."
+  },
+  "166": {
+    "text": "Right?! Petra's seriously talented!"
+  },
+  "167": {
+    "text": "She could end up a tailor whose name is known all over the capital!"
+  },
+  "168": {
+    "text": "Everyone, from nobles to townsfolk, will be wearing Petra's creations!"
+  },
+  "169": {
+    "text": "People could flock here from all over Lugunica just to see where she grew up!"
+  },
+  "170": {
+    "text": "S-Subaru, you're embarrassing me."
+  },
+  "171": {
+    "text": "Hmm. All right. I'll talk to Sera myself."
+  },
+  "172": {
+    "text": "Do it properly, though. No half measures."
+  },
+  "173": {
+    "text": "Oh...! Thank you so much!"
+  },
+  "174": {
+    "text": "You look a little less miserable now, too. Chin up, and give Petra a hand."
+  },
+  "175": {
+    "text": "Oh, y-yeah! Relax. You're in good hands with me!"
+  },
+  "176": {
+    "text": "I don't know what you mean. If she's sick, buy her medicine before you buy fabric!"
+  },
+  "177": {
+    "text": "That's why it's a secret. All right? You can't tell anyone."
+  },
+  "178": {
+    "text": "R-right..."
+  },
+  "179": {
+    "text": "You look like the type who can't keep a secret, so I'm a little worried..."
+  },
+  "180": {
+    "text": "Yeah, that's why I really want you to help me..."
+  },
+  "181": {
+    "text": "(Petra wants to do something special for Sera. I want to help her if I can. Besides...)"
+  },
+  "182": {
+    "text": "Please, Subaru!"
+  },
+  "183": {
+    "text": "Okay. If you want my help, you've got it."
+  },
+  "184": {
+    "text": "Really?! Thank you!"
+  },
+  "30178": {
+    "text": "—"
+  },
+  "59531": {
+    "text": "Er..."
+  },
+  "48778": {
+    "text": "Ah!"
+  }
+}

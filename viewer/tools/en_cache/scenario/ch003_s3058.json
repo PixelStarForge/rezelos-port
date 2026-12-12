@@ -1,0 +1,323 @@
+{
+  "1": {
+    "text": "—The Cell Boss is on board, but Subaru still needs more to pull off the escape. He racks his brain..."
+  },
+  "2": {
+    "text": "—Gilmore Prison visiting room, day."
+  },
+  "3": {
+    "text": "A breakout?"
+  },
+  "4": {
+    "text": "Yeah. Far as I can tell, it's the only way we'll live through this."
+  },
+  "5": {
+    "text": "A reasonable idea for a man who normally has none. Bold, though.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Give a wry smile",
+        "quote": "Sharp as ever. Would it kill you to just give me a compliment?"
+      },
+      {
+        "i": 1,
+        "subject": "Think it over",
+        "quote": "Well, we're out of other options. Still, hmm..."
+      }
+    ]
+  },
+  "6": {
+    "text": "Ha!"
+  },
+  "7": {
+    "text": "You're not your usual spirited self. Is something else on your mind?"
+  },
+  "8": {
+    "text": "It is a prison break. I was just wondering if there was anything more I could do..."
+  },
+  "9": {
+    "text": "(Last time, the guards spotted us right away...)"
+  },
+  "10": {
+    "text": "(Even if we get past the wall, anyone in a watchtower will have a clear view of us.)"
+  },
+  "11": {
+    "text": "(We can't stay out of sight. What if we give them something to look at, like with the radio exercises?)"
+  },
+  "12": {
+    "text": "But how the heck would we do that...?"
+  },
+  "13": {
+    "text": "There's nothing more annoying than listening to someone talk to himself."
+  },
+  "14": {
+    "text": "If you have no questions or requests for Ram, may I go?"
+  },
+  "15": {
+    "text": "Yeah, sorry for holding you up. Give Emilia-tan my best—huh?"
+  },
+  "16": {
+    "text": "Of course! Emilia-tan. In that case..."
+  },
+  "17": {
+    "text": "Perhaps it wouldn't be so bad if this were our last farewell, Barusu."
+  },
+  "18": {
+    "text": "W-wait, wait! My little gray cells just had a flash of inspiration!"
+  },
+  "19": {
+    "text": "I see. You strained yourself and managed to squeeze out an idea."
+  },
+  "20": {
+    "text": "You got it. Can I ask you a favor?"
+  },
+  "21": {
+    "text": "Fine. I'll ask her. Though I expect she'll agree without a second thought."
+  },
+  "22": {
+    "text": "I know I'm the one asking, but please make sure she doesn't overdo it."
+  },
+  "23": {
+    "text": "Of course. Ram will make that call, and she won't be lenient."
+  },
+  "24": {
+    "text": "Ha... I can't tell if that's reassuring or terrifying."
+  },
+  "25": {
+    "text": "—The group keeps preparing for the breakout as their radio exercises distract the guards."
+  },
+  "26": {
+    "text": "—Gilmore Prison exercise yard, day."
+  },
+  "27": {
+    "text": "Next, arms out in front. Open them wide and swing them in a circle."
+  },
+  "28": {
+    "text": "One, two, three, four..."
+  },
+  "29": {
+    "text": "Five, six, seven, eight..."
+  },
+  "30": {
+    "text": "What are those people doing...?"
+  },
+  "31": {
+    "text": "I-I couldn't say..."
+  },
+  "32": {
+    "text": "—Gilmore Prison mess hall, night."
+  },
+  "33": {
+    "text": "Do you have enough to eat, Tivey? You can have some of my bread."
+  },
+  "34": {
+    "text": "I'm fine, yes I am. You need to eat, too, Hetaro."
+  },
+  "35": {
+    "text": "Oh, right..."
+  },
+  "36": {
+    "text": "Good work, you two. How's it coming along?"
+  },
+  "37": {
+    "text": "Y-yes, I think we're making the copies faster than I thought we would."
+  },
+  "38": {
+    "text": "At this rate, we'll have a key for everyone on the day, yes we will."
+  },
+  "39": {
+    "text": "Sorry for sticking you with all the fiddly stuff. The digging, the keys, everything."
+  },
+  "40": {
+    "text": "Oh, no. The captain isn't really suited to delicate work like this."
+  },
+  "41": {
+    "text": "I think the captain's part comes once the breakout starts, yes it does."
+  },
+  "42": {
+    "text": "Hey, you only had to ask and I'd have helped you!"
+  },
+  "43": {
+    "text": "Oh, Captain. Good work today."
+  },
+  "44": {
+    "text": "For better or worse, Ricardo, you stand out. You're most useful keeping up the radio exercises."
+  },
+  "45": {
+    "text": "Ah, those. It's good to get moving, but they don't quite do it for me."
+  },
+  "46": {
+    "text": "Not much would at your level. Still, I'm counting on you."
+  },
+  "47": {
+    "text": "Is there anything else we can do right now?"
+  },
+  "48": {
+    "text": "Hmm... Not even Otto's rats could find the key to the collars..."
+  },
+  "49": {
+    "text": "(I can't prove it yet, but I think the collars have a weak spot. If we can use that...)"
+  },
+  "50": {
+    "text": "Well, there's one more thing..."
+  },
+  "51": {
+    "text": "Quite a performance, isn't it? One move, and the thrill of nearly escaping turns to despair..."
+  },
+  "52": {
+    "text": "A drawbridge..."
+  },
+  "53": {
+    "text": "Drawbridge? What's that about?"
+  },
+  "54": {
+    "text": "Oh, right. I left out something important. This prison is smack in the middle of a lake."
+  },
+  "55": {
+    "text": "Say what?!"
+  },
+  "56": {
+    "text": "You can't just drop something that shocking into the conversation!"
+  },
+  "57": {
+    "text": "N-now that I think of it, they were awfully careful about keeping us blindfolded on the way here..."
+  },
+  "58": {
+    "text": "So we've gotta figure out how to get across the lake?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "We can cross",
+        "quote": "We've got a way across. There's a bridge we can use."
+      },
+      {
+        "i": 1,
+        "subject": "Another issue",
+        "quote": "There's a bridge, so getting across is fine, but..."
+      }
+    ]
+  },
+  "59": {
+    "text": "Makes sense. They didn't put us on a boat to get here, so there had to be a bridge."
+  },
+  "60": {
+    "text": "But it's a drawbridge, like I said. If they find out we're escaping, they can raise it and we're done."
+  },
+  "61": {
+    "text": "Right. If they built it out in the lake to stop breakouts, of course the bridge would go up..."
+  },
+  "62": {
+    "text": "So if we're going across the bridge, we need to figure out what to do about that."
+  },
+  "63": {
+    "text": "There must be something somewhere that operates it, yes there must."
+  },
+  "64": {
+    "text": "All we gotta do is find it, and then we can do something about it!"
+  },
+  "65": {
+    "text": "Yeah. I've got a lead I can follow."
+  },
+  "66": {
+    "text": "We're counting on you, lad."
+  },
+  "67": {
+    "text": "—Gilmore Prison exercise yard, day."
+  },
+  "68": {
+    "text": "Swing your arms and twist at the waist..."
+  },
+  "69": {
+    "text": "One, two, three, four..."
+  },
+  "70": {
+    "text": "Two, two, three, four..."
+  },
+  "71": {
+    "text": "Why are they twisting around like that?"
+  },
+  "72": {
+    "text": "I-I couldn't say..."
+  },
+  "73": {
+    "text": "Hm?"
+  },
+  "74": {
+    "text": "Hah! Hah!"
+  },
+  "75": {
+    "text": "Ricardo, it's just a stretch. You don't need to put your back into it."
+  },
+  "76": {
+    "text": "Nah, I'm already limber. Just throwing in a few strength exercises of my own."
+  },
+  "77": {
+    "text": "Don't go inventing your own version of radio exercises..."
+  },
+  "78": {
+    "text": "Look at those muscles! That takes years of hard training."
+  },
+  "79": {
+    "text": "Y-yes, sir..."
+  },
+  "80": {
+    "text": "Who'd have thought one of the prisoners would be in such fine shape?"
+  },
+  "81": {
+    "text": "A pity, though. No matter how hard he trains, soon enough... well, you know."
+  },
+  "82": {
+    "text": "Yes, sir. Everything is proceeding smoothly on that front."
+  },
+  "83": {
+    "text": "—Underground sewer pipe, day."
+  },
+  "84": {
+    "text": "Yes! We broke through to the sewer...!"
+  },
+  "85": {
+    "text": "We finally made—ghh!"
+  },
+  "86": {
+    "text": "Th-this stinks worse than I expected."
+  },
+  "87": {
+    "text": "That's what we brought these cloths for..."
+  },
+  "88": {
+    "text": "Um... better than nothing, maybe?"
+  },
+  "89": {
+    "text": "I have to tell myself it's better than nothing, or I won't make it through, no I won't."
+  },
+  "90": {
+    "text": "Anyway, let's go tell the captain and the others..."
+  },
+  "91": {
+    "text": "Right. If we miss roll call, all this work will have been for nothing."
+  },
+  "92": {
+    "text": "Do you think Big Sis will be proud of us if we pull it off?"
+  },
+  "93": {
+    "text": "I'm worried she'll think it sounds fun and want to get locked up too. I really am..."
+  },
+  "94": {
+    "text": "Don't scare me like that, lad. All we've gotta do is use it, then."
+  },
+  "95": {
+    "text": "You sound like there's still something missing."
+  },
+  "96": {
+    "text": "I just want as many options as possible in case things go wrong."
+  },
+  "97": {
+    "text": "You're certainly being cautious. What exactly are you thinking?"
+  },
+  "60393": {
+    "text": "—"
+  },
+  "57763": {
+    "text": "..."
+  }
+}

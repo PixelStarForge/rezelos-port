@@ -1,0 +1,389 @@
+{
+  "1": {
+    "text": "—After Subaru's first long day of work at Roswaal Manor, someone comes to see him..."
+  },
+  "2": {
+    "text": "—Subaru's Room — Night"
+  },
+  "3": {
+    "text": "I am beat."
+  },
+  "4": {
+    "text": "Man, having a job is rough. I finally get what all those dads out there go through."
+  },
+  "5": {
+    "text": "It's Rem. Do you have a moment, Subaru?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Keep it simple",
+        "quote": "Yeah, sure. I'm not doing anything weird. Come in."
+      },
+      {
+        "i": 1,
+        "subject": "Play it up",
+        "quote": "Wh-What? At this hour? How bold! I'm not ready for this!"
+      }
+    ]
+  },
+  "6": {
+    "text": "That makes me doubt you even more. Excuse me."
+  },
+  "7": {
+    "text": "I've brought the butler's uniform I measured you for this morning. It's ready."
+  },
+  "8": {
+    "text": "You already finished it? \"Fast\" doesn't even begin to cover it."
+  },
+  "9": {
+    "text": "I'd take my time for Master Roswaal's clothes. But these were yours, Subaru."
+  },
+  "10": {
+    "text": "Did you just tell me you cut corners?"
+  },
+  "11": {
+    "text": "Hmph... I hate to say it, but it's perfect. Fits like a glove, and I can move my arms just fine."
+  },
+  "12": {
+    "text": "What would you like to do about the hems?"
+  },
+  "13": {
+    "text": "I can fix those. Got a needle and thread?"
+  },
+  "14": {
+    "text": "I brought both. Shall I take care of them now?"
+  },
+  "15": {
+    "text": "I'll do it. Don't underestimate my sewing skills, okay?"
+  },
+  "16": {
+    "text": "Hmm-hmm-hmmm..."
+  },
+  "17": {
+    "text": "...I'm impressed. When it comes to sewing, you get full marks."
+  },
+  "18": {
+    "text": "Though like you, Subaru, the skill has very few practical uses."
+  },
+  "19": {
+    "text": "—Roswaal Manor, Kitchen — Day"
+  },
+  "20": {
+    "text": "Peeling potatoes now, huh? Time to awaken my cooking skills and knock these out in—"
+  },
+  "21": {
+    "text": "Owww!"
+  },
+  "22": {
+    "text": "...Full marks for sewing, and you're hopeless with a kitchen knife, Barusu."
+  },
+  "23": {
+    "text": "Sister, you even make peeling vegetables look elegant."
+  },
+  "24": {
+    "text": "Wow. You're not even trying to hide the favoritism! How about an assessment of my work?"
+  },
+  "25": {
+    "text": "I feel sorry for the farmer who grew that vegetable."
+  },
+  "26": {
+    "text": "Stop! Right in the heart!"
+  },
+  "27": {
+    "text": "You don't know how to use the knife, Barusu. Hold it still and turn the vegetable."
+  },
+  "28": {
+    "text": "As it happens, steamed potatoes are my specialty."
+  },
+  "29": {
+    "text": "Why are you so proud of that?! Damn it, just watch! My trusty blade, Shooting Star, will show you!"
+  },
+  "30": {
+    "text": "Gah! I did it now! It sliced right into my finger!"
+  },
+  "31": {
+    "text": "—Five days have passed since Subaru arrived. Roswaal asks Ram for her opinion of him..."
+  },
+  "32": {
+    "text": "—Roswaal's Study — Night"
+  },
+  "33": {
+    "text": "How has Subaru been coming along?"
+  },
+  "34": {
+    "text": "It's been five days since he arrived. Surely you have some impression of him by nooow?"
+  },
+  "35": {
+    "text": "Cooking, laundry, cleaning. He's hopeless at all of it."
+  },
+  "36": {
+    "text": "How very haaarsh. And the possibility that he's a spy?"
+  },
+  "37": {
+    "text": "I doubt it. He draws far too much attention to himself, and mostly for the wrong reasons."
+  },
+  "38": {
+    "text": "Drawing too much attention may be the end of him, and he hasn't a caaare in the world."
+  },
+  "39": {
+    "text": "I suppooose my position obliges me to get in their way."
+  },
+  "40": {
+    "text": "They're both children. You can leave them to it. Nothing will happen."
+  },
+  "41": {
+    "text": "—Eager to get closer to Emilia, Subaru finds himself spellbound as she speaks to lesser spirits in the courtyard."
+  },
+  "42": {
+    "text": "—Roswaal Manor, Garden — Night"
+  },
+  "44": {
+    "text": "It's not much fun to watch, is it?"
+  },
+  "45": {
+    "text": "How could I ever be bored when I'm with Emilia-tan?"
+  },
+  "46": {
+    "text": "Besides, we haven't had a chance to really talk in days, right?"
+  },
+  "47": {
+    "text": "That's true. You've had quite a time learning how to work here."
+  },
+  "48": {
+    "text": "Yes, you've worked hard... That's right. You've certainly worked hard."
+  },
+  "49": {
+    "text": "The way you're trying to spare my feelings makes me want to cry with joy and shame."
+  },
+  "50": {
+    "text": "It's hard work every day, isn't it?"
+  },
+  "51": {
+    "text": "You bet it is! It's brutal! Look at my hands. They're practically made of cuts now!"
+  },
+  "52": {
+    "text": "At this point, I need a full rotation of Emilia-tan's hugs, cuddles, and lap pillows to recover."
+  },
+  "53": {
+    "text": "Yes, yes. As long as you can still joke like that, you'll be fine."
+  },
+  "54": {
+    "text": "...The moon's beautiful tonight, isn't it?"
+  },
+  "55": {
+    "text": "It's out of reach, after all."
+  },
+  "56": {
+    "text": "I said it without even thinking! Why did your answer hit me right where it hurts?!"
+  },
+  "57": {
+    "text": "...Still, Subaru, aren't you a little too easy to please?"
+  },
+  "58": {
+    "text": "You did it with Puck. And in the capital, all you wanted to know was my name..."
+  },
+  "59": {
+    "text": "Emilia-tan, you're missing something."
+  },
+  "60": {
+    "text": "I mean this with all my heart. Every time, I ask for the thing I want most."
+  },
+  "61": {
+    "text": "—Huh?"
+  },
+  "62": {
+    "text": "Back then, I wanted to know your name. I had no clue what tomorrow held, and I was scared out of my mind."
+  },
+  "63": {
+    "text": "If I'd taken the time to think, I'm sure there were plenty of other things I ought to have asked for."
+  },
+  "64": {
+    "text": "—But I don't lie to myself."
+  },
+  "65": {
+    "text": "It's the same with what I asked Ros for. I'm flat broke, down to my last nonexistent coin."
+  },
+  "66": {
+    "text": "Sure, I could take a pile of money and live it up. Or I could set myself up to make a living."
+  },
+  "67": {
+    "text": "(Okay, some less-than-noble thoughts did cross my mind...)"
+  },
+  "68": {
+    "text": "...Couldn't you have done that as a guest of the house? You didn't have to become a servant."
+  },
+  "69": {
+    "text": "I could've done that?!"
+  },
+  "70": {
+    "text": "And those cuts on your hands... Would you like me to heal them?"
+  },
+  "71": {
+    "text": "No, it's okay. I'll keep them."
+  },
+  "72": {
+    "text": "Why?"
+  },
+  "73": {
+    "text": "Hmm, it's hard to put into words... I guess they're proof I worked hard."
+  },
+  "74": {
+    "text": "I don't actually mind working hard. Learning to do something you couldn't before feels... pretty good."
+  },
+  "75": {
+    "text": "That's true... Yes, I think you're right. Oh, Subaru, you dummy."
+  },
+  "76": {
+    "text": "Hey, isn't that the wrong reaction?! This is the part where you fall for me all over again!"
+  },
+  "77": {
+    "text": "I never fell for you in the first place. Honestly, you dummy..."
+  },
+  "78": {
+    "text": "Hmm?"
+  },
+  "79": {
+    "text": "It stands for \"Emilia-tan, My True angel.\""
+  },
+  "80": {
+    "text": "Here I am, thanking you, and you're making jokes again."
+  },
+  "81": {
+    "text": "Anyway... I know you're working hard. But how did you manage to tear up your hands that badly?"
+  },
+  "82": {
+    "text": "I cut myself in the kitchen. And this little animal the village kids were playing with bit me on an errand."
+  },
+  "83": {
+    "text": "So that one had nothing to do with working hard?!"
+  },
+  "84": {
+    "text": "Those brats hit me, kicked me, and wiped their noses on me without mercy. It sucked, damn it."
+  },
+  "85": {
+    "text": "I can see you being good with little kids, Subaru."
+  },
+  "86": {
+    "text": "Hey, want to come with me tomorrow to get revenge on the village kids? Uh, I mean, go see the little animals?"
+  },
+  "87": {
+    "text": "I wouldn't mind going with you, Subaru, but..."
+  },
+  "88": {
+    "text": "Then let's go!"
+  },
+  "89": {
+    "text": "But if I come with you, I might cause trouble for you..."
+  },
+  "90": {
+    "text": "Okay, got it! Let's go!"
+  },
+  "91": {
+    "text": "...Are you actually listening?"
+  },
+  "92": {
+    "text": "Of course! As if I'd ever let one word out of Emilia-tan's mouth go unheard!"
+  },
+  "93": {
+    "text": "Honestly... All right, once I've finished studying and you've done all your work."
+  },
+  "94": {
+    "text": "Yesss! Roger that!"
+  },
+  "95": {
+    "text": "Hehe. What's that supposed to mean?"
+  },
+  "96": {
+    "text": "Woooooo!"
+  },
+  "97": {
+    "text": "—Roswaal Manor, Hallway — Night"
+  },
+  "98": {
+    "text": "Hmm-hmm-hmmm!"
+  },
+  "99": {
+    "text": "—Roswaal Manor, Forbidden Library — Night"
+  },
+  "100": {
+    "text": "Hey, pipsqueak. Still up?"
+  },
+  "101": {
+    "text": "...So getting past my Door Crossing is just second nature to you now, I suppose."
+  },
+  "102": {
+    "text": "I just came to say goodnight. Don't mind me."
+  },
+  "103": {
+    "text": "Anyway, if you stay up this late, you'll never grow any taller."
+  },
+  "104": {
+    "text": "Mind your own business, I suppose. Now get out, in fact!"
+  },
+  "105": {
+    "text": "Oof!"
+  },
+  "106": {
+    "text": "It's none of Betty's business, I suppose."
+  },
+  "107": {
+    "text": "—Subaru's Room — Night"
+  },
+  "108": {
+    "text": "For tomorrow's date, I've gotta get us to the village and find some excuse to ditch the kids."
+  },
+  "109": {
+    "text": "Then scout a nice view and a flower field... Crap, I'll never get to sleep like this. I know!"
+  },
+  "110": {
+    "text": "One Puck, two Pucks..."
+  },
+  "111": {
+    "text": "A hundred and one... Pucks... Zzz."
+  },
+  "112": {
+    "text": "—Roswaal Manor, Guest Room — Morning"
+  },
+  "113": {
+    "text": "A new morning! A morning full of hope!"
+  },
+  "114": {
+    "text": "Today's the day Natsuki Subaru takes a giant leap forward!"
+  },
+  "115": {
+    "text": "...Wait, you were there?! That's embarrassing! You could've said something!"
+  },
+  "116": {
+    "text": "Sister, Sister. Our guest appears to be a little confused."
+  },
+  "117": {
+    "text": "Rem, Rem. Our guest appears to have lost his mind."
+  },
+  "118": {
+    "text": "Guest? Come on, you two. That's not funny..."
+  },
+  "119": {
+    "text": "My wounds... They're gone?!"
+  },
+  "120": {
+    "text": "Excuse me."
+  },
+  "121": {
+    "text": "She ignored me and walked right in anyway!"
+  },
+  "53442": {
+    "text": "..."
+  },
+  "68004": {
+    "text": "...E.M.T."
+  },
+  "54284": {
+    "text": "..."
+  },
+  "38320": {
+    "text": "..."
+  },
+  "78101": {
+    "text": "...?!"
+  }
+}

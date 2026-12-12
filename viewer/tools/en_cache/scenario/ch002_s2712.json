@@ -1,0 +1,731 @@
+{
+  "1": {
+    "text": "Roswaal's flight magic leaves Subaru exhausted. After several stops, they reach Marquis Ravenkill's estate."
+  },
+  "2": {
+    "text": "—Marquis Ravenkill's Entrance Hall, Day"
+  },
+  "3": {
+    "text": "F-Finally made it..."
+  },
+  "4": {
+    "text": "Now, Subaru, you're about to meet Marquis Ravenkill."
+  },
+  "5": {
+    "text": "An unusual case. She earned her title with a knack for business and the fortune that came with it."
+  },
+  "6": {
+    "text": "She's quite approachable. Manners and etiquette don't concern her much."
+  },
+  "7": {
+    "text": "I do think she'll be juuust right for your first assignment."
+  },
+  "8": {
+    "text": "Really? Thank goodness. All that stuffy formal talk isn't my thing."
+  },
+  "9": {
+    "text": "All right, then. Bring on Marquis Ravenkill!"
+  },
+  "10": {
+    "text": "I'll score some major points and make sure she's dying to support Emilia-tan!"
+  },
+  "11": {
+    "text": "My, it has been a while, Margrave Mathers—"
+  },
+  "12": {
+    "text": "Oh, here we go...!"
+  },
+  "13": {
+    "text": "...Or should I say, Rosie darling!"
+  },
+  "14": {
+    "text": "It has been some tiiime, Marquis Ravenkill."
+  },
+  "15": {
+    "text": "Oh, stop! How many times must I tell you to call me Ravie?"
+  },
+  "16": {
+    "text": "How terribly rude of meee, Ravie dear."
+  },
+  "17": {
+    "text": "R-Rosie and Ravie? Wow. I was not prepared for this at all."
+  },
+  "18": {
+    "text": "Oh my, what have we here? Such a cute boy! We haven't met, have we?"
+  },
+  "19": {
+    "text": "H-Hello there..."
+  },
+  "20": {
+    "text": "(Th-That perfume could knock me out! Don't let it show on your face!)"
+  },
+  "21": {
+    "text": "This is Natsuki Subaru. I hired him the other day."
+  },
+  "22": {
+    "text": "He's still in traiiining. I hope you'll find it in your heart to forgive him if he slips up."
+  },
+  "23": {
+    "text": "Here I thought you'd dropped off the face of the earth, and it turns out you've found yourself a boy..."
+  },
+  "24": {
+    "text": "And here I was thinking you had me. You've been holding out, Rosie darling."
+  },
+  "25": {
+    "text": "Uh, no, I mean..."
+  },
+  "26": {
+    "text": "Oh, but he really is rather cute up close. Even more my type than those darling twins!"
+  },
+  "27": {
+    "text": "Eek?!"
+  },
+  "28": {
+    "text": "Marquis Ravenkill ran a hand over his shoulder. A shiver went through Subaru."
+  },
+  "29": {
+    "text": "I can't have you putting a claim on my servants. Subaru belongs to me for nooow."
+  },
+  "30": {
+    "text": "R-Roswaal...!"
+  },
+  "31": {
+    "text": "What a shame. I'm jealous! But in that case, I'll be good and keep my hands to myself."
+  },
+  "32": {
+    "text": "Lovely to meet you, Subie dear!"
+  },
+  "33": {
+    "text": "Subie?! I mean, yes! It's a pleasure to meet you!"
+  },
+  "34": {
+    "text": "Now then, that's quite enough introductions. Time for the grown-ups to talk."
+  },
+  "35": {
+    "text": "It'll be a rather involved discussion, Subaru. Would you mind waiting outsiiide?"
+  },
+  "36": {
+    "text": "Don't be silly. A guest has come all this way. I'm not giving him the cold shoulder!"
+  },
+  "37": {
+    "text": "My servants can look after you in the drawing room. Hand, foot, and everything in between.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Get scared",
+        "quote": "(M-My waist?! Wh-What are they going to do to me? I'm scared, but would it be rude to refuse...?)"
+      },
+      {
+        "i": 1,
+        "subject": "Decline",
+        "quote": "N-No, thank you! Treating a servant-in-training like me as a guest is far too great an honor..."
+      }
+    ]
+  },
+  "38": {
+    "text": "Oh, I'm only teasing. Don't be so scared. I'm not going to eat you."
+  },
+  "39": {
+    "text": "Uh, well, the thing is...!"
+  },
+  "40": {
+    "text": "Oh, there's nothing to worry about."
+  },
+  "41": {
+    "text": "We're friends already, Subie dear! You don't have to stand on ceremony with me!"
+  },
+  "42": {
+    "text": "Uh, well, the thing is...!"
+  },
+  "43": {
+    "text": "Ravie dear, I'm afraid my flight magic made Subaru a little airsick on the way over."
+  },
+  "44": {
+    "text": "He's nervous about his first assignment, toooo. Could we let him rest outside?"
+  },
+  "45": {
+    "text": "Roswaal...!"
+  },
+  "46": {
+    "text": "Oh, is that so? What a shame, but it can't be helped."
+  },
+  "47": {
+    "text": "Th-Thank you for understanding. Then I'll just wait outside!"
+  },
+  "48": {
+    "text": "—Marquis Ravenkill's Garden, Day"
+  },
+  "49": {
+    "text": "Phew... So that's a noble."
+  },
+  "50": {
+    "text": "Between Roswaal and Marquis Ravenkill, is having a huge personality how you survive high society?"
+  },
+  "51": {
+    "text": "Couldn't call that a success by any stretch. I've just got to get used to it."
+  },
+  "52": {
+    "text": "It's for me, and for Emilia-tan."
+  },
+  "53": {
+    "text": "For now, I'll just get some air and reset..."
+  },
+  "54": {
+    "text": "About half an hour later, by Subaru's reckoning, Roswaal emerged from the estate."
+  },
+  "55": {
+    "text": "Hello, Subaru. I've kept you waaaiting."
+  },
+  "56": {
+    "text": "Oh, done already? Did things go well?"
+  },
+  "57": {
+    "text": "Yes. I secured her backing for Lady Emilia with no trouble at aaall."
+  },
+  "58": {
+    "text": "Having you come along made all the difference, Subaru."
+  },
+  "59": {
+    "text": "Huh? I didn't do anything..."
+  },
+  "60": {
+    "text": "Marquis Ravenkill will be summoning you soon. You'll get to show her what you're made of then."
+  },
+  "61": {
+    "text": "Summoning me?! Wait, what's that supposed to mean?! That doesn't sound like a joke!"
+  },
+  "62": {
+    "text": "Oh, just helping her dress now and then. I'm sure she'll be geeentle."
+  },
+  "63": {
+    "text": "Every part of that sounds terrifying! What's going to happen to me?!"
+  },
+  "64": {
+    "text": "Got youuu. I'm only joking."
+  },
+  "65": {
+    "text": "Marquis Ravenkill is an important supporter, but..."
+  },
+  "66": {
+    "text": "I'm not so heartless as to sacrifice a dear servant just to please her."
+  },
+  "67": {
+    "text": "Th-Thank goodness... Anyway—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "A sacrifice?",
+        "quote": "So it really is a sacrifice..."
+      },
+      {
+        "i": 1,
+        "subject": "She?",
+        "quote": "So it's a she, huh."
+      }
+    ]
+  },
+  "68": {
+    "text": "There are aaall sorts of stories about her. Would you like to hear them?"
+  },
+  "69": {
+    "text": "I'll pass."
+  },
+  "70": {
+    "text": "Oh, but we shouldn't be standing around chaaatting."
+  },
+  "71": {
+    "text": "Onward to the next supporter, then."
+  },
+  "72": {
+    "text": "Wait, there's more?"
+  },
+  "73": {
+    "text": "We can't afford to take it easy while the other camps get ahead of us."
+  },
+  "74": {
+    "text": "I'd like us to make at least five visits todaaay."
+  },
+  "75": {
+    "text": "Now, come leap into my waiting aaaarms."
+  },
+  "76": {
+    "text": "Uh... Please go easy on me."
+  },
+  "77": {
+    "text": "Ngggggh! G-g-g-gaaaaaah!"
+  },
+  "78": {
+    "text": "The rest of Subaru and Roswaal's visits to Lady Emilia's potential backers went reasonably well..."
+  },
+  "79": {
+    "text": "With their rounds complete, the last noble's suggestion led them to a nearby hot spring to unwind."
+  },
+  "80": {
+    "text": "—Hot Spring Inn, Main Bath, Night"
+  },
+  "81": {
+    "text": "Splosh..."
+  },
+  "82": {
+    "text": "This is heaven. Nothing beats a hot spring after a hard day's work."
+  },
+  "83": {
+    "text": "Don't forget, Subaru, this is still part of the jooob."
+  },
+  "84": {
+    "text": "I know. Baron Sardoftein wants to make this place a tourist spot. He wants us to spread the word."
+  },
+  "85": {
+    "text": "In return, we get his support. Sounds like a pretty good deal for both of us."
+  },
+  "86": {
+    "text": "Well, no promises have actually been maaade."
+  },
+  "87": {
+    "text": "Wait, really?"
+  },
+  "88": {
+    "text": "You were waiting outside during our discussions, of cooourse."
+  },
+  "89": {
+    "text": "Except for Marquis Ravenkill, we just made introductions. It's too soon to show each other our hands."
+  },
+  "90": {
+    "text": "I see... Politics really is a pain in the ass, huh?"
+  },
+  "91": {
+    "text": "The order matters. First and foremost. There aren't many shortcuts in work like thiiis."
+  },
+  "92": {
+    "text": "Do things in order. Got it. You're teaching me a lot!"
+  },
+  "93": {
+    "text": "Heh heh. That's the spiiirit."
+  },
+  "94": {
+    "text": "But soaking in the hot spring like this isn't exactly part of that order, is it?"
+  },
+  "95": {
+    "text": "You're quite right about thaaat."
+  },
+  "96": {
+    "text": "We've a difficult road ahead. We can't beat the other camps by playing it straight alone."
+  },
+  "97": {
+    "text": "Sometimes we have to get there first and give them a reason to owe us."
+  },
+  "98": {
+    "text": "Are Emilia-tan's odds... really that bad?"
+  },
+  "99": {
+    "text": "The other candidates all have strong support already."
+  },
+  "100": {
+    "text": "On top of that, Lady Emilia is a half-elf."
+  },
+  "101": {
+    "text": "As things stand, her winning the Royal Selection would be a spectacular upset.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Take it seriously",
+        "quote": "Is it really that bad...?"
+      },
+      {
+        "i": 1,
+        "subject": "Stay upbeat",
+        "quote": "A real man bets on the long shot! The bigger the giant, the more fun it is to take 'em down!"
+      }
+    ]
+  },
+  "102": {
+    "text": "Though even that might be putting it toooo mildly."
+  },
+  "103": {
+    "text": "So she's the long shot, dead last in the odds... That's bad. Really bad."
+  },
+  "104": {
+    "text": "I get that the competition's tough. But why does being a half-elf make it such a big deal?"
+  },
+  "105": {
+    "text": "Hmm..."
+  },
+  "106": {
+    "text": "Roswaal trailed off without answering. Subaru saw that the problem ran deep."
+  },
+  "107": {
+    "text": "So it's about her being a half-elf..."
+  },
+  "108": {
+    "text": "She has silver hair and violet eyes, toooo."
+  },
+  "109": {
+    "text": "...I don't get it."
+  },
+  "110": {
+    "text": "But now I know why Emilia-tan isn't with us, even though we're introducing her to people."
+  },
+  "111": {
+    "text": "And I get how hard this fight is going to be for her..."
+  },
+  "112": {
+    "text": "It's a problem Lady Emilia will have to face herself before too long."
+  },
+  "113": {
+    "text": "But we can lay some groundwork nooow to soften the blow when it comes."
+  },
+  "114": {
+    "text": "So we get ahead of that, too."
+  },
+  "115": {
+    "text": "You've really thought about all of this for Emilia-tan's sake, Roswaal."
+  },
+  "116": {
+    "text": "I'm honestly touched. I'll study harder and pull my weight, so let me help you support her."
+  },
+  "117": {
+    "text": "That's the idea, of cooourse. I'm expecting good things from you, Subaru."
+  },
+  "118": {
+    "text": "Expecting good things, huh...? That actually makes me want to try harder."
+  },
+  "119": {
+    "text": "In that case, what am I soaking in a hot spring for? Let's get back to the manor!"
+  },
+  "120": {
+    "text": "In his excitement, Subaru sprang up with a splash."
+  },
+  "121": {
+    "text": "You've already forgotten why we came heeere."
+  },
+  "122": {
+    "text": "Also, when you stand up that quickly in a hot bath..."
+  },
+  "123": {
+    "text": "Huh—?"
+  },
+  "124": {
+    "text": "Subaru's vision went black."
+  },
+  "125": {
+    "text": "You get light-headed... Ah. A little laaate to mention it, I suppose?"
+  },
+  "126": {
+    "text": "Oh, crap..."
+  },
+  "127": {
+    "text": "Suddenly weak, Subaru fell. He felt a dull blow to his head, and his consciousness sank into darkness."
+  },
+  "128": {
+    "text": "Subaru falls in the bath and hits his head. When he opens his eyes, he finds himself..."
+  },
+  "129": {
+    "text": "—Hot Spring Inn Room, Night"
+  },
+  "130": {
+    "text": "...An unfamiliar ceiling."
+  },
+  "131": {
+    "text": "Oh, look who's awaaake."
+  },
+  "132": {
+    "text": "Roswaal... Right. We were in the hot spring together... Wait, where are we?"
+  },
+  "133": {
+    "text": "The inn beside the hot spring. You hit your head rather hard."
+  },
+  "134": {
+    "text": "I patched you up as best I could. How are you feeeling?"
+  },
+  "135": {
+    "text": "Yeah, I'm okay... I'm really sorry. We're busy, and I just slowed you down again."
+  },
+  "136": {
+    "text": "You've been literally carrying me all day. I've got to admit, it's pretty pathetic."
+  },
+  "137": {
+    "text": "Don't worry about it. I've decided we'll stay here tonight, so get some rest."
+  },
+  "138": {
+    "text": "You've done so much already... Won't Emilia-tan and the others worry if we don't come back?"
+  },
+  "139": {
+    "text": "You should at least go back without me, Roswaal..."
+  },
+  "140": {
+    "text": "No need to wooorry. I told Ram what happened over the inn's conversation mirror.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Communication mirror?",
+        "quote": "A communication mirror...?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask about Ram",
+        "quote": "You talked to Ram? So, uh, I'm right to assume she's mad at me?"
+      }
+    ]
+  },
+  "141": {
+    "text": "It's a handy Metia that lets people speak across great distances."
+  },
+  "142": {
+    "text": "Though you may want to brace yourself for a few things when we get back to the manor."
+  },
+  "143": {
+    "text": "Ram, huh...? She's probably furious."
+  },
+  "144": {
+    "text": "Ugh... Suddenly I don't want to go back."
+  },
+  "145": {
+    "text": "Then let's make suuure you rest up before you have to face that fear."
+  },
+  "146": {
+    "text": "Yeah. Might as well make the best of it. It's a chance for a little male bonding."
+  },
+  "147": {
+    "text": "Male bonding. That does sound intriguing."
+  },
+  "148": {
+    "text": "What exactly did you have in mind?"
+  },
+  "149": {
+    "text": "Heh heh... Two guys in robes, all alone at a hot spring inn."
+  },
+  "150": {
+    "text": "A time like this calls for talking about our crushes!"
+  },
+  "151": {
+    "text": "For the record, mine is—"
+  },
+  "152": {
+    "text": "I know. No need to tell meee."
+  },
+  "153": {
+    "text": "Oof...! You're no fun."
+  },
+  "154": {
+    "text": "Isn't the fun of it admitting to something you normally keep to yourseeelf?"
+  },
+  "155": {
+    "text": "Ugh. Can't argue with that..."
+  },
+  "156": {
+    "text": "The things you truly want aren't so easy to say aloud."
+  },
+  "157": {
+    "text": "Whoa. That sounds like something a grown-up would say!"
+  },
+  "158": {
+    "text": "Now I really want to hear about your love life. Does that clown makeup bring back memories of your first love—"
+  },
+  "159": {
+    "text": "...Nooo, it doesn't."
+  },
+  "160": {
+    "text": "Oh. It doesn't."
+  },
+  "161": {
+    "text": "Heh. Are you that interested in my love life?"
+  },
+  "162": {
+    "text": "Of course! How many hearts has the great Lord Roswaal broken? Man to man, I could learn a lot here!"
+  },
+  "163": {
+    "text": "Oh dear. I'm afraid I may disappoint you, then."
+  },
+  "164": {
+    "text": "Oh?"
+  },
+  "165": {
+    "text": "I've only ever felt a love that burned through me once. And only for one woman."
+  },
+  "166": {
+    "text": "Whoa! One woman. One love. Okay, now I'm invested! Tell me about it!"
+  },
+  "167": {
+    "text": "Hmm... All right. I suppose there's no harm in talking about it once in a while."
+  },
+  "168": {
+    "text": "I met her when I was still a foolish, helpless child."
+  },
+  "169": {
+    "text": "I mean it when I say she changed my life. My whole world changed that day."
+  },
+  "170": {
+    "text": "I'd never paid the sky, the wind, the sunlight, or the pulse of the world any mind. Then I noticed it all."
+  },
+  "171": {
+    "text": "I'd thought the world had left me behind. The truth was that I had turned my back on it."
+  },
+  "172": {
+    "text": "She taught me that. It's no exaggeration to say she saved my life."
+  },
+  "173": {
+    "text": "Subaru? Oh. I suppose I got a little carried awaaay. None of that can make much sense to you..."
+  },
+  "174": {
+    "text": "No. I get it. I really do."
+  },
+  "175": {
+    "text": "Oh?"
+  },
+  "176": {
+    "text": "She saved your life and changed your world, right? Believe me, I know exactly how that feels!"
+  },
+  "177": {
+    "text": "She's the one who reached out first. You just want to give her something back. That's it!"
+  },
+  "178": {
+    "text": "Oh. S-Sorry, I got a little carried away too. But I really do think I get it."
+  },
+  "179": {
+    "text": "Hey, Roswaal. The woman you're talking about—"
+  },
+  "180": {
+    "text": "It isn't polite to pryyy."
+  },
+  "181": {
+    "text": "Right... Well, uh... Thanks for telling me."
+  },
+  "182": {
+    "text": "Anytime, if that sort of story is enough for you... Though I can't really promise thaaat."
+  },
+  "183": {
+    "text": "I'm a little surprised myself that I've told you this much."
+  },
+  "184": {
+    "text": "(He sounded playful as usual. But there was something intense in his voice.)"
+  },
+  "185": {
+    "text": "(Roswaal really does love her, doesn't he...?)"
+  },
+  "186": {
+    "text": "Watching Roswaal speak of the woman he loved, Subaru thought of a girl himself."
+  },
+  "187": {
+    "text": "(Emilia...)"
+  },
+  "188": {
+    "text": "I've got to step up my game too."
+  },
+  "189": {
+    "text": "Hm? Did you say something?"
+  },
+  "190": {
+    "text": "Hearing you talk, Roswaal, made me think I've got to commit to this properly."
+  },
+  "191": {
+    "text": "Ohhh? What do you mean by that?"
+  },
+  "192": {
+    "text": "I want to help Emilia-tan."
+  },
+  "193": {
+    "text": "Subaru had been thrown into another world, lost and facing violence he couldn't avoid. Emilia had reached out."
+  },
+  "194": {
+    "text": "He was here to return that favor. He was more determined than ever to help Emilia."
+  },
+  "195": {
+    "text": "Honestly, the whole idea of becoming king didn't quite sink in for me before."
+  },
+  "196": {
+    "text": "But if that's what Emilia wants, I'm giving her all the support I've got!"
+  },
+  "197": {
+    "text": "If something as stupid as her blood or her hair color is in the way, that's all the more reason!"
+  },
+  "198": {
+    "text": "Heh heh. As I've said, it's a hard road ahead."
+  },
+  "199": {
+    "text": "One person takes the easy road and becomes king. The other takes the hard road and becomes king."
+  },
+  "200": {
+    "text": "If you ask me, the second one deserves the crown a whole lot more!"
+  },
+  "201": {
+    "text": "Bring on the handicap! Maybe that's the very reason she ought to be king."
+  },
+  "202": {
+    "text": "That's an interesting way to look at it. What are you actually going to dooo?"
+  },
+  "203": {
+    "text": "I haven't figured that part out yet..."
+  },
+  "204": {
+    "text": "Speaking as an ordinary guy, though, I bet it's important to build support from the ground up."
+  },
+  "205": {
+    "text": "Obviously we need to go around meeting nobles whose support could help."
+  },
+  "206": {
+    "text": "But we should see what the people here think too. You know, go grassroots."
+  },
+  "207": {
+    "text": "Ohhh?"
+  },
+  "208": {
+    "text": "Oh, sorry. I didn't mean you were overlooking any of that, Roswaal."
+  },
+  "209": {
+    "text": "I just thought about what kind of king I'd want to support."
+  },
+  "210": {
+    "text": "I'd want somebody who cares about ordinary people like us. Someone we can feel close to."
+  },
+  "211": {
+    "text": "I see, I seee. That's an important point."
+  },
+  "212": {
+    "text": "With nobles or commoners, earning trust means going out and meeting them yourself."
+  },
+  "213": {
+    "text": "Come to think of it, I've left even trips to the nearby village up to Ram and Rem lately."
+  },
+  "214": {
+    "text": "There's a village near the manor? Then we should both go sometime!"
+  },
+  "215": {
+    "text": "Believe it or not, kids and old folks seem to like me."
+  },
+  "216": {
+    "text": "How reassuuuring. I could come along and introduce my new servant."
+  },
+  "217": {
+    "text": "With that decided, Subaru and Roswaal talked on as the night wore away at the inn."
+  },
+  "218": {
+    "text": "No."
+  },
+  "219": {
+    "text": "Though it might be wise to prepare yourself for quite a few things."
+  },
+  "220": {
+    "text": "You're rather spirited. Not everyone can be that optimistic, you knooow."
+  },
+  "221": {
+    "text": "Well, I'm just putting on a brave face..."
+  },
+  "222": {
+    "text": "Any young lady has a secret or two. Perhaps even five or six."
+  },
+  "223": {
+    "text": "A wise man knows when to stop prying."
+  },
+  "224": {
+    "text": "I'll take that advice to heart...!"
+  },
+  "61153": {
+    "text": "—"
+  },
+  "59849": {
+    "text": "...Heh."
+  },
+  "45115": {
+    "text": "—"
+  }
+}

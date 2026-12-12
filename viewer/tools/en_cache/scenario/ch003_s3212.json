@@ -1,0 +1,596 @@
+{
+  "1": {
+    "text": "—Subaru asks Reinhard to investigate through Old Man Rom. Certain it's as good as solved, he heads to lunch..."
+  },
+  "2": {
+    "text": "—Gilmore Prison mess hall, day."
+  },
+  "3": {
+    "text": "Now then, what's for lunch today?"
+  },
+  "4": {
+    "text": "You're in a good mood, Mr. Natsuki. Did something nice happen?"
+  },
+  "5": {
+    "text": "Oh, you know. I just think we're getting out of here pretty soon!"
+  },
+  "6": {
+    "text": "So there has been some progress!"
+  },
+  "7": {
+    "text": "Yeah, something like that. It'll probably only be a few days. Let's keep our heads down till then."
+  },
+  "8": {
+    "text": "Screw you!"
+  },
+  "9": {
+    "text": "What was that? You're talking back to me?!"
+  },
+  "10": {
+    "text": "Hmm. Something's going on over there."
+  },
+  "11": {
+    "text": "I was hoping to stay out of trouble, but I know that voice..."
+  },
+  "12": {
+    "text": "What the hell are you doing?! That's my lunch!"
+  },
+  "13": {
+    "text": "Huh? A meal that size is plenty for a little pipsqueak like you."
+  },
+  "14": {
+    "text": "If you don't like it, grow some more."
+  },
+  "15": {
+    "text": "Oh, there happens to be some milk left over. You'll have to drink plenty of it if you want to grow."
+  },
+  "16": {
+    "text": "The guard tipped the bottle and poured milk over the short thug's head."
+  },
+  "17": {
+    "text": "Y-you bastard!"
+  },
+  "18": {
+    "text": "Oh, defying a guard, are we? Sounds like you need a lesson!"
+  },
+  "19": {
+    "text": "Guh!"
+  },
+  "20": {
+    "text": "Th-that's awful..."
+  },
+  "21": {
+    "text": "Yeah. I can't just sit here and let him—"
+  },
+  "22": {
+    "text": "Stop it!"
+  },
+  "23": {
+    "text": "Gaston...?!"
+  },
+  "24": {
+    "text": "What do you want? You want some of this, too?"
+  },
+  "25": {
+    "text": "I'll put you both through hell. Together, just like you want!"
+  },
+  "26": {
+    "text": "Ngh... Guh! Gah!"
+  },
+  "27": {
+    "text": "Stop! He didn't do anything!"
+  },
+  "28": {
+    "text": "Guh...! A-are you okay, Camberley?"
+  },
+  "29": {
+    "text": "I'm fine. But Gaston, you're..."
+  },
+  "30": {
+    "text": "Heh. Big guys like you are more fun to hit!"
+  },
+  "31": {
+    "text": "Gah! Ngh... Guh!!"
+  },
+  "32": {
+    "text": "You bastard! That's enough!"
+  },
+  "33": {
+    "text": "What? You want me to hit you too?"
+  },
+  "34": {
+    "text": "Gah!"
+  },
+  "35": {
+    "text": "Y-you..."
+  },
+  "36": {
+    "text": "Why are you helping us...?"
+  },
+  "37": {
+    "text": "Playing at best friends, are we? Brings a tear to my eye!"
+  },
+  "38": {
+    "text": "Oh, I love this kind of thing! Mind if I join in?"
+  },
+  "39": {
+    "text": "Didn't you just say the big guys were more fun to hit?"
+  },
+  "40": {
+    "text": "You can hit me instead of these lads if you like."
+  },
+  "41": {
+    "text": "Tch. I'm done here. I don't have all day to waste on you."
+  },
+  "42": {
+    "text": "Th-that was close... Thanks, Ricardo."
+  },
+  "43": {
+    "text": "Don't give it another thought! I walked in, saw you getting punched, and figured something was wrong."
+  },
+  "44": {
+    "text": "That was very brave of you, Mr. Natsuki."
+  },
+  "45": {
+    "text": "Nah. Gaston stepped in there without a second thought."
+  },
+  "46": {
+    "text": "More importantly, are you okay, Camberley?"
+  },
+  "47": {
+    "text": "...Yeah... S-somehow..."
+  },
+  "48": {
+    "text": "Th-this is horrible..."
+  },
+  "49": {
+    "text": "Wh-what happened to you guys?! What's going on?!"
+  },
+  "50": {
+    "text": "Rachins..."
+  },
+  "51": {
+    "text": "You're both a mess! What the hell happened?!"
+  },
+  "52": {
+    "text": "Easy, Rachins. I know you're upset, but..."
+  },
+  "53": {
+    "text": "Let's see to Camberley first. We can talk after that."
+  },
+  "54": {
+    "text": "That's what happened...?!"
+  },
+  "55": {
+    "text": "If I'd been here, I'd never have let that bastard do as he pleased..."
+  },
+  "56": {
+    "text": "It was just you two... I'm sorry! I'm so sorry..."
+  },
+  "57": {
+    "text": "You've got nothing to apologize for..."
+  },
+  "58": {
+    "text": "Gaston's right. I'm... glad you didn't get... dragged into it too, Rachins..."
+  },
+  "59": {
+    "text": "Even when they're beaten that badly, they're still worried about each other... Sniff!"
+  },
+  "60": {
+    "text": "What, are you crying, lad?"
+  },
+  "61": {
+    "text": "S-sorry...! This kind of thing always gets me!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Don't cry",
+        "quote": "Don't cry, Otto! Save your tears for when we get out of here."
+      },
+      {
+        "i": 1,
+        "subject": "Push back",
+        "quote": "I can't just call this a heartwarming story and leave it at that..."
+      }
+    ]
+  },
+  "62": {
+    "text": "Yeah! But this is the time to get angry, lad. Save the tears!"
+  },
+  "63": {
+    "text": "I was going to keep quiet till Reinhard could clear our names, but I've had enough!"
+  },
+  "64": {
+    "text": "We told Big Sis about the warden when she visited this morning."
+  },
+  "65": {
+    "text": "We told her he broke his promise to you on the first day and stomped on your dinner, yes we did."
+  },
+  "66": {
+    "text": "And then she said..."
+  },
+  "67": {
+    "text": "That won't dooo!"
+  },
+  "68": {
+    "text": "And things like..."
+  },
+  "69": {
+    "text": "Kill 'em all!"
+  },
+  "70": {
+    "text": "That's what she said."
+  },
+  "71": {
+    "text": "If we don't do as she says, Big Sis'll be the one out for our blood..."
+  },
+  "72": {
+    "text": "Your sister doesn't exactly go easy on you, does she?"
+  },
+  "73": {
+    "text": "Well, I guess you're backed into a corner just like we are. Heh."
+  },
+  "74": {
+    "text": "It's not exactly the same, and I'm not sure it's something to chuckle about..."
+  },
+  "75": {
+    "text": "Then are you just going to sit here, Otto?"
+  },
+  "76": {
+    "text": "I'm furious too, but picking a fight here would be..."
+  },
+  "77": {
+    "text": "Fine, fine! Even if I just watch, they'll probably say I was in on it!"
+  },
+  "78": {
+    "text": "There you go! That's more like it! Let's give 'em hell!"
+  },
+  "79": {
+    "text": "Yeah! Let's make the warden pay. And the guards, too!"
+  },
+  "80": {
+    "text": "Sounds like you're onto something interesting."
+  },
+  "81": {
+    "text": "I saw you earlier. Taking a beating for your friends takes guts. I like that!"
+  },
+  "82": {
+    "text": "Oh, are we giving the guards a taste of their own medicine?"
+  },
+  "83": {
+    "text": "We've had enough of them, too. Count us in!"
+  },
+  "84": {
+    "text": "You guys..."
+  },
+  "85": {
+    "text": "Well, look at that! It's getting interesting!"
+  },
+  "86": {
+    "text": "All right! Even a worm will turn. Let's show them what happens when they push prisoners too far!"
+  },
+  "87": {
+    "text": "WOOOOOO!!!"
+  },
+  "88": {
+    "text": "Let's take back the quiet life those high-and-mighty guards stole from us!"
+  },
+  "89": {
+    "text": "We are—"
+  },
+  "90": {
+    "text": "FREEEE!!!"
+  },
+  "91": {
+    "text": "—Driven to revolt by the warden and his guards, Subaru and his friends set off a riot that sweeps the prison."
+  },
+  "92": {
+    "text": "—Gilmore Prison corridor, day."
+  },
+  "93": {
+    "text": "Mr. Natsuki! I asked the rats to get the cell keys!"
+  },
+  "94": {
+    "text": "Oh! Nice work, Otto!"
+  },
+  "95": {
+    "text": "You noticed I'd been getting along with the rats! M-Mr. Natsuki... sniff...!"
+  },
+  "96": {
+    "text": "Now's not the time for that! Just give me the keys!"
+  },
+  "97": {
+    "text": "R-right! Here you go, Mr. Natsuki!"
+  },
+  "98": {
+    "text": "All right, let everybody out! Chaaaarge!"
+  },
+  "99": {
+    "text": "WOOOOOO!!!"
+  },
+  "100": {
+    "text": "Several guards up ahead, yes there are!"
+  },
+  "101": {
+    "text": "H-hey! What are you doing?!"
+  },
+  "102": {
+    "text": "C-can't you see what I've got here?!"
+  },
+  "103": {
+    "text": "Th-the collars?! Wh-what do we do...?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Fight through it!",
+        "quote": "Forget the shock! Hit 'em anyway!"
+      },
+      {
+        "i": 1,
+        "subject": "Overwhelm them!",
+        "quote": "We've got the numbers! Rush 'em!"
+      }
+    ]
+  },
+  "104": {
+    "text": "Eat this!"
+  },
+  "105": {
+    "text": "Wahahaha!"
+  },
+  "106": {
+    "text": "YAAAAAAAGH!"
+  },
+  "107": {
+    "text": "Gahahaha! These lads are doing pretty well!"
+  },
+  "108": {
+    "text": "Guess I'd better put a little more effort in myself!"
+  },
+  "109": {
+    "text": "That's for Gaston!"
+  },
+  "110": {
+    "text": "That's for Camberley!"
+  },
+  "111": {
+    "text": "And that's for Camberley too!"
+  },
+  "112": {
+    "text": "All right! Keep pushing!"
+  },
+  "113": {
+    "text": "—Gilmore Prison watchtower, day."
+  },
+  "114": {
+    "text": "It's an emergency, Warden! The prisoners have started a riot!"
+  },
+  "115": {
+    "text": "So that's what the noise is about. What a waste of effort."
+  },
+  "116": {
+    "text": "...Where?"
+  },
+  "117": {
+    "text": "Sir?"
+  },
+  "118": {
+    "text": "Even if they get over the wall, Gilmore sits in a lake. The drawbridge is the only way across."
+  },
+  "119": {
+    "text": "And if they try to swim across the lake, they'll meet my dear Françoise..."
+  },
+  "120": {
+    "text": "So tell me, where do you suppose they'll finally give in to despair?"
+  },
+  "121": {
+    "text": "Well, the thing is... they're coming this way!"
+  },
+  "122": {
+    "text": "They're what?!"
+  },
+  "123": {
+    "text": "Heh... Hahahahaha! I see. Their despair is going to come in the form of yours truly!"
+  },
+  "124": {
+    "text": "WOOOOOO!!!"
+  },
+  "125": {
+    "text": "W-whoa—"
+  },
+  "126": {
+    "text": "Very well! My finely honed physique will—"
+  },
+  "127": {
+    "text": "Guh!"
+  },
+  "128": {
+    "text": "YEAH! The watchtower's ours!"
+  },
+  "129": {
+    "text": "YEAH!!!"
+  },
+  "130": {
+    "text": "Now we've pretty much got the whole prison in our hands!"
+  },
+  "131": {
+    "text": "YEAH!!!"
+  },
+  "132": {
+    "text": "But we're not done! There are still guards out there putting up a fight!"
+  },
+  "133": {
+    "text": "YEAH!!!"
+  },
+  "134": {
+    "text": "Let's pay them back for everything they've done to us!"
+  },
+  "135": {
+    "text": "YEAH!!!"
+  },
+  "136": {
+    "text": "Don't let your guard down till it's over, you bastards!"
+  },
+  "137": {
+    "text": "YEAH!!!"
+  },
+  "138": {
+    "text": "Raise the flag! We're turning this prison into our castle!"
+  },
+  "139": {
+    "text": "YEAH! YEAH! YEAH!!!"
+  },
+  "140": {
+    "text": "I have no idea what's happening, but THIS FEELS GREAT!"
+  },
+  "141": {
+    "text": "The next morning."
+  },
+  "142": {
+    "text": "This way, ladies."
+  },
+  "143": {
+    "text": "So Subaru's in here? Thank you for showing us the way."
+  },
+  "144": {
+    "text": "Watch your step there."
+  },
+  "145": {
+    "text": "Th-thank you. You're very considerate."
+  },
+  "146": {
+    "text": "—Gilmore Prison warden's office, morning."
+  },
+  "147": {
+    "text": "Oh, you came! Good morning, you two!"
+  },
+  "148": {
+    "text": "Um... Good morning, Subaru."
+  },
+  "149": {
+    "text": "Good morning, Subaru."
+  },
+  "150": {
+    "text": "Er, what's going on here? I thought we were going to the visiting room."
+  },
+  "151": {
+    "text": "Here's your tea."
+  },
+  "152": {
+    "text": "Drink it before it gets cold."
+  },
+  "153": {
+    "text": "We've got some good sweets, too. Want any?"
+  },
+  "154": {
+    "text": "Oh, please don't go to any trouble..."
+  },
+  "155": {
+    "text": "Wh-what happened in the one day since we were here?"
+  },
+  "156": {
+    "text": "Well... to tell you the truth, I'm not sure either..."
+  },
+  "157": {
+    "text": "But it looks like I've become the king of this place."
+  },
+  "158": {
+    "text": "...The king?"
+  },
+  "159": {
+    "text": "Yes, king. Lord! Sovereign! Kaiser, even!"
+  },
+  "160": {
+    "text": "I am now the Prison King!"
+  },
+  "161": {
+    "text": "King of... the prison?"
+  },
+  "162": {
+    "text": "I don't quite understand, but that's amazing! I wouldn't expect anything less from you, Subaru!"
+  },
+  "163": {
+    "text": "Please, let me help you!"
+  },
+  "164": {
+    "text": "Whoa, wait. I believe in democracy. Nobody ought to be above anyone else."
+  },
+  "165": {
+    "text": "Prisoner or not, everyone deserves the same rights. That's the kind of country I want this to be!"
+  },
+  "166": {
+    "text": "Democracy... As usual, I don't know what you're talking about."
+  },
+  "167": {
+    "text": "But everyone looks so happy. You must be a reeeally wonderful king, Subaru!"
+  },
+  "168": {
+    "text": "As a candidate for the throne, I ought to learn from you!"
+  },
+  "169": {
+    "text": "That's the spirit, Emilia-tan! Oh, by the way, did I get cleared of the charges?"
+  },
+  "170": {
+    "text": "Yes. Sir Reinhard took care of everything himself."
+  },
+  "171": {
+    "text": "He brought the real culprit in and proved you'd never kill anyone."
+  },
+  "172": {
+    "text": "Oh, he did? Guess I'll go back to the manor, then."
+  },
+  "173": {
+    "text": "May I join you for part of the way? Trading with prisoners is fine, but I'd rather do business out in the open!"
+  },
+  "174": {
+    "text": "Aye, I was getting bored too. High time I took my leave."
+  },
+  "175": {
+    "text": "I want to get back to Big Sis soon."
+  },
+  "176": {
+    "text": "So you all helped Subaru become the Prison King, then."
+  },
+  "177": {
+    "text": "Would you give Anastasia my regards and thank her for me?"
+  },
+  "178": {
+    "text": "We will, yes we will."
+  },
+  "179": {
+    "text": "All right. Let's go home!"
+  },
+  "180": {
+    "text": "To the Prison King and his new beginning..."
+  },
+  "181": {
+    "text": "Hip hip hooray! Hip hip hooray! Hip hip hooray!"
+  },
+  "182": {
+    "text": "See you, everybody! It's been fun!"
+  },
+  "183": {
+    "text": "And so Subaru, the Prison King who conquered Gilmore, returned to the place where he belonged."
+  },
+  "184": {
+    "text": "HYAAAAH!"
+  },
+  "185": {
+    "text": "Wahahaha!"
+  },
+  "186": {
+    "text": "YAAAAAAAAAAGH?!"
+  },
+  "187": {
+    "text": "The lad's right! I can't stand the way they do things around here!"
+  },
+  "67661": {
+    "text": "—!!"
+  },
+  "35260": {
+    "text": "Ah?!"
+  },
+  "61495": {
+    "text": "—"
+  }
+}
