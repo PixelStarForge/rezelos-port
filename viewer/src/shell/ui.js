@@ -107,6 +107,7 @@ export function click(kind = 'decide') {
 // ---- input ----
 // A tap target: pointerdown presses (the Pressed state: the content sinks 6 units and darkens a little), pointerup on it
 // taps. `hit` is a hit area in the view's local coordinates. Drags past 12 px (a scroll) do not tap.
+const handledBtnDown = new WeakSet();
 export function button(view, onTap, { hit = null, press = view, sound = 'decide', disabled = () => false } = {}) {
   view.interactive = true;
   view.buttonMode = true;
@@ -115,8 +116,9 @@ export function button(view, onTap, { hit = null, press = view, sound = 'decide'
   const base = { y: press.y };
   const release = () => { press.y = base.y; press.alpha = 1; };
   view.on('pointerdown', e => {
-    if (e.data.button === 2 || disabled() || e.__btnHandled) return;
-    e.__btnHandled = true;
+    const orig = e.data?.originalEvent;
+    if (e.data.button === 2 || disabled() || (orig && handledBtnDown.has(orig))) return;
+    if (orig) handledBtnDown.add(orig);
     down = { x: e.data.global.x, y: e.data.global.y };
     base.y = press.y;
     press.y = base.y + 6;
