@@ -101,7 +101,7 @@ jobs:
         run: |
           python3 viewer/tools/pack_chapters.py --chapters "$CHS" --version "$TAG"
           mkdir -p release_out
-          mv viewer/packs/{manifest.json,base.zip,patch_en.zip,ch*.zip,extras_home.zip,gallery.zip} release_out/
+          mv viewer/packs/{manifest.json,base.zip,patch_en.zip,shared.zip,ch*.zip,extras_home.zip,gallery.zip} release_out/
 
           python3 - <<'EOF'
           import glob, os, zipfile
@@ -183,6 +183,6 @@ jobs:
           body: |
             ### Downloads
             - **Android APK** includes the app shell and Prologue. Open **Settings → Story → App & Patch Updates** to check for an APK or English text patch.
-            - **Chapter & Extra Packs** in **Settings → Story** downloads story chapters (`chXXX.zip`), skins and home assets (`extras_home.zip`), and gallery cards and memories (`gallery.zip`). You can also use **Import .zip** to install these archives from your device.
+            - **Chapter & Extra Packs** in **Settings → Story** downloads story chapters (`chXXX.zip`), shared story/character assets (`shared.zip`, fetched automatically on first chapter/skins download), skins and home assets (`extras_home.zip`), and gallery cards and memories (`gallery.zip`). You can also use **Import .zip** to install these archives from your device.
             - **PC English Patch (`ReZero-LiM-EN-PC-Patch-${{ steps.meta.outputs.tag }}.zip`)**: Drop over the base `rezelos` viewer folder and run `play.bat` / `node viewer/serve.mjs`.
           files: release_out/*

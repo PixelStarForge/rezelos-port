@@ -360,11 +360,12 @@ public class MainActivity extends AppCompatActivity {
 
     // Use archive contents so Android document providers can rename imported downloads.
     private static String identifyPack(Set<String> paths) throws IOException {
-        boolean patch = false, media = false, home = false, gallery = false;
+        boolean patch = false, media = false, home = false, gallery = false, baseOnly = false;
         String chapter = null;
         for (String path : paths) {
             if (path.startsWith("dist/") || path.startsWith("public/")) patch = true;
             else media = true;
+            if (path.equals("live2d/index.json") || path.startsWith("ui/") || path.startsWith("fonts/")) baseOnly = true;
             if (path.startsWith("voice/home/") || path.startsWith("gallery/thumb/")) home = true;
             if (path.startsWith("gallery/card/") || path.startsWith("gallery/memory/")) gallery = true;
             if (path.startsWith("data/scenario/")) {
@@ -379,9 +380,10 @@ public class MainActivity extends AppCompatActivity {
         if (paths.isEmpty() || (patch && media)) throw new IOException("Invalid pack contents");
         if (patch) return "patch";
         if (chapter != null) return chapter;
+        if (baseOnly) return "base";
         if (home) return "extras_home";
         if (gallery) return "gallery";
-        return "base";
+        return "shared";
     }
 
     private void installPack(File archive, String requestedId, String sha, String version, String cb) throws Exception {
@@ -676,12 +678,12 @@ public class MainActivity extends AppCompatActivity {
             String id = String.valueOf(Integer.parseInt(packId.substring(2)));
             hashes.put(id, sha);
             contentHashes.put(id, contentSha);
-        } else if ("extras_home".equals(packId) || "gallery".equals(packId)) {
+        } else if ("shared".equals(packId) || "extras_home".equals(packId) || "gallery".equals(packId)) {
             extras.put(packId, sha);
             extraContent.put(packId, contentSha);
         }
         JSONArray extraInstalled = new JSONArray();
-        for (String id : new String[]{"extras_home", "gallery"}) {
+        for (String id : new String[]{"shared", "extras_home", "gallery"}) {
             if (extras.has(id)) extraInstalled.put(id);
         }
         st.put("extraInstalled", extraInstalled);

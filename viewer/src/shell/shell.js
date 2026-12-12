@@ -3030,24 +3030,36 @@ export class Shell {
       const manifest = await fetchManifest();
       const entry = manifest.chapters?.find(it => it.id === ch.id);
       if (!entry) { this.toast('Chapter pack missing from manifest'); return; }
-      this.promptDownloadPack(entry, this.chapterTitle(ch), false, onDone);
+      this.promptDownloadPack(entry, this.chapterTitle(ch), false, onDone, manifest);
     } catch (error) { this.toast(`Could not reach pack server (${error.message})`); }
     finally { this._fetchingChapter = false; }
   }
 
-  promptDownloadPack(entry, title, isUpdate, onDone) {
+  promptDownloadPack(entry, title, isUpdate, onDone, manifest = null) {
     if (this._activePackTask) { this._activePackTask.restore(); return; }
     if (this._confirmDlBusy) return;
     this._confirmDlBusy = true;
     const verb = isUpdate ? 'Update' : 'Download';
     const id = typeof entry.id === 'number' ? `ch${String(entry.id).padStart(3, '0')}` : entry.id;
-    const size = (entry.bytes / (1024 * 1024)).toFixed(1);
-    const d = this.confirm(`${verb} Pack`, `${title}\nSize: ${size} MB`, [
+    const st = getPackStatus() || {};
+    const sharedEntry = (id === 'extras_home' || (typeof entry.id === 'number' && entry.id > 0))
+      ? manifest?.extras?.find(e => e.id === 'shared') : null;
+    const shared = sharedEntry && (!isExtraInstalled('shared', st) || extraHasUpdate('shared', st, manifest))
+      ? sharedEntry : null;
+    const mb = bytes => (bytes / (1024 * 1024)).toFixed(1);
+    const sizeLine = shared
+      ? `Size: ${mb(entry.bytes)} MB + ${mb(shared.bytes)} MB shared assets (one-time)`
+      : `Size: ${mb(entry.bytes)} MB`;
+    const d = this.confirm(`${verb} Pack`, `${title}\n${sizeLine}`, [
       [verb, async () => {
         if (this._activePackTask) { this._activePackTask.restore(); return; }
         try {
-          const url = getPackBaseUrl().replace(/\/+$/, '') + '/' + entry.file;
-          await this.runWithProgress(title, progress => downloadPackNative(id, url, entry.sha256, progress));
+          const base = getPackBaseUrl().replace(/\/+$/, '') + '/';
+          if (shared) {
+            await this.runWithProgress(shared.name || 'Shared Assets', progress =>
+              downloadPackNative('shared', base + shared.file, shared.sha256, progress));
+          }
+          await this.runWithProgress(title, progress => downloadPackNative(id, base + entry.file, entry.sha256, progress));
           this.toast('Pack installed');
           onDone?.();
         } catch (error) { this.toast(`${verb} failed: ${error.message}`); }
@@ -3074,6 +3086,7 @@ export class Shell {
       const st = getPackStatus() || {};
       const chapters = manifest?.chapters || this.chapters.filter(ch => ch.id !== 99 && this.playable(ch));
       const extras = manifest?.extras || [
+        { id: 'shared', name: 'Shared Story & Character Assets' },
         { id: 'extras_home', name: 'Extra Skins & Home Assets' },
         { id: 'gallery', name: 'Gallery Cards & Memories' },
       ];
@@ -3096,7 +3109,7 @@ export class Shell {
           row.addChild(imgAt('menu_home_chara_base', 410, 62, 810, 118));
           labelAt(row, title, 410, 44, { size: 30, w: 714, align: 'left', font: 'B', color: '#51505a' });
           labelAt(row, line, 410, 86, { size: 24, w: 714, align: 'left', font: 'DB', color: update ? '#c86d28' : has ? '#3f8f60' : '#8a8794' });
-          if (downloadable) button(row, () => this.promptDownloadPack(entry, title, update, installed),
+          if (downloadable) button(row, () => this.promptDownloadPack(entry, title, update, installed, manifest),
             { hit: new PIXI.Rectangle(5, 3, 810, 118) });
           return row;
         },

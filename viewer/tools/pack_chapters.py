@@ -2,9 +2,10 @@
 
 Outputs under viewer/packs/:
   base.zip       Core UI, fonts, Live2D runtime/tables, home bgm/emilia01, non-scenario data JSONs
-  chXXX.zip      Per-chapter media + translated scenario JSONs (voices, BGM, SE, Live2D, BG, movie untouched)
+  shared.zip     Assets shared across 3+ chapters (common Live2D models, BGM, BGs, SE)
+  chXXX.zip      Per-chapter media + translated scenario JSONs (excluding base/shared)
   patch_en.zip   Lightweight text + UI + dist update bundle (no heavy media)
-  extras_home.zip  Additional Live2D models, home backgrounds, home voices and gallery thumbnails
+  extras_home.zip  Additional non-shared Live2D models, home BGs, home voices and gallery thumbnails
   gallery.zip      Full-size gallery card and memory images
   manifest.json  Pack sizes, SHA-256 hashes, and version metadata
 
@@ -173,13 +174,26 @@ def patch_entries(public):
     return entries
 
 
-def home_entries(public, bundled):
+def collect_shared_assets(index, movies_list, excluded, min_chapters=3):
+    counts = {}
+    for ch in index:
+        cid = ch['id']
+        if cid in (0, 99):
+            continue
+        for rel in collect_chapter_assets(cid, index, movies_list):
+            if rel in excluded or rel.startswith('data/scenario/'):
+                continue
+            counts[rel] = counts.get(rel, 0) + 1
+    return {rel for rel, n in counts.items() if n >= min_chapters}
+
+
+def home_entries(public, excluded):
     entries = {name: p for name, p in tree_files(public, 'live2d').items()
-               if name.count('/') >= 2 and name not in bundled}
+               if name.count('/') >= 2 and name not in excluded}
     with (public / 'data/home_bgs.json').open(encoding='utf-8') as f:
         for item in json.load(f):
             name = f"bg/{item['bg']}.png"
-            if name not in BASE_FILES:
+            if name not in excluded:
                 entries[name] = public / name
     for folder in ('voice/home', 'gallery/thumb'):
         entries.update(tree_files(public, folder))
@@ -222,6 +236,9 @@ def main():
     public = Path(PUBLIC)
     base = base_entries(public)
     prologue = collect_chapter_assets(0, index, movies)
+    bundled = set(base) | prologue
+    shared = collect_shared_assets(index, movies, bundled)
+    dedup = bundled | shared
     manifest = {
         'version': args.version,
         'base': build_pack(args.out, 'base.zip', base),
@@ -233,16 +250,18 @@ def main():
         cid = ch['id']
         if cid == 99 or (ch_filter is not None and cid not in ch_filter):
             continue
-        files = prologue if cid == 0 else collect_chapter_assets(cid, index, movies)
+        files = prologue if cid == 0 else (collect_chapter_assets(cid, index, movies) - dedup)
         if files:
             entries = {name: public / name for name in files}
             pack = build_pack(args.out, f'ch{cid:03d}.zip', entries)
             manifest['chapters'].append({'id': cid, 'name': ch['name'], **pack})
 
-    extras = home_entries(public, base.keys() | prologue)
+    shared_entries = {name: public / name for name in shared if (public / name).is_file()}
+    extras = home_entries(public, dedup)
     gallery = tree_files(public, 'gallery/card')
     gallery.update(tree_files(public, 'gallery/memory'))
     for pack_id, name, entries in (
+        ('shared', 'Shared Story & Character Assets', shared_entries),
         ('extras_home', 'Extra Skins & Home Assets', extras),
         ('gallery', 'Gallery Cards & Memories', gallery),
     ):
