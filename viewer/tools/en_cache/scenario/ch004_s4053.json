@@ -1,0 +1,293 @@
+{
+  "1": {
+    "text": "Anastasia helps Subaru and Rem find a carriage to the Roswaal Domain. They'll go without backup."
+  },
+  "2": {
+    "text": "—Lifaus Highway, Evening"
+  },
+  "3": {
+    "text": "(At this pace, we'll reach the manor on the third morning.)"
+  },
+  "4": {
+    "text": "(That gives us time to get Emilia and the others away from the Witch's Cult. How do we carry them all?)"
+  },
+  "5": {
+    "text": "Subaru, there's a crowd ahead."
+  },
+  "6": {
+    "text": "Huh?"
+  },
+  "7": {
+    "text": "Hellooo! Anyone want to trade news? Hello!"
+  },
+  "8": {
+    "text": "That's...!"
+  },
+  "9": {
+    "text": "You're headed to the Roswaal Domain from here?"
+  },
+  "10": {
+    "text": "Yeah."
+  },
+  "11": {
+    "text": "It's already night. Isn't that dangerous? We're camping here tonight. You're welcome to join us."
+  },
+  "12": {
+    "text": "Come off it, Otto. You're just trying to shift some of that oil you couldn't sell in season."
+  },
+  "13": {
+    "text": "That's not why I asked. Though I'd certainly be grateful if you could find a use for a little of it..."
+  },
+  "14": {
+    "text": "Is there something wrong with the oil?"
+  },
+  "15": {
+    "text": "No, I made a mistake. I'm stuck with a lot of oil and it won't fetch much at this time of year."
+  },
+  "16": {
+    "text": "I'm not sure I can sell it all even in the capital. If I can't, I'll go bankrupt. —Bankrupt."
+  },
+  "17": {
+    "text": "Otto isn't a stranger to Subaru. Part of him wants to help, but this is hardly the time."
+  },
+  "18": {
+    "text": "Then it hits him. If people won't help on trust, he can pay them instead."
+  },
+  "19": {
+    "text": "Otto, can we talk? I've got a business proposition."
+  },
+  "20": {
+    "text": "Huh?"
+  },
+  "21": {
+    "text": "I'll buy every drop of oil you've got on that carriage. In exchange, lend me your carriage to get somewhere."
+  },
+  "22": {
+    "text": "That goes for all the merchants here. If you're willing to rent out your carriage, I'll pay!"
+  },
+  "23": {
+    "text": "You'll be carrying people."
+  },
+  "24": {
+    "text": "People?! I'm not getting involved in human trafficking!"
+  },
+  "25": {
+    "text": "That's not my side hustle. There's a village by the manor in the Roswaal Domain. I want to move the villagers."
+  },
+  "26": {
+    "text": "With the merchants looking at him suspiciously, Subaru explains, mixing in a few lies."
+  },
+  "27": {
+    "text": "There are mabeasts in the area. My master, the margrave, plans to clear them out soon."
+  },
+  "28": {
+    "text": "Clear them out?"
+  },
+  "29": {
+    "text": "Yeah. He plans to deal with the mabeasts without evacuating the village, but between us..."
+  },
+  "30": {
+    "text": "I've been attacked by mabeasts. The margrave has no idea how dangerous they are. We should evacuate."
+  },
+  "31": {
+    "text": "So I'm going to evacuate them for him. Without telling him, so I don't get in trouble."
+  },
+  "32": {
+    "text": "I see."
+  },
+  "33": {
+    "text": "The villagers are in danger, and a servant is going behind his master's back to help. Hearing that..."
+  },
+  "34": {
+    "text": "Otto's business look gives way to sympathy. Subaru wonders if he's too soft for his own good."
+  },
+  "35": {
+    "text": "The other merchants seem much the same. The only bad person here is Subaru, the one lying to them."
+  },
+  "36": {
+    "text": "And then comes the clincher."
+  },
+  "37": {
+    "text": "You'll all be handsomely compensated."
+  },
+  "38": {
+    "text": "?!"
+  },
+  "39": {
+    "text": "Rem holds out a pouch with all their money in it. The merchants agree to lend their carriages."
+  },
+  "40": {
+    "text": "If we keep going through the night, we should reach the Roswaal Domain around dawn."
+  },
+  "41": {
+    "text": "Sorry we're not stopping to rest."
+  },
+  "42": {
+    "text": "Oh, I'm not complaining! I get to clear my inventory and earn a generous fare. I feel invincible!"
+  },
+  "43": {
+    "text": "I could drive for three days and nights without stopping!"
+  },
+  "44": {
+    "text": "I'm sorry, Subaru, but I'd like to check the map. I want to see how far we have left to go."
+  },
+  "45": {
+    "text": "A map?"
+  },
+  "46": {
+    "text": "It's in the luggage at your feet. Could you get it out for me?"
+  },
+  "47": {
+    "text": "At my feet... In here?"
+  },
+  "48": {
+    "text": "I can't see a thing in this dark, though."
+  },
+  "49": {
+    "text": "Right!"
+  },
+  "50": {
+    "text": "Haven't switched this thing on in a while. Come on, don't be dead."
+  },
+  "51": {
+    "text": "What's that, Subaru?"
+  },
+  "52": {
+    "text": "A piece of lost technology. Or future technology, I guess. A cell phone."
+  },
+  "53": {
+    "text": "Barely any charge left, but it'll do. Look at the map by this."
+  },
+  "54": {
+    "text": "Yes. Thank you."
+  },
+  "55": {
+    "text": "Otto calls from the carriage alongside them, as if drawn to the light."
+  },
+  "56": {
+    "text": "What's that, Mr. Natsuki?"
+  },
+  "57": {
+    "text": "The merchant in a bandana calls from the carriage on the other side."
+  },
+  "58": {
+    "text": "Never seen a crystal lamp like that.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Make up a story",
+        "quote": "It's a secret device the margrave gave me."
+      },
+      {
+        "i": 1,
+        "subject": "Explain it",
+        "quote": "It's a machine. A precision electronic device."
+      }
+    ]
+  },
+  "59": {
+    "text": "Sorry, but you'd better forget you saw it."
+  },
+  "60": {
+    "text": "Wow, whatever the story is, I can practically smell the money."
+  },
+  "61": {
+    "text": "We should see Flügel's Tree soon. If we head northeast from there, we're nearly at the Roswaal Domain."
+  },
+  "62": {
+    "text": "Flügel's Tree?"
+  },
+  "63": {
+    "text": "A great big tree on the Lifaus Highway. It practically reaches the clouds."
+  },
+  "64": {
+    "text": "The story goes that a sage named Flügel planted it centuries ago."
+  },
+  "65": {
+    "text": "—See it? That's the tree."
+  },
+  "66": {
+    "text": "Wow... I don't know what to say. That's incredible."
+  },
+  "67": {
+    "text": "Hey—"
+  },
+  "68": {
+    "text": "Subaru turns to call over to the carriage next to him, but..."
+  },
+  "69": {
+    "text": "...?"
+  },
+  "70": {
+    "text": "For some reason, there's no one there. No carriage at all."
+  },
+  "71": {
+    "text": "Where'd the guy with the bandana go? He was just driving alongside us."
+  },
+  "72": {
+    "text": "Don't tell me he got so distracted looking at the tree that we lost him."
+  },
+  "73": {
+    "text": "What's the matter, Mr. Natsuki? Looking for something?"
+  },
+  "74": {
+    "text": "Someone. Your friend. The distinguished-looking guy with the bandana who was driving beside us."
+  },
+  "75": {
+    "text": "What are you talking about? Nobody's been driving on the other side of you."
+  },
+  "76": {
+    "text": "—What?"
+  },
+  "77": {
+    "text": "Subaru looks right again. There is nothing in the emptiness where the carriage had been."
+  },
+  "78": {
+    "text": "As he stares into the gap, his vision suddenly blurs."
+  },
+  "79": {
+    "text": "It's as if mist has come down in front of him. He blinks a few times, but the strange feeling won't go away."
+  },
+  "80": {
+    "text": "The dark, empty space keeps pace with their carriage."
+  },
+  "81": {
+    "text": "There's something deeply uncanny about it. He can't stop himself from worrying."
+  },
+  "82": {
+    "text": "He flips open his phone and shines it into the gap, pushing back the darkness."
+  },
+  "83": {
+    "text": "And there, in the light—"
+  },
+  "84": {
+    "text": "...Huh?"
+  },
+  "85": {
+    "text": "An enormous eye emerges from nothing and meets his own."
+  },
+  "86": {
+    "text": "A spray of moisture comes with a fierce gust and a deafening roar. Then..."
+  },
+  "87": {
+    "text": "Fog descends over the Lifaus Plains."
+  },
+  "88": {
+    "text": "Don't know what it is, but it sure isn't a normal crystal lamp. Could it be a Metia?"
+  },
+  "89": {
+    "text": "...Yeah. That's right, it's a Metia."
+  },
+  "52951": {
+    "text": "......"
+  },
+  "33874": {
+    "text": "...Oh."
+  },
+  "78917": {
+    "text": "——?"
+  },
+  "58086": {
+    "text": "——!"
+  }
+}

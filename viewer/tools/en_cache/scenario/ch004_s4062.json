@@ -1,0 +1,863 @@
+{
+  "1": {
+    "text": "Subaru has lost everything and been left alone on the highway. Then something appears before him..."
+  },
+  "2": {
+    "text": "—Lifaus Highway, Night"
+  },
+  "3": {
+    "text": "Rem was gone. Otto had abandoned him. Even the White Whale left him behind. Subaru is alone in the dark."
+  },
+  "4": {
+    "text": "Rem... Rem... Forgive me."
+  },
+  "5": {
+    "text": "Y-You're..."
+  },
+  "6": {
+    "text": "He recognizes it. Otto's ground dragon. It's still pulling the carriage, but..."
+  },
+  "7": {
+    "text": "...Where is he? Where's Otto?"
+  },
+  "8": {
+    "text": "The young man who pushed Subaru off is nowhere to be seen."
+  },
+  "9": {
+    "text": "Several cross-shaped daggers stick out of the driver's bench. There are bloodstains on it."
+  },
+  "10": {
+    "text": "...I see."
+  },
+  "11": {
+    "text": "The ground dragon's return on its own tells him all he needs to know."
+  },
+  "12": {
+    "text": "...Let's go."
+  },
+  "13": {
+    "text": "He takes the reins. The ground dragon looks up at him, puzzled, with round, dark eyes."
+  },
+  "14": {
+    "text": "Under the silver moon, the carriage slowly starts to move."
+  },
+  "15": {
+    "text": "On and on it goes, slowly, slowly."
+  },
+  "16": {
+    "text": "—Huh? Subaru?"
+  },
+  "17": {
+    "text": "It is Subaru!"
+  },
+  "18": {
+    "text": "What happened, Subaru?"
+  },
+  "19": {
+    "text": "You're filthy, Subaru. You stink."
+  },
+  "20": {
+    "text": "You guys..."
+  },
+  "21": {
+    "text": "I actually made it in time, this time..."
+  },
+  "22": {
+    "text": "Maybe the relief is enough to break the tension that had kept him going."
+  },
+  "23": {
+    "text": "Or maybe he'd already worn himself out and given up, until he made it in time after all."
+  },
+  "24": {
+    "text": "Was it still going to go on? Would it ever end? Maybe something in him simply snapped."
+  },
+  "25": {
+    "text": "Subaru loses consciousness and collapses."
+  },
+  "26": {
+    "text": "Subaru?!"
+  },
+  "27": {
+    "text": "The first things he sees are familiar furnishings."
+  },
+  "28": {
+    "text": "He sits up and looks around. A guest room in Roswaal Manor. By the wide bed stands..."
+  },
+  "29": {
+    "text": "A maid."
+  },
+  "30": {
+    "text": "Before he can think, he takes her hand. It's as soft as he remembers, but—"
+  },
+  "31": {
+    "text": "—Who said you could touch me, Barusu?"
+  },
+  "32": {
+    "text": "It couldn't be Rem."
+  },
+  "33": {
+    "text": "I know you're glad to see Ram after a few days away. Try not to pounce on people. It's indecent."
+  },
+  "34": {
+    "text": "Oh... Yeah, of course."
+  },
+  "35": {
+    "text": "Now, Barusu. I want to hear what happened."
+  },
+  "36": {
+    "text": "I set your shoulder and ribs. Your forehead's split, so don't strain yourself. I tossed your filthy clothes."
+  },
+  "37": {
+    "text": "...Oh. Thanks, I guess."
+  },
+  "38": {
+    "text": "What happened?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Change the subject",
+        "quote": "...The one who healed my wounds was..."
+      },
+      {
+        "i": 1,
+        "subject": "Answer",
+        "quote": "...Rem sensed through her synesthesia that something was wrong with Ram, and..."
+      }
+    ]
+  },
+  "39": {
+    "text": "Lady Emilia."
+  },
+  "40": {
+    "text": "I haven't heard what happened between you and Lady Emilia in the capital, Barusu. I don't care, either."
+  },
+  "41": {
+    "text": "Judging from your reaction, you must have done something awful."
+  },
+  "42": {
+    "text": "That's harsh."
+  },
+  "43": {
+    "text": "It seems entirely fair."
+  },
+  "44": {
+    "text": "You're frightened to get to the point and stalling as long as you can. It suits a coward like you."
+  },
+  "45": {
+    "text": "Now, what happened?"
+  },
+  "46": {
+    "text": "—Rem died."
+  },
+  "47": {
+    "text": "I tried to bring help. I asked around... Nobody would listen..."
+  },
+  "48": {
+    "text": "I thought I could at least get everybody out... I hired merchants..."
+  },
+  "49": {
+    "text": "Barusu, you're not making sense."
+  },
+  "50": {
+    "text": "—Rem died."
+  },
+  "51": {
+    "text": "He'd killed her. He'd let her die. For the fourth time. The moment he says it, something breaks inside him."
+  },
+  "52": {
+    "text": "I... couldn't do anything—"
+  },
+  "53": {
+    "text": "The tears won't stop."
+  },
+  "54": {
+    "text": "He's lived through this four times. It's the first time he's cried for Rem."
+  },
+  "55": {
+    "text": "At last, they're tears for Rem alone."
+  },
+  "56": {
+    "text": "Fog on the highway... The White Whale appeared. Rem tried to get me away from it..."
+  },
+  "57": {
+    "text": "But I got left alone in the fog, and then—"
+  },
+  "58": {
+    "text": "Barusu."
+  },
+  "59": {
+    "text": "And then I..."
+  },
+  "60": {
+    "text": "Who's Rem?"
+  },
+  "61": {
+    "text": "Ah, uh, what...?"
+  },
+  "62": {
+    "text": "Who is Rem, Barusu?"
+  },
+  "63": {
+    "text": "Wh-What do you mean, who...?"
+  },
+  "64": {
+    "text": "\"Who's Rem?\" He can't get the words to make sense. All he can do is stare at her, flustered and foolish."
+  },
+  "65": {
+    "text": "Don't be stupid! She's your sister! Her name is Rem! Rem! This isn't the time to joke—"
+  },
+  "66": {
+    "text": "He knows Ram isn't joking. She'd never make that sort of joke about her sister."
+  },
+  "67": {
+    "text": "—Ram has no sister."
+  },
+  "68": {
+    "text": "What are you talking about?! Without Rem...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Who does the chores?",
+        "quote": "Who's doing the cleaning and cooking?! This manor can't run without Rem!"
+      },
+      {
+        "i": 1,
+        "subject": "What about the mabeasts?",
+        "quote": "Right! What about the mabeasts in the forest?! You, Rem, and I went after them..."
+      }
+    ]
+  },
+  "69": {
+    "text": "You really are losing it, Barusu. It pains me to say it, but you deserve half the credit for wiping out the Ulgarm pack."
+  },
+  "70": {
+    "text": "Ram and Master Roswaal did the rest. There was no long-lost sister named Rem."
+  },
+  "71": {
+    "text": "However much he protests, Ram won't acknowledge her sister."
+  },
+  "72": {
+    "text": "Even the many days he'd lived over and over in the manor had played out differently in her memory."
+  },
+  "73": {
+    "text": "That's not even funny... Even a nightmare wouldn't be this badly written..."
+  },
+  "74": {
+    "text": "Ram is perfectly serious. You're the one who's dreaming, Barusu."
+  },
+  "75": {
+    "text": "Dreaming... Dreaming?! Don't give me that!"
+  },
+  "76": {
+    "text": "Subaru jumps from the bed. His legs wobble and his whole body aches, but anger keeps him moving."
+  },
+  "77": {
+    "text": "Barusu, you shouldn't be up yet..."
+  },
+  "78": {
+    "text": "Shut up! Just shut up and watch!"
+  },
+  "79": {
+    "text": "He heads down the third-floor hall to the door he knows so well. He grabs the knob of Rem's room."
+  },
+  "80": {
+    "text": "He pushes his way in. The furniture should be plain, with a few quiet touches that make it a girl's room."
+  },
+  "81": {
+    "text": "But there's nothing."
+  },
+  "82": {
+    "text": "A bare, empty room. Nothing else."
+  },
+  "83": {
+    "text": "...This can't be real."
+  },
+  "84": {
+    "text": "Satisfied, Barusu?"
+  },
+  "85": {
+    "text": "Rem... She was here..."
+  },
+  "86": {
+    "text": "—Nobody like that has ever lived in this manor."
+  },
+  "87": {
+    "text": "What has come over you? The only servants here are you and Ram, Barusu."
+  },
+  "88": {
+    "text": "Before you turned up, Ram took care of everything herself."
+  },
+  "89": {
+    "text": "No... No, that's impossible! You couldn't do it! You need Rem, your sister...!"
+  },
+  "90": {
+    "text": "That's enough, Barusu."
+  },
+  "91": {
+    "text": "I... don't..."
+  },
+  "92": {
+    "text": "Does he have no right to mourn Rem? No right even to ask her forgiveness?"
+  },
+  "93": {
+    "text": "Even Ram, Rem's only family, won't blame him. He can't so much as carry the guilt."
+  },
+  "94": {
+    "text": "Why is the world so cold to him?"
+  },
+  "95": {
+    "text": "Go back to your room and lie down. You're tired and confused."
+  },
+  "96": {
+    "text": "Get some sleep and you'll forget the bad dream."
+  },
+  "97": {
+    "text": "Yes, a bad dream. How is a reality nobody else can see any different? He could forget it. He could run away."
+  },
+  "98": {
+    "text": "He could run, and run, and leave it all behind..."
+  },
+  "99": {
+    "text": "It's all right. Rem will always be behind you, watching over you."
+  },
+  "100": {
+    "text": "Where would running get me...?"
+  },
+  "101": {
+    "text": "Lend me your courage, Rem."
+  },
+  "102": {
+    "text": "—Subaru?"
+  },
+  "103": {
+    "text": "Subaru wants to run from everything. He fights the urge and goes to see Emilia. But..."
+  },
+  "104": {
+    "text": "—Emilia's Room, Roswaal Manor, Day"
+  },
+  "105": {
+    "text": "...Why did you come back?"
+  },
+  "106": {
+    "text": "Emilia..."
+  },
+  "107": {
+    "text": "He hasn't seen her in so long. And she's alive. Subaru finally remembers."
+  },
+  "108": {
+    "text": "He came back for her."
+  },
+  "109": {
+    "text": "Let's go. You can't stay here."
+  },
+  "110": {
+    "text": "Where would we go...? No, why?"
+  },
+  "111": {
+    "text": "Anywhere but here. And if you want to know why, it's for your sake."
+  },
+  "112": {
+    "text": "I'm here for you..."
+  },
+  "113": {
+    "text": "That again, Subaru?"
+  },
+  "114": {
+    "text": "You showed up out of nowhere, covered in injuries. You made me worry..."
+  },
+  "115": {
+    "text": "Weren't you supposed to be getting treatment from Ferris in the capital? Why are you here?"
+  },
+  "116": {
+    "text": "I-If you won't come, I'll take you by force."
+  },
+  "117": {
+    "text": "In a few days, you'll see I was right, whether you like it or not. So...!"
+  },
+  "118": {
+    "text": "He's been trying so hard to explain it to her. He's been so patient. He's worried about her so much."
+  },
+  "119": {
+    "text": "Wait. Wait, Subaru."
+  },
+  "120": {
+    "text": "Why can't she just understand him? Subaru grinds his teeth."
+  },
+  "121": {
+    "text": "What's happened to you? You weren't like this before."
+  },
+  "122": {
+    "text": "I thought you... But..."
+  },
+  "123": {
+    "text": "Just shut up and listen to me!"
+  },
+  "124": {
+    "text": "If you stay here, you'll regret it. You absolutely will. No one will be saved."
+  },
+  "125": {
+    "text": "I can't take any more pain. I don't want to cry anymore!"
+  },
+  "126": {
+    "text": "Do what I say and it'll all work out! I know it will! Why won't anybody understand me...?!"
+  },
+  "127": {
+    "text": "His words are almost a curse, ragged with tears. In the face of his supposedly heartfelt plea..."
+  },
+  "128": {
+    "text": "Emilia sadly lowers her eyes."
+  },
+  "129": {
+    "text": "I'm sorry. I don't understand what you're saying, Subaru."
+  },
+  "130": {
+    "text": "I want to. But right now I might not have the time..."
+  },
+  "131": {
+    "text": "I have so much I need to do. So right now..."
+  },
+  "132": {
+    "text": "It won't work."
+  },
+  "133": {
+    "text": "It won't work. You'll fail. You can't do it. You're all talk. You can't save anyone. Nobody can save you."
+  },
+  "134": {
+    "text": "Every reckless thing you do will leave another body in the pile. That's the future waiting for you."
+  },
+  "135": {
+    "text": "The words are vicious. They dismiss her resolve, all she's done, everything she might become."
+  },
+  "136": {
+    "text": "Faced with this flood of ugly words, Emilia..."
+  },
+  "137": {
+    "text": "Why?"
+  },
+  "138": {
+    "text": "Why are you crying like it hurts so much, Subaru?"
+  },
+  "139": {
+    "text": "I... For Rem, who sent me all this way... No. For Rem, who got me here."
+  },
+  "140": {
+    "text": "For Rem too. There are things I have to do..."
+  },
+  "141": {
+    "text": "Rem?"
+  },
+  "142": {
+    "text": "He can't breathe. He's heard Emilia say that name before, but not like this."
+  },
+  "143": {
+    "text": "She says it the way someone would say a word that means nothing to them."
+  },
+  "144": {
+    "text": "—You too."
+  },
+  "145": {
+    "text": "Huh?"
+  },
+  "146": {
+    "text": "You've forgotten Rem too..."
+  },
+  "147": {
+    "text": "...Subaru?"
+  },
+  "148": {
+    "text": "—Fine. I'll tell you everything."
+  },
+  "149": {
+    "text": "If you're all going to forget Rem, I'd rather tell you everything and choke on my own blood."
+  },
+  "150": {
+    "text": "His look changes. Emilia notices and holds her breath. In front of her, Subaru..."
+  },
+  "151": {
+    "text": "He puts his hand over his chest. His heart races because he knows what's coming."
+  },
+  "152": {
+    "text": "Something will toy with his heart as though to crush it. It will hurt too much to cry out."
+  },
+  "153": {
+    "text": "It will go on and on. But then he thinks..."
+  },
+  "154": {
+    "text": "(—Come if you want. You can have my heart.)"
+  },
+  "155": {
+    "text": "Emilia."
+  },
+  "156": {
+    "text": "Yes?"
+  },
+  "157": {
+    "text": "I've been using Return by Death to—"
+  },
+  "158": {
+    "text": "As he reaches the heart of what he means to tell her, the world goes still, just as it always does."
+  },
+  "159": {
+    "text": "All his senses fall away. Subaru is left apart from the world. Then..."
+  },
+  "161": {
+    "text": "As if refusing to leave Subaru alone, an unwanted right hand tenderly caresses his heart."
+  },
+  "162": {
+    "text": "—Do what you want."
+  },
+  "163": {
+    "text": "He'll bear the pain this time. He's felt fear worse than any pain. He knows he can bear it."
+  },
+  "164": {
+    "text": "At last, color comes back into the still world."
+  },
+  "165": {
+    "text": "Huh?"
+  },
+  "166": {
+    "text": "(What happened? Usually...)"
+  },
+  "167": {
+    "text": "Had the sinister hand seen that it couldn't break his resolve?"
+  },
+  "168": {
+    "text": "The thought is absurd. He's suffered at that hand too many times to believe it."
+  },
+  "169": {
+    "text": "And then another question comes to him."
+  },
+  "170": {
+    "text": "While the right hand caressed his heart, where was the left one?"
+  },
+  "172": {
+    "text": "—Huh?"
+  },
+  "173": {
+    "text": "—Emilia?"
+  },
+  "174": {
+    "text": "Stop... What? Wai—huh?"
+  },
+  "175": {
+    "text": "The hand..."
+  },
+  "176": {
+    "text": "It made him pay a price for his careless words. More than he could bear."
+  },
+  "177": {
+    "text": "AaaaAAAAAAAGH!"
+  },
+  "178": {
+    "text": "As if—"
+  },
+  "179": {
+    "text": "As if you're the most unfortunate man in the whole world, I suppose. That's the face you're making."
+  },
+  "180": {
+    "text": "Bea... trice..."
+  },
+  "181": {
+    "text": "Bubby can't come out, I suppose."
+  },
+  "182": {
+    "text": "Puck's vessel hung at Emilia's neck. It was proof of their contract. When Beatrice touched the crystal..."
+  },
+  "183": {
+    "text": "It broke..."
+  },
+  "184": {
+    "text": "It split in two before his eyes. What about Puck, who'd been inside? What happened to him? Where was he?"
+  },
+  "185": {
+    "text": "Bubby won't die, I suppose. He's just been sent back to his true form, in fact."
+  },
+  "186": {
+    "text": "Subaru is relieved. If that spirit is alive, if he'll come back here, surely..."
+  },
+  "187": {
+    "text": "—Is there something you'd like to say, I suppose?"
+  },
+  "188": {
+    "text": "Kill me... right here."
+  },
+  "189": {
+    "text": "You're asking Betty to kill you...? How can you be so cruel, I suppose...?"
+  },
+  "190": {
+    "text": "—Huh?"
+  },
+  "191": {
+    "text": "It's not the answer he expected. He'd thought she might refuse."
+  },
+  "192": {
+    "text": "But he'd expected contempt, or a sneer..."
+  },
+  "193": {
+    "text": "You don't understand... You don't understand a thing, in fact...!"
+  },
+  "194": {
+    "text": "He hadn't expected to see such sadness on her face."
+  },
+  "195": {
+    "text": "B-Beatrice...?"
+  },
+  "196": {
+    "text": "I won't grant a single wish of yours, I suppose."
+  },
+  "197": {
+    "text": "If you want to die, do it yourself, in fact. Betty wants no part of it, I suppose."
+  },
+  "198": {
+    "text": "The girl holds a hand out into empty air."
+  },
+  "199": {
+    "text": "Space twists, and a hole opens."
+  },
+  "200": {
+    "text": "Nothing can be done now, but I can't have you here, in fact."
+  },
+  "201": {
+    "text": "—At least let me protect this manor, I suppose."
+  },
+  "202": {
+    "text": "What are you saying...? Wait, Beatrice, you—!"
+  },
+  "204": {
+    "text": "Subaru and Emilia are pulled into the opening. It leaves only..."
+  },
+  "205": {
+    "text": "A gouge in the floor, a room in disarray, and Beatrice, all alone."
+  },
+  "206": {
+    "text": "—Betty isn't like Roswaal, in fact. Even if it's for the sake of the future... the pain, the grief, the fear..."
+  },
+  "207": {
+    "text": "I'm tired of all of it, I suppose."
+  },
+  "208": {
+    "text": "If you must die, at least do it somewhere Betty can't see, I suppose."
+  },
+  "209": {
+    "text": "—Mother, how much longer must Betty...?"
+  },
+  "210": {
+    "text": "Left behind in the world, the girl's murmur reaches no one."
+  },
+  "211": {
+    "text": "The rift casts Subaru and Emilia's body outside. They find themselves..."
+  },
+  "212": {
+    "text": "—Deep in the Forest, Night"
+  },
+  "213": {
+    "text": "Pwah!"
+  },
+  "214": {
+    "text": "Subaru lands face first in the moss. How much more pathetic can he look? Beside him..."
+  },
+  "215": {
+    "text": "The moonlight makes Emilia's body look even paler."
+  },
+  "216": {
+    "text": "Emi... lia..."
+  },
+  "217": {
+    "text": "I'm sorry. I'm sorry, I'm sorry. I'm so sorry..."
+  },
+  "218": {
+    "text": "Someone... Anyone..."
+  },
+  "219": {
+    "text": "Kill me!"
+  },
+  "220": {
+    "text": "As if to grant Subaru his wish..."
+  },
+  "221": {
+    "text": "He's surrounded by those hateful men in black. In the middle, of course, is..."
+  },
+  "222": {
+    "text": "I've been waiting for you, O follower blessed with her love."
+  },
+  "223": {
+    "text": "Petelgeuse..."
+  },
+  "224": {
+    "text": "Oh, my, my. Who is it you have there in your arms...?"
+  },
+  "225": {
+    "text": "Could it be the half-devil girl?"
+  },
+  "226": {
+    "text": "Such diligence! Before we even moved, you put the half-devil to the Trial and took her life for us!"
+  },
+  "227": {
+    "text": "I was... diligent?"
+  },
+  "228": {
+    "text": "Oh, yes! Diligent! Splendid!"
+  },
+  "229": {
+    "text": "And yet. She couldn't overcome a single Trial, couldn't even face one of the deadly sins."
+  },
+  "230": {
+    "text": "She set her sights so high, only to trip over the first little stone in her path..."
+  },
+  "231": {
+    "text": "—Ah, such Sloth!"
+  },
+  "233": {
+    "text": "Black haze takes the shape of a hand. It looks so familiar. For an instant, Subaru freezes at the memory."
+  },
+  "234": {
+    "text": "But this time he can move. He ducks the grasping hand and leaps sideways, still holding Emilia."
+  },
+  "235": {
+    "text": "...You dodged it?"
+  },
+  "236": {
+    "text": "...Did you just see the Unseen Hand?"
+  },
+  "237": {
+    "text": "No! No, no, no! This is wrong, mistaken, an error, a transgression!"
+  },
+  "238": {
+    "text": "My Authority! The Authority of Sloth! My Unseen Hand, bestowed upon me by her love!"
+  },
+  "239": {
+    "text": "No one else is allowed to see it!"
+  },
+  "240": {
+    "text": "Petelgeuse spits blood and chews bits of nail and bone, glaring with bloodshot eyes. Then, from his back..."
+  },
+  "241": {
+    "text": "Black arms burst out. His shadow erupts. Seven arms writhe and flail."
+  },
+  "242": {
+    "text": "Two grip Subaru's neck and legs. He can't move, and Emilia slips from his arms."
+  },
+  "243": {
+    "text": "Cruel curiosity shines in Petelgeuse's eyes. The other five hands reach..."
+  },
+  "244": {
+    "text": "For Emilia's body."
+  },
+  "245": {
+    "text": "You seemed to be holding her so very dearly..."
+  },
+  "246": {
+    "text": "How sweetly will you scream for me, I wonder, when I tear this half-devil's body apart?"
+  },
+  "247": {
+    "text": "...S-Stop!"
+  },
+  "248": {
+    "text": "He remembers exactly what the black hands did to Rem when he couldn't see them."
+  },
+  "249": {
+    "text": "Now the horror is that he can see them. Five black hands closing in, each bent on destruction."
+  },
+  "250": {
+    "text": "They take Emilia's limbs and neck. To twist and bend and break and tear her apart, just as before."
+  },
+  "251": {
+    "text": "Stop! Please, stooooop!"
+  },
+  "252": {
+    "text": "At Subaru's pleading, at his prayers, the black-clad priest before him..."
+  },
+  "253": {
+    "text": "Breaks into a vicious grin."
+  },
+  "254": {
+    "text": "—What are you doing?"
+  },
+  "256": {
+    "text": "The voice comes from the sky without warning. It chills everyone who hears it."
+  },
+  "257": {
+    "text": "Petelgeuse stares at a spot overhead. Still choking in the hand's grip, Subaru looks up and sees it too."
+  },
+  "258": {
+    "text": "—You wretches."
+  },
+  "259": {
+    "text": "Ragged breaths turn white. A cold that could freeze the world sweeps through the forest."
+  },
+  "260": {
+    "text": "What are you doing to my daughter?"
+  },
+  "261": {
+    "text": "The Beast of the End, whose killing frost could turn the world white."
+  },
+  "262": {
+    "text": "Ram... has no sister."
+  },
+  "66274": {
+    "text": "——"
+  },
+  "86763": {
+    "text": "——"
+  },
+  "36503": {
+    "text": "—Rem!"
+  },
+  "29461": {
+    "text": "——"
+  },
+  "59539": {
+    "text": "—!"
+  },
+  "78593": {
+    "text": "Urgh..."
+  },
+  "12806": {
+    "text": "——"
+  },
+  "80415": {
+    "text": "——"
+  },
+  "87735": {
+    "text": "——"
+  },
+  "47731": {
+    "text": "A dream..."
+  },
+  "16216": {
+    "text": "—?!"
+  },
+  "87622": {
+    "text": "——"
+  },
+  "23198": {
+    "text": "——!"
+  },
+  "43918": {
+    "text": "——"
+  },
+  "28833": {
+    "text": "Huh..."
+  },
+  "33562": {
+    "text": "——?"
+  },
+  "83085": {
+    "text": "——"
+  },
+  "21065": {
+    "text": "——"
+  },
+  "53040": {
+    "text": "——"
+  },
+  "16100": {
+    "text": "......"
+  },
+  "42215": {
+    "text": "......!!"
+  },
+  "17284": {
+    "text": "——!"
+  }
+}

@@ -1,0 +1,605 @@
+{
+  "1": {
+    "text": "—Pressed into keeping Priscilla entertained, Subaru leaves the noble district for the merchant quarter."
+  },
+  "2": {
+    "text": "—Capital merchant quarter, day."
+  },
+  "3": {
+    "text": "If you want to kill time, why not go into town?"
+  },
+  "4": {
+    "text": "Let's just wander around here."
+  },
+  "5": {
+    "text": "Hmph. A dull idea. Let us see whether you can make a halfway decent escort."
+  },
+  "6": {
+    "text": "Th-that's a lot to ask..."
+  },
+  "7": {
+    "text": "Hey, kid! Another girl today? You sure get around!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "You've got it wrong",
+        "quote": "Hey, old man, take a good look at us before you say things like that."
+      },
+      {
+        "i": 1,
+        "subject": "Cut it out",
+        "quote": "Why would you even say that, old man? Seriously, cut it out."
+      }
+    ]
+  },
+  "8": {
+    "text": "Do I look like I'm having a good time, pal?"
+  },
+  "9": {
+    "text": "Besides, Emilia-tan's the only one for me."
+  },
+  "10": {
+    "text": "A good-for-nothing like you has some nerve. What's there to complain about with a girl that pretty?"
+  },
+  "11": {
+    "text": "You are being insolent."
+  },
+  "12": {
+    "text": "How dare you look at me like that, you vile creature?"
+  },
+  "13": {
+    "text": "V-vile creature...?"
+  },
+  "14": {
+    "text": "You've got a mouth on you! Sure, he has the face of a man who robs people for a living."
+  },
+  "15": {
+    "text": "But he works every day for his pretty wife and his adorable daughter, who looks nothing like him."
+  },
+  "16": {
+    "text": "Sorry, mister. No offense."
+  },
+  "17": {
+    "text": "Of course I'm offended! At you, if anyone!"
+  },
+  "18": {
+    "text": "I'd have wrung your neck by now if you hadn't complimented my wife and daughter."
+  },
+  "19": {
+    "text": "Come on, I'm an actual paying customer today. Two copper coins for two Appas. Here you go."
+  },
+  "20": {
+    "text": "Here. This one's yours."
+  },
+  "21": {
+    "text": "Hm. A paltry offering to bring before me."
+  },
+  "22": {
+    "text": "Very well. Be grateful that I am generous enough to accept tribute from a commoner."
+  },
+  "23": {
+    "text": "I'm the one who's supposed to be grateful?"
+  },
+  "24": {
+    "text": "Remind me why I bought you one. Would it kill you to just say thanks?"
+  },
+  "25": {
+    "text": "You have given me tribute in return for the honor of attending me, even if you are only my jester."
+  },
+  "26": {
+    "text": "The most you may expect in return is a \"Well done.\""
+  },
+  "27": {
+    "text": "Is that right..."
+  },
+  "28": {
+    "text": "Besides, you seem to think you can keep me quiet by feeding me Appas."
+  },
+  "29": {
+    "text": "Gulp! N-no, of course not!"
+  },
+  "30": {
+    "text": "Come on, this way. We can eat while we walk."
+  },
+  "31": {
+    "text": "While we walk? The common folk really do know nothing of etiquette."
+  },
+  "32": {
+    "text": "Oh, shut up. You're enjoying it. I can see it on your face."
+  },
+  "33": {
+    "text": "I think it was this way..."
+  },
+  "34": {
+    "text": "—The sound of a crowd."
+  },
+  "35": {
+    "text": "Oh, they're doing it now!"
+  },
+  "36": {
+    "text": "What is all this commotion?"
+  },
+  "37": {
+    "text": "Street performers. I saw them before and wanted to come back."
+  },
+  "38": {
+    "text": "—At the center of the crowd, a brightly dressed troupe performed tricks to the music."
+  },
+  "39": {
+    "text": "Look! They're juggling! How do they keep so many in the air?!"
+  },
+  "40": {
+    "text": "That man breathed fire!"
+  },
+  "41": {
+    "text": "Well? Not a bad way to pass the time, right?"
+  },
+  "42": {
+    "text": "With such clumsy, shabby tricks?"
+  },
+  "43": {
+    "text": "I find it tedious. Let us move on. This is a waste of time."
+  },
+  "44": {
+    "text": "Aw... I wanted to watch some more."
+  },
+  "45": {
+    "text": "Fool. Why should I care what you want? Your sole purpose today is to entertain me."
+  },
+  "46": {
+    "text": "All right, all right! In that case—"
+  },
+  "47": {
+    "text": "Hold on, you two."
+  },
+  "48": {
+    "text": "Huh? Us?"
+  },
+  "49": {
+    "text": "I've heard enough out of you. What's so wrong with our act?"
+  },
+  "50": {
+    "text": "I didn't say a thing! She's the one picking it apart. Don't lump me in with her!"
+  },
+  "51": {
+    "text": "See? Now you've upset him. Apologize, Priscilla."
+  },
+  "52": {
+    "text": "Apologize? Me? That is precisely the sort of idiocy I expect of you. It is almost amusing in its stupidity."
+  },
+  "53": {
+    "text": "Rather more amusing than these wretched performers, at any rate."
+  },
+  "54": {
+    "text": "What did you say?!"
+  },
+  "55": {
+    "text": "I have a discerning eye for the arts. Men in the capital seek my favor daily."
+  },
+  "56": {
+    "text": "They bring fools, performers, and rare beasts to my estate. I speak from experience."
+  },
+  "57": {
+    "text": "Your act is boring."
+  },
+  "58": {
+    "text": "Why, you—!"
+  },
+  "59": {
+    "text": "Don't be mean to the fire-breathing man!"
+  },
+  "60": {
+    "text": "Yeah! We're having fun watching!"
+  },
+  "61": {
+    "text": "Oh, crap. We've made the kids mad! Now we look like the bad guys!"
+  },
+  "62": {
+    "text": "No, no, everyone. You've got it all wrong. She's the only one doing anything wrong here!"
+  },
+  "63": {
+    "text": "Everyone was having fun till you complained! If you're so good, let's see you do a better trick!"
+  },
+  "64": {
+    "text": "That's right! Listen to the kid!"
+  },
+  "65": {
+    "text": "Show us something good enough for a fancy noble like you!"
+  },
+  "66": {
+    "text": "You heard the crowd. If you're going to apologize, now's your chance."
+  },
+  "67": {
+    "text": "He's got a point. I know it's hard for a highborn lady like you, but sometimes you have to bow your head—"
+  },
+  "68": {
+    "text": "Very well. I will show you a first-rate performance, the likes of which no commoner gets to see."
+  },
+  "69": {
+    "text": "H-hey, are you serious...?"
+  },
+  "70": {
+    "text": "My jester will perform it."
+  },
+  "71": {
+    "text": "...Come again?"
+  },
+  "72": {
+    "text": "So you're the one who's going to show us an act fit for the nobility, eh? Let's see it!"
+  },
+  "73": {
+    "text": "Do it! Do it! Do it! Do it!"
+  },
+  "74": {
+    "text": "No, no, you've got the wrong guy! I really have nothing to do with this!"
+  },
+  "75": {
+    "text": "Back home, you can't even make new hires do party tricks! This is workplace bullying! Stop the show!"
+  },
+  "76": {
+    "text": "Trying to run off? After all that talk? I don't think so!"
+  },
+  "77": {
+    "text": "A foolish question. My jester does not run. He will bring the entire square to its feet."
+  },
+  "78": {
+    "text": "Hello? Can you hear me? Stop making promises on my behalf!"
+  },
+  "79": {
+    "text": "Well, fool? Perform. Or shall I take off your head and give them a show myself?"
+  },
+  "80": {
+    "text": "What kind of sick show is that?! Fine! All right, I'll do it!"
+  },
+  "81": {
+    "text": "How am I supposed to perform with everyone looking at me like that?"
+  },
+  "82": {
+    "text": "Worst audience ever! Nothing's going to land, and I can't even think of a trick!"
+  },
+  "83": {
+    "text": "Oh, hell. I'm really starting to panic... I've got it."
+  },
+  "84": {
+    "text": "Ahem. Ladies and gentlemen..."
+  },
+  "85": {
+    "text": "I can take... my thumb off."
+  },
+  "86": {
+    "text": "...And now I can put it back. See?"
+  },
+  "87": {
+    "text": "—The audience fell silent. For a moment, nobody said a word. Then..."
+  },
+  "88": {
+    "text": "Ahahaha! That's so funny!"
+  },
+  "89": {
+    "text": "—Hahahahahahahaha!"
+  },
+  "90": {
+    "text": "That one girl's laugh was enough to set the whole square roaring."
+  },
+  "91": {
+    "text": "Yes! They loved it! Listen to them! I could make a living doing comedy in this world!"
+  },
+  "92": {
+    "text": "It's funny how boring it is!"
+  },
+  "93": {
+    "text": "He's so bad, it's hilarious!"
+  },
+  "94": {
+    "text": "...Something about that doesn't sit right. Oh well, they laughed. I'll take it."
+  },
+  "95": {
+    "text": "You win, miss. He went up there knowing he'd get burned. That's a better fire act than mine."
+  },
+  "96": {
+    "text": "Good. Remember that sting. Practice every day, and one day you may perform at my estate."
+  },
+  "97": {
+    "text": "Why is Priscilla getting the credit? I'm the one who stuck his neck out."
+  },
+  "98": {
+    "text": "Ladies and gentlemen, a round of applause for this young lady!"
+  },
+  "99": {
+    "text": "That was great! What a show!"
+  },
+  "100": {
+    "text": "Unbelievable. She really took all the credit!"
+  },
+  "101": {
+    "text": "What surprises you? I am the finest thing in this world. Of course the acclaim is mine."
+  },
+  "102": {
+    "text": "—Subaru somehow survives the street performance, but Priscilla has yet to tire of her outing..."
+  },
+  "103": {
+    "text": "—Capital merchant quarter, day."
+  },
+  "104": {
+    "text": "Afterwards, Subaru whisked Priscilla out of the square as if fleeing the scene."
+  },
+  "105": {
+    "text": "She insisted she was still bored, so he showed her around the capital, partly out of sheer stubbornness."
+  },
+  "106": {
+    "text": "The quality was poor, the sights were dull, his face was ugly, his jokes were tedious... On and on she went."
+  },
+  "107": {
+    "text": "Still, he pressed on, sure the next stop would be better. He was enjoying the unfamiliar city."
+  },
+  "108": {
+    "text": "As the sights and sounds of the capital sank in, Subaru found himself in a pretty good mood."
+  },
+  "109": {
+    "text": "We covered a lot of ground! So? There's something to be said for the parts where normal people live, right?"
+  },
+  "110": {
+    "text": "Bold words, from the man who just showed me around. I will concede that I was not bored."
+  },
+  "111": {
+    "text": "It was merely the novelty. You can hardly claim to have entertained me."
+  },
+  "112": {
+    "text": "They make much of this capital, yet it is the same everywhere. Its people settle for what is and lose all spark."
+  },
+  "113": {
+    "text": "There you go again! Everyone's doing their best just to get by!"
+  },
+  "114": {
+    "text": "Getting by is an excuse to get comfortable. Still water soon turns foul. You know this, surely?"
+  },
+  "115": {
+    "text": "I kinda get what you mean. But for some people, getting by takes everything they've got."
+  },
+  "116": {
+    "text": "And what does the lofty Lady Priscilla do to better herself, then?"
+  },
+  "117": {
+    "text": "I should work and struggle? Do not talk such nonsense, even in your sleep."
+  },
+  "118": {
+    "text": "You don't?! Then where do you get off acting so superior?!"
+  },
+  "119": {
+    "text": "I am superior. What would you have me do? I was born with a beauty fit for the heavens."
+  },
+  "120": {
+    "text": "I began at the very summit. There is nowhere to climb and nothing to strive for. Such is my lot."
+  },
+  "121": {
+    "text": "What is with this woman? Is she invincible?!"
+  },
+  "122": {
+    "text": "Flawless. That is the word you are looking for."
+  },
+  "123": {
+    "text": "That's a whole level up! ...Flawless is laying it on a little thick, though."
+  },
+  "124": {
+    "text": "Hm?"
+  },
+  "125": {
+    "text": "You didn't know Appas were red. Doesn't that disqualify you from being flawless?"
+  },
+  "126": {
+    "text": "Hm. An unexpected point. Fair enough."
+  },
+  "127": {
+    "text": "So you get it."
+  },
+  "128": {
+    "text": "Now that I know Appas are red, I truly am flawless."
+  },
+  "129": {
+    "text": "Was that really your only flaw?!"
+  },
+  "130": {
+    "text": "How like a commoner to dwell on something long past. And yet..."
+  },
+  "131": {
+    "text": "You have given me an amusing idea."
+  },
+  "132": {
+    "text": "...I've got a bad feeling about this."
+  },
+  "133": {
+    "text": "—Capital main street, day."
+  },
+  "134": {
+    "text": "Come. This time, I will show you around."
+  },
+  "135": {
+    "text": "That's an intimidating offer for any number of reasons. What are you up to...?"
+  },
+  "136": {
+    "text": "Here. This is our first stop."
+  },
+  "137": {
+    "text": "Is this... a tailor's shop?"
+  },
+  "138": {
+    "text": "—High-end tailor's shop, day."
+  },
+  "139": {
+    "text": "Isn't this place a little fancy? Like one of those high-end tailors or designer boutiques?"
+  },
+  "140": {
+    "text": "Compose yourself. You look ridiculous. What are you afraid of?"
+  },
+  "141": {
+    "text": "Places like this make me nervous!"
+  },
+  "142": {
+    "text": "Lady Priscilla! What an honor to have you come in person."
+  },
+  "143": {
+    "text": "The shopkeeper's talking to me!"
+  },
+  "144": {
+    "text": "I have decided to put in an appearance at tonight's affair after all, shopkeeper."
+  },
+  "145": {
+    "text": "Your descendants may take pride in the honor of dressing me."
+  },
+  "146": {
+    "text": "Of course, milady."
+  },
+  "147": {
+    "text": "Tonight's affair...?"
+  },
+  "148": {
+    "text": "In case you decided to attend, I have already finished your new gown."
+  },
+  "149": {
+    "text": "Hmph. Satisfactory work. Well done."
+  },
+  "150": {
+    "text": "One more thing. See if you can make this man halfway presentable."
+  },
+  "151": {
+    "text": "Wait, me?! Hold on! Why am I getting dressed up too?!"
+  },
+  "152": {
+    "text": "Very good, milady. On such short notice, there is only so much I can do."
+  },
+  "153": {
+    "text": "That is fine. You have little to work with. I expect no miracles from you."
+  },
+  "154": {
+    "text": "I can tell when I'm being roasted, you know! Wait, hang on!"
+  },
+  "155": {
+    "text": "You're buying clothes? For me? Why?"
+  },
+  "156": {
+    "text": "Consider it my treat. In return for the Appa."
+  },
+  "157": {
+    "text": "Take off that shabby thing. It may do in the lower town, but you cannot accompany me dressed like that."
+  },
+  "158": {
+    "text": "Shabby?! Come on, this is a proper uniform. It belongs to Margrave Roswaal's staff."
+  },
+  "159": {
+    "text": "You should have kept that to yourself. You have just lowered your master's standing. Have you not, shopkeeper?"
+  },
+  "160": {
+    "text": "N-no, milady. That garment has its merits..."
+  },
+  "161": {
+    "text": "He's trying way too hard to spare my feelings! Seriously? Is it really that bad?!"
+  },
+  "162": {
+    "text": "I did not mean that. But as Lady Priscilla's companion, sir, you cannot go dressed as you are."
+  },
+  "163": {
+    "text": "How about this one? The cut at the shoulders and waist is very fashionable."
+  },
+  "164": {
+    "text": "I-I don't know what's fashionable! Hey, Priscilla, are you serious?!"
+  },
+  "165": {
+    "text": "I will change next door. See that you are dressed by the time I return."
+  },
+  "166": {
+    "text": "Come, maid. You may have the honor of dressing me."
+  },
+  "167": {
+    "text": "She's gotta make everything sound like a royal proclamation..."
+  },
+  "168": {
+    "text": "Once Priscilla was out of sight..."
+  },
+  "169": {
+    "text": "Subaru took the chance to ask the shopkeeper what the outfit cost."
+  },
+  "170": {
+    "text": "Just out of curiosity, how many digits are we talking here?"
+  },
+  "171": {
+    "text": "The price, sir? Ha ha. Our customers rarely ask that question..."
+  },
+  "172": {
+    "text": "I believe it would come to about this much."
+  },
+  "173": {
+    "text": "The tailor showed him a slip of paper..."
+  },
+  "174": {
+    "text": "Let's see... Wait! O-ones, tens, hundreds, thousands..."
+  },
+  "175": {
+    "text": "Hmph. Not bad. It will do for this evening."
+  },
+  "176": {
+    "text": "You are too kind."
+  },
+  "177": {
+    "text": "What are you doing? I told you to change."
+  },
+  "178": {
+    "text": "I-I'm fine! This is my best outfit!"
+  },
+  "179": {
+    "text": "Did the price frighten you? I said I would pay, did I not?"
+  },
+  "180": {
+    "text": "That doesn't mean I can let you buy me something that expensive!"
+  },
+  "181": {
+    "text": "Hmph. You are a commoner through and through. You will regret this rashness."
+  },
+  "182": {
+    "text": "Regret it...? I've got an even worse feeling now."
+  },
+  "183": {
+    "text": "I'm nervous enough. What if Emilia-tan hears about this and gets the wrong idea?!"
+  },
+  "184": {
+    "text": "Wrong idea? She's not the girl you brought the other day, is she?"
+  },
+  "185": {
+    "text": "Though for some reason I barely remember that girl."
+  },
+  "186": {
+    "text": "That's because of her cloak..."
+  },
+  "187": {
+    "text": "If I don't remember her, she didn't make much of an impression. This one's prettier, right?"
+  },
+  "188": {
+    "text": "What'd you say?! Take both of those back!"
+  },
+  "189": {
+    "text": "Take my advice, miss. Ditch the shifty-eyed kid before he makes you miserable."
+  },
+  "190": {
+    "text": "Even as a supposition, it is absurd."
+  },
+  "191": {
+    "text": "I shine like the sun. Do not measure me by such a petty thing as unhappiness, ignorant man."
+  },
+  "192": {
+    "text": "...O-okay."
+  },
+  "193": {
+    "text": "Do it! Do it! Do it! Do it!"
+  },
+  "194": {
+    "text": "Do it! Do it! Do it! Do it!"
+  },
+  "23471": {
+    "text": "—"
+  },
+  "87900": {
+    "text": "—"
+  },
+  "88117": {
+    "text": "...Pfft."
+  }
+}

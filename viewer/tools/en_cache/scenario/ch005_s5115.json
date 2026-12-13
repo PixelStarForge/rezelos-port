@@ -1,0 +1,344 @@
+{
+  "1": {
+    "text": "—After defeating Petelgeuse at last, Subaru and his friends visit Roswaal Manor to report what happened."
+  },
+  "2": {
+    "text": "—Roswaal Manor entrance hall, day."
+  },
+  "3": {
+    "text": "I wondered why the forest was so loud. Naturally, Barusu was to blame. And now this."
+  },
+  "4": {
+    "text": "So this is what it feels like to be bitten by one's own dog."
+  },
+  "5": {
+    "text": "How'd you come to that conclusion?!"
+  },
+  "6": {
+    "text": "Ram listened to their account, her expression stern."
+  },
+  "7": {
+    "text": "You've brought Lady Anastasia and her army here. It seems you've finally stooped to serving the enemy."
+  },
+  "8": {
+    "text": "Come on! I've been explaining it this whole time! Were you even listening?!"
+  },
+  "9": {
+    "text": "It's good to be cautious. My people could learn from you."
+  },
+  "10": {
+    "text": "So you were Lady Anastasia's dog, Barusu. Did you approach Lady Emilia as a spy?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "That's Not It",
+        "quote": "I told you that's not it! How do you always get it so wrong?!"
+      },
+      {
+        "i": 1,
+        "subject": "I'm Emilia's Dog",
+        "quote": "Don't get it twisted! I'm Emilia-tan's dog, and nobody's taking that away from me!"
+      }
+    ]
+  },
+  "11": {
+    "text": "Can't you give him a little more credit than that?"
+  },
+  "12": {
+    "text": "But you're a dog, are you, Mr. Natsuki? If they ever throw you out, I'll take you in."
+  },
+  "13": {
+    "text": "Haven't you already got a big dog at home?!"
+  },
+  "14": {
+    "text": "Well, at least I know you got mixed up in trouble again."
+  },
+  "15": {
+    "text": "Ram? Have you found out what was happening in the forest?"
+  },
+  "16": {
+    "text": "That voice..."
+  },
+  "17": {
+    "text": "Subaru...?"
+  },
+  "18": {
+    "text": "Emilia..."
+  },
+  "19": {
+    "text": "Emilia emerged into the hall and met Subaru's eyes. An awkward silence fell between them."
+  },
+  "20": {
+    "text": "He'd had so much to say. Now that he could see her face, he couldn't say any of it."
+  },
+  "21": {
+    "text": "All right, Mr. Natsuki, make way. Sorry to barge in, Emilia."
+  },
+  "22": {
+    "text": "Anastasia too...? Was that you we heard out in the forest?"
+  },
+  "23": {
+    "text": "Aye, that was us. It's all taken care of. There's nothing left to worry about."
+  },
+  "24": {
+    "text": "Mr. Natsuki put himself on the line, you know. He did his best, so go easy on him, all right?"
+  },
+  "25": {
+    "text": "I... see."
+  },
+  "26": {
+    "text": "I..."
+  },
+  "27": {
+    "text": "Well, Emilia. We've had a tiring fight. May we rest here at the manor for a while?"
+  },
+  "28": {
+    "text": "Oh, of course. Make yourselves comfortable."
+  },
+  "29": {
+    "text": "Ram, could you see to them?"
+  },
+  "30": {
+    "text": "Certainly. This way, everyone. I'll show you to the guest rooms."
+  },
+  "31": {
+    "text": "We'll talk later, Emilia."
+  },
+  "32": {
+    "text": "Yes."
+  },
+  "33": {
+    "text": "You too, Mr. Natsuki."
+  },
+  "34": {
+    "text": "Yeah."
+  },
+  "35": {
+    "text": "Anastasia! Thank you!"
+  },
+  "36": {
+    "text": "Do your best, lad."
+  },
+  "37": {
+    "text": "Ram led Anastasia and the others away."
+  },
+  "38": {
+    "text": "Only Subaru and Emilia remained."
+  },
+  "39": {
+    "text": "Subaru..."
+  },
+  "40": {
+    "text": "Why?"
+  },
+  "41": {
+    "text": "He was finally face to face with Emilia. All the things he wanted to tell her seemed as numerous as the stars."
+  },
+  "42": {
+    "text": "The words came to him one after another. Each rose in his throat and vanished."
+  },
+  "43": {
+    "text": "What should he say? What did he want her to know? How should he face her?"
+  },
+  "44": {
+    "text": "I...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I Regret It",
+        "quote": "I regret it."
+      },
+      {
+        "i": 1,
+        "subject": "I Wasn't Wrong",
+        "quote": "I wasn't wrong. I think I did the right thing."
+      }
+    ]
+  },
+  "45": {
+    "text": "But I know I was wrong. I want to apologize to you, Emilia."
+  },
+  "46": {
+    "text": "Back then, I was only thinking about myself."
+  },
+  "47": {
+    "text": "I said it was for you, but I was too busy admiring myself for working so hard \"for you.\""
+  },
+  "48": {
+    "text": "I took it for granted that you'd accept whatever I did."
+  },
+  "49": {
+    "text": "Subaru..."
+  },
+  "50": {
+    "text": "I'm sorry. I used you to make myself feel good. Everything you said that day was right. But..."
+  },
+  "51": {
+    "text": "There was one thing he wouldn't give up, the one truth buried beneath his mistakes and lies."
+  },
+  "52": {
+    "text": "I want to help you. I want to be there for you. I mean it with all my heart."
+  },
+  "53": {
+    "text": "...Okay."
+  },
+  "54": {
+    "text": "Will you tell me what happened?"
+  },
+  "55": {
+    "text": "...It's a long story."
+  },
+  "56": {
+    "text": "He knew the risk he was taking. It was the only way he could tell Emilia the truth."
+  },
+  "57": {
+    "text": "This time, Emilia didn't reproach him."
+  },
+  "58": {
+    "text": "She listened quietly, without interrupting him once."
+  },
+  "59": {
+    "text": "—With the crisis over, Anastasia's group heads back to the capital. Subaru sees them off at the highway..."
+  },
+  "60": {
+    "text": "—Highway, day."
+  },
+  "61": {
+    "text": "We can take it from here."
+  },
+  "63": {
+    "text": "Yeah... You really came through for us. I'm grateful."
+  },
+  "64": {
+    "text": "You helped us fight the Witch's Cult, even though there was nothing in it for you."
+  },
+  "65": {
+    "text": "Ha! You're joking. Who do you take me for? I'm Anastasia of the Hoshin Company."
+  },
+  "66": {
+    "text": "I don't do business at a loss. I told you I'd come out ahead, didn't I?"
+  },
+  "67": {
+    "text": "Seriously? You made a profit?! That's amazing!"
+  },
+  "68": {
+    "text": "As he'd suspected, her help had been a business decision as much as an act of kindness."
+  },
+  "69": {
+    "text": "That did nothing to diminish his gratitude to her."
+  },
+  "70": {
+    "text": "With the highway safe, I've got the other merchants on my side. And a stake in the domain's mining rights."
+  },
+  "71": {
+    "text": "Everything went to plan. My total profit comes to about..."
+  },
+  "72": {
+    "text": "Yeah?"
+  },
+  "73": {
+    "text": "Two copper coins."
+  },
+  "74": {
+    "text": "...Come again?"
+  },
+  "75": {
+    "text": "I'll give you one, Mr. Natsuki. Here."
+  },
+  "77": {
+    "text": "N-no, wait a second! You can't call that a profit. Did you maybe...?"
+  },
+  "78": {
+    "text": "Had she helped out of kindness after all, or at least without caring about the profit? Subaru wanted to ask..."
+  },
+  "80": {
+    "text": "It's time, milady."
+  },
+  "81": {
+    "text": "Aye. Let's get going."
+  },
+  "82": {
+    "text": "In the end, he got no answer. Anastasia climbed into her carriage and waved."
+  },
+  "83": {
+    "text": "See you later, Mr. Natsuki."
+  },
+  "84": {
+    "text": "If they ever throw you out, I'll find room for another dog."
+  },
+  "85": {
+    "text": "Would that include me, milady?"
+  },
+  "86": {
+    "text": "Ha ha. Another dog, huh?"
+  },
+  "87": {
+    "text": "Anastasia..."
+  },
+  "88": {
+    "text": "Looking back on it all, what struck Subaru most was how formidable she was."
+  },
+  "89": {
+    "text": "She had trusted a story that sounded like nonsense, then used it to stop Petelgeuse for good."
+  },
+  "90": {
+    "text": "Facing an enemy beyond all reason, she had gone beyond reason herself with ease."
+  },
+  "91": {
+    "text": "Ever since Return by Death, Subaru had known how terribly lonely it could be to see what others couldn't."
+  },
+  "92": {
+    "text": "I'd like to talk with her more. Even about silly things."
+  },
+  "93": {
+    "text": "Subaru! What are you doing?"
+  },
+  "94": {
+    "text": "Ahhh!"
+  },
+  "95": {
+    "text": "Why'd you jump like that? Ram's calling you to help clean up."
+  },
+  "96": {
+    "text": "I-I know! We've got to get ready to welcome Rem home!"
+  },
+  "97": {
+    "text": "Let's get to work, Emilia-tan!"
+  },
+  "98": {
+    "text": "The day would come when they had to go up against Anastasia Hoshin."
+  },
+  "99": {
+    "text": "Could Subaru and Emilia reach her level by then?"
+  },
+  "100": {
+    "text": "Whether they could or not, they had to try."
+  },
+  "101": {
+    "text": "Only when he and Emilia could stand beside her as equals could he repay what he owed."
+  },
+  "102": {
+    "text": "When that day comes..."
+  },
+  "103": {
+    "text": "He would return the copper coin he held so tightly."
+  },
+  "104": {
+    "text": "\"It's the interest on what I owed you,\" he would say, making a joke of it."
+  },
+  "105": {
+    "text": "I still think I meant well. Doesn't mean I didn't regret what I did."
+  },
+  "106": {
+    "text": "Anastasia went into battle to command us herself. She didn't let the danger stop her."
+  },
+  "107": {
+    "text": "Did you mention to her that a commander can be stabbed in the back by her own men?"
+  },
+  "108": {
+    "text": "Are you telling me to assassinate someone? What exactly do you want from me?"
+  },
+  "35345": {
+    "text": "—"
+  }
+}

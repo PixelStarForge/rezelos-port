@@ -1,0 +1,491 @@
+{
+  "1": {
+    "text": "The monster appears out of a haze, and the plains begin to vanish under a sea of fog."
+  },
+  "2": {
+    "text": "—Lifaus Plains, Night"
+  },
+  "3": {
+    "text": "?!"
+  },
+  "4": {
+    "text": "Fog and wind tear across the plains. Subaru is thrown into the air, but..."
+  },
+  "5": {
+    "text": "Rem catches him, and they land in Otto's carriage. Subaru looks back at the one they were riding in."
+  },
+  "6": {
+    "text": "It's been smashed to splinters. If they'd still been inside... The blood drains from Subaru's face."
+  },
+  "7": {
+    "text": "Wh-What happened?! What the hell is going on?!"
+  },
+  "8": {
+    "text": "Don't you see?! There's only one thing that huge that swims through the fog in the sky!"
+  },
+  "9": {
+    "text": "—It's the White Whale!"
+  },
+  "10": {
+    "text": "Otto's lips tremble. Barely aware of what he's doing, he holds the reins as his ground dragon panics."
+  },
+  "11": {
+    "text": "The dragon pounds the earth, running faster and faster without a thought for how long it can keep going."
+  },
+  "12": {
+    "text": "Jolted about in the carriage, Subaru peers into the dark. The White Whale's vast shape is gone."
+  },
+  "13": {
+    "text": "There was hardly enough light to see already. With fog as well, there's no hope at all."
+  },
+  "14": {
+    "text": "Rem! Can you see the White Whale?!"
+  },
+  "15": {
+    "text": "It's much too dark!"
+  },
+  "16": {
+    "text": "What happened to the other carriages?!"
+  },
+  "17": {
+    "text": "They seem to have scattered! I can't see where they went!"
+  },
+  "18": {
+    "text": "Damn it! After everything we did to get those carriages...!"
+  },
+  "19": {
+    "text": "A roar splits the darkness. The ground dragon cringes. Subaru is just as terrified. And then..."
+  },
+  "20": {
+    "text": "A vast mouth gapes, lined with teeth like millstones. It's about to swallow their carriage whole."
+  },
+  "21": {
+    "text": "The White Whale's jaws close in as they flee, but..."
+  },
+  "22": {
+    "text": "—Raaaagh!"
+  },
+  "23": {
+    "text": "At the last instant, Rem meets it with a blow, without flinching."
+  },
+  "24": {
+    "text": "D-Did you get it?!"
+  },
+  "25": {
+    "text": "—No."
+  },
+  "26": {
+    "text": "A roar rolls out of the dark, shattering their last sliver of hope."
+  },
+  "27": {
+    "text": "No good..."
+  },
+  "28": {
+    "text": "Wh-Why is it so set on us? There are other carriages out here!"
+  },
+  "29": {
+    "text": "Complaining won't fix this. Think, think, think. There's gotta be a way out.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Draw a blank",
+        "quote": "Something. There has to be something. Anything..."
+      },
+      {
+        "i": 1,
+        "subject": "Think of something",
+        "quote": "That's it! Oil! You've got plenty left, right?"
+      }
+    ]
+  },
+  "30": {
+    "text": "Hunted and unable to see his own feet in the night fog, he thinks as hard as he can. Nothing comes to him."
+  },
+  "31": {
+    "text": "Time slips away. Fate forces another choice. Rem approaches as Subaru clings to the carriage."
+  },
+  "32": {
+    "text": "Subaru, please take this."
+  },
+  "33": {
+    "text": "Did you think of something?!"
+  },
+  "34": {
+    "text": "It's their travel purse with all the money they have. He can't possibly use it now."
+  },
+  "35": {
+    "text": "What good is money going to do here?"
+  },
+  "36": {
+    "text": "Subaru almost asks her. Then Rem explains."
+  },
+  "37": {
+    "text": "I'll get off and fight it. Please get out of the fog while I hold it off, Subaru."
+  },
+  "38": {
+    "text": "Wh—?!"
+  },
+  "39": {
+    "text": "Mr. Otto, I'm counting on you to get Subaru away. He has your promised payment."
+  },
+  "40": {
+    "text": "P-Payment? This is hardly the time! What good is money if we're dead?!"
+  },
+  "41": {
+    "text": "Subaru, Rem isn't very clever. This is the only thing I could think of. Please..."
+  },
+  "42": {
+    "text": "W-Wait, Rem!"
+  },
+  "43": {
+    "text": "I won't let you go! I won't! If you die too, I...!"
+  },
+  "44": {
+    "text": "!!"
+  },
+  "45": {
+    "text": "Ah... This is why Rem was born. For this very moment."
+  },
+  "46": {
+    "text": "What are you saying...?"
+  },
+  "47": {
+    "text": "He can't finish the sentence. A blow makes the world turn upside down."
+  },
+  "48": {
+    "text": "Rem has struck the side of his neck with the edge of her hand."
+  },
+  "49": {
+    "text": "R-Rem... What are you...?"
+  },
+  "50": {
+    "text": "It's all right. Rem will always be behind you, watching over you."
+  },
+  "51": {
+    "text": "His consciousness fades away. For a moment he thinks someone holds him tight."
+  },
+  "52": {
+    "text": "Something warm and soft touches his forehead, then pulls away. It's the last thing he feels."
+  },
+  "53": {
+    "text": "Rem jumps down in front of the White Whale so Subaru can escape. The carriage leaves her behind in the fog..."
+  },
+  "54": {
+    "text": "—Lifaus Plains, Night"
+  },
+  "55": {
+    "text": "Subaru wakes in the carriage as it races through the dark."
+  },
+  "56": {
+    "text": "—Where's Rem?!"
+  },
+  "57": {
+    "text": "Mr. Natsuki?! You're awake?!"
+  },
+  "58": {
+    "text": "Don't move! The ground dragon's still running flat out. It can't slow down for you right now!"
+  },
+  "59": {
+    "text": "Who cares?! Where's Rem? What happened to Rem?!"
+  },
+  "60": {
+    "text": "He shouts back and searches the driver's bench. The carriage is so narrow he can see it all at a glance."
+  },
+  "61": {
+    "text": "Still, he can't accept it until he checks for himself."
+  },
+  "62": {
+    "text": "He and Otto are the only ones here."
+  },
+  "63": {
+    "text": "Answer me, Otto. What happened to Rem...?!"
+  },
+  "64": {
+    "text": "...She got off to fight the White Whale. She wanted the carriage to get away."
+  },
+  "65": {
+    "text": "...Mr. Natsuki?"
+  },
+  "66": {
+    "text": "Turn back."
+  },
+  "67": {
+    "text": "...What?"
+  },
+  "68": {
+    "text": "I said turn back."
+  },
+  "69": {
+    "text": "We have to save Rem! Turn back now!"
+  },
+  "70": {
+    "text": "A-And then what?! Didn't you see that monster?! Going after the White Whale is suicide!"
+  },
+  "71": {
+    "text": "I'm telling you to go back because I saw that monster up close!"
+  },
+  "72": {
+    "text": "Have you lost your mind?! She stayed behind for us! Will you throw that away?!"
+  },
+  "73": {
+    "text": "Don't talk to me about Rem! Turn around! The guy who'd leave her behind doesn't get to speak for her!"
+  },
+  "74": {
+    "text": "Don't you understand how terrible the White Whale is?!"
+  },
+  "75": {
+    "text": "Lugunica sent a whole army after it in the Great Expedition, and it still killed the last Sword Saint!"
+  },
+  "76": {
+    "text": "—?!"
+  },
+  "77": {
+    "text": "It killed... the Sword Saint...?"
+  },
+  "78": {
+    "text": "The urgency driving Subaru forward had never rested on anything solid. It drains away in an instant."
+  },
+  "79": {
+    "text": "Before he knows it, he doesn't even have the strength to stand."
+  },
+  "80": {
+    "text": "He wants to rescue Rem. He knows he has to turn back now or it'll be too late."
+  },
+  "81": {
+    "text": "But his hands and feet won't obey him. He can't find the will to fight."
+  },
+  "82": {
+    "text": "I'm weak, and so are you. That's why neither of us can save that girl."
+  },
+  "83": {
+    "text": "—But Rem isn't strong either, really..."
+  },
+  "84": {
+    "text": "With luck, we've lost it. But until we're out of the fog, we might meet it again anywhere."
+  },
+  "85": {
+    "text": "...With luck? Watch what you're saying, Otto. What do you mean, \"with luck\"?"
+  },
+  "86": {
+    "text": "Exactly what I said."
+  },
+  "87": {
+    "text": "We were lucky. We happened to lose the White Whale, but—"
+  },
+  "88": {
+    "text": "Lucky? Happened to?! Don't you dare, Otto!"
+  },
+  "89": {
+    "text": "Whose doing do you think that was?! How do you think Rem felt when she...?"
+  },
+  "90": {
+    "text": "Deep down, he knows."
+  },
+  "91": {
+    "text": "The moment they left Rem behind, Subaru and Otto were in the same position. There was no difference."
+  },
+  "92": {
+    "text": "Still, he tries to drown out the guilt by getting angry for Rem's sake."
+  },
+  "93": {
+    "text": "He knows. He's known for a long time."
+  },
+  "94": {
+    "text": "The idea that Rem might outwit the White Whale and survive alone is more than wishful thinking. It's a fantasy."
+  },
+  "95": {
+    "text": "Here in the fog, in this third version of the world, Rem has once again given herself up for Subaru..."
+  },
+  "96": {
+    "text": "She'd faced that choice with such resolve. And all of it..."
+  },
+  "97": {
+    "text": "Who's Rem?"
+  },
+  "98": {
+    "text": "All it takes is a word from Otto to betray what she'd done."
+  },
+  "99": {
+    "text": "—What?"
+  },
+  "100": {
+    "text": "There wasn't anyone with that name in the group of merchants who scattered. Who are you talking about?"
+  },
+  "101": {
+    "text": "Subaru punches Otto. He draws his fist back and hits him full in the face."
+  },
+  "102": {
+    "text": "It isn't a fight. Just anger and frustration put into a blow. Maybe his first since he got here. His fist tingles."
+  },
+  "103": {
+    "text": "Wh-What did you do that for?!"
+  },
+  "104": {
+    "text": "Don't screw with me!"
+  },
+  "105": {
+    "text": "Rem stayed behind so we could get away, and you're asking who she is?! Have you got a death wish?!"
+  },
+  "106": {
+    "text": "I'm telling you, I don't know what you're talking about!"
+  },
+  "107": {
+    "text": "What's come over you? You're not making any sense! Did you go mad when you saw the White Whale?!"
+  },
+  "108": {
+    "text": "Subaru won't let it go, and Otto keeps denying it. As if to mock them both..."
+  },
+  "109": {
+    "text": "A huge shape closes in without a sound."
+  },
+  "110": {
+    "text": "U-Uwaaaah!"
+  },
+  "111": {
+    "text": "—?!"
+  },
+  "112": {
+    "text": "The White Whale looks down at the carriage beside it as if sizing up its next meal."
+  },
+  "113": {
+    "text": "Why, why, why...? Why won't it leave us alone? We lost it... I know we did..."
+  },
+  "114": {
+    "text": "Why does it keep coming for us...? In this dark... How...?"
+  },
+  "115": {
+    "text": "Do we have a marker on us or something...?!"
+  },
+  "116": {
+    "text": "The White Whale pursues them with terrifying persistence. If there is a reason it keeps coming..."
+  },
+  "117": {
+    "text": "It can't be..."
+  },
+  "118": {
+    "text": "Is that thing a mabeast too? The White Whale...? Am I drawing it toward us...?"
+  },
+  "119": {
+    "text": "He says it aloud, then shakes his head, unable to face what it might mean."
+  },
+  "120": {
+    "text": "?!"
+  },
+  "121": {
+    "text": "No, Rem... I didn't mean... It was my fault...!"
+  },
+  "122": {
+    "text": "Mr. Natsuki..."
+  },
+  "123": {
+    "text": "...Please die."
+  },
+  "124": {
+    "text": "—What?"
+  },
+  "125": {
+    "text": "A hand pushes him by the shoulder. The next instant, Subaru falls from the carriage."
+  },
+  "126": {
+    "text": "His world turns upside down as he spins. Through the blur, he sees Otto laughing."
+  },
+  "127": {
+    "text": "I-It's your fault! If it's after us because of you, then t-take responsibility!"
+  },
+  "128": {
+    "text": "Die! Die and save me! Ah ha ha!"
+  },
+  "129": {
+    "text": "Guh... Bleurgh..."
+  },
+  "130": {
+    "text": "He hears the carriage getting farther away. He raises his head through the pain and the taste of bloody vomit."
+  },
+  "131": {
+    "text": "He meets that enormous eye again."
+  },
+  "133": {
+    "text": "I don't... want to die..."
+  },
+  "134": {
+    "text": "N-No... Don't wanna die. Help... I don't wanna die...!"
+  },
+  "135": {
+    "text": "Don't wanna die... Don't wanna die, don't wanna die... No, no, no..."
+  },
+  "136": {
+    "text": "Help me, Rem, help me... I don't... wanna die..."
+  },
+  "137": {
+    "text": "He whimpers and begs, desperate to live. He clings to the dead, to the lives he's cost."
+  },
+  "138": {
+    "text": "Powerless, beaten, useless. Unable to save anyone, he bawls because he still doesn't want to die."
+  },
+  "139": {
+    "text": "Pitiful. Wretched. A sight so ugly anyone would turn away, then sneer at him."
+  },
+  "140": {
+    "text": "They'd say it hurt to watch. No one with any honor could stand to see him cling to life like this."
+  },
+  "141": {
+    "text": "Even insects had more grace. To save himself, he'd drag someone honorable through the mud."
+  },
+  "142": {
+    "text": "The very definition of a pig's hunger."
+  },
+  "143": {
+    "text": "...I don't... wanna die..."
+  },
+  "144": {
+    "text": "Death is familiar now. It still terrifies him. Shaking, he closes his eyes and waits for it."
+  },
+  "145": {
+    "text": "But when he opens his eyes again..."
+  },
+  "146": {
+    "text": "He isn't dead."
+  },
+  "147": {
+    "text": "The White Whale is gone."
+  },
+  "148": {
+    "text": "Otto, what if we throw some burning oil at the White Whale? It might distract it!"
+  },
+  "149": {
+    "text": "You'll just make it angry!"
+  },
+  "150": {
+    "text": "And the Divine Protection of Wind Evasion has worn off. Most of the oil spilled. There's very little left."
+  },
+  "151": {
+    "text": "Damn it!"
+  },
+  "21739": {
+    "text": "——!!"
+  },
+  "37251": {
+    "text": "——"
+  },
+  "14434": {
+    "text": "——"
+  },
+  "72820": {
+    "text": "——"
+  },
+  "49036": {
+    "text": "—!"
+  },
+  "43908": {
+    "text": "...Rem..."
+  },
+  "59676": {
+    "text": "——!"
+  },
+  "23553": {
+    "text": "——"
+  },
+  "85296": {
+    "text": "...Huh?"
+  }
+}

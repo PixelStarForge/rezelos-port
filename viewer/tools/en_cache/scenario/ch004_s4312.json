@@ -1,0 +1,572 @@
+{
+  "1": {
+    "text": "—The kidnappers are beaten, but using Shamak has made Subaru collapse. Someone appears before him..."
+  },
+  "2": {
+    "text": "—Slums, day."
+  },
+  "3": {
+    "text": "This way! Over here, Mr. Guard!"
+  },
+  "4": {
+    "text": "So this is where those kidnappers terrorizing the capital have been hiding!"
+  },
+  "5": {
+    "text": "The child led the guards to the hideout. What they saw when they arrived was..."
+  },
+  "6": {
+    "text": "Heeey, rat-a-tat-tat, rat-a-tat-tat♪"
+  },
+  "7": {
+    "text": "A demi-human girl dancing on top of a boy who couldn't move."
+  },
+  "8": {
+    "text": "H-help me, Mr. Guard! She won't stop stomping on me because she knows I can't get away!"
+  },
+  "9": {
+    "text": "Full moon tonight, we won the fight! Light up the fires and beat the drums♪"
+  },
+  "10": {
+    "text": "Stop that, young lady! What are you doing?!"
+  },
+  "11": {
+    "text": "Victory dance!"
+  },
+  "12": {
+    "text": "A victory dance?"
+  },
+  "13": {
+    "text": "It makes wounds heal super fast! Mister'll be okay now!"
+  },
+  "14": {
+    "text": "You mean you're attempting to treat this boy?"
+  },
+  "15": {
+    "text": "Mister tried super hard! Even though he's weak as anything! Mimi's a friend to weaklings!"
+  },
+  "16": {
+    "text": "I could do without being called a weakling over and over, but I appreciate the sentiment..."
+  },
+  "17": {
+    "text": "Just the sentiment! Ow! Get off! I can't breathe!"
+  },
+  "18": {
+    "text": "Listen to me!"
+  },
+  "19": {
+    "text": "Using Shamak had strained Subaru's Gate, but he was conscious and his injuries were relatively minor."
+  },
+  "20": {
+    "text": "It probably had more to do with Ferris's treatment than Mimi's dance."
+  },
+  "21": {
+    "text": "I don't quite understand the dance. But you're saying you two took down the kidnappers?"
+  },
+  "22": {
+    "text": "Thank you, miss! Thank you both!"
+  },
+  "23": {
+    "text": "Well done. The castle might award you a cash reward. Could I have your names and addresses?"
+  },
+  "24": {
+    "text": "I refuse!"
+  },
+  "25": {
+    "text": "Wh-why? Why refuse so emphatically?"
+  },
+  "26": {
+    "text": "An ally of justish never asks for a reward!"
+  },
+  "27": {
+    "text": "You're so cool!"
+  },
+  "28": {
+    "text": "Wahahahahahaha!"
+  },
+  "29": {
+    "text": "Ha... ha ha..."
+  },
+  "30": {
+    "text": "What a hero. Seriously."
+  },
+  "31": {
+    "text": "—Main street, evening."
+  },
+  "32": {
+    "text": "The sun was setting by the time Subaru could move again and they left the hideout."
+  },
+  "33": {
+    "text": "Mmm, that was fun today."
+  },
+  "34": {
+    "text": "You're pretty amazing, you know. You helped people with nothing in it for you. It was really cool."
+  },
+  "35": {
+    "text": "Of course an ally of justish is amazing and cool!"
+  },
+  "36": {
+    "text": "You're amazing and cool, too, mister!"
+  },
+  "37": {
+    "text": "You helped Mimi even though it made you go flop!"
+  },
+  "38": {
+    "text": "Oh, yeah? I've been starting to suspect that I'm pretty amazing and cool myself."
+  },
+  "39": {
+    "text": "Mister's amazing and cool! Mimi's amazing and cool! Together, we're the strongest!"
+  },
+  "40": {
+    "text": "Ha ha. It's an honor to team up with you. Shouldn't you be heading home by now, though?"
+  },
+  "41": {
+    "text": "Yep, yep! I'm going back to the young miss!"
+  },
+  "42": {
+    "text": "The young miss? Is she the one who keeps you—"
+  },
+  "43": {
+    "text": "Just as he was about to finish the sentence, she appeared, with far too much precision to be a coincidence."
+  },
+  "44": {
+    "text": "Oh, isn't this a coincidence? Is this where you've been playing?"
+  },
+  "45": {
+    "text": "Oh! It's the young miss!"
+  },
+  "46": {
+    "text": "Huh, so that's her... Hm? I've seen her somewhere."
+  },
+  "47": {
+    "text": "Are you Mimi's new friend? Nice to meet you. I'm—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I know",
+        "quote": "No, I know."
+      },
+      {
+        "i": 1,
+        "subject": "I don't know",
+        "quote": "(...No, I'm mistaken. We've never met. Could've sworn I'd seen him somewhere, though.)"
+      }
+    ]
+  },
+  "48": {
+    "text": "Anastasia Hoshin, right? You're a candidate in the Royal Selection."
+  },
+  "49": {
+    "text": "Oh, you know me? How surprising. And how nice."
+  },
+  "50": {
+    "text": "Come on, no need to be modest. The candidates' faces are on posters all over the city."
+  },
+  "51": {
+    "text": "I suppose they are. It's impressive you recognized me in person straight away, though."
+  },
+  "52": {
+    "text": "Mr. Natsuki Subaru, of Emilia's camp."
+  },
+  "53": {
+    "text": "I guess we both know who we're dealing with. Being famous is rough, huh?"
+  },
+  "54": {
+    "text": "Don't underestimate a merchant's network. Well, Mimi? How'd you get on with him?"
+  },
+  "55": {
+    "text": "He's nice! An ally of the ally of justish! He helped a lot! But only at the end!"
+  },
+  "56": {
+    "text": "Oh, you helped Mimi? How kind of you, considering you serve Emilia."
+  },
+  "57": {
+    "text": "Drop the act. This is too convenient. You've been watching the whole time, haven't you?"
+  },
+  "58": {
+    "text": "Including when we fought those thugs..."
+  },
+  "59": {
+    "text": "Aren't you giving me too much credit? Don't look at me like I'm a Witch."
+  },
+  "60": {
+    "text": "From where I'm standing, you're not far off."
+  },
+  "61": {
+    "text": "That's awfully harsh, saying such things to a sweet, innocent girl."
+  },
+  "62": {
+    "text": "Anyway, I owe you something for helping Mimi."
+  },
+  "63": {
+    "text": "You owe me...?"
+  },
+  "64": {
+    "text": "I wouldn't put too much trust in that Viscount Lane you were talking to, Mr. Natsuki."
+  },
+  "65": {
+    "text": "Ah! You were watching me!"
+  },
+  "66": {
+    "text": "He's a good customer of mine, but someone in your position ought to be careful around him."
+  },
+  "67": {
+    "text": "...What do you mean?"
+  },
+  "68": {
+    "text": "I'll put it plainly. He's one of the most vocal opponents Emilia has."
+  },
+  "69": {
+    "text": "Huh? But he said he supported Lady Emilia and told me to come to him if anything went wrong."
+  },
+  "70": {
+    "text": "He won't want to offend the margrave. He has to keep up appearances, doesn't he?"
+  },
+  "71": {
+    "text": "I get it. That's what he's like behind closed doors."
+  },
+  "72": {
+    "text": "So that's the kind of world the Royal Selection is..."
+  },
+  "73": {
+    "text": "Well? Was that a good enough thank-you?"
+  },
+  "74": {
+    "text": "Thanks for the warning. I know what it means to tell a rival about one of your own customers."
+  },
+  "75": {
+    "text": "You took my measure and showed me just how far out of my league I am."
+  },
+  "76": {
+    "text": "I needed the reality check, though. Of course this was never gonna be smooth sailing."
+  },
+  "77": {
+    "text": "Oh?"
+  },
+  "78": {
+    "text": "I've been trying to figure out what I could do for Emilia. I finally know the answer."
+  },
+  "79": {
+    "text": "No, I knew the answer all along. I just needed to commit to it."
+  },
+  "80": {
+    "text": "I'm going to put Emilia on the throne."
+  },
+  "81": {
+    "text": "I don't care what we're up against! I'll take on whoever gets in the way!"
+  },
+  "82": {
+    "text": "Well, now. Looks like I gave a smoldering fire a little too much air."
+  },
+  "83": {
+    "text": "I really do owe you for that."
+  },
+  "84": {
+    "text": "Maybe I should have left well enough alone, but I'll count it as a gain. Come, Mimi. Time to head back."
+  },
+  "85": {
+    "text": "Come play with my kids again, Mr. Natsuki."
+  },
+  "86": {
+    "text": "Bye, mister! We'll beat up more bad guys next time!"
+  },
+  "87": {
+    "text": "As Anastasia and Mimi left, half the people in the street disappeared with them."
+  },
+  "88": {
+    "text": "She must have had her guards all around, blending in with the passersby."
+  },
+  "89": {
+    "text": "She's sharp. I'll have to keep an eye on her, too."
+  },
+  "90": {
+    "text": "Aye, that's for sure."
+  },
+  "91": {
+    "text": "Whoa?!"
+  },
+  "92": {
+    "text": "A huge demi-human had appeared at Subaru's side, and he stared up in shock."
+  },
+  "93": {
+    "text": "So you're the lad who teamed up with Mimi to teach those kidnappers a lesson?"
+  },
+  "94": {
+    "text": "Not bad for a skinny lad like you! Quite a win!"
+  },
+  "95": {
+    "text": "You're so loud! And huge!"
+  },
+  "96": {
+    "text": "You come out of nowhere, and... just who are—"
+  },
+  "97": {
+    "text": "Actually, I don't need to ask, do I?"
+  },
+  "98": {
+    "text": "That Kararagi accent... You work for Anastasia too?"
+  },
+  "99": {
+    "text": "What's that? Speak up, lad! I can't hear you!"
+  },
+  "100": {
+    "text": "You're too loud! What did they feed you to make you that big?!"
+  },
+  "101": {
+    "text": "Name's Ricardo. Good to meet ya!"
+  },
+  "102": {
+    "text": "I'm the captain of the Iron Fang, private mercenaries for the Hoshin Company!"
+  },
+  "103": {
+    "text": "Mercenaries...! Anastasia has her own army?!"
+  },
+  "104": {
+    "text": "So Mimi's a mercenary too. No wonder she's so strong!"
+  },
+  "105": {
+    "text": "Well? What does the captain want with me?"
+  },
+  "106": {
+    "text": "Gahaha! You can relax. I just wanted to say hello!"
+  },
+  "107": {
+    "text": "Just remember that when you go up against the young miss, you're going up against us, too."
+  },
+  "108": {
+    "text": "Thanks for the warning. I couldn't ask for a better opponent."
+  },
+  "109": {
+    "text": "Oh, good answer! But the brave face doesn't work if your knees are knocking!"
+  },
+  "110": {
+    "text": "That's different! It's because I used Shamak! Oh, forget it!"
+  },
+  "111": {
+    "text": "Gahaha! See you around, lad!"
+  },
+  "112": {
+    "text": "He was like a typhoon. With him and Mimi, is everyone in Anastasia's camp like that?"
+  },
+  "113": {
+    "text": "Regardless of his personality, Ricardo was someone to take seriously. His strength was beyond doubt."
+  },
+  "114": {
+    "text": "Subaru walked home, sighing at the thought of how much power his rivals had."
+  },
+  "115": {
+    "text": "It had slipped his mind that his most formidable opponent was waiting for him back home."
+  },
+  "116": {
+    "text": "The Appa seller's advice probably isn't going to help, is it?"
+  },
+  "117": {
+    "text": "—Outside the guesthouse, evening."
+  },
+  "118": {
+    "text": "I-I'm back, Emilia-tan."
+  },
+  "119": {
+    "text": "Subaru?! What's happened to you? You're hurt!"
+  },
+  "120": {
+    "text": "Well, see, I took quite a tumble down some stairs! But I'm fine! It's nothing!"
+  },
+  "121": {
+    "text": "Another transparent lie! Knowing you, you went and did something reckless again!"
+  },
+  "122": {
+    "text": "You saw through it that fast?!"
+  },
+  "123": {
+    "text": "Pardon me for interrupting."
+  },
+  "124": {
+    "text": "Mr. Guard? What are you doing here? I have a bad feeling about this!"
+  },
+  "125": {
+    "text": "I thought I ought to report Mr. Subaru's heroic deeds to Lady Emilia. Forgive my lateness."
+  },
+  "126": {
+    "text": "How'd you find out who I am?! Mimi and I refused to give our names!"
+  },
+  "127": {
+    "text": "Lady Anastasia asked that I tell Lady Emilia what you had done."
+  },
+  "128": {
+    "text": "Damn it! Even if she really was trying to be nice, that's way too helpful!"
+  },
+  "129": {
+    "text": "Wait. Anastasia... the Royal Selection candidate?!"
+  },
+  "130": {
+    "text": "Subaru! What does that mean? Did something happen with her?"
+  },
+  "131": {
+    "text": "I can report on that, milady."
+  },
+  "132": {
+    "text": "No need! Thanks! You can go now. Take my heroic deeds and tuck them away in your heart forever!"
+  },
+  "133": {
+    "text": "Please tell me everything."
+  },
+  "134": {
+    "text": "Emilia-tan?! It's honestly a waste of time! I mean it, I did nothing worth talking about!"
+  },
+  "135": {
+    "text": "Be quiet, Subaru."
+  },
+  "136": {
+    "text": "But it really was nothing!"
+  },
+  "137": {
+    "text": "Subaru threw every excuse he could think of at the guard to stop him talking."
+  },
+  "138": {
+    "text": "But the guard had a duty, and Emilia wanted to know. All Subaru managed was to delay him."
+  },
+  "139": {
+    "text": "I shall take my leave, then."
+  },
+  "140": {
+    "text": "Yes. Thank you for your work."
+  },
+  "141": {
+    "text": "Having explained everything that had happened, the guard went on his way."
+  },
+  "142": {
+    "text": "Emilia turned to Subaru, who was breaking out in a cold sweat."
+  },
+  "143": {
+    "text": "Honestly! You went and got mixed up in something dangerous again!"
+  },
+  "144": {
+    "text": "Your Gate was finally getting better, and now look what you've done!"
+  },
+  "145": {
+    "text": "I know. I'm sorry about my Gate. But they were holding a kid hostage..."
+  },
+  "146": {
+    "text": "I can understand that, but why do you always choose the way that hurts you, Subaru?"
+  },
+  "147": {
+    "text": "I've learned my lesson..."
+  },
+  "148": {
+    "text": "You say that, but you'll do it again. I know you will!"
+  },
+  "149": {
+    "text": "Subaru thought Emilia was so angry that she might change her plans and go back to the manor without him."
+  },
+  "150": {
+    "text": "The thought stung, but he knew he'd brought it on himself. He was ready to accept it when..."
+  },
+  "151": {
+    "text": "Honestly, now I..."
+  },
+  "152": {
+    "text": "Now I have to stay in the capital until you're properly healed."
+  },
+  "153": {
+    "text": "Huh? You'll stay till I'm better?"
+  },
+  "154": {
+    "text": "Of course I will. You worry me this much and expect me to leave you alone?"
+  },
+  "155": {
+    "text": "Oh... I see."
+  },
+  "156": {
+    "text": "(I'd made her worry. That's why she was angry with me.)"
+  },
+  "157": {
+    "text": "I've been wondering what I can do for you, Emilia-tan. What do you want me to do?"
+  },
+  "158": {
+    "text": "Get properly better. Isn't that obvious?"
+  },
+  "159": {
+    "text": "...Right."
+  },
+  "160": {
+    "text": "(That's what the Appa seller's daughter said. The best thing I can do is give her less to worry about.)"
+  },
+  "161": {
+    "text": "All right. I'll behave. I won't do anything to worry you again, Emilia-tan."
+  },
+  "162": {
+    "text": "Yes. Promise me."
+  },
+  "163": {
+    "text": "Y-yeah."
+  },
+  "164": {
+    "text": "A real, honest-to-goodness promise."
+  },
+  "165": {
+    "text": "I-I understand."
+  },
+  "166": {
+    "text": "Subaru, a promise means..."
+  },
+  "167": {
+    "text": "You're still angry, aren't you?!"
+  },
+  "168": {
+    "text": "Subaru understood why Emilia worried. He truly did not want to give her cause to worry again."
+  },
+  "169": {
+    "text": "But that could not stop him from worrying about her."
+  },
+  "170": {
+    "text": "He had made up his mind. Emilia would sit on the throne."
+  },
+  "171": {
+    "text": "The obstacles were daunting. For every one he overcame, he knew another would rise in its place."
+  },
+  "172": {
+    "text": "Anastasia's camp alone had shown him what he was up against, and she was only one of the candidates."
+  },
+  "173": {
+    "text": "There had to be something he could do."
+  },
+  "174": {
+    "text": "So he would take risks anyway. He'd just have to keep Emilia from worrying about them."
+  },
+  "175": {
+    "text": "I promise, Emilia."
+  },
+  "176": {
+    "text": "Subaru smiled as he said it."
+  },
+  "177": {
+    "text": "Ah! So you're Emilia's rival!"
+  },
+  "178": {
+    "text": "I thought I'd seen you somewhere. It was on those posters in the city..."
+  },
+  "179": {
+    "text": "You hardly knew my face or name. Haven't been doing your homework, have you?"
+  },
+  "180": {
+    "text": "Have you, Mr. Natsuki Subaru?"
+  },
+  "181": {
+    "text": "You even know my name..."
+  },
+  "182": {
+    "text": "Rat-a-tat-tat, rat-a-tat-tat♪"
+  },
+  "183": {
+    "text": "Rat-a-tat-tat, rat-a-tat-tat♪"
+  },
+  "184": {
+    "text": "Heeey, rat-a-tat-tat, rat-a-tat-tat♪"
+  },
+  "185": {
+    "text": "Anastasia Hoshin. I'm a candidate in the Royal Selection."
+  },
+  "57854": {
+    "text": "Ah!"
+  }
+}

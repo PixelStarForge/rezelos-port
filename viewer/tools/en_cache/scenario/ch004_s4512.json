@@ -1,0 +1,506 @@
+{
+  "1": {
+    "text": "—Subaru and Old Man Rom get Felt out safely. But someone lies in their path..."
+  },
+  "2": {
+    "text": "—Capital back alley, day."
+  },
+  "3": {
+    "text": "This way!"
+  },
+  "4": {
+    "text": "The back streets? It's all shady characters back here."
+  },
+  "5": {
+    "text": "We need to stay out of sight. No choice."
+  },
+  "6": {
+    "text": "Well, with a guy your size around, nobody's likely to start anything."
+  },
+  "7": {
+    "text": "Heh. The smell, the view... I feel a lot more at home here."
+  },
+  "8": {
+    "text": "I thought calling it an escape was a bit dramatic, but you do look more at ease here."
+  },
+  "9": {
+    "text": "Right?! You get it, don't you?!"
+  },
+  "10": {
+    "text": "My problem's these clothes! How long do I have to walk around in this getup?"
+  },
+  "11": {
+    "text": "All these frills keep getting in my way, and it's so tight around my waist I can hardly breathe.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "It suits you",
+        "quote": "It suits you, miss."
+      },
+      {
+        "i": 1,
+        "subject": "It doesn't suit you",
+        "quote": "It doesn't suit you at all, actually."
+      }
+    ]
+  },
+  "12": {
+    "text": "You got a death wish?!"
+  },
+  "13": {
+    "text": "Ha! There's the Felt I know."
+  },
+  "14": {
+    "text": "You do stand out, though. We took the alleys to avoid being seen. Isn't the dress making things worse?"
+  },
+  "15": {
+    "text": "Aye. There's an empty warehouse nearby, if memory serves. You can change there."
+  },
+  "16": {
+    "text": "I haven't got anything else to wear."
+  },
+  "17": {
+    "text": "Never fear. I've brought a change of clothes."
+  },
+  "18": {
+    "text": "Seriously, Rom? Do you always carry girls' clothes around?"
+  },
+  "19": {
+    "text": "I do not! I brought them in case something like this happened!"
+  },
+  "20": {
+    "text": "I thought the Astrea monsters might have been torturing her."
+  },
+  "21": {
+    "text": "Your mind goes to some weird places, old man."
+  },
+  "22": {
+    "text": "No, it definitely felt like torture to me!"
+  },
+  "23": {
+    "text": "To change clothes, the group turned down a narrower alley to a grimy, abandoned warehouse."
+  },
+  "24": {
+    "text": "They noticed it just before they turned the doorknob."
+  },
+  "25": {
+    "text": "Old Man Rom... This place isn't empty."
+  },
+  "26": {
+    "text": "They sensed people beyond the door. Through a little window, they saw some nasty-looking men."
+  },
+  "27": {
+    "text": "...So that's the plan."
+  },
+  "28": {
+    "text": "Y-you sure are smart, Boss."
+  },
+  "29": {
+    "text": "...Who are those guys?"
+  },
+  "30": {
+    "text": "Shh. Don't get involved. That's Bosch and his gang. They've been throwing their weight around here lately."
+  },
+  "31": {
+    "text": "They're unpleasant sorts. It'll be trouble if they see us."
+  },
+  "32": {
+    "text": "Come on, Felt. Let's go."
+  },
+  "33": {
+    "text": "R-right..."
+  },
+  "34": {
+    "text": "They meant to ignore the men and walk away from the warehouse, but..."
+  },
+  "35": {
+    "text": "The Sword Saint left his house. Just like we planned."
+  },
+  "36": {
+    "text": "His whisper was too faint for Subaru to hear. Felt caught a name she couldn't ignore."
+  },
+  "37": {
+    "text": "Hm? What's wrong, Felt? Why'd you stop?"
+  },
+  "38": {
+    "text": "Nothing..."
+  },
+  "39": {
+    "text": "...Sorry, I can't let this go. You heard them too, right?"
+  },
+  "40": {
+    "text": "No, I didn't hear anything."
+  },
+  "41": {
+    "text": "Well, you're no use. Looks like they really are bad news, though."
+  },
+  "42": {
+    "text": "What do you mean?"
+  },
+  "43": {
+    "text": "They're targeting the Astreas."
+  },
+  "44": {
+    "text": "They're what?!"
+  },
+  "45": {
+    "text": "I don't owe Reinhard a thing, but the old ladies who work there fed me pretty well. What should I do?"
+  },
+  "46": {
+    "text": "Hmph. The Astrea monsters can see off the likes of these."
+  },
+  "47": {
+    "text": "You're missing the point, Rom."
+  },
+  "48": {
+    "text": "They're going after the place while Reinhard is out. They must have something in mind for the rest of them."
+  },
+  "49": {
+    "text": "Look, I got out, didn't I? Anything can happen."
+  },
+  "50": {
+    "text": "Felt..."
+  },
+  "51": {
+    "text": "Do those guys really bother you that much, Felt? Hey—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Hesitate",
+        "quote": "Come on. Now's really not the time."
+      },
+      {
+        "i": 1,
+        "subject": "Go along",
+        "quote": "I guess I don't have a choice. If that's how it is, I'll come with you..."
+      }
+    ]
+  },
+  "52": {
+    "text": "You only just got out of there yourself."
+  },
+  "53": {
+    "text": "We can get out of here first and tell someone about Reinhard's place."
+  },
+  "54": {
+    "text": "If we go all that way around, we'll be too late."
+  },
+  "55": {
+    "text": "And who's gonna believe us? They'll only think we're suspicious."
+  },
+  "56": {
+    "text": "Well... But..."
+  },
+  "57": {
+    "text": "Then this is as far as you go, mister."
+  },
+  "58": {
+    "text": "You haven't been any help anyway. What are you even doing here?"
+  },
+  "59": {
+    "text": "I kept watch! That's important! Pretty harsh on a guy who got dragged into this, aren't you?!"
+  },
+  "60": {
+    "text": "Through the window they could make out Bosch, the leader, along with two or three henchmen. Then there was..."
+  },
+  "61": {
+    "text": "What the hell is that?!"
+  },
+  "62": {
+    "text": "Fire magic stones. An extraordinary amount of them."
+  },
+  "63": {
+    "text": "A heap of fire magic stones, the kind that could be used as explosives, was piled high."
+  },
+  "64": {
+    "text": "What are they planning to do?"
+  },
+  "65": {
+    "text": "Time to get started. Schiller, you got that?"
+  },
+  "66": {
+    "text": "I-I don't get the complicated bits. But that gentleman said to do it, so it must be right, right?"
+  },
+  "67": {
+    "text": "That doesn't sound good. What are those bastards up to?"
+  },
+  "68": {
+    "text": "They don't look too clever. All the more reason to think they'll do something rash."
+  },
+  "69": {
+    "text": "Seems like a lot of trouble to go to for a robbery."
+  },
+  "70": {
+    "text": "All right, you lot. Listen."
+  },
+  "71": {
+    "text": "Just like we planned. We're setting the noble district on fire!"
+  },
+  "72": {
+    "text": "They're doing WHAT?!"
+  },
+  "73": {
+    "text": "I thought they were after Reinhard's house!"
+  },
+  "74": {
+    "text": "Shh. Keep it down."
+  },
+  "75": {
+    "text": "What the hell are they thinking?"
+  },
+  "76": {
+    "text": "Here. This area on the map. Don't get it wrong."
+  },
+  "77": {
+    "text": "A-a lot of people will die, but it can't be helped... Right?"
+  },
+  "78": {
+    "text": "Right. That's politics. We're doing it for the country."
+  },
+  "79": {
+    "text": "Hm... Radicals trying to bring down the kingdom."
+  },
+  "80": {
+    "text": "Terrorists, huh? I guess they've got them in this world too."
+  },
+  "81": {
+    "text": "And the place they're talking about is right by Reinhard's house."
+  },
+  "82": {
+    "text": "While they're distracted, we'll grab the target. You all with me?!"
+  },
+  "83": {
+    "text": "We, the Scorpions of the Capital, are gonna change this country!"
+  },
+  "84": {
+    "text": "Yeah!"
+  },
+  "85": {
+    "text": "Sounds like they're serious. What do we do?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Report it?",
+        "quote": "That's too much for us to handle on our own. Should we back off and report it?"
+      },
+      {
+        "i": 1,
+        "subject": "Fight them?",
+        "quote": "Should we take them down ourselves and protect the city?"
+      }
+    ]
+  },
+  "86": {
+    "text": "Emilia's in the capital. So are other people who've helped me. If we don't report this fast, it'll be a disaster."
+  },
+  "87": {
+    "text": "What's with the cold feet, mister?"
+  },
+  "88": {
+    "text": "What do you mean, cold feet?"
+  },
+  "89": {
+    "text": "If they scatter before the guards get here, we'll never stop them. We've got to deal with it here."
+  },
+  "90": {
+    "text": "You're gonna take them head-on?!"
+  },
+  "91": {
+    "text": "Of course not. We just have to steal their fire stones or something before they're ready."
+  },
+  "92": {
+    "text": "That's right."
+  },
+  "93": {
+    "text": "You're counting me in for this? I don't mean to brag, but don't count on me at all."
+  },
+  "94": {
+    "text": "We must act quickly. We can't risk the guards tipping off Reinhard, either."
+  },
+  "95": {
+    "text": "...Right. I forgot we had a reason not to tell the guards."
+  },
+  "96": {
+    "text": "Aye. I won't have Felt returned to the Astreas."
+  },
+  "97": {
+    "text": "There aren't many of them. It'll be quicker if we do it ourselves."
+  },
+  "98": {
+    "text": "First we need to separate the men from the fire magic stones..."
+  },
+  "99": {
+    "text": "Wait, where'd Felt go?"
+  },
+  "100": {
+    "text": "Huh?! A voice outside..."
+  },
+  "101": {
+    "text": "Hey, I've got a message for the Scorpions of the Capital."
+  },
+  "102": {
+    "text": "The guards sniffed out this warehouse! Plan's off. Get out of here and regroup!"
+  },
+  "103": {
+    "text": "W-we're in trouble, aren't we? We gotta run before things get worse!"
+  },
+  "104": {
+    "text": "Keep your head! Who'd send a messenger here now?"
+  },
+  "105": {
+    "text": "Th-the gentleman, maybe?"
+  },
+  "106": {
+    "text": "...No. A man in his position would cut us loose without a second thought."
+  },
+  "107": {
+    "text": "Hey, messenger! Aren't you forgetting to give me the password first?"
+  },
+  "108": {
+    "text": "The gentleman's other name!"
+  },
+  "109": {
+    "text": "His other name? Um... what was it again?"
+  },
+  "110": {
+    "text": "Idiot! Fell for it, didn't you? He doesn't have another name!"
+  },
+  "111": {
+    "text": "Tch. He's quicker than he looks...!"
+  },
+  "112": {
+    "text": "Y-you almost fooled us, you did! I'll never forgive you. I'll smash you flat!"
+  },
+  "113": {
+    "text": "Wait, Schiller! Why would anyone bother with such an obvious diversion?"
+  },
+  "114": {
+    "text": "They're after the fire stones!"
+  },
+  "115": {
+    "text": "Crap! I really did underestimate him. He's nowhere near as dumb as I thought!"
+  },
+  "116": {
+    "text": "Shut up! Who are you calling dumb?! I'll knock you flat, brat!"
+  },
+  "117": {
+    "text": "S-something ain't right!"
+  },
+  "118": {
+    "text": "Someone came in through the ceiling. L-looks like they're taking the fire stones, it does!"
+  },
+  "119": {
+    "text": "Thieves! Catch them before they take the stones!"
+  },
+  "120": {
+    "text": "Stealing from revolutionaries, of all people. What kind of rotten thieves are they?!"
+  },
+  "121": {
+    "text": "Tch. They spotted us!"
+  },
+  "122": {
+    "text": "Guess it wasn't going to go that smoothly."
+  },
+  "123": {
+    "text": "Old Man Rom! Well, no choice now. I'll make short work of you!"
+  },
+  "124": {
+    "text": "You lot! Don't move!"
+  },
+  "125": {
+    "text": "Huh?! Who the hell are you?!"
+  },
+  "128": {
+    "text": "Damn you... You got in the way."
+  },
+  "129": {
+    "text": "Hmph. That was easy."
+  },
+  "130": {
+    "text": "W-we just got lucky and took them by surprise. Don't let it go to your head."
+  },
+  "131": {
+    "text": "Let's tie them up. Leave them on the main street, and the guards can take care of the rest."
+  },
+  "132": {
+    "text": "Just then..."
+  },
+  "133": {
+    "text": "Boss Bosch, everything's rea—"
+  },
+  "134": {
+    "text": "Wait, hey! What's going on?!"
+  },
+  "135": {
+    "text": "What the hell?! We're under attack! Get everyone over here!"
+  },
+  "136": {
+    "text": "More of them?!"
+  },
+  "137": {
+    "text": "What? There were others?!"
+  },
+  "138": {
+    "text": "It seemed the men inside were only a fraction of the gang. More and more came pouring in."
+  },
+  "139": {
+    "text": "How many of these guys are there?!"
+  },
+  "140": {
+    "text": "Subaru cried out before he could stop himself. There were far too many. The group was surrounded."
+  },
+  "141": {
+    "text": "I didn't account for another group... At my age, I should know better."
+  },
+  "142": {
+    "text": "Yeah... This many of them is bad news."
+  },
+  "143": {
+    "text": "Hey! Don't kill them! Take them alive and find out who sent them!"
+  },
+  "144": {
+    "text": "Hmm. Maybe we can still do something."
+  },
+  "145": {
+    "text": "Aye. As long as they don't kill us, we'll find a way out."
+  },
+  "146": {
+    "text": "How do you two stay so calm?!"
+  },
+  "147": {
+    "text": "The three raised their hands in surrender."
+  },
+  "148": {
+    "text": "Emilia's here, and so are other people who've helped me. If they get caught up in this..."
+  },
+  "149": {
+    "text": "Heh. I was thinking the same thing."
+  },
+  "150": {
+    "text": "I don't care about Reinhard or the capital. But I do owe the old women who looked after me there."
+  },
+  "151": {
+    "text": "They fed me plenty of good meals. Time I paid them back."
+  },
+  "152": {
+    "text": "H-hey, you two! Don't do anything dangerous—"
+  },
+  "153": {
+    "text": "Relax. We're just going to have a look."
+  },
+  "154": {
+    "text": "No. I am going to worry."
+  },
+  "155": {
+    "text": "I've got pretty strong reservations myself."
+  },
+  "156": {
+    "text": "I guess clothes don't make the woman after all, Rom."
+  },
+  "157": {
+    "text": "You have a strange way of putting things, lad."
+  },
+  "158": {
+    "text": "You're saying it doesn't suit me, right? I don't want it to, but it still pisses me off hearing it from you."
+  }
+}

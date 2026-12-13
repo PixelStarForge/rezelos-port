@@ -1,0 +1,329 @@
+{
+  "1": {
+    "text": "At last, the White Whale and Crusch's hunting force meet in battle."
+  },
+  "2": {
+    "text": "—Lifaus Plains, Night"
+  },
+  "3": {
+    "text": "Everyone, follow those fools!"
+  },
+  "4": {
+    "text": "Here comes the Night Banisher! Close your eyes!"
+  },
+  "5": {
+    "text": "It soars upward from the ground. A moment later, the world flashes white."
+  },
+  "6": {
+    "text": "A flare? More like a second sun. It bursts overhead, drowning the night in white."
+  },
+  "7": {
+    "text": "Whoa! It's just like they said! Incredible!"
+  },
+  "8": {
+    "text": "So that's... the White Whale."
+  },
+  "9": {
+    "text": "It's huge..."
+  },
+  "10": {
+    "text": "Are you scared?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I'm scared",
+        "quote": "Yeah, I'm scared."
+      },
+      {
+        "i": 1,
+        "subject": "I'm not scared",
+        "quote": "I'm not scared! It's just—"
+      }
+    ]
+  },
+  "11": {
+    "text": "Of how brightly my future's gonna shine after we beat it and everybody sings my praises."
+  },
+  "12": {
+    "text": "—Now let's run like hell!"
+  },
+  "13": {
+    "text": "Yes!"
+  },
+  "15": {
+    "text": "Ignoring me, are you? You underestimate me!"
+  },
+  "16": {
+    "text": "Yeah!"
+  },
+  "17": {
+    "text": "A blade without form or limit to its range. Lady Crusch's sword technique, One Hundred Men, One Slash."
+  },
+  "18": {
+    "text": "The force attacks without mercy. A volley from the magic stone cannons follows Crusch's strike."
+  },
+  "19": {
+    "text": "Wounded, the beast descends gradually from the clouds. Then..."
+  },
+  "20": {
+    "text": "Its gaze meets Crusch's on the ground."
+  },
+  "21": {
+    "text": "Scatter!"
+  },
+  "22": {
+    "text": "The White Whale picks out its enemies on the ground and dives. The soldiers scatter at Crusch's command."
+  },
+  "23": {
+    "text": "Only one man steps forward."
+  },
+  "24": {
+    "text": "Wilhelm...?!"
+  },
+  "25": {
+    "text": "—Fourteen years. All that time, I've dreamed only of this day."
+  },
+  "26": {
+    "text": "Fall here and let the world look on your corpse."
+  },
+  "27": {
+    "text": "You wretched monster!"
+  },
+  "28": {
+    "text": "You came all this way to meet my blade..."
+  },
+  "29": {
+    "text": "How obliging of you!"
+  },
+  "30": {
+    "text": "Everyone, stand clear!"
+  },
+  "31": {
+    "text": "—Hah!"
+  },
+  "32": {
+    "text": "Fire! Into its flank! Fire!"
+  },
+  "33": {
+    "text": "Al Goa!"
+  },
+  "34": {
+    "text": "A magical blast rolls across the plains, followed by the White Whale's scream..."
+  },
+  "35": {
+    "text": "And the soldiers' cheers."
+  },
+  "36": {
+    "text": "Yeah!"
+  },
+  "37": {
+    "text": "—Yes! Did you see that?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "It's working",
+        "quote": "Looks like that hit it hard! Maybe we've got this!"
+      },
+      {
+        "i": 1,
+        "subject": "Bad feeling",
+        "quote": "Did we get it?"
+      }
+    ]
+  },
+  "38": {
+    "text": "After a hit like that..."
+  },
+  "39": {
+    "text": "—No."
+  },
+  "40": {
+    "text": "(Whoa, don't jinx it. This is the bit where the boss turns out to be fine.)"
+  },
+  "41": {
+    "text": "Still, it had to hurt. White Whale or not, there's no way it got through that without a scratch—"
+  },
+  "42": {
+    "text": "—No."
+  },
+  "43": {
+    "text": "We were hoping that surprise attack would bring it down to the ground."
+  },
+  "44": {
+    "text": "The spell burned one side of the mabeast. Cannon fire and blades left it a bloody, battered sight. Yet..."
+  },
+  "45": {
+    "text": "It's not... losing altitude."
+  },
+  "46": {
+    "text": "We played every card we could right out of the gate."
+  },
+  "47": {
+    "text": "Still didn't bring it down. That thing's tougher than anything we threw at it."
+  },
+  "48": {
+    "text": "The spells didn't hurt it?"
+  },
+  "49": {
+    "text": "...Its white fur scatters mana, weakening the spells. Even Rem's did less damage than it looked like."
+  },
+  "50": {
+    "text": "Fire!"
+  },
+  "51": {
+    "text": "Every shot from the magic stone cannons hits its flank. But now even Subaru can see it."
+  },
+  "52": {
+    "text": "The attack looked spectacular, but it hadn't done much damage."
+  },
+  "53": {
+    "text": "Time for the second wave, then. Let's wear it down!"
+  },
+  "54": {
+    "text": "Here we go!"
+  },
+  "55": {
+    "text": "Now, everyone!"
+  },
+  "56": {
+    "text": "I'd only get in the way as bait now. Do I just have to watch until something changes...?"
+  },
+  "57": {
+    "text": "It's just as frustrating for me, you know."
+  },
+  "58": {
+    "text": "Ferris hasn't got any way to attack. All I can really do is watch."
+  },
+  "59": {
+    "text": "Don't worry about it. That's why you're...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Team morale",
+        "quote": "You're in charge of being cute. Just seeing you keeps everyone going."
+      },
+      {
+        "i": 1,
+        "subject": "Healing duty",
+        "quote": "You're our healer. We're all counting on you for that. Just focus on healing, please."
+      }
+    ]
+  },
+  "60": {
+    "text": "...Hmm."
+  },
+  "61": {
+    "text": "You really have changed since yesterday. What happened?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Thanks to Rem",
+        "quote": "Yeah... If I had to name one thing..."
+      },
+      {
+        "i": 1,
+        "subject": "A lot happened",
+        "quote": "Yeah... Well, if I had to put it into words..."
+      }
+    ]
+  },
+  "62": {
+    "text": "I got a little better as a person."
+  },
+  "63": {
+    "text": "Subaru answers bitterly, his eyes on the shifting field. Then..."
+  },
+  "64": {
+    "text": "Sir Wilhelm—!"
+  },
+  "65": {
+    "text": "Rem's cry and the soldiers' cheers cut off their conversation."
+  },
+  "67": {
+    "text": "Yeah!"
+  },
+  "68": {
+    "text": "Hyaaaah!"
+  },
+  "69": {
+    "text": "A blow to the White Whale's left eye. It writhes in agony in the air and finally throws Wilhelm off. But..."
+  },
+  "70": {
+    "text": "Got you!"
+  },
+  "71": {
+    "text": "Hah!"
+  },
+  "72": {
+    "text": "Its eye's falling...!"
+  },
+  "73": {
+    "text": "The eye bursts as it hits the ground, scattering blood and fluid. The Sword Devil lands beside it."
+  },
+  "74": {
+    "text": "Wilhelm had outmatched the White Whale at every turn. Losing an eye might finally have made it realize that."
+  },
+  "75": {
+    "text": "Its eye changed color...?"
+  },
+  "76": {
+    "text": "The moment Subaru notices, the White Whale changes completely."
+  },
+  "77": {
+    "text": "——!"
+  },
+  "78": {
+    "text": "———!!"
+  },
+  "79": {
+    "text": "As its mouth opens, Subaru is overcome by a revulsion he can't describe. Or rather..."
+  },
+  "80": {
+    "text": "Every hollow on the White Whale's body opens like a mouth and starts to scream at once."
+  },
+  "81": {
+    "text": "Gah...?!"
+  },
+  "83": {
+    "text": "The unearthly sound claws at his mind, tearing through his ears and into his skull."
+  },
+  "84": {
+    "text": "Men and beasts alike freeze in the grip of a fear older than thought. And then..."
+  },
+  "85": {
+    "text": "Fog pours out of the White Whale, swallowing the landscape in white."
+  },
+  "86": {
+    "text": "The Mabeast of the Mist lets out a roar. Now the battle truly begins."
+  },
+  "87": {
+    "text": "I've got a certain someone to thank for that..."
+  },
+  "88": {
+    "text": "Nyahaha. I suppose you do."
+  },
+  "89": {
+    "text": "Still, Subaru, you look awfully calm for somebody in the middle of all this."
+  },
+  "90": {
+    "text": "Just forgive me if I wet myself out here."
+  },
+  "91": {
+    "text": "Hee hee."
+  },
+  "26632": {
+    "text": "——!"
+  },
+  "15428": {
+    "text": "——!"
+  },
+  "50856": {
+    "text": "Wh—"
+  },
+  "47776": {
+    "text": "——"
+  },
+  "49124": {
+    "text": "——"
+  }
+}

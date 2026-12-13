@@ -1,0 +1,602 @@
+{
+  "1": {
+    "text": "—Back in the capital, Subaru seeks an ally. He hopes a deal will let him change what happens next..."
+  },
+  "2": {
+    "text": "—Crusch's Estate — Evening"
+  },
+  "3": {
+    "text": "If Lady Crusch succeeds, Sir Wilhelm, it will be the answer to a long-held wish of yours. I wish you success."
+  },
+  "4": {
+    "text": "And I wish you good health."
+  },
+  "5": {
+    "text": "Subaru and Rem return to Crusch's estate to find Wilhelm talking to a stranger at the gate."
+  },
+  "6": {
+    "text": "The stranger notices Subaru and calls out to him..."
+  },
+  "7": {
+    "text": "Well, well. What an unexpected person to meet here."
+  },
+  "8": {
+    "text": "Forgive me. I am Russell Fellow, the treasurer of the capital's merchants' guild."
+  },
+  "9": {
+    "text": "A pleasure to meet you, Mr. Natsuki Subaru."
+  },
+  "10": {
+    "text": "...How courteous of you. Mind if I ask you something, too?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Why are you here?",
+        "quote": "What's a trade guild bookkeeper doing at Crusch's place? Plotting something?"
+      },
+      {
+        "i": 1,
+        "subject": "You know my name?",
+        "quote": "How do you know my name?"
+      }
+    ]
+  },
+  "11": {
+    "text": "I pride myself on being forgettable. If I'm famous, I'll be too embarrassed to go out."
+  },
+  "12": {
+    "text": "I have a few connections. The man who proclaimed himself Lady Emilia's knight is well known."
+  },
+  "13": {
+    "text": "Though few people know that very man is recovering at Lady Crusch's estate right now."
+  },
+  "14": {
+    "text": "Well, then, until next time."
+  },
+  "15": {
+    "text": "Russell bows once, climbs into his dragon carriage, and departs."
+  },
+  "16": {
+    "text": "Wilhelm, who was that?"
+  },
+  "17": {
+    "text": "Russell Fellow. Treasurer is one title. He has a hand in much of the capital's trade, legal and otherwise."
+  },
+  "18": {
+    "text": "I'd assume he knows more about you than your name, Master Subaru."
+  },
+  "19": {
+    "text": "Ugh. If a pretty girl knew about me, I'd be thrilled. That old guy? Not so much."
+  },
+  "20": {
+    "text": "Hmm. I quite agree. Now, then..."
+  },
+  "21": {
+    "text": "Mr. Russell was to be our last visitor today. I was just about to go back inside..."
+  },
+  "22": {
+    "text": "Did you have something you wished to discuss, Master Subaru?"
+  },
+  "23": {
+    "text": "Sorry, but I'm the last visitor today. I want to speak to Crusch."
+  },
+  "24": {
+    "text": "—I want to ask her to lend me her strength."
+  },
+  "25": {
+    "text": "I find it rather amusing that you're our last visitor of the day."
+  },
+  "26": {
+    "text": "Usually you can't just turn up this late without asking in advance, meow."
+  },
+  "27": {
+    "text": "You ought to be so grateful for Lady Crusch's kindness that your head goes through the floor."
+  },
+  "28": {
+    "text": "There's no need. I ask for neither thanks nor holes in the floor."
+  },
+  "29": {
+    "text": "Oh, Lady Crusch, you're so manfully magnanimous. I'm hopelessly smitten."
+  },
+  "30": {
+    "text": "Can you two do this later? We'll get nowhere chatting like this, and I doubt you like it either, Crusch."
+  },
+  "31": {
+    "text": "Sorry, but I'd like to get right to the point."
+  },
+  "32": {
+    "text": "You requested this meeting, so proceed as you see fit. What do you want?"
+  },
+  "33": {
+    "text": "—She really is to the point. Subaru wets his dry lips, takes a deep breath, and speaks."
+  },
+  "34": {
+    "text": "The Witch's Cult is planning to attack the Roswaal Domain. I want your help putting a stop to it."
+  },
+  "35": {
+    "text": "...I see."
+  },
+  "36": {
+    "text": "Right."
+  },
+  "37": {
+    "text": "For some reason, at that moment, Crusch's lips..."
+  },
+  "38": {
+    "text": "...curl into a smile. There's a hint of allure in it that Subaru's never seen in her before."
+  },
+  "39": {
+    "text": "Why is she looking at him like that? He tries to calm his racing heart and waits for her answer..."
+  },
+  "40": {
+    "text": "...Why aren't you saying anything?"
+  },
+  "41": {
+    "text": "What's wrong? As I told you, this is your turn to speak."
+  },
+  "42": {
+    "text": "Well, it's just... I already said what I came to say."
+  },
+  "43": {
+    "text": "Did you expect to state a demand and leave it at that?"
+  },
+  "44": {
+    "text": "Why are you making this demand? What do you hope to accomplish?"
+  },
+  "45": {
+    "text": "And what do I stand to gain by agreeing? You can't call it a negotiation until you've told me that."
+  },
+  "46": {
+    "text": "Ngh... You're right. Sorry, that was rude of me."
+  },
+  "47": {
+    "text": "I don't have any experience negotiating like this. I got a little ahead of myself."
+  },
+  "48": {
+    "text": "You must know where you lack experience. Think nothing of it. But..."
+  },
+  "49": {
+    "text": "I agreed to give you until dinner. Do keep that in mind."
+  },
+  "50": {
+    "text": "R-Right..."
+  },
+  "51": {
+    "text": "—The Witch's Cult, then. It seems they have begun to move, as expected."
+  },
+  "52": {
+    "text": "Right. We expected something like this once Lady Emilia, a half-elf, stepped into the public eye."
+  },
+  "53": {
+    "text": "I understand the situation. Now, why did you choose our house as a potential ally?"
+  },
+  "54": {
+    "text": "I'll ask you plainly. Why?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Trust her character",
+        "quote": "Because Crusch is a good person."
+      },
+      {
+        "i": 1,
+        "subject": "She's our best shot",
+        "quote": "Honestly? Under the circumstances, she's our best shot."
+      }
+    ]
+  },
+  "55": {
+    "text": "Well, you've been taking care of me and Rem here."
+  },
+  "56": {
+    "text": "I thought we stood a better chance of working with you than with any of the other candidates."
+  },
+  "57": {
+    "text": "Don't misunderstand. We treat you as we do because of an agreement."
+  },
+  "58": {
+    "text": "If you're here to negotiate, you must explain what you can offer us."
+  },
+  "59": {
+    "text": "Our help would remove the threat of the Witch's Cult for your side. What does my house stand to gain?"
+  },
+  "60": {
+    "text": "(What does Crusch stand to gain? In that case...)",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Earn a favor",
+        "quote": "...You'd have somebody in your debt, for one."
+      },
+      {
+        "i": 1,
+        "subject": "Earn their thanks",
+        "quote": "J-Just helping people is... Well, they'd all be grateful, wouldn't they?"
+      }
+    ]
+  },
+  "61": {
+    "text": "If you help us out of this mess, our camp will owe yours a huge favor."
+  },
+  "62": {
+    "text": "—If I were to accept that offer..."
+  },
+  "63": {
+    "text": "...Emilia would be out of the Royal Selection. Do you understand that?"
+  },
+  "64": {
+    "text": "Huh?"
+  },
+  "65": {
+    "text": "Isn't it obvious? Handing a crisis in your own domain to another lord calls your fitness to rule into doubt."
+  },
+  "66": {
+    "text": "I'll ask again. If you take on this debt, Emilia's camp is finished in the Royal Selection."
+  },
+  "67": {
+    "text": "Are you really willing to accept that?"
+  },
+  "68": {
+    "text": "...Uh... Ah..."
+  },
+  "69": {
+    "text": "Only now does Subaru begin to grasp it. This is no place for a debate without consequences."
+  },
+  "70": {
+    "text": "One word could change the lives of many people. It could decide the future of the kingdom."
+  },
+  "71": {
+    "text": "But even so..."
+  },
+  "72": {
+    "text": "One answer from him, and Emilia's Royal Selection ends right here. The burden nearly crushes him."
+  },
+  "73": {
+    "text": "And yet, after much anguish, Subaru gives an answer."
+  },
+  "74": {
+    "text": "—Even so, I want your help."
+  },
+  "75": {
+    "text": "...Even if it ends her chances in the Royal Selection?"
+  },
+  "76": {
+    "text": "She's better off alive. If she dies, that's the end of everything."
+  },
+  "77": {
+    "text": "I see. —In that case, House Karsten will provide you with no troops whatsoever."
+  },
+  "78": {
+    "text": "—What?"
+  },
+  "79": {
+    "text": "I will say it again. My house rejects your request."
+  },
+  "80": {
+    "text": "The hell...?! Why would you...?"
+  },
+  "81": {
+    "text": "First, you offered Emilia's withdrawal as the benefit to us. You struggled to accept it yourself. However..."
+  },
+  "82": {
+    "text": "It gives you nothing to bargain with here."
+  },
+  "83": {
+    "text": "Wh-Why not? One less rival is plenty of reason for you to help."
+  },
+  "84": {
+    "text": "Can you not hear what you're saying? Emilia will be eliminated from the Royal Selection either way."
+  },
+  "85": {
+    "text": "So the Witch's Cult attacks Roswaal's lands and you let the people of that village die?"
+  },
+  "86": {
+    "text": "Don't change the subject, Natsuki Subaru. It's Emilia's domain and her people to lose."
+  },
+  "87": {
+    "text": "That failure would be hers, and hers alone."
+  },
+  "88": {
+    "text": "Weak. Incapable. Her words land like a blow."
+  },
+  "89": {
+    "text": "He has to find an answer to Crusch's argument."
+  },
+  "90": {
+    "text": "But all he can think of are childish appeals to her feelings. He has nothing to counter her reasoning."
+  },
+  "91": {
+    "text": "You seem to have said all you wished to say. It's almost dinner. Right on schedule."
+  },
+  "92": {
+    "text": "As Crusch moves to rise, panic drives Subaru to speak."
+  },
+  "93": {
+    "text": "W-Wait!"
+  },
+  "94": {
+    "text": "He holds up a hand to stop her. He searches desperately for a way to keep the meeting going."
+  },
+  "95": {
+    "text": "Isn't it wrong to know what will happen and abandon them anyway? If you have the power to help, why don't you?"
+  },
+  "96": {
+    "text": "I sit here and listen for a moment, and this is what I hear..."
+  },
+  "97": {
+    "text": "So you're asking whether it's wrong to stand by and let people die."
+  },
+  "98": {
+    "text": "Yeah! You want to rule a country? How can you do that if you'd abandon even one village?!"
+  },
+  "99": {
+    "text": "Let me correct you. The Witch's Cult may well act. That's a reasonable guess. But the problem lies elsewhere."
+  },
+  "100": {
+    "text": "Where...?"
+  },
+  "101": {
+    "text": "It's simple. How do you know precisely where and when they mean to strike?"
+  },
+  "102": {
+    "text": "W-Well..."
+  },
+  "103": {
+    "text": "I would expect you to know if you yourself belonged to the Witch's Cult."
+  },
+  "104": {
+    "text": "What the hell—"
+  },
+  "105": {
+    "text": "Lady Crusch, please. It couldn't possibly be true that Subaru belongs to the Witch's Cult."
+  },
+  "106": {
+    "text": "Is that so? If Natsuki Subaru can't explain how he came by that knowledge, what else can I conclude?"
+  },
+  "107": {
+    "text": "Have you never found any reason to suspect him yourself?"
+  },
+  "108": {
+    "text": "—Never."
+  },
+  "109": {
+    "text": "Did Crusch notice that instant of hesitation?"
+  },
+  "110": {
+    "text": "Rem alone could smell the Witch on Subaru. Crusch's casual question struck a nerve."
+  },
+  "111": {
+    "text": "In any case, your claims lack credibility. My house cannot lend Emilia its support."
+  },
+  "112": {
+    "text": "——! The Witch's Cult is coming!"
+  },
+  "113": {
+    "text": "Kill them. That's what we have to do! Kill every last one of those damned Witch Cultists!"
+  },
+  "114": {
+    "text": "Then everything will work out! You know that, don't you? They can't be allowed to live!"
+  },
+  "115": {
+    "text": "I'll kill them! Just lend me your strength!"
+  },
+  "116": {
+    "text": "—So that's what drives you."
+  },
+  "117": {
+    "text": "Hatred of the Witch's Cult. Is that the real reason you approached Emilia?"
+  },
+  "118": {
+    "text": "No! I—"
+  },
+  "119": {
+    "text": "Then what else would you call what I see in your eyes right now, if it isn't murderous intent?"
+  },
+  "120": {
+    "text": "You think I'm using Emilia as an excuse to take revenge?!"
+  },
+  "121": {
+    "text": "No! I hate them, but that isn't what makes them evil! Those people don't deserve to live!"
+  },
+  "122": {
+    "text": "That's why we have to kill them all! Then everyone will be safe! Everyone will make it!"
+  },
+  "123": {
+    "text": "I've told you, Natsuki Subaru. A lie that can't fool you won't fool anybody else."
+  },
+  "124": {
+    "text": "How... why...?"
+  },
+  "125": {
+    "text": "Do you still not understand? Not once have you..."
+  },
+  "126": {
+    "text": "...said that you want to save Emilia."
+  },
+  "127": {
+    "text": "That can't be true."
+  },
+  "128": {
+    "text": "From the moment he fell into this world and she first saved him, Subaru has lived for Emilia."
+  },
+  "129": {
+    "text": "Never, never, never could he have let hatred take over his heart..."
+  },
+  "130": {
+    "text": "Never..."
+  },
+  "131": {
+    "text": "I cannot permit you to take another step."
+  },
+  "132": {
+    "text": "—Subaru doesn't understand what he means."
+  },
+  "133": {
+    "text": "—Subaru."
+  },
+  "134": {
+    "text": "Calm down, please. It won't help to lash out here."
+  },
+  "135": {
+    "text": "...Lash out? What are you talking about? I wasn't going to..."
+  },
+  "136": {
+    "text": "What were you going to do with that teaspoon, then? However you were brought up, that's no way to hold it."
+  },
+  "137": {
+    "text": "A spoon...?"
+  },
+  "138": {
+    "text": "Subaru realizes he's gripping a spoon in his right hand. He's holding it like he's about to stab something."
+  },
+  "139": {
+    "text": "Don't lash out just because she hit a nerve. Grandpa Wil would cut you in two, meow."
+  },
+  "140": {
+    "text": "And I would prefer not to give such an order."
+  },
+  "141": {
+    "text": "We've shared a roof. There'd be political trouble. And this carpet was a gift from my father."
+  },
+  "142": {
+    "text": "Crusch's composure seems to mock Subaru for having nothing but a little spoon to vent his anger on."
+  },
+  "143": {
+    "text": "So instead of apologizing, he has one more bitter thing to say."
+  },
+  "144": {
+    "text": "The Witch's Cult..."
+  },
+  "145": {
+    "text": "The Witch's Cult is coming. The deaths in that village will be on you. You knew and did nothing."
+  },
+  "146": {
+    "text": "It'll be your sloth that kills those people."
+  },
+  "147": {
+    "text": "You're speaking quite arrogantly. Let me say one thing in return."
+  },
+  "148": {
+    "text": "I can usually tell whether the person before me is lying."
+  },
+  "149": {
+    "text": "I've always taken pride in never being deceived in negotiations."
+  },
+  "150": {
+    "text": "From that experience, I can tell you that you are not lying."
+  },
+  "151": {
+    "text": "Th-Then..."
+  },
+  "152": {
+    "text": "But you insist on believing a delusion is the truth. That is what I call madness, Natsuki Subaru."
+  },
+  "153": {
+    "text": "A thin line of blood runs from the lip Subaru has bitten."
+  },
+  "154": {
+    "text": "Ferris, see to that for him."
+  },
+  "155": {
+    "text": "I don't need it! Rem, let's go."
+  },
+  "156": {
+    "text": "I apologize for the trouble. On my lady's behalf, thank you for everything you've done."
+  },
+  "157": {
+    "text": "Have you anyone else to turn to?"
+  },
+  "158": {
+    "text": "Have fun being a great ruler. A tyrant who cuts off anyone too weak to matter."
+  },
+  "159": {
+    "text": "Subaru throws his answer over his shoulder and slams the door."
+  },
+  "160": {
+    "text": "—And so the negotiations end in disaster."
+  },
+  "161": {
+    "text": "If that alone were enough reason to act, it would be ideal in its own way."
+  },
+  "162": {
+    "text": "Easy to deal with, am I? Natsuki Subaru, allow me to correct one thing."
+  },
+  "163": {
+    "text": "Emilia is already a political enemy of mine. Do you understand? We are already on opposing sides."
+  },
+  "164": {
+    "text": "But you welcomed us here..."
+  },
+  "165": {
+    "text": "I have an agreement with Emilia regarding your care."
+  },
+  "166": {
+    "text": "That's why I receive you as guests here. Outside this house, we are still rivals."
+  },
+  "167": {
+    "text": "So you're saying there's no chance you'll work with us?"
+  },
+  "168": {
+    "text": "I'm saying one has no bearing on the other."
+  },
+  "169": {
+    "text": "Trying to get in good with the favorite in the Royal Selection while there's still time, huh?"
+  },
+  "170": {
+    "text": "You make it sound so sinister."
+  },
+  "171": {
+    "text": "It was just business. Though it didn't go particularly well."
+  },
+  "172": {
+    "text": "That's a shame."
+  },
+  "173": {
+    "text": "Lady Crusch is formidable. Her eye is sharp, and her criticism is sharper. It won't be easy with her."
+  },
+  "174": {
+    "text": "Well, then, until we meet again."
+  },
+  "33074": {
+    "text": "...?"
+  },
+  "72959": {
+    "text": "——"
+  },
+  "81644": {
+    "text": "——"
+  },
+  "25260": {
+    "text": "——"
+  },
+  "44630": {
+    "text": "——"
+  },
+  "35310": {
+    "text": "—!"
+  },
+  "40656": {
+    "text": "Uh..."
+  },
+  "65085": {
+    "text": "——"
+  },
+  "51506": {
+    "text": "—!"
+  },
+  "60588": {
+    "text": "——"
+  },
+  "68985": {
+    "text": "—?"
+  },
+  "57987": {
+    "text": "——"
+  },
+  "33642": {
+    "text": "..."
+  },
+  "54748": {
+    "text": "——!"
+  }
+}

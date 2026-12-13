@@ -1,0 +1,1058 @@
+{
+  "1": {
+    "text": "—That evening, Subaru and Crusch share a quiet drink..."
+  },
+  "2": {
+    "text": "—Crusch's Estate — Night"
+  },
+  "3": {
+    "text": "—Natsuki Subaru."
+  },
+  "4": {
+    "text": "Hmm?"
+  },
+  "5": {
+    "text": "Would you care to join me for a little while?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Accompany you?",
+        "quote": "Accompany you?"
+      },
+      {
+        "i": 1,
+        "subject": "Who is she?",
+        "quote": "...I don't know anybody this beautiful and dignified, though."
+      }
+    ]
+  },
+  "6": {
+    "text": "Oh... Crusch? Is that you?"
+  },
+  "7": {
+    "text": "Yes. Why?"
+  },
+  "8": {
+    "text": "Well, you're dressed so differently..."
+  },
+  "9": {
+    "text": "Ah, of course. You've never seen me out of my working clothes."
+  },
+  "10": {
+    "text": "I never used to dress like this. It turns out these clothes are quite good for sleeping."
+  },
+  "11": {
+    "text": "But to return to my question, do you have a little time?"
+  },
+  "12": {
+    "text": "The night air is pleasantly cool."
+  },
+  "13": {
+    "text": "It's an excellent evening to have a drink under the stars."
+  },
+  "14": {
+    "text": "...I can't drink alcohol, though."
+  },
+  "15": {
+    "text": "Even a sip of water will do. I have no intention of drinking to excess, either."
+  },
+  "16": {
+    "text": "How is the treatment for your Gate coming along?"
+  },
+  "17": {
+    "text": "Oh, well..."
+  },
+  "18": {
+    "text": "It's going fine..."
+  },
+  "19": {
+    "text": "Hmm."
+  },
+  "20": {
+    "text": "Ferris is an excellent healer. You're in capable hands."
+  },
+  "21": {
+    "text": "...You've been busy this whole time too, haven't you, Crusch?"
+  },
+  "22": {
+    "text": "House Karsten is gathering people and supplies for an undertaking."
+  },
+  "23": {
+    "text": "On top of that, marriage proposals have been arriving daily since word of the Royal Selection got out."
+  },
+  "24": {
+    "text": "(An undertaking? Marriage proposals?! I want to ask about both, but...)"
+  },
+  "25": {
+    "text": "(Which one do I ask about?)",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "What happened?",
+        "quote": "What do you mean, something happened?"
+      },
+      {
+        "i": 1,
+        "subject": "The marriage offer",
+        "quote": "A marriage offer? So you're talking about getting married, right?"
+      }
+    ]
+  },
+  "26": {
+    "text": "What do you think it could be?"
+  },
+  "27": {
+    "text": "I've noticed a lot of people and supplies coming and going at the estate. Is it related to that?"
+  },
+  "28": {
+    "text": "You're rather more observant than I'd thought. Then again, it hasn't exactly been a secret."
+  },
+  "29": {
+    "text": "Still, quite bold of you to probe into our affairs so openly."
+  },
+  "30": {
+    "text": "My two best qualities are my nerve and my complete inability to read the room."
+  },
+  "31": {
+    "text": "So what's this undertaking, then?"
+  },
+  "32": {
+    "text": "Have you heard how Wilhelm came into my service?"
+  },
+  "33": {
+    "text": "Huh? No, I haven't..."
+  },
+  "34": {
+    "text": "Oh!"
+  },
+  "35": {
+    "text": "What are you doing here, Subaru, sweetie? And Lady Crusch, you're barely dressed!"
+  },
+  "36": {
+    "text": "Is anything amiss? This is how I'm dressed when I share a drink with you."
+  },
+  "37": {
+    "text": "That's what I'm saying! Men are wolves, meow!"
+  },
+  "38": {
+    "text": "You're a man, too, you know..."
+  },
+  "39": {
+    "text": "Enough, Ferris. Everyone at the Royal Selection knows who Natsuki Subaru has feelings for."
+  },
+  "40": {
+    "text": "Well, those two seem to have had a little fight, huh?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Stay quiet",
+        "quote": "—!"
+      },
+      {
+        "i": 1,
+        "subject": "Deny it",
+        "quote": "We didn't have a fight!"
+      }
+    ]
+  },
+  "41": {
+    "text": "Subaru, you're really very easy to read."
+  },
+  "42": {
+    "text": "—Do not hang your head, Natsuki Subaru.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Look up",
+        "quote": "...Huh?"
+      },
+      {
+        "i": 1,
+        "subject": "Keep looking down",
+        "quote": "...But..."
+      }
+    ]
+  },
+  "43": {
+    "text": "How much can a man accomplish by looking at the ground when he means to do what is right?"
+  },
+  "44": {
+    "text": "Raise your head. Look ahead. Reach out your hand."
+  },
+  "45": {
+    "text": "I would hate to think of you as an unworthy rival."
+  },
+  "46": {
+    "text": "If that's how you see him, Lady Crusch, I can't argue, meow."
+  },
+  "47": {
+    "text": "Anyway, you really ought to make things right with Lady Emilia soon, Subaru."
+  },
+  "48": {
+    "text": "Think about what you can do. What you're able to do..."
+  },
+  "49": {
+    "text": "And give it everything you've got."
+  },
+  "50": {
+    "text": "What can I do...?"
+  },
+  "51": {
+    "text": "—Something only Natsuki Subaru can do."
+  },
+  "52": {
+    "text": "His heart pounds once against his ribs. The realization comes to him like a revelation."
+  },
+  "53": {
+    "text": "...Something I can do."
+  },
+  "54": {
+    "text": "There is."
+  },
+  "55": {
+    "text": "There is something only I can do. Of course there is. I didn't need anyone to tell me that."
+  },
+  "56": {
+    "text": "The one weapon Subaru alone possesses, and his most powerful. It was his from the very beginning."
+  },
+  "57": {
+    "text": "As if a dark cloud had lifted, Subaru suddenly knew what to do."
+  },
+  "58": {
+    "text": "The wind is picking up."
+  },
+  "59": {
+    "text": "It looks as though we may be in for rough weather tomorrow."
+  },
+  "60": {
+    "text": "—Subaru is back at sword practice the next morning when Rem brings him news..."
+  },
+  "61": {
+    "text": "—Crusch's Estate, Garden — Day"
+  },
+  "62": {
+    "text": "One more exchange! Please!"
+  },
+  "63": {
+    "text": "...Hmm."
+  },
+  "64": {
+    "text": "Subaru practices again the next day. But..."
+  },
+  "65": {
+    "text": "There's a different look in his eyes."
+  },
+  "66": {
+    "text": "...And not necessarily for the better."
+  },
+  "67": {
+    "text": "Shall we call it a day?"
+  },
+  "68": {
+    "text": "You're kidding. Didn't you see how much better I've gotten at taking a fall?"
+  },
+  "69": {
+    "text": "...You seem to have approached today's practice in a different frame of mind."
+  },
+  "70": {
+    "text": "Crusch helped me talk through a problem last night."
+  },
+  "71": {
+    "text": "(—All I need is an opening. Then I can make every last problem go away...)"
+  },
+  "72": {
+    "text": "...I see. In that case, let's call it a day."
+  },
+  "73": {
+    "text": "Huh?"
+  },
+  "74": {
+    "text": "Well, teaching the sword to help a man grow stronger..."
+  },
+  "75": {
+    "text": "...doesn't mean much if he's already given up on growing stronger."
+  },
+  "76": {
+    "text": "What's that supposed to—"
+  },
+  "77": {
+    "text": "Subaru."
+  },
+  "78": {
+    "text": "...Rem? What's wrong? You look so serious."
+  },
+  "79": {
+    "text": "—I have something important to tell you."
+  },
+  "80": {
+    "text": "—Rem looks anxious and afraid. Meeting her somber gaze, Subaru feels his heart stir."
+  },
+  "81": {
+    "text": "He does his best to hide from everyone that what he feels is anticipation."
+  },
+  "82": {
+    "text": "Rem has told you what happened?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Nothing",
+        "quote": "No... Nothing. I can tell it's serious from how everyone's acting, though."
+      },
+      {
+        "i": 1,
+        "subject": "A little",
+        "quote": "A little, but I don't know the details. Rem only has a vague idea too."
+      }
+    ]
+  },
+  "83": {
+    "text": "She seemed like she was in a rush, so I came here before asking for the details."
+  },
+  "84": {
+    "text": "I see. That's pretty good judgment for you, meow."
+  },
+  "85": {
+    "text": "Then would you tell us yourself, Rem?"
+  },
+  "86": {
+    "text": "I sensed something through the connection I share with my sister..."
+  },
+  "87": {
+    "text": "Her Clairvoyance would probably have told her more, but..."
+  },
+  "88": {
+    "text": "Sounds like your connection to your sister picked up something unpleasant, meow."
+  },
+  "89": {
+    "text": "We don't know the particulars either. But..."
+  },
+  "90": {
+    "text": "There has been trouble in the Roswaal Domain, Margrave Mathers's lands."
+  },
+  "91": {
+    "text": "It appears to be centered around his manor. Parts of the domain are already on high alert."
+  },
+  "92": {
+    "text": "Trouble?"
+  },
+  "93": {
+    "text": "It was to be expected from the moment the margrave announced his support for Emilia."
+  },
+  "94": {
+    "text": "In other words, that he was backing a half-elf."
+  },
+  "95": {
+    "text": "...You're saying people are causing trouble over a prejudice like that?"
+  },
+  "96": {
+    "text": "That seems broadly correct. It would explain what Rem sensed through her sister as well."
+  },
+  "97": {
+    "text": "This happens... as soon as I leave...?"
+  },
+  "98": {
+    "text": "(She's surrounded by enemies. The only one who'll stand by her is...)",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Me",
+        "quote": "...Who else but me?"
+      },
+      {
+        "i": 1,
+        "subject": "Who else?",
+        "quote": "(Who else is there to help Emilia?)"
+      }
+    ]
+  },
+  "99": {
+    "text": "Subaru...?"
+  },
+  "100": {
+    "text": "Then... I've got to go and help her."
+  },
+  "101": {
+    "text": "Who could be counted on to stand by Emilia now, with no ulterior motive?"
+  },
+  "102": {
+    "text": "There could be no one. The one person who'd always take her side isn't there with her."
+  },
+  "103": {
+    "text": "He was left here. Once Emilia realized that, surely she'd regret it."
+  },
+  "104": {
+    "text": "Y-You can't, Subaru!"
+  },
+  "105": {
+    "text": "Lady Emilia told you to focus on your treatment. We must respect that. I think she's right. For now..."
+  },
+  "106": {
+    "text": "—Rem."
+  },
+  "107": {
+    "text": "It's just like in the forest with the mabeasts. We're the ones who have to do something."
+  },
+  "108": {
+    "text": "Rem's face tightens in pain. He's told her the same thing before, when she tried to stop him."
+  },
+  "109": {
+    "text": "That choice saved the children then. It shouldn't take Rem long to see he's right this time, too."
+  },
+  "110": {
+    "text": "You heard her, Crusch."
+  },
+  "111": {
+    "text": "We're going back to the manor... To Emilia."
+  },
+  "112": {
+    "text": "Treatment can wait till everything's settled—"
+  },
+  "113": {
+    "text": "—Natsuki Subaru."
+  },
+  "114": {
+    "text": "Hmm?"
+  },
+  "115": {
+    "text": "If you walk out of this house, I will consider you my enemy."
+  },
+  "116": {
+    "text": "...What?"
+  },
+  "117": {
+    "text": "Let me correct a misunderstanding."
+  },
+  "118": {
+    "text": "I offer you my hospitality and Ferris's care because of a contract."
+  },
+  "119": {
+    "text": "...A contract?"
+  },
+  "120": {
+    "text": "Emilia and I have an agreement regarding your treatment. However..."
+  },
+  "121": {
+    "text": "If your side abandons that agreement, I've no obligation to uphold it."
+  },
+  "122": {
+    "text": "The moment you leave this house, Emilia and I will be enemies with no obligation to one another."
+  },
+  "123": {
+    "text": "...I had you wrong."
+  },
+  "124": {
+    "text": "I actually thought we might get along."
+  },
+  "125": {
+    "text": "In theory, Subaru knew that Crusch and her people were enemies. But..."
+  },
+  "126": {
+    "text": "He hadn't truly grasped that the woman in front of him was a formidable opponent to him and Emilia."
+  },
+  "127": {
+    "text": "...I was a fool to take advice from an enemy. We were just talking over drinks, huh?"
+  },
+  "128": {
+    "text": "You don't want me helping Emilia while she's in trouble. That's why you're trying to keep me here, right?"
+  },
+  "129": {
+    "text": "...I'd rather you didn't get the wrong idea, meow."
+  },
+  "130": {
+    "text": "Ferris, that's enough."
+  },
+  "131": {
+    "text": "No, I'm saying it. You're getting things very, very wrong."
+  },
+  "132": {
+    "text": "It won't make the slightest difference if you go, Subaru."
+  },
+  "133": {
+    "text": "You'd be wasting your time."
+  },
+  "134": {
+    "text": "What...?"
+  },
+  "135": {
+    "text": "You made a scene at the castle and Julius wiped the floor with you. Don't you get it yet?"
+  },
+  "136": {
+    "text": "The best thing you can do is know your limits and stay here until you've healed."
+  },
+  "137": {
+    "text": "—Something snaps in his head. It's whatever had been holding his temper in check."
+  },
+  "138": {
+    "text": "Humiliation makes him bite his lip. His rage burns, and with it, the shame of having trusted them."
+  },
+  "139": {
+    "text": "I've made up my mind...!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ignore the warning",
+        "quote": "I've made up my mind. I'm going back to Emilia."
+      },
+      {
+        "i": 1,
+        "subject": "Hear Ferris out",
+        "quote": "Thanks for the advice...! Any other pearls of wisdom, Ferris?"
+      }
+    ]
+  },
+  "140": {
+    "text": "Oh, have you?"
+  },
+  "141": {
+    "text": "Thanks for looking after me. However brief it was."
+  },
+  "142": {
+    "text": "Subaru!"
+  },
+  "143": {
+    "text": "Doesn't being a man mean knowing when to take good advice, meow?"
+  },
+  "144": {
+    "text": "Your advice helped me make up my mind."
+  },
+  "145": {
+    "text": "Thanks a lot."
+  },
+  "147": {
+    "text": "—Subaru and Rem prepare to leave for the Roswaal Domain, but the journey will take longer than he expected..."
+  },
+  "148": {
+    "text": "—Crusch's Estate, Front Gate — Day"
+  },
+  "149": {
+    "text": "Rem, how long to the manor?"
+  },
+  "150": {
+    "text": "...About two and a half days, I expect."
+  },
+  "151": {
+    "text": "Over two days?! It took under half a day to get here!"
+  },
+  "152": {
+    "text": "We can't go straight there. There's fog on the main road..."
+  },
+  "153": {
+    "text": "We'll have to take a detour."
+  },
+  "154": {
+    "text": "Who cares about the fog?! We'll just go through it!"
+  },
+  "155": {
+    "text": "The White Whale makes the fog."
+  },
+  "156": {
+    "text": "If we were to meet it, there's no chance we'd survive."
+  },
+  "157": {
+    "text": "The White...?"
+  },
+  "158": {
+    "text": "—May I have a word before you leave?"
+  },
+  "159": {
+    "text": "Sir Wilhelm..."
+  },
+  "160": {
+    "text": "Thank you for lending us the dragon carriage."
+  },
+  "161": {
+    "text": "On behalf of my mistress, please accept my thanks for all your kindness."
+  },
+  "162": {
+    "text": "...Think nothing of it. Travel safely."
+  },
+  "163": {
+    "text": "The carriage departs Crusch's estate and heads out of the capital."
+  },
+  "164": {
+    "text": "Have you picked up anything else from Ram?"
+  },
+  "165": {
+    "text": "No. We can control this shared sense of ours, to a degree."
+  },
+  "166": {
+    "text": "What I felt this morning must have been something my sister couldn't keep from me."
+  },
+  "167": {
+    "text": "...So Ram never meant for us to hear a thing?"
+  },
+  "168": {
+    "text": "Was she trying to keep us out of it...?"
+  },
+  "169": {
+    "text": "Yes... Knowing my sister."
+  },
+  "170": {
+    "text": "...Why?"
+  },
+  "171": {
+    "text": "...They aren't going to be okay without me."
+  },
+  "172": {
+    "text": "If Emilia's in trouble, Subaru can help her. —No. He has to be able to help her."
+  },
+  "173": {
+    "text": "For him to find his own worth and prove it to everyone, Emilia must..."
+  },
+  "174": {
+    "text": "...be in desperate trouble."
+  },
+  "175": {
+    "text": "I can save her. Then she'll understand. She has to...!"
+  },
+  "176": {
+    "text": "The dragon carriage carries on down the road."
+  },
+  "177": {
+    "text": "Toward Roswaal's domain. Toward Emilia."
+  },
+  "178": {
+    "text": "But then..."
+  },
+  "179": {
+    "text": "...This is as far as we go today."
+  },
+  "180": {
+    "text": "...Why are we stopping? We've got to hurry—"
+  },
+  "181": {
+    "text": "I'm sorry, Subaru."
+  },
+  "182": {
+    "text": "If we go any farther, we'll run the ground dragon into the ground."
+  },
+  "183": {
+    "text": "(Damn it. What do I do?)",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Be patient",
+        "quote": "...Guess I have to wait. It won't do me any good to run the ground dragons into the ground."
+      },
+      {
+        "i": 1,
+        "subject": "Press on anyway",
+        "quote": "No. I've gotta make them keep going, even if I have to force them—"
+      }
+    ]
+  },
+  "184": {
+    "text": "Yes. I think you've made the right choice."
+  },
+  "185": {
+    "text": "Damn it, every second counts!"
+  },
+  "186": {
+    "text": "You're doing what's best. Please don't blame yourself for it."
+  },
+  "187": {
+    "text": "I know!"
+  },
+  "188": {
+    "text": "...Yes."
+  },
+  "189": {
+    "text": "—Subaru's Room at the Inn — Night"
+  },
+  "190": {
+    "text": "...Subaru, if we travel at night, we're more likely to run into bandits or mabeasts."
+  },
+  "191": {
+    "text": "Besides, if we exhaust the dragon and have to go the rest of the way on foot..."
+  },
+  "192": {
+    "text": "...we'll get there later than if we stop to rest it now."
+  },
+  "193": {
+    "text": "You might be right, but..."
+  },
+  "194": {
+    "text": "Let's stay here tonight and leave first thing in the morning."
+  },
+  "195": {
+    "text": "If all goes well, we might make it back to the manor by tomorrow night."
+  },
+  "196": {
+    "text": "...All right."
+  },
+  "197": {
+    "text": "—Subaru's Room at the Inn — Night"
+  },
+  "198": {
+    "text": "I can't sleep..."
+  },
+  "199": {
+    "text": "Worry for Emilia and the urge to get moving keep him awake. He tosses and turns in bed."
+  },
+  "200": {
+    "text": "He wishes the sun would rise. He's done thinking. All that's left is to act on what he's decided."
+  },
+  "201": {
+    "text": "Subaru, may I come in?"
+  },
+  "202": {
+    "text": "At the knock, Subaru raises his head. Rem is peering in through the half-open door."
+  },
+  "203": {
+    "text": "I couldn't sleep, so..."
+  },
+  "204": {
+    "text": "Would you mind if we talked for a little while?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I wanted to talk",
+        "quote": "Oh, you too, Rem?"
+      },
+      {
+        "i": 1,
+        "subject": "Hear her out",
+        "quote": "Sure. I couldn't sleep either. There's a lot I've been wanting to ask you."
+      }
+    ]
+  },
+  "205": {
+    "text": "After what you felt from Ram, you must be going out of your mind worrying about the manor."
+  },
+  "206": {
+    "text": "Yes."
+  },
+  "207": {
+    "text": "Of course I'm worried about everyone. But..."
+  },
+  "208": {
+    "text": "There's one more person I'm worried about..."
+  },
+  "209": {
+    "text": "Hmm? Did you say something?"
+  },
+  "210": {
+    "text": "No."
+  },
+  "211": {
+    "text": "Hey, it's all right."
+  },
+  "212": {
+    "text": "I don't know who thinks they can give us trouble right now..."
+  },
+  "213": {
+    "text": "...but everyone back at the manor is far too stubborn to give up easily."
+  },
+  "214": {
+    "text": "We'll get back soon, and I'll take care of it."
+  },
+  "215": {
+    "text": "Subaru puts on an especially bright smile, hoping to ease the weight on Rem's shoulders."
+  },
+  "216": {
+    "text": "His assurances are as baseless as ever. He doesn't have a single concrete plan. And yet..."
+  },
+  "217": {
+    "text": "Yes."
+  },
+  "218": {
+    "text": "—I believe in you, Subaru."
+  },
+  "219": {
+    "text": "She smiles in relief, as if a whole army has come to help her."
+  },
+  "220": {
+    "text": "Subaru catches himself staring, blushes, and looks away."
+  },
+  "221": {
+    "text": "He said something embarrassing and she agreed. At a loss for words, Subaru turns his back."
+  },
+  "222": {
+    "text": "Seeing him turn away, Rem quietly..."
+  },
+  "223": {
+    "text": "...comes up against his back."
+  },
+  "224": {
+    "text": "—?! R-Rem? Uh, I have a question for you!"
+  },
+  "225": {
+    "text": "Why are you hugging me from behind...?"
+  },
+  "226": {
+    "text": "...Because I want to."
+  },
+  "227": {
+    "text": "Oh... This feels like..."
+  },
+  "228": {
+    "text": "I'm treating your Gate, Subaru, just as Sir Felix does."
+  },
+  "229": {
+    "text": "Oh, right, treatment! Well, of course it's treatment! Haha."
+  },
+  "230": {
+    "text": "Hehe..."
+  },
+  "231": {
+    "text": "Haha..."
+  },
+  "232": {
+    "text": "Embarrassed by where his thoughts had gone, Subaru tries to cover it with a stiff laugh."
+  },
+  "233": {
+    "text": "Because you want to, huh?"
+  },
+  "234": {
+    "text": "I wonder if... she's going to yell at me when I get there."
+  },
+  "235": {
+    "text": "Lady Emilia?"
+  },
+  "236": {
+    "text": "Hehe. I expect she will."
+  },
+  "237": {
+    "text": "You think so?"
+  },
+  "238": {
+    "text": "But if you take your time, face her properly, and put your feelings into words..."
+  },
+  "239": {
+    "text": "...I'm sure she'll understand. You're a wonderful person, Subaru."
+  },
+  "240": {
+    "text": "You... think so?"
+  },
+  "241": {
+    "text": "You're right... Emilia won't be all right without me."
+  },
+  "242": {
+    "text": "Not when I... care about her this much..."
+  },
+  "243": {
+    "text": "The sounds grow distant as Subaru's mind slips away. The sleepiness feels less like comfort than a curse."
+  },
+  "244": {
+    "text": "His eyelids grow so heavy he can no longer keep himself awake."
+  },
+  "245": {
+    "text": "So, if you have even a little room in your heart left for me..."
+  },
+  "246": {
+    "text": "Please don't go anywhere, Subaru."
+  },
+  "247": {
+    "text": "So we still don't know exactly what kind of danger Emilia's in."
+  },
+  "248": {
+    "text": "I'm sorry I can't give you a clearer answer."
+  },
+  "249": {
+    "text": "But if I sensed it despite the way Sister keeps it under control, it must be an emergency."
+  },
+  "250": {
+    "text": "Crusch sounded like she'd heard something too. She didn't seem to know all the details, though."
+  },
+  "251": {
+    "text": "So Emilia being a silver-haired half-elf is what's setting people off."
+  },
+  "252": {
+    "text": "That's ridiculous..."
+  },
+  "253": {
+    "text": "Once Master Roswaal put Lady Emilia forward, this prejudice was inevitable."
+  },
+  "254": {
+    "text": "Lady Emilia knew it would be like this. Of course, so did Sister and I."
+  },
+  "255": {
+    "text": "...Rem."
+  },
+  "256": {
+    "text": "Must you be so stubborn about this, meow?"
+  },
+  "257": {
+    "text": "Lady Emilia paid for the terms of that contract. Don't you feel any regret about throwing it away?"
+  },
+  "258": {
+    "text": "Are you out of your mind? This is way more serious than some agreement!"
+  },
+  "259": {
+    "text": "Treatment? Who cares about treatment right now?!"
+  },
+  "260": {
+    "text": "Emilia's in trouble now. You think I'm going to sit here and act like everything is fine?!"
+  },
+  "261": {
+    "text": "Let's go, Rem!"
+  },
+  "262": {
+    "text": "Y-Yes..."
+  },
+  "263": {
+    "text": "—Natsuki Subaru."
+  },
+  "264": {
+    "text": "What else is it, Crusch?"
+  },
+  "265": {
+    "text": "The only carriages I have available are slow freight wagons and ones that change dragons along the way."
+  },
+  "266": {
+    "text": "...Huh?"
+  },
+  "267": {
+    "text": "—? Ferris, did I say something strange?"
+  },
+  "268": {
+    "text": "No, no. Maybe Subaru just didn't think you'd lend him a carriage, meow."
+  },
+  "269": {
+    "text": "I see. —Natsuki Subaru."
+  },
+  "270": {
+    "text": "I respect your decision, whatever you choose and whatever consequences you must face for it."
+  },
+  "271": {
+    "text": "Just make certain you can live with yourself afterward."
+  },
+  "272": {
+    "text": "...Thanks."
+  },
+  "273": {
+    "text": "Yes. Farewell."
+  },
+  "274": {
+    "text": "Bleh!"
+  },
+  "275": {
+    "text": "Rem, we're going to save Emilia!"
+  },
+  "276": {
+    "text": "(Crusch is fair and honest. But if it comes down to the Royal Selection, she might not help us...)"
+  },
+  "277": {
+    "text": "(So who else could be on our side...?)"
+  },
+  "278": {
+    "text": "(...No, wait a second.)"
+  },
+  "279": {
+    "text": "(Why's the first thing I think of always getting someone else to help?)"
+  },
+  "280": {
+    "text": "(Who's Emilia's first knight? Crusch? No.)"
+  },
+  "281": {
+    "text": "It's me, right?"
+  },
+  "282": {
+    "text": "But you've all come together to talk about it, so..."
+  },
+  "283": {
+    "text": "It's the Royal Selection. It's about Emilia, isn't it?"
+  },
+  "284": {
+    "text": "Yes..."
+  },
+  "285": {
+    "text": "Well, then, let's hear it. Rem?"
+  },
+  "286": {
+    "text": "Emilia and I... we're not like the two of you. The whole thing is different."
+  },
+  "287": {
+    "text": "Obviously. What of it?"
+  },
+  "288": {
+    "text": "When your eyes grow clouded, your soul darkens. It closes off your future and robs life of meaning."
+  },
+  "289": {
+    "text": "Whatever you do, don't lose sight of who you are."
+  },
+  "290": {
+    "text": "The wind carries lies and sorrow, Natsuki Subaru."
+  },
+  "291": {
+    "text": "The wind...? I don't understand, but I..."
+  },
+  "292": {
+    "text": "Do any of those marriage proposals interest you, Crusch?"
+  },
+  "293": {
+    "text": "I don't know. Depending on the match, a marriage might give me an advantage in the Royal Selection."
+  },
+  "294": {
+    "text": "But the other candidates are all unmarried as well. They have that same opportunity."
+  },
+  "295": {
+    "text": "Oh, right. They're all single..."
+  },
+  "296": {
+    "text": "(—Does that mean Emilia's getting marriage proposals too?!)"
+  },
+  "297": {
+    "text": "Does it bother you?"
+  },
+  "298": {
+    "text": "N-No, not really. Only..."
+  },
+  "299": {
+    "text": "Oh, right. Wilhelm once said he had a beautiful wife."
+  },
+  "300": {
+    "text": "Sorry, but I'm not in the mood right now."
+  },
+  "301": {
+    "text": "I know. That's precisely why I asked."
+  },
+  "62883": {
+    "text": "—?"
+  },
+  "37159": {
+    "text": "——"
+  },
+  "27448": {
+    "text": "——"
+  },
+  "52353": {
+    "text": "——"
+  },
+  "48663": {
+    "text": "——"
+  },
+  "69871": {
+    "text": "—?"
+  },
+  "28487": {
+    "text": "——"
+  },
+  "60135": {
+    "text": "—!"
+  },
+  "66453": {
+    "text": "——"
+  },
+  "28115": {
+    "text": "—!!"
+  },
+  "42978": {
+    "text": "——"
+  },
+  "27228": {
+    "text": "—?"
+  },
+  "72513": {
+    "text": "——"
+  },
+  "79485": {
+    "text": "——"
+  },
+  "12266": {
+    "text": "——"
+  },
+  "64696": {
+    "text": "—!"
+  }
+}

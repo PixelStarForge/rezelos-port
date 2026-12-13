@@ -1,0 +1,959 @@
+{
+  "1": {
+    "text": "—Emilia has rejected Subaru. As he sits dejected, Julius comes to see him again..."
+  },
+  "2": {
+    "text": "—Royal Castle, Waiting Room — Day"
+  },
+  "3": {
+    "text": "That's what happened after you left. The Royal Selection has been declared open."
+  },
+  "4": {
+    "text": "I... see."
+  },
+  "5": {
+    "text": "You're Lady Emilia's knight, Subaru, sweetie. Let's both do our best, meow."
+  },
+  "6": {
+    "text": "Forgive the interruption."
+  },
+  "7": {
+    "text": "—! You. What the hell are you doing here?!"
+  },
+  "8": {
+    "text": "I would appreciate it if you didn't make that face."
+  },
+  "9": {
+    "text": "I hardly expected a warm welcome, but if you let your contempt show like that..."
+  },
+  "10": {
+    "text": "What happens if I do?"
+  },
+  "11": {
+    "text": "You risk drawing the people you're with into disrepute. Be very careful of that."
+  },
+  "12": {
+    "text": "Now, you asked what I came here for."
+  },
+  "13": {
+    "text": "I came to see you, of course."
+  },
+  "14": {
+    "text": "There's somewhere I'd like you to come with me."
+  },
+  "15": {
+    "text": "You want me to come with you?"
+  },
+  "16": {
+    "text": "—To the training grounds."
+  },
+  "17": {
+    "text": "—The Royal Guard's barracks stand beside the castle."
+  },
+  "18": {
+    "text": "Their training grounds have seen many years of use."
+  },
+  "19": {
+    "text": "With its broad floor of reddish-brown dirt, it's enough to remind Subaru of a schoolyard."
+  },
+  "20": {
+    "text": "The high walls around it and the rising tiers of seats make it look like something else, though."
+  },
+  "21": {
+    "text": "—An arena."
+  },
+  "22": {
+    "text": "Julius, you ought to put a stop to this. It's unlike you."
+  },
+  "23": {
+    "text": "I cannot."
+  },
+  "24": {
+    "text": "Before those who would serve the crown, he insulted us as knights and belittled our code of chivalry."
+  },
+  "25": {
+    "text": "I admit some of what he said went too far..."
+  },
+  "26": {
+    "text": "Then we ought to explain that to him and give him a chance to do better."
+  },
+  "27": {
+    "text": "This is no longer my concern alone."
+  },
+  "28": {
+    "text": "The stands around the training grounds are packed with knights in white uniforms."
+  },
+  "29": {
+    "text": "I will now chastise the unruly upstart who insulted the pride of our knights!"
+  },
+  "30": {
+    "text": "—Hear, hear!!"
+  },
+  "31": {
+    "text": "Ordinarily, such discourtesy could get you cut down without anyone thinking twice. However..."
+  },
+  "32": {
+    "text": "For better or worse, you are in Lady Emilia's service. We shall face one another with wooden swords."
+  },
+  "33": {
+    "text": "Shall we begin?"
+  },
+  "34": {
+    "text": "Yeah. I won't hold back.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Fight dirty",
+        "quote": "Don't expect me to play fair!"
+      },
+      {
+        "i": 1,
+        "subject": "Fight fair",
+        "quote": "Here I come! Raaah!"
+      }
+    ]
+  },
+  "35": {
+    "text": "Take that!!"
+  },
+  "36": {
+    "text": "Did he just throw dirt?!"
+  },
+  "37": {
+    "text": "Trying to blind him? The coward!"
+  },
+  "38": {
+    "text": "—It won't work."
+  },
+  "39": {
+    "text": "...Gah?!"
+  },
+  "40": {
+    "text": "Apparently you truly have no pride. How easy life must be for someone with so little shame."
+  },
+  "41": {
+    "text": "Ngh..."
+  },
+  "42": {
+    "text": "(I spent plenty of time swinging a wooden sword back home for the hell of it!)"
+  },
+  "43": {
+    "text": "(I ought to be able to get one hit on that smug face—)"
+  },
+  "44": {
+    "text": "—Too slow."
+  },
+  "45": {
+    "text": "Gah?!"
+  },
+  "46": {
+    "text": "I expected another trick. I'll give you this much: at least you didn't resort to anything underhanded."
+  },
+  "47": {
+    "text": "But resorting to tricks and formulating a strategy are very different things. You just charged in blindly."
+  },
+  "48": {
+    "text": "—Get up."
+  },
+  "49": {
+    "text": "Damn you!"
+  },
+  "51": {
+    "text": "I have a report!"
+  },
+  "52": {
+    "text": "Knight Julius and... Natsuki Subaru are having a practice bout with wooden swords at the training grounds!"
+  },
+  "53": {
+    "text": "—?! H-How did that happen...?!"
+  },
+  "54": {
+    "text": "We have to go stop them right now!"
+  },
+  "55": {
+    "text": "Just one thing I'd like to check."
+  },
+  "56": {
+    "text": "Who asked for this \"practice bout\"?"
+  },
+  "57": {
+    "text": "I understand Knight Julius issued the challenge. Natsuki Subaru accepted, so the match proceeded..."
+  },
+  "58": {
+    "text": "In that case, I'm against stopping it."
+  },
+  "59": {
+    "text": "—?! Your knight is fighting my... my friend. Aren't you concerned?"
+  },
+  "60": {
+    "text": "Concerned? About what? That Julius'll go too far and I'll have to pay for your boy's treatment?"
+  },
+  "61": {
+    "text": "Whether the bout was wise or not, I also think it should be allowed to run its course."
+  },
+  "62": {
+    "text": "If they're just fighting, you can tell us who won afterward."
+  },
+  "63": {
+    "text": "Yes, my ladies! But the practice bout is, well..."
+  },
+  "64": {
+    "text": "It's terribly one-sided."
+  },
+  "65": {
+    "text": "I have to stop it...!"
+  },
+  "66": {
+    "text": "Let's go too. You like watching a vicious beast toy with something that can't fight back, right, Princess?"
+  },
+  "67": {
+    "text": "Do not presume to know my tastes, Al."
+  },
+  "68": {
+    "text": "...Though I do, of course."
+  },
+  "69": {
+    "text": "—Training Grounds — Day"
+  },
+  "70": {
+    "text": "—The fight was far too one-sided to be called a duel or a simple practice bout."
+  },
+  "71": {
+    "text": "Perhaps it's time you admitted your own limits."
+  },
+  "72": {
+    "text": "Hah... Cough, cough... Hah..."
+  },
+  "73": {
+    "text": "You've surely felt it by now. What it means to be a knight, something you saw fit to insult and belittle."
+  },
+  "74": {
+    "text": "H-Hey, isn't this a little..."
+  },
+  "75": {
+    "text": "If it keeps going like this, you think he's...?"
+  },
+  "76": {
+    "text": "Any more, and I fear your life will be at risk."
+  },
+  "77": {
+    "text": "Hah, hah... Ptui!"
+  },
+  "78": {
+    "text": "(Damn it. That smug bastard...)"
+  },
+  "79": {
+    "text": "(I'll break his nose... I'll smash it in...)"
+  },
+  "80": {
+    "text": "—Subaru!"
+  },
+  "81": {
+    "text": "...Lady Emilia."
+  },
+  "82": {
+    "text": "(Now! He looked away!)"
+  },
+  "83": {
+    "text": "No, Subaru—!"
+  },
+  "84": {
+    "text": "Shamaaaak!!"
+  },
+  "85": {
+    "text": "(—Hah! Hah! Hah!)"
+  },
+  "86": {
+    "text": "(Now I've got you!)"
+  },
+  "87": {
+    "text": "...So this was your last resort."
+  },
+  "88": {
+    "text": "Your technique is woeful. A spell that crude will only work on a mindless beast."
+  },
+  "89": {
+    "text": "No..."
+  },
+  "90": {
+    "text": "You're powerless, and beyond help. —You should not be at that lady's side."
+  },
+  "91": {
+    "text": "Subaru!"
+  },
+  "92": {
+    "text": "—The uproar at the ceremony and the duel with Julius bring Emilia to a decision..."
+  },
+  "93": {
+    "text": "—Capital Guesthouse — Evening"
+  },
+  "94": {
+    "text": "Where am I...?"
+  },
+  "95": {
+    "text": "—The guesthouse. So... I didn't die?"
+  },
+  "96": {
+    "text": "—Subaru."
+  },
+  "97": {
+    "text": "Emilia..."
+  },
+  "98": {
+    "text": "We need to talk."
+  },
+  "99": {
+    "text": "Her voice is quiet but firm. To Subaru, it carries tremendous weight."
+  },
+  "100": {
+    "text": "The tension in Emilia's face tells him far more than any words could about what's coming."
+  },
+  "101": {
+    "text": "There are things I want to ask you... A lot of things."
+  },
+  "102": {
+    "text": "...Yeah. I guess so."
+  },
+  "103": {
+    "text": "Why did you end up... fighting Julius?"
+  },
+  "104": {
+    "text": "There's no easy answer. What had been the point of the fight? There hadn't been one..."
+  },
+  "105": {
+    "text": "I'm sure you had a reason, didn't you? Knowing you, it had to be something important..."
+  },
+  "106": {
+    "text": "Why had he done a thing like that? The answer..."
+  },
+  "107": {
+    "text": "I wanted to get one good hit in."
+  },
+  "108": {
+    "text": "...What?"
+  },
+  "109": {
+    "text": "It was pride..."
+  },
+  "110": {
+    "text": "He called me pathetic and weak, said I didn't deserve to be there, and tried to keep me away from you."
+  },
+  "111": {
+    "text": "I hated him for it. So I fought."
+  },
+  "112": {
+    "text": "Nobody had to tell him. Subaru knew better than anyone how desperately he'd tried to hide those truths."
+  },
+  "113": {
+    "text": "That man saw through him in an instant. Subaru couldn't stand it. He fought, and here he was."
+  },
+  "114": {
+    "text": "That's... your reason?"
+  },
+  "115": {
+    "text": "It wasn't the answer she'd hoped for. She'd wanted one that meant more than that."
+  },
+  "116": {
+    "text": "She had wanted to believe better of Subaru. All he'd given her was his wounded pride."
+  },
+  "117": {
+    "text": "—Emilia-tan, you..."
+  },
+  "118": {
+    "text": "...Emilia, you couldn't understand."
+  },
+  "119": {
+    "text": "Subaru knows he's lashing out."
+  },
+  "120": {
+    "text": "She's trying to understand him, and he's shut her out with the cruelest words he can find."
+  },
+  "121": {
+    "text": "—I see."
+  },
+  "122": {
+    "text": "That's all she says. The words are accepting, though there's no warmth in them. Subaru feels a little relieved."
+  },
+  "123": {
+    "text": "Listen, Subaru."
+  },
+  "124": {
+    "text": "Roswaal and I are going back to the manor tomorrow."
+  },
+  "125": {
+    "text": "Subaru can't make sense of what he has just heard."
+  },
+  "126": {
+    "text": "—Ah, what?"
+  },
+  "127": {
+    "text": "You'll stay here in the capital and focus on your treatment."
+  },
+  "128": {
+    "text": "Wait a second..."
+  },
+  "129": {
+    "text": "That was our agreement from the beginning, wasn't it?"
+  },
+  "130": {
+    "text": "I said wait—"
+  },
+  "131": {
+    "text": "You came to the capital to have Ferris treat your Gate after you wore it out."
+  },
+  "132": {
+    "text": "Emilia runs through the plans for his stay, barely pausing for breath. None of them are his to make."
+  },
+  "133": {
+    "text": "No, hold on! Why all of a sudden?! I...!"
+  },
+  "134": {
+    "text": "...Because when I'm around, you push yourself too far like that. Don't you?"
+  },
+  "135": {
+    "text": "That's not what I'm trying to tell you. I just..."
+  },
+  "136": {
+    "text": "Just what?"
+  },
+  "137": {
+    "text": "I just wanted to do something for you. That's all I've ever..."
+  },
+  "138": {
+    "text": "For... me?"
+  },
+  "139": {
+    "text": "Subaru nods. He has fought against fate with everything he has, for Emilia's sake."
+  },
+  "140": {
+    "text": "That was the one thing he wanted her, of all people, to understand."
+  },
+  "141": {
+    "text": "—It was for yourself, wasn't it?"
+  },
+  "142": {
+    "text": "The sound of those words leaves Subaru speechless."
+  },
+  "143": {
+    "text": "He can't understand what she's saying. He can't understand what she means by it."
+  },
+  "144": {
+    "text": "No. I only..."
+  },
+  "145": {
+    "text": "I did it for you..."
+  },
+  "146": {
+    "text": "—I want to make you happy. I want to help you get what you want."
+  },
+  "147": {
+    "text": "—I want to protect you from everything that makes you sad."
+  },
+  "148": {
+    "text": "He had believed she understood all that without his having to say it..."
+  },
+  "149": {
+    "text": "—?!"
+  },
+  "150": {
+    "text": "He's never seen her do anything as violent as throw her cloak at him."
+  },
+  "151": {
+    "text": "Emilia's violet-blue eyes are unsteady. She trembles with anger, her face rigid, biting her lip."
+  },
+  "152": {
+    "text": "He's never seen her like this before. He can hardly believe it's her, or that he's the one who drove her to it."
+  },
+  "153": {
+    "text": "Everything you do..."
+  },
+  "154": {
+    "text": "Stop lying to me and saying it's all for my sake!"
+  },
+  "155": {
+    "text": "Coming to the castle, fighting Julius, using magic... You're saying you did all of that for me?"
+  },
+  "156": {
+    "text": "I never asked you to do a single one of those things!"
+  },
+  "157": {
+    "text": "Do you remember what I actually asked you to do?"
+  },
+  "158": {
+    "text": "I-I..."
+  },
+  "159": {
+    "text": "I asked you to stay at the guesthouse with Rem."
+  },
+  "160": {
+    "text": "I asked you not to use magic, because using any more would do you serious harm!"
+  },
+  "161": {
+    "text": "I-I know I was wrong to ignore what you said."
+  },
+  "162": {
+    "text": "But that's different. It's different, all right? I didn't do it for myself..."
+  },
+  "163": {
+    "text": "All he wants is for her to understand that the feeling behind it is real."
+  },
+  "164": {
+    "text": "But his tongue won't form another word. With Subaru unable to go on, Emilia just..."
+  },
+  "165": {
+    "text": "...looks at him, her eyes full of sorrow."
+  },
+  "166": {
+    "text": "You... don't believe me, Emilia?"
+  },
+  "167": {
+    "text": "I want to believe you. ...I want to trust you, Subaru."
+  },
+  "168": {
+    "text": "I really do, but..."
+  },
+  "169": {
+    "text": "You're the one who wouldn't let me!"
+  },
+  "170": {
+    "text": "You promised me. And then you threw your promises away and came all the way to the castle!"
+  },
+  "171": {
+    "text": "You won't keep your word to me, and you still expect me to believe you."
+  },
+  "172": {
+    "text": "I can't do that. However much you ask, I can't..."
+  },
+  "173": {
+    "text": "He wants to scream that she's wrong. His throat trembles, but no sound will come."
+  },
+  "174": {
+    "text": "...Please, Subaru."
+  },
+  "175": {
+    "text": "Why do you try so hard to help me?"
+  },
+  "176": {
+    "text": "Well, that's..."
+  },
+  "177": {
+    "text": "It must have been a question she'd tried and failed to ask him many times before."
+  },
+  "178": {
+    "text": "—Why does Subaru go so far for Emilia that he ends up like this?"
+  },
+  "179": {
+    "text": "—Why has he clung to her so desperately since he came to this world?"
+  },
+  "180": {
+    "text": "It's because you..."
+  },
+  "181": {
+    "text": "You saved me..."
+  },
+  "182": {
+    "text": "I... saved you, Subaru?"
+  },
+  "183": {
+    "text": "That's right—"
+  },
+  "184": {
+    "text": "What you did for me..."
+  },
+  "185": {
+    "text": "You have no idea how much it saved me."
+  },
+  "186": {
+    "text": "What Emilia saved that day was more than his life. She had saved Subaru himself. It had all started with her."
+  },
+  "187": {
+    "text": "Emilia had given him something first. All he'd done since was try to give her something back."
+  },
+  "188": {
+    "text": "That's why..."
+  },
+  "189": {
+    "text": "I don't understand, Subaru..."
+  },
+  "190": {
+    "text": "I can't blame you for that. But it's true. You saved me."
+  },
+  "191": {
+    "text": "So everything I've been doing is to pay you back for saving me..."
+  },
+  "192": {
+    "text": "—I told you, I don't understand!"
+  },
+  "193": {
+    "text": "Emilia shakes her head, her silver hair flying loose as the words burst out."
+  },
+  "194": {
+    "text": "He's never seen her like this, either. She stares at him through tears, her shoulders heaving as she breathes."
+  },
+  "195": {
+    "text": "You might not understand, but please listen to me! I'm telling you the truth!"
+  },
+  "196": {
+    "text": "You saved me! When I first came into this world, you—"
+  },
+  "197": {
+    "text": "In that instant..."
+  },
+  "198": {
+    "text": "The world stops. Subaru realizes he has come too close to saying what is forbidden."
+  },
+  "199": {
+    "text": "Uh... Ngh...!"
+  },
+  "200": {
+    "text": "...And now you're not telling me anything again."
+  },
+  "201": {
+    "text": "What is he supposed to do? A sorrow he can't do anything with swells until his chest feels ready to tear."
+  },
+  "202": {
+    "text": "Emilia won't listen when he speaks from his heart. When he tries to tell her everything, the curse stops him."
+  },
+  "203": {
+    "text": "Why don't you understand...? I thought you would, Emilia. I thought you'd understand me..."
+  },
+  "204": {
+    "text": "...I must be pretty amazing, the way you see me."
+  },
+  "205": {
+    "text": "I understand absolutely everything without anyone telling me."
+  },
+  "206": {
+    "text": "I can feel your pain, your sadness, your anger, as if they were my own..."
+  },
+  "207": {
+    "text": "...Ah..."
+  },
+  "208": {
+    "text": "If you don't tell me, I can't understand, Subaru."
+  },
+  "209": {
+    "text": "What I've..."
+  },
+  "210": {
+    "text": "...everything I've done up to now..."
+  },
+  "211": {
+    "text": "His lips tremble. His eyes burn. His tongue spasms and his heart pounds. He looks up and meets Emilia's eyes."
+  },
+  "212": {
+    "text": "There's nothing but sadness in her eyes. He sees his own face there, wretched and beyond help. So..."
+  },
+  "213": {
+    "text": "—Everything turned out all right because of me!"
+  },
+  "214": {
+    "text": "And so he raises his voice. He screams so loudly the room seems to shake."
+  },
+  "215": {
+    "text": "At the loot house, when they stole your insignia! I risked my life to save you from a maniac!"
+  },
+  "216": {
+    "text": "—It was all because I cared about you!"
+  },
+  "217": {
+    "text": "The same goes for the manor! The only reason it worked out was because I was there!"
+  },
+  "218": {
+    "text": "If I hadn't been there, it would've been so much worse!"
+  },
+  "219": {
+    "text": "All of it, all of it, all of it—"
+  },
+  "220": {
+    "text": "It was me! It was all because I was there!"
+  },
+  "221": {
+    "text": "You owe me more than you could ever repay!!"
+  },
+  "222": {
+    "text": "He screams it, betraying the very feelings that had moved him to act."
+  },
+  "223": {
+    "text": "Unreturned feelings, vanity's hunger for praise, the ache to be satisfied, the selfish need to be loved..."
+  },
+  "224": {
+    "text": "...all rise in Subaru's confusion. These are the words that decide things for them both."
+  },
+  "225": {
+    "text": "...You're right."
+  },
+  "226": {
+    "text": "I owe you so much, Subaru. More than I can count."
+  },
+  "227": {
+    "text": "Yeah, you do. And that's why I..."
+  },
+  "228": {
+    "text": "Then I'll pay it all back."
+  },
+  "229": {
+    "text": "And we'll put an end to this."
+  },
+  "230": {
+    "text": "That's enough now, Natsuki Subaru."
+  },
+  "231": {
+    "text": "He has done something he should never have done. In a childish tantrum, he trampled his best intentions."
+  },
+  "232": {
+    "text": "He made what they had into a matter of who owed what to whom."
+  },
+  "233": {
+    "text": "I... had hoped. I thought that maybe you, Subaru..."
+  },
+  "234": {
+    "text": "Maybe you, of all people, wouldn't treat me any differently..."
+  },
+  "235": {
+    "text": "I hoped you'd see me like you see anybody else. Like an ordinary girl..."
+  },
+  "236": {
+    "text": "I hoped you wouldn't set me apart from everyone..."
+  },
+  "237": {
+    "text": "She'd asked for fair treatment in the throne room."
+  },
+  "238": {
+    "text": "Being a half-elf must have brought her enough pain to make that small request a fervent wish. And yet..."
+  },
+  "239": {
+    "text": "I can't do that..."
+  },
+  "240": {
+    "text": "Subaru says it quietly. The words are more for himself than for her."
+  },
+  "241": {
+    "text": "You, of all people... I could never look at you as if you were just anybody else."
+  },
+  "242": {
+    "text": "...I couldn't."
+  },
+  "243": {
+    "text": "I see..."
+  },
+  "244": {
+    "text": "The door closes and the room goes quiet. Subaru is alone. Her cloak still lies where she threw it."
+  },
+  "245": {
+    "text": "It's as if some of her warmth remains. He holds it to his chest as though he could keep it from fading."
+  },
+  "246": {
+    "text": "—And on that day..."
+  },
+  "247": {
+    "text": "Natsuki Subaru was truly alone in this other world for the first time."
+  },
+  "248": {
+    "text": "—Royal Castle, Knight Captain's Office — Evening"
+  },
+  "249": {
+    "text": "—Well, Knight Julius? Have you anything to say in your defense?"
+  },
+  "250": {
+    "text": "No, sir. Everything happened as reported."
+  },
+  "251": {
+    "text": "Then I will pronounce judgment on Knight Julius Juukulius."
+  },
+  "252": {
+    "text": "Five days' suspension. You may not enter the barracks or the royal castle. I will hold your sword until then."
+  },
+  "253": {
+    "text": "Hiii! Ferris is back!"
+  },
+  "254": {
+    "text": "Oh dear, you're gazing so passionately at each other. Am I interrupting something?"
+  },
+  "255": {
+    "text": "I'm reprimanding him. Knock off the nonsense, you little brat."
+  },
+  "256": {
+    "text": "Oh, Captain. Your real voice is showing. Anyway..."
+  },
+  "257": {
+    "text": "Julius, you're really quite kind, aren't you?"
+  },
+  "258": {
+    "text": "I don't know what you mean, Ferris."
+  },
+  "259": {
+    "text": "Hehe, as if you don't know. We can relax now, right?"
+  },
+  "260": {
+    "text": "After the beating you gave him, even the hotheads won't feel the need to do anything more."
+  },
+  "261": {
+    "text": "If you'd let it go, a knight might have taken poor Subaru's head off for insulting him, meow."
+  },
+  "262": {
+    "text": "Getting yourself suspended to protect a kid like that, though. What a silly thing to do."
+  },
+  "263": {
+    "text": "I acted according to my conscience. I wanted to do right, be myself, and have no cause for shame."
+  },
+  "264": {
+    "text": "You're a fine knight, but that personality costs you, meow."
+  },
+  "265": {
+    "text": "If we're speaking of cost, Lady Emilia's disposition is one that costs her dearly."
+  },
+  "266": {
+    "text": "Think she ought to be a little smarter about the way she lives?"
+  },
+  "267": {
+    "text": "—No."
+  },
+  "268": {
+    "text": "That's precisely what allows her to live as she does. With dignity and grace, and as herself."
+  },
+  "269": {
+    "text": "So all we can do is hope."
+  },
+  "270": {
+    "text": "Hope that everyone can do right and be true to themselves without shame."
+  },
+  "271": {
+    "text": "Everyone. Ferris catches the word."
+  },
+  "272": {
+    "text": "He clasps his hands behind his back, leans forward, and looks up at Julius."
+  },
+  "273": {
+    "text": "Does that include him?"
+  },
+  "274": {
+    "text": "Everyone, Ferris. That is why we carry swords."
+  },
+  "275": {
+    "text": "—Will he break? Julius wonders."
+  },
+  "276": {
+    "text": "If so, it would be kinder for him to break here."
+  },
+  "277": {
+    "text": "But if, after all that's happened, his spirit remains intact..."
+  },
+  "278": {
+    "text": "Perhaps I wouldn't mind crossing swords again with a fool who holds fast to his ideals."
+  },
+  "279": {
+    "text": "You might feel that way about him, but I doubt Subaru ever wants to do it again, meow."
+  },
+  "280": {
+    "text": "Not after you knocked him flat in front of everyone. Oh, by the way..."
+  },
+  "281": {
+    "text": "—Hey. You had your reasons for doing it, but weren't you just a little bit angry with him?"
+  },
+  "282": {
+    "text": "You wound me, Ferris. I am a knight. Whatever my shortcomings, I hold myself to that."
+  },
+  "283": {
+    "text": "Julius looks straight at Ferris, unashamed of his conduct..."
+  },
+  "284": {
+    "text": "I was only a little annoyed."
+  },
+  "285": {
+    "text": "Ferris was pretty annoyed, actually."
+  },
+  "286": {
+    "text": "They trade grins as if they'd just shared an excellent joke. Then they shake hands again."
+  },
+  "287": {
+    "text": "Then this is farewell for a time. I wish you and your lady good health."
+  },
+  "288": {
+    "text": "And good luck with Lady Anastasia. I bet she'll have a thing or two to say to you."
+  },
+  "289": {
+    "text": "As for the mess you left behind... Well, I'll take care of it from here."
+  },
+  "290": {
+    "text": "Ferris waves with the hand he shook and turns away."
+  },
+  "291": {
+    "text": "Julius watches his friend, and now his rival, walk away."
+  },
+  "292": {
+    "text": "Lady Anastasia will take the throne."
+  },
+  "293": {
+    "text": "Mm-mm. Lady Crusch is the one who deserves it."
+  },
+  "294": {
+    "text": "With that exchange, their battle lines are drawn. Both knights return to their ladies."
+  },
+  "295": {
+    "text": "Evening sun falls on the capital and turns every face the same warm red."
+  },
+  "296": {
+    "text": "—For each of them, the Royal Selection is only just beginning."
+  },
+  "69237": {
+    "text": "—!!"
+  },
+  "82973": {
+    "text": "Ngh...!"
+  },
+  "81565": {
+    "text": "——."
+  },
+  "40772": {
+    "text": "——."
+  },
+  "40230": {
+    "text": "——."
+  },
+  "57290": {
+    "text": "Ngh...!"
+  },
+  "64881": {
+    "text": "——"
+  },
+  "70035": {
+    "text": "—!!"
+  },
+  "87532": {
+    "text": "—?!"
+  },
+  "75495": {
+    "text": "——"
+  },
+  "26722": {
+    "text": "——"
+  },
+  "18257": {
+    "text": "Tch..."
+  },
+  "45447": {
+    "text": "——"
+  },
+  "10353": {
+    "text": "——"
+  },
+  "86724": {
+    "text": "——"
+  },
+  "65801": {
+    "text": "——"
+  },
+  "70489": {
+    "text": "——"
+  },
+  "51160": {
+    "text": "——"
+  },
+  "59578": {
+    "text": "——"
+  },
+  "25849": {
+    "text": "...Ah."
+  }
+}

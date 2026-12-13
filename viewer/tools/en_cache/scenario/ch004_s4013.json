@@ -1,0 +1,596 @@
+{
+  "1": {
+    "text": "—Subaru heads to the royal castle, wondering how he's going to get inside..."
+  },
+  "2": {
+    "text": "—Capital Main Street — Day"
+  },
+  "3": {
+    "text": "I'm the worst. I just keep taking advantage of Rem's kindness."
+  },
+  "4": {
+    "text": "—A few minutes later..."
+  },
+  "5": {
+    "text": "Subaru was running toward the royal castle."
+  },
+  "6": {
+    "text": "The question is how I get into the castle. This sounds like a job for...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Hitchhike!",
+        "quote": "Hitchhike!"
+      },
+      {
+        "i": 1,
+        "subject": "Sneak in?",
+        "quote": "Sneak in, maybe?"
+      }
+    ]
+  },
+  "7": {
+    "text": "Heeey! You in the wagon! Can I get a ride?"
+  },
+  "8": {
+    "text": "Ha! No way... It actually stopped."
+  },
+  "9": {
+    "text": "Want a ride?"
+  },
+  "10": {
+    "text": "On my own, I won't so much as find a way into the castle, let alone sneak through it."
+  },
+  "11": {
+    "text": "I don't know that many people in the capital who'd know a thing about sneaking into a castle."
+  },
+  "12": {
+    "text": "The likeliest one's been taken by Reinhard. What am I supposed to do?"
+  },
+  "13": {
+    "text": "Damn it, isn't there anyone who could help me out?!"
+  },
+  "14": {
+    "text": "—Hey, brother! What are you doing here?"
+  },
+  "15": {
+    "text": "Huh?"
+  },
+  "16": {
+    "text": "Wh-What is this dragon carriage? It's so gaudy I'm embarrassed just looking at it."
+  },
+  "17": {
+    "text": "Want a ride?"
+  },
+  "18": {
+    "text": "You're the guy from yesterday...!"
+  },
+  "19": {
+    "text": "The absurdly grand dragon carriage belongs to the pair he met yesterday."
+  },
+  "20": {
+    "text": "With the girl in the dress and the man in the helmet, Subaru heads for the castle..."
+  },
+  "21": {
+    "text": "Lucky you, bro. Be glad we happened by."
+  },
+  "22": {
+    "text": "We were just headed for the royal castle ourselves."
+  },
+  "23": {
+    "text": "You're going to the castle too? What for?"
+  },
+  "24": {
+    "text": "There can be only one reason to go to the royal castle today."
+  },
+  "25": {
+    "text": "So that means you're really..."
+  },
+  "26": {
+    "text": "Oh, you didn't know?"
+  },
+  "27": {
+    "text": "You're in the presence of one of the candidates to succeed to the throne of Lugunica..."
+  },
+  "28": {
+    "text": "None other than Lady Priscilla Barielle!"
+  },
+  "29": {
+    "text": "A royal candidate...! That explains a lot. But why me? You've got no reason to take me with you."
+  },
+  "30": {
+    "text": "I was in the mood for a little amusement. It's merely a diversion."
+  },
+  "31": {
+    "text": "The Royal Selection will be much more interesting if I bring you along."
+  },
+  "32": {
+    "text": "I-Interesting...?"
+  },
+  "33": {
+    "text": "Everything in this world is arranged to suit me, so everything that happens must turn to my advantage."
+  },
+  "34": {
+    "text": "My only concern is whether it amuses me."
+  },
+  "35": {
+    "text": "For me, well, it's a favor for someone from back home."
+  },
+  "36": {
+    "text": "—Huh?"
+  },
+  "37": {
+    "text": "What's that look for? You really didn't figure it out?"
+  },
+  "38": {
+    "text": "I'm the only one here who knows what you're going through, bro."
+  },
+  "39": {
+    "text": "—What?"
+  },
+  "40": {
+    "text": "Wait. Wait. You know what I'm going through... You mean... Seriously?"
+  },
+  "41": {
+    "text": "Had he, too, been summoned to this world, just as Subaru had?"
+  },
+  "42": {
+    "text": "Subaru ought to have been overjoyed to meet someone who knew exactly how he felt. And yet..."
+  },
+  "43": {
+    "text": "Yeah. I was summoned eighteen years ago now. I wasn't much older than you are, bro."
+  },
+  "44": {
+    "text": "Eigh...?!"
+  },
+  "45": {
+    "text": "The sheer number of years leaves him speechless."
+  },
+  "46": {
+    "text": "Any idea what... caused it?"
+  },
+  "47": {
+    "text": "No. I never went looking too hard for a reason I got brought here. ...I was busy trying to stay alive."
+  },
+  "48": {
+    "text": "After all these years, Al knew neither how to get back nor why he'd been summoned..."
+  },
+  "49": {
+    "text": "The scars all over Al's body show how brutal survival can be in this world with nobody to turn to."
+  },
+  "50": {
+    "text": "Subaru realizes how lucky he's been. If he hadn't met Emilia, he might have suffered the same fate."
+  },
+  "51": {
+    "text": "—I sat here in silence, and somehow the two of you have both managed to pull the most miserable faces."
+  },
+  "52": {
+    "text": "You two jesters claim you're from beyond the Great Waterfall. Surely you have a better story than that."
+  },
+  "53": {
+    "text": "Beyond the Great Waterfall...?"
+  },
+  "54": {
+    "text": "You don't know? At the four corners of the map, the land falls away into a torrent. The Great Waterfall."
+  },
+  "55": {
+    "text": "Every so often, someone like you or Al boasts of coming from beyond it. It's usually nonsense."
+  },
+  "56": {
+    "text": "Al is different. I know it by instinct. And you, it seems... are the same."
+  },
+  "57": {
+    "text": "Most common fools have only dull lies to tell. You're a jester of a rare and pleasing sort."
+  },
+  "58": {
+    "text": "...Is that why you're taking me to the royal castle? Because I'm a good jester?"
+  },
+  "59": {
+    "text": "Indeed. I've said it already. Taking you with me will make things more interesting. I can tell."
+  },
+  "60": {
+    "text": "—Though if I had to give one other reason..."
+  },
+  "61": {
+    "text": "The appa."
+  },
+  "62": {
+    "text": "Your appa attendant, my lady?"
+  },
+  "63": {
+    "text": "Indeed. A pitiful jester whose only calling is to present me with sweet, tart red appas."
+  },
+  "64": {
+    "text": "H-Hold on..."
+  },
+  "65": {
+    "text": "Understood. Everyone is waiting inside, my lady. Please do hurry."
+  },
+  "66": {
+    "text": "Keeping commoners waiting is a privilege of mine."
+  },
+  "67": {
+    "text": "—Priscilla leads Subaru to the throne room. Inside, he finds..."
+  },
+  "68": {
+    "text": "—Royal Castle, Throne Room — Day"
+  },
+  "69": {
+    "text": "Subaru and the others step through the doors into the throne room."
+  },
+  "70": {
+    "text": "The splendid hall is floored with marble tile and red carpet."
+  },
+  "71": {
+    "text": "And there in the center of the room stands—"
+  },
+  "72": {
+    "text": "—Subaru?!"
+  },
+  "73": {
+    "text": "How...?"
+  },
+  "74": {
+    "text": "Emilia, I... Well..."
+  },
+  "75": {
+    "text": "Hmph. What is it with you?"
+  },
+  "77": {
+    "text": "Wh—?!"
+  },
+  "78": {
+    "text": "Why are you staring so intently at my errand boy, half-blood?"
+  },
+  "79": {
+    "text": "Wh-What...?! G-Get off! Emilia-tan will get the wrong idea!"
+  },
+  "80": {
+    "text": "Well, well, Lady Priscilla. My apologies that our servant has caused you so much trouble."
+  },
+  "81": {
+    "text": "Hmph. The chief charlatan himself comes forward."
+  },
+  "82": {
+    "text": "Very well. The jester and the half-blood make such a strange pair, I wasn't bored on the way here."
+  },
+  "83": {
+    "text": "Why...? Why are you here, Subaru?"
+  },
+  "84": {
+    "text": "I told you to stay and wait quietly. Don't you remember?"
+  },
+  "85": {
+    "text": "I remember. I remember, but I—"
+  },
+  "86": {
+    "text": "—Quiet, please, everyone. The Council of Elders will now enter."
+  },
+  "87": {
+    "text": "The Council of Elders... They're the ones running the kingdom in place of the king, right?"
+  },
+  "88": {
+    "text": "Hey. We're supposed to line up over there."
+  },
+  "89": {
+    "text": "I'm allowed to stand with you guys?"
+  },
+  "90": {
+    "text": "Well, yes. It'll be interesting. Go along with him."
+  },
+  "91": {
+    "text": "Roswaal! You can't let Subaru stand with them here..."
+  },
+  "92": {
+    "text": "Lady Emilia, the council is about to begin. To the center, please."
+  },
+  "93": {
+    "text": "—! Subaru, you and I are definitely going to talk about this later."
+  },
+  "94": {
+    "text": "Emilia, Priscilla, and two other young women, four in all..."
+  },
+  "95": {
+    "text": "...step forward to stand before the empty throne."
+  },
+  "96": {
+    "text": "So those four are in the Royal Selection. One of them could be the future ruler."
+  },
+  "97": {
+    "text": "On either side of the candidates, the rest form rows."
+  },
+  "98": {
+    "text": "The officials and nobles line up on the right, and the military officers and knights on the left."
+  },
+  "99": {
+    "text": "—Subaru takes his place in the line on the left."
+  },
+  "100": {
+    "text": "The one with all the knights."
+  },
+  "101": {
+    "text": "—Subaru."
+  },
+  "102": {
+    "text": "I knew you'd be here. When I heard Lady Emilia was attending, I figured you'd be the first to come."
+  },
+  "103": {
+    "text": "Reinhard! I've been looking for you!"
+  },
+  "104": {
+    "text": "Hiii, Subaru, sweetie."
+  },
+  "105": {
+    "text": "You're here too?!"
+  },
+  "106": {
+    "text": "Oh, Subaru. You two already know each other?"
+  },
+  "107": {
+    "text": "\"Each other\"... Wait, you said \"him,\" didn't you? You don't mean...?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "The catgirl?",
+        "quote": "You didn't just call this cute cat-eared girl \"he,\" did you?"
+      },
+      {
+        "i": 1,
+        "subject": "You mean Al?",
+        "quote": "Y-You mean Al, right? Right? Please tell me that's who you mean!"
+      }
+    ]
+  },
+  "108": {
+    "text": "That's right. Ferris, formally known as Felix Argyle. He's a knight and a fine young man."
+  },
+  "109": {
+    "text": "No way! A cutie with cat ears who turns out to be a guy? Who asked for that?!"
+  },
+  "110": {
+    "text": "Dunno what to tell you, sweetie. You're the one who jumped to conclusions, meow."
+  },
+  "111": {
+    "text": "—Excuse me."
+  },
+  "112": {
+    "text": "A cutie who turns out to be a guy? Who asked for that?!"
+  },
+  "113": {
+    "text": "I don't know what you're talking about, and I don't care. You're the one who jumped to conclusions, meow."
+  },
+  "114": {
+    "text": "—Excuse me."
+  },
+  "115": {
+    "text": "I need to get past you."
+  },
+  "116": {
+    "text": "—! Y-You're the guy from yesterday...!"
+  },
+  "117": {
+    "text": "Ah... It's you."
+  },
+  "118": {
+    "text": "Grrr..."
+  },
+  "119": {
+    "text": "Subaru, why are you scowling all of a sudden?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I don't like him",
+        "quote": "Back home, we always make this face when we spot a bug called a romantic rival."
+      },
+      {
+        "i": 1,
+        "subject": "He bugs me",
+        "quote": "Where I'm from, if a smug pretty boy turns up, you glare till he goes away."
+      }
+    ]
+  },
+  "120": {
+    "text": "Please don't take it amiss, Julius. Subaru often makes himself look bad to see how a stranger responds."
+  },
+  "121": {
+    "text": "My face doesn't have a hidden meaning. Could you not make me sound like some kind of schemer?"
+  },
+  "122": {
+    "text": "It is quite all right, Reinhard. A knight ought to show the good grace befitting his station."
+  },
+  "123": {
+    "text": "—Allow me to introduce myself properly."
+  },
+  "124": {
+    "text": "Julius Juukulius, of the Royal Guard. A pleasure to make your acquaintance."
+  },
+  "125": {
+    "text": "Now, if I may..."
+  },
+  "126": {
+    "text": "I am Marcos, captain of the Royal Guard. I will preside over these proceedings."
+  },
+  "127": {
+    "text": "It began some six months ago, with the death of the late king and then, one by one, the royal family."
+  },
+  "128": {
+    "text": "—Say, Captain?"
+  },
+  "129": {
+    "text": "I know you'd like to lay it all out nice and proper, but I've got places to be."
+  },
+  "130": {
+    "text": "Lady Anastasia..."
+  },
+  "131": {
+    "text": "In Kararagi, we say time is worth just as much as money, y'know?"
+  },
+  "132": {
+    "text": "Come on... A Kansai accent? Here?!"
+  },
+  "133": {
+    "text": "That's how they talk in Kararagi. It's a country to the west."
+  },
+  "134": {
+    "text": "She's quite right."
+  },
+  "135": {
+    "text": "Lady Crusch. The head of House Karsten should not say such things..."
+  },
+  "136": {
+    "text": "We ought to respect formalities, but our time is also limited."
+  },
+  "137": {
+    "text": "I suggest we come to the reason we were summoned."
+  },
+  "138": {
+    "text": "Though I already have some idea."
+  },
+  "139": {
+    "text": "Just as one would expect from the head of House Karsten."
+  },
+  "140": {
+    "text": "You've already discerned the reason for the summons?"
+  },
+  "141": {
+    "text": "Yes, Lord Miklotov."
+  },
+  "142": {
+    "text": "A banquet, is it not?"
+  },
+  "143": {
+    "text": "We'll be rivals soon. But sharing a table and raising a cup together might help us get to know each other."
+  },
+  "144": {
+    "text": "...No, I am afraid not."
+  },
+  "145": {
+    "text": "Ferris, that isn't what you told me."
+  },
+  "146": {
+    "text": "Oh, goodness, meow..."
+  },
+  "147": {
+    "text": "All I said was that there *might* be a banquet, Lady Crusch."
+  },
+  "148": {
+    "text": "I see. I jumped to conclusions."
+  },
+  "149": {
+    "text": "I apologize. Please disregard what I just said."
+  },
+  "150": {
+    "text": "Now, now."
+  },
+  "151": {
+    "text": "Crusch can take back what she said, but I stand by it."
+  },
+  "152": {
+    "text": "We all know the basics of the Royal Selection by now. Am I wrong?"
+  },
+  "153": {
+    "text": "I-I think we ought to let him finish..."
+  },
+  "154": {
+    "text": "Sorry, but I didn't ask what you think."
+  },
+  "155": {
+    "text": "Why, you—!!"
+  },
+  "156": {
+    "text": "Who the hell do you think you are—"
+  },
+  "157": {
+    "text": "Ahahaaa!"
+  },
+  "158": {
+    "text": "I don't know much about this Royal Selection business. I'd kinda like to hear the rest!"
+  },
+  "159": {
+    "text": "Lady Priscilla, I understand he's your knight. Have you explained the Royal Selection to him?"
+  },
+  "160": {
+    "text": "Why would I, when all you people so enjoy the sound of your own voices? Continue, Marcos."
+  },
+  "161": {
+    "text": "...Very well. Let us return to the matter at hand."
+  },
+  "162": {
+    "text": "You were summoned as qualified Dragon Priestesses because of a new prophecy on the Dragon Tablet."
+  },
+  "163": {
+    "text": "\"Five may lead the kingdom. Choose one priestess to renew the covenant with the Dragon.\""
+  },
+  "164": {
+    "text": "Five...?"
+  },
+  "165": {
+    "text": "Yes, five."
+  },
+  "166": {
+    "text": "There are currently just four candidates. The Royal Selection hasn't even begun."
+  },
+  "167": {
+    "text": "But today, history will move forward."
+  },
+  "168": {
+    "text": "History's going to move forward...?"
+  },
+  "169": {
+    "text": "Knight Reinhard van Astrea! Step forward!"
+  },
+  "170": {
+    "text": "Yes, sir!"
+  },
+  "171": {
+    "text": "Reinhard, give your report."
+  },
+  "172": {
+    "text": "Reinhard van Astrea of the Royal Guard, reporting the completion of my assignment."
+  },
+  "173": {
+    "text": "The fifth and final candidate to serve as Dragon Priestess and inherit the throne has been found."
+  },
+  "174": {
+    "text": "The woman I would pledge my service to as ruler is..."
+  },
+  "175": {
+    "text": "Lady Felt."
+  },
+  "176": {
+    "text": "I hope you won't take offense, Julius. That's just how Subaru greets people."
+  },
+  "177": {
+    "text": "How'd you even come up with something that optimistic?!"
+  },
+  "178": {
+    "text": "Be honest, bro. What were the odds he was talking about me after all that?"
+  },
+  "179": {
+    "text": "I know! Let me hide from reality for another second!"
+  },
+  "180": {
+    "text": "That's right. Ferris, formally known as Felix Argyle. He's a knight and a fine young man."
+  },
+  "28163": {
+    "text": "——"
+  },
+  "18279": {
+    "text": "——"
+  },
+  "75524": {
+    "text": "——"
+  },
+  "60074": {
+    "text": "——"
+  },
+  "69245": {
+    "text": "——"
+  },
+  "82345": {
+    "text": "——."
+  },
+  "13914": {
+    "text": "—!!"
+  }
+}

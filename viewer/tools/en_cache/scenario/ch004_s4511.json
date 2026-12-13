@@ -1,0 +1,500 @@
+{
+  "1": {
+    "text": "—After the trouble with Old Man Rom, Subaru missed the ceremony. The next morning, he's walking through town..."
+  },
+  "2": {
+    "text": "—Capital merchant quarter, day."
+  },
+  "3": {
+    "text": "Damn, yesterday was one thing after another."
+  },
+  "4": {
+    "text": "I got away from the guards, but Emilia-tan came back so down I could barely get a word in."
+  },
+  "5": {
+    "text": "Then there's Old Man Rom. What got into him yesterday? He said Felt was in trouble, but..."
+  },
+  "6": {
+    "text": "That's right. And you only made things worse."
+  },
+  "7": {
+    "text": "Huh...? Whoa?!"
+  },
+  "8": {
+    "text": "Wh-who are you?! You can't just drag me in here! I-I know Reinhard, you know!"
+  },
+  "9": {
+    "text": "Of course I know! That's why I chose you."
+  },
+  "10": {
+    "text": "O-Old Man Rom?! What are you doing here after yesterday?"
+  },
+  "11": {
+    "text": "What do you think? You got in my way, and because of that, Felt..."
+  },
+  "12": {
+    "text": "The guards getting suspicious wasn't my fault! Wait, what about Felt? What happened to her?"
+  },
+  "13": {
+    "text": "You owe Felt a debt, lad. Tell me I'm wrong."
+  },
+  "14": {
+    "text": "Huh? A debt? I wouldn't put it quite like that..."
+  },
+  "15": {
+    "text": "You owe her, don't you?!"
+  },
+  "16": {
+    "text": "Maybe I do?!"
+  },
+  "17": {
+    "text": "Good. Then help me. Right now, I can use all the help I can get, even yours."
+  },
+  "18": {
+    "text": "I don't really understand what's happening, but I can at least hear you out."
+  },
+  "19": {
+    "text": "Good. This way. Follow me."
+  },
+  "20": {
+    "text": "Yeah, yeah. You're just as pushy as your granddaughter."
+  },
+  "21": {
+    "text": "—Capital noble district, day."
+  },
+  "22": {
+    "text": "We've certainly come to a part of town with fancy buildings."
+  },
+  "23": {
+    "text": "They were beyond yesterday's checkpoint. This district was a world away from the commoners' streets."
+  },
+  "24": {
+    "text": "They call it the noble district. That should tell you all you need to know."
+  },
+  "25": {
+    "text": "Basically the opposite of the slums, then."
+  },
+  "26": {
+    "text": "Are you going to tell me what this has to do with Felt?"
+  },
+  "27": {
+    "text": "Felt is here. That ought to give you some idea."
+  },
+  "28": {
+    "text": "Felt? Why would she be in a place like... Oh, right.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Reinhard",
+        "quote": "Reinhard, huh?"
+      },
+      {
+        "i": 1,
+        "subject": "Was she sold?",
+        "quote": "Don't tell me somebody sold her into slavery or put her to work as a maid?!"
+      }
+    ]
+  },
+  "29": {
+    "text": "They call Reinhard the knight among knights, so he's a noble himself."
+  },
+  "30": {
+    "text": "And if he took Felt away, it wouldn't be that weird for her to be around here."
+  },
+  "31": {
+    "text": "Aye. She's being held at the Astrea family's residence in town."
+  },
+  "32": {
+    "text": "Held captive?! No, no. Reinhard wouldn't do that! You're worrying too much."
+  },
+  "33": {
+    "text": "Besides, it's been two months since he took Felt away."
+  },
+  "34": {
+    "text": "If she really was locked up, would that little hellion sit quietly for two whole months?"
+  },
+  "35": {
+    "text": "Exactly. Felt would try every trick she knows to get back."
+  },
+  "36": {
+    "text": "Only the Astreas are a family of monsters. I doubt she'd have made it out, even if she tried."
+  },
+  "37": {
+    "text": "Let's say that's true. You want us to get her out ourselves?"
+  },
+  "38": {
+    "text": "Aye. I've already made the arrangements."
+  },
+  "39": {
+    "text": "This time, I've accounted for you being with me."
+  },
+  "40": {
+    "text": "Whoa, hold on. Are you serious...?"
+  },
+  "41": {
+    "text": "I'm worried about Felt too, but this is Reinhard's house, right? How'd it even come to this?"
+  },
+  "42": {
+    "text": "Enough muttering. Are you coming or not?"
+  },
+  "43": {
+    "text": "Fine! I'll come along, if only to find out what's going on."
+  },
+  "44": {
+    "text": "Besides, I'd feel like a jerk if I walked away now."
+  },
+  "45": {
+    "text": "That's better. This way. We can get into the garden from the back."
+  },
+  "46": {
+    "text": "In for a penny, in for a pound! Into the lion's den we go!"
+  },
+  "47": {
+    "text": "They slipped into the garden and peered through a window..."
+  },
+  "48": {
+    "text": "Come on. One, two, three. One, two, three."
+  },
+  "49": {
+    "text": "Whoaaa?!"
+  },
+  "50": {
+    "text": "Mind your feet! They're getting tangled because you haven't learned the steps!"
+  },
+  "51": {
+    "text": "Damn it! Why do I have to do any of this?!"
+  },
+  "52": {
+    "text": "No whining! Once we've finished, you have reading and writing. Did you do your homework?"
+  },
+  "53": {
+    "text": "Yes! I did it! Quit nagging me about every little thing!"
+  },
+  "54": {
+    "text": "My, what a thing to say. I think we shall need to give you more etiquette lessons."
+  },
+  "55": {
+    "text": "Hey, that's not fair! I mean... Oh, damn it!"
+  },
+  "56": {
+    "text": "Oh, Felt. My poor girl..."
+  },
+  "57": {
+    "text": "No, no, no. What am I looking at here?"
+  },
+  "58": {
+    "text": "You said she was locked up. I thought she'd be chained in a dark cellar!"
+  },
+  "59": {
+    "text": "She's taking lessons in how to be all fancy!"
+  },
+  "60": {
+    "text": "What's this? A fine dress? Lessons in behaving like a lady?"
+  },
+  "61": {
+    "text": "I'd say clothes make the woman, but she's clearly fed up with all of it."
+  },
+  "62": {
+    "text": "Exactly! Look at her face. She's weeping! Poor girl..."
+  },
+  "63": {
+    "text": "I don't see any tears. Isn't that just a doting grandpa seeing what he expects to see?"
+  },
+  "64": {
+    "text": "She's definitely not enjoying it, though. Back in the slums she was always grinning like she owned the place."
+  },
+  "65": {
+    "text": "Pardon me."
+  },
+  "66": {
+    "text": "Oh, there's Reinhard."
+  },
+  "67": {
+    "text": "Him... What does he think he's doing?"
+  },
+  "68": {
+    "text": "Eep! He looked right over here! Hide!"
+  },
+  "69": {
+    "text": "Did he see us?"
+  },
+  "70": {
+    "text": "I swear he made eye contact with me."
+  },
+  "71": {
+    "text": "You've been working hard, Lady Felt."
+  },
+  "72": {
+    "text": "...Maybe he didn't see us?"
+  },
+  "73": {
+    "text": "Or he's ignoring us. I don't know why he would..."
+  },
+  "74": {
+    "text": "Maybe he's confident he can leave us alone. Damn Astrea monster..."
+  },
+  "75": {
+    "text": "Reinhard! How do you have the nerve to show your face here?!"
+  },
+  "76": {
+    "text": "Please, don't be angry."
+  },
+  "77": {
+    "text": "I won our match today, so I simply asked you to practice your dancing. That's all."
+  },
+  "78": {
+    "text": "You act like it's nothing! Do you know how many times you've beaten me—"
+  },
+  "79": {
+    "text": "Three hundred and one losses in a row, Lady Felt."
+  },
+  "80": {
+    "text": "Quit keeping count, you bastard!"
+  },
+  "81": {
+    "text": "Match? What sort of match?"
+  },
+  "82": {
+    "text": "Whether or not Felt can get out of this house, I'd wager."
+  },
+  "83": {
+    "text": "Oh, I see. If he catches her, she loses and has to do one thing he asks."
+  },
+  "84": {
+    "text": "But why is Reinhard doing this to Felt? It can't be out of kindness alone."
+  },
+  "85": {
+    "text": "He probably wants to wear her down until she's an obedient puppet. It sounds like the Astreas."
+  },
+  "86": {
+    "text": "You think he'd do something that underhanded? You're being a little biased, Rom!"
+  },
+  "87": {
+    "text": "Anyway, why do I have to do any of this?!"
+  },
+  "88": {
+    "text": "Do I need to dance to stay alive? Quit making me learn pointless crap!"
+  },
+  "89": {
+    "text": "You may not like it, Lady Felt, but some of this is necessary to get by in life."
+  },
+  "90": {
+    "text": "What are you on about? I'm never gonna need this nonsense in my life!"
+  },
+  "91": {
+    "text": "You're right. In your old life, perhaps you wouldn't have needed it."
+  },
+  "92": {
+    "text": "Yeah, exactly. I got by just fine."
+  },
+  "93": {
+    "text": "But you will need these weapons to find your way through the greater darkness that lies ahead."
+  },
+  "94": {
+    "text": "Huh? Weapons for walking in the dark? What are you even saying?"
+  },
+  "95": {
+    "text": "Dance, manners, study. Education lights the way. The more clearly you see, the more paths you can take."
+  },
+  "96": {
+    "text": "Put simply, Lady Felt, you will have more freedom to choose."
+  },
+  "97": {
+    "text": "An education is useful, you know."
+  },
+  "98": {
+    "text": "Freedom, huh? I'd like the freedom to tell you where you can shove those lessons."
+  },
+  "99": {
+    "text": "Many people would love an education and cannot get one. Please, Lady Felt, won't you hear me out?"
+  },
+  "100": {
+    "text": "I'm telling you I can get it and I don't want it! Why can't you get that through your head?!"
+  },
+  "101": {
+    "text": "How many times do I have to say it? I'm not taking part in the Royal Selection!"
+  },
+  "102": {
+    "text": "The Royal Selection?!"
+  },
+  "103": {
+    "text": "Oh, no. So it's come to this after all..."
+  },
+  "104": {
+    "text": "O-Old Man Rom! What's Felt got to do with the Royal Selection? Are you saying she's a candidate?"
+  },
+  "105": {
+    "text": "It seems so. But that child, taking a place in politics..."
+  },
+  "106": {
+    "text": "Doesn't sound like her at all. Yeah. I can't really picture her on the throne."
+  },
+  "107": {
+    "text": "Reinhard must want to give her an education so she can hold her own as a candidate."
+  },
+  "108": {
+    "text": "But when she hates it that much, forcing it on her seems wrong."
+  },
+  "109": {
+    "text": "...Yes. That's right."
+  },
+  "110": {
+    "text": "Hey, Reinhard. Why me? There's no way I'm cut out to be a king."
+  },
+  "111": {
+    "text": "I wouldn't say that."
+  },
+  "112": {
+    "text": "Are your eyes painted on? Quit talking out of your ass."
+  },
+  "113": {
+    "text": "It can be surprisingly hard to know who you are."
+  },
+  "114": {
+    "text": "An education is one way to find out what you're really capable of."
+  },
+  "115": {
+    "text": "Whether you are fit to stand as a candidate is something you'll learn in the process."
+  },
+  "116": {
+    "text": "Tch. You really don't listen. If you're going to have an answer for everything, I don't want to talk to you."
+  },
+  "117": {
+    "text": "I'd rather do the boring, stupid lessons."
+  },
+  "118": {
+    "text": "In that case, please continue with your lesson, Lady Felt. Forgive the interruption."
+  },
+  "119": {
+    "text": "Hey, where are you going?"
+  },
+  "120": {
+    "text": "Viscount Lane invited me to dine with him. I may be back late."
+  },
+  "121": {
+    "text": "Why don't you just stay gone?"
+  },
+  "122": {
+    "text": "I'm afraid I can't do that. Excuse me, Lady Felt."
+  },
+  "123": {
+    "text": "Now's our chance. There's no better time to get Felt out. We can manage if the Sword Saint is gone."
+  },
+  "124": {
+    "text": "You're helping, too."
+  },
+  "125": {
+    "text": "...Fine. I guess he's not trying to break her spirit after all."
+  },
+  "126": {
+    "text": "I still don't like leaving her in a cage."
+  },
+  "127": {
+    "text": "Do we wait for the teacher to go, or barge in now and get Felt out by force?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Wait",
+        "quote": "...Let's wait. No need to make a scene."
+      },
+      {
+        "i": 1,
+        "subject": "Rush in",
+        "quote": "No time like the present. Let's get her out of there!"
+      }
+    ]
+  },
+  "128": {
+    "text": "Some of the servants here know how to fight. They will catch us if we're careless."
+  },
+  "129": {
+    "text": "They have servants who can fight?"
+  },
+  "130": {
+    "text": "Come to think of it, if she could get away the second Reinhard left, she'd already be long gone."
+  },
+  "131": {
+    "text": "Guess we've gotta be patient."
+  },
+  "132": {
+    "text": "That's right. We'll split up, keep watch on the house, and bide our time."
+  },
+  "133": {
+    "text": "Before long the dance lesson ended, and the teacher left the room."
+  },
+  "134": {
+    "text": "Felt was alone."
+  },
+  "135": {
+    "text": "Ugh, I'm beat. Why do I have to dance in some frilly thing like this?"
+  },
+  "136": {
+    "text": "—Knock, knock! Knock, knock!"
+  },
+  "137": {
+    "text": "At the sound of someone tapping on the window, Felt looked around."
+  },
+  "138": {
+    "text": "Felt! Over here, Felt! We're getting out through the window!"
+  },
+  "139": {
+    "text": "Huh?! Old Man Rom?!"
+  },
+  "140": {
+    "text": "You're alive, Old Man Rom!"
+  },
+  "141": {
+    "text": "Aye. You've had a rough time, too. You're safe now."
+  },
+  "142": {
+    "text": "You came to get me... Even in a place as scary as this..."
+  },
+  "143": {
+    "text": "Of course. As if I would leave family behind just because of some Sword Saint."
+  },
+  "144": {
+    "text": "Old Man Rom...!"
+  },
+  "145": {
+    "text": "Hey, the teacher's coming back! We gotta go!"
+  },
+  "146": {
+    "text": "Aye. Good work keeping watch."
+  },
+  "147": {
+    "text": "Well, if it isn't the guy from back then. It's been a while!"
+  },
+  "148": {
+    "text": "Glad you remember me. Anyway—"
+  },
+  "149": {
+    "text": "Time to get out of here. Let's go!"
+  },
+  "150": {
+    "text": "Yeah!"
+  },
+  "151": {
+    "text": "Wait. We have to pick our moment."
+  },
+  "152": {
+    "text": "Even with Reinhard gone, the Astreas have other capable servants."
+  },
+  "153": {
+    "text": "Move carelessly and they'll spot you. Then we'll have trouble."
+  },
+  "154": {
+    "text": "I'd have thought Felt would bite the hand trying to hold her leash."
+  },
+  "155": {
+    "text": "Felt wouldn't make a blunder like letting herself be sold."
+  },
+  "156": {
+    "text": "They are holding her at the Astrea family's second estate."
+  },
+  "157": {
+    "text": "Astrea? You mean Reinhard?!"
+  },
+  "52775": {
+    "text": "—"
+  }
+}

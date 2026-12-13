@@ -1,0 +1,782 @@
+{
+  "1": {
+    "text": "Subaru and Julius bring Petelgeuse down at last. But a new danger is already waiting for them."
+  },
+  "2": {
+    "text": "—Arlam Village, Day"
+  },
+  "3": {
+    "text": "The fire magic stones on the merchants' cargo list are missing."
+  },
+  "4": {
+    "text": "Ketty Muttart, the merchant. You may not know his name. They're using his carriage to evacuate the village."
+  },
+  "5": {
+    "text": "We unloaded the cargo to make room for the villagers, but no one can find the fire stones."
+  },
+  "6": {
+    "text": "What does that mean...?"
+  },
+  "7": {
+    "text": "Somebody left the stones in there and loaded the villagers in with them."
+  },
+  "8": {
+    "text": "It's Ketty's carriage. There's enough in there to blow a small settlement to bits..."
+  },
+  "9": {
+    "text": "Ketty's carriage is with Lady Emilia's group, going to the capital..."
+  },
+  "10": {
+    "text": "Damn it! Trying to wring a use out of everything finally backfired on me!"
+  },
+  "11": {
+    "text": "I made sure there were no magical traps. But if the carriage itself had been rigged..."
+  },
+  "12": {
+    "text": "In the last loop, when the possessed Ketty revealed himself, Subaru and Ferris were caught in the blast."
+  },
+  "13": {
+    "text": "When he learned the Fingers had explosion spells, he assumed Ketty's spell was what blew up the carriage."
+  },
+  "14": {
+    "text": "So it was the carriage all along... And this time it's out on the road, too—"
+  },
+  "15": {
+    "text": "Ferris! If I take a ground dragon now, can I catch them?!"
+  },
+  "16": {
+    "text": "If they've left the Roswaal Domain and joined the Lifaus Highway, it'll be hard to catch up..."
+  },
+  "17": {
+    "text": "...I still haven't done enough?! After everything, I still...!"
+  },
+  "18": {
+    "text": "Was fate going to take someone he loved while he stood here powerless? Then someone spoke."
+  },
+  "19": {
+    "text": "May I say something?"
+  },
+  "20": {
+    "text": "The look in Otto's eyes was nothing like the nervous man of a moment ago. But Subaru had seen it before."
+  },
+  "21": {
+    "text": "When they'd first met, Otto was drowning his sorrows. Subaru had made him an offer, and he'd perked up."
+  },
+  "22": {
+    "text": "This could only mean one thing."
+  },
+  "23": {
+    "text": "...You've got something to offer me, haven't you, Otto?"
+  },
+  "24": {
+    "text": "I appreciate a man who's quick on the uptake, Mr. Natsuki."
+  },
+  "25": {
+    "text": "My situation is quite desperate. Agree to a deal with me and I guarantee we can catch the carriages—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I'll Do It",
+        "quote": "I'll do anything I can!"
+      },
+      {
+        "i": 1,
+        "subject": "How?",
+        "quote": "You think we can catch up? How are we supposed to do that if we only leave now?!"
+      }
+    ]
+  },
+  "26": {
+    "text": "First I need you to promise to accept my terms."
+  },
+  "27": {
+    "text": "What I have to offer is my last card. I won't give away what it is, even if you threaten me."
+  },
+  "28": {
+    "text": "Name your terms! Anything!"
+  },
+  "29": {
+    "text": "I appreciate a man who decides quickly, Mr. Natsuki."
+  },
+  "30": {
+    "text": "I'd like you to arrange a meeting with Margrave Mathers for me."
+  },
+  "31": {
+    "text": "And I'd like you to buy the oil I'm carrying as payment. At my asking price. How does that sound?"
+  },
+  "32": {
+    "text": "That's all?! I'll buy anything, oil or whatever! You want to meet that freaky clown? I'll make it happen!"
+  },
+  "33": {
+    "text": "All right. You've got yourself a deal!"
+  },
+  "34": {
+    "text": "Uh... Now I'm scared."
+  },
+  "35": {
+    "text": "Ia will go with you. I'd go myself if I could, but...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I'd Appreciate It",
+        "quote": "I appreciate it, but won't Ia get mad if you lend her out just like that?"
+      },
+      {
+        "i": 1,
+        "subject": "Get Some Rest",
+        "quote": "I appreciate you lending me Ia, but you need to rest. Even I can see you're a mess."
+      }
+    ]
+  },
+  "36": {
+    "text": "That's right. You can't go, Julius. What use are you with those injuries? You're out of mana, too."
+  },
+  "37": {
+    "text": "Even with my buds' help, look at the state of me. I do get tired of my own inadequacy."
+  },
+  "38": {
+    "text": "There'll be a victory party after this. You're on the guest list, so don't die."
+  },
+  "39": {
+    "text": "Same goes for you, nya."
+  },
+  "40": {
+    "text": "Good luck."
+  },
+  "41": {
+    "text": "The dragon carriage Otto drove kept up a furious pace."
+  },
+  "42": {
+    "text": "Feeling that strength under him, Subaru pictured Emilia and the others somewhere up the road."
+  },
+  "43": {
+    "text": "He'd set out to catch up with them. He had to reach them."
+  },
+  "44": {
+    "text": "That Divine Protection of the Soul of Language is honestly amazing..."
+  },
+  "45": {
+    "text": "At first, I couldn't see how you could possibly use it to catch up with them."
+  },
+  "46": {
+    "text": "The birds and insects tell me the shortest route. It's hard on my ground dragon, Frufoo, though."
+  },
+  "47": {
+    "text": "Taking paths that were hardly paths at all was how Otto had beaten the other merchants there last time."
+  },
+  "48": {
+    "text": "After all that, he'd landed in the Witch's Cult's hands. His luck was truly awful."
+  },
+  "49": {
+    "text": "It was hard before I learned to control it. Imagine hearing every creature, from dragons to insects."
+  },
+  "50": {
+    "text": "Now you can listen for shortcuts through the woods. We'll catch Emilia and the others in no time!"
+  },
+  "51": {
+    "text": "I don't know where you get these ideas! It's hardly that easy!"
+  },
+  "52": {
+    "text": "I said we have a good chance. You might notice the terms didn't actually require us to catch up...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "You Can Do It",
+        "quote": "Yes, you can. If anyone can, it's you!"
+      },
+      {
+        "i": 1,
+        "subject": "I'm Counting on You",
+        "quote": "Please, Otto. You're the only one I can count on."
+      }
+    ]
+  },
+  "53": {
+    "text": "...You really know how to put a man on the spot, damn you."
+  },
+  "54": {
+    "text": "Oh, fine! I'll do it! I'll make you owe me for this, and I'll make a fortune off you to the last coin!"
+  },
+  "55": {
+    "text": "—!"
+  },
+  "56": {
+    "text": "I'm going to die! I'm seriously going to die any second. There won't be a next time!"
+  },
+  "57": {
+    "text": "There's an incredible wind at our backs. Honestly, I didn't know I was capable of this..."
+  },
+  "58": {
+    "text": "So this is the strength you find when your back's against the wall!"
+  },
+  "59": {
+    "text": "Whatever I think of the ride, we're making excellent time."
+  },
+  "60": {
+    "text": "They burst from the trees onto a proper road. A sign marked the border of the Roswaal Domain."
+  },
+  "61": {
+    "text": "They'd halved the journey time. It had been worth the trouble, but Subaru wasn't doing it again."
+  },
+  "62": {
+    "text": "The highway... No, through those trees to the left is quicker! That's our shortest route!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Are You Sure?",
+        "quote": "That's a forest, not a grove. I don't even see a trail! Are you sure about this?!"
+      },
+      {
+        "i": 1,
+        "subject": "Go For It",
+        "quote": "Go! I trust you with my life! Show me what you've got, Otto!"
+      }
+    ]
+  },
+  "63": {
+    "text": "Subaru was pale. Otto was having a grand time. Subaru was beginning to think differently about merchants."
+  },
+  "64": {
+    "text": "Is this really what traveling merchants go through?! Making it big in the city sounded so easy..."
+  },
+  "65": {
+    "text": "...What is it? What happened?"
+  },
+  "66": {
+    "text": "Something stirred up the woods. The birds and bugs suddenly went quiet and took off."
+  },
+  "67": {
+    "text": "Something... Something's coming!"
+  },
+  "68": {
+    "text": "Subaru looked back. Something was indeed coming."
+  },
+  "69": {
+    "text": "It charged straight for the carriage, snapping trees and tearing through the forest."
+  },
+  "70": {
+    "text": "Go faster, Otto! Whatever you do, don't let it catch us!"
+  },
+  "71": {
+    "text": "Mr. Natsuki?!"
+  },
+  "72": {
+    "text": "Subaru kept Otto from looking around and jumped from the driver's seat into the back."
+  },
+  "73": {
+    "text": "Planting his feet, he bared his teeth and shouted at the thing right behind them."
+  },
+  "74": {
+    "text": "How many times do you have to die before you take a hint, you bastard?!"
+  },
+  "75": {
+    "text": "A bodyyyy! My own... bodyyyy!"
+  },
+  "76": {
+    "text": "Subaru races to save Emilia and the others, with a grotesque Petelgeuse closing in behind him."
+  },
+  "77": {
+    "text": "—Highway to the Capital, Day"
+  },
+  "78": {
+    "text": "Waaah!"
+  },
+  "79": {
+    "text": "It's all right. Hold on tight. There's nothing to be frightened of..."
+  },
+  "80": {
+    "text": "[Wilhelm and his men ran into someone behind us. They're fighting.]"
+  },
+  "81": {
+    "text": "[Taking physical form for no reason wastes mana. And I don't want the kids to play with me like a toy.]"
+  },
+  "82": {
+    "text": "[If being cute could take their minds off things, I'd say it was worth it.]"
+  },
+  "83": {
+    "text": "Emilia joked back, but her mouth was tight. She wished there was more she could do."
+  },
+  "84": {
+    "text": "...Subaru."
+  },
+  "85": {
+    "text": "She had no right to call on him to save her."
+  },
+  "86": {
+    "text": "If she could call out his name now, it was for something else, never to ask for help."
+  },
+  "87": {
+    "text": "Don't worry. Whatever happens, I'll keep you all safe!"
+  },
+  "88": {
+    "text": "She could draw courage from his name, as he had once drawn courage from hers."
+  },
+  "89": {
+    "text": "W-We're fine!"
+  },
+  "90": {
+    "text": "You're the one who shouldn't worry!"
+  },
+  "91": {
+    "text": "W-We promised, so we're not scared!"
+  },
+  "92": {
+    "text": "The children clung to her arms and legs. She didn't mind the feeling, but their words puzzled her."
+  },
+  "93": {
+    "text": "You promised...?"
+  },
+  "94": {
+    "text": "We promised we wouldn't let go of you!"
+  },
+  "95": {
+    "text": "We have to be with you or you might do something dangerous!"
+  },
+  "96": {
+    "text": "He said somebody had to watch you or he'd worry!"
+  },
+  "97": {
+    "text": "Emilia was taken aback. They were being awfully protective. It was as if they thought she couldn't manage."
+  },
+  "98": {
+    "text": "And yet there was so much kindness in it."
+  },
+  "99": {
+    "text": "It sounded exactly like someone she knew. The moment she realized that, her chest ached."
+  },
+  "100": {
+    "text": "She couldn't ignore the ache. It grew stronger, unsettling and sweet, until her eyes trembled."
+  },
+  "101": {
+    "text": "Following that feeling, Emilia asked the question out loud."
+  },
+  "102": {
+    "text": "Who told you... he was worried about me?"
+  },
+  "103": {
+    "text": "Oh, no, don't say—"
+  },
+  "104": {
+    "text": "Subaru!"
+  },
+  "105": {
+    "text": "Subaru said it! He worried you'd be lonely!"
+  },
+  "106": {
+    "text": "Subaru said... Oh, weren't we supposed to keep that a secret?"
+  },
+  "107": {
+    "text": "Oops..."
+  },
+  "108": {
+    "text": "She'd had a feeling. But how could it be? She'd hurt him with cruel words and left him far away in the capital."
+  },
+  "109": {
+    "text": "He'd wanted her to reach out to him more than anything, and she'd turned her back."
+  },
+  "110": {
+    "text": "It must have felt like a terrible betrayal."
+  },
+  "111": {
+    "text": "Emilia had spent her whole life without expecting anything from others."
+  },
+  "112": {
+    "text": "Betrayal, rejection, being kept at arm's length. She took all of it for granted."
+  },
+  "113": {
+    "text": "It wasn't Subaru's kindness she couldn't believe in."
+  },
+  "114": {
+    "text": "She couldn't believe she herself was worth that kindness."
+  },
+  "115": {
+    "text": "She knew how it felt to build up hopes again and again, only to have them all come crashing down."
+  },
+  "116": {
+    "text": "It was easier to walk away first than to wait for someone else to push her away."
+  },
+  "117": {
+    "text": "And yet, why...?"
+  },
+  "118": {
+    "text": "Subaru was in the village? He came back?"
+  },
+  "119": {
+    "text": "If Subaru had come back, much of what puzzled her began to make sense."
+  },
+  "120": {
+    "text": "The strike force had worked in unfamiliar territory with far too much ease."
+  },
+  "121": {
+    "text": "It made sense that Ram hadn't opposed them if Subaru was among them."
+  },
+  "122": {
+    "text": "Subaru had saved the village before. Of course the villagers wouldn't turn down his request."
+  },
+  "123": {
+    "text": "Staying with the strike force to draw danger away and get Emilia and the villagers out first..."
+  },
+  "124": {
+    "text": "It was too much like him. Exactly what the Natsuki Subaru she knew would have done."
+  },
+  "125": {
+    "text": "Why...?"
+  },
+  "126": {
+    "text": "I hurt him so badly. I made him look so sad. Why would he come and help me again?"
+  },
+  "127": {
+    "text": "Mr. Natsuki! What's behind us?!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "A Beast",
+        "quote": "It's just a big black beast coming after us, that's all."
+      },
+      {
+        "i": 1,
+        "subject": "It's Nothing",
+        "quote": "It's nothing. Keep telling yourself that."
+      }
+    ]
+  },
+  "128": {
+    "text": "Don't tell me it's nothing! I can hear the racket it's making!"
+  },
+  "129": {
+    "text": "Something horrible is chasing us, isn't it?!"
+  },
+  "130": {
+    "text": "It's a big black beast, more or less. Mostly dead but full of energy. Don't look back."
+  },
+  "131": {
+    "text": "Are you even trying to be reassuring?!"
+  },
+  "132": {
+    "text": "Just go faster! Once it takes a bite out of me, it'll eat you next!"
+  },
+  "133": {
+    "text": "Eeek...!"
+  },
+  "134": {
+    "text": "How many final bosses do you get to be?! Sloth my ass! You're working far too hard!"
+  },
+  "135": {
+    "text": "Wiiitch! Satella! Love... love me, me, love meeee—"
+  },
+  "136": {
+    "text": "Neither of us is loved, idiot! What kind of rom-com has your crush try to squeeze your heart to death?!"
+  },
+  "137": {
+    "text": "Satella... Satella, Satella, Satella!"
+  },
+  "138": {
+    "text": "Dying and rejected, Petelgeuse went on crying out for the Witch's love."
+  },
+  "139": {
+    "text": "For the first time, Subaru felt genuine pity for him."
+  },
+  "140": {
+    "text": "He was desperate for a body. Obsessed with the Witch's love."
+  },
+  "141": {
+    "text": "Underneath it all, he was a spirit with no body of his own, starving to be touched and cared for."
+  },
+  "142": {
+    "text": "That thirst never left him. It had eaten at Petelgeuse until it drove him mad."
+  },
+  "143": {
+    "text": "Nothing about that could excuse what he'd done."
+  },
+  "144": {
+    "text": "You're fighting me. You're not getting past me, and you're never catching up to the girl ahead of me."
+  },
+  "145": {
+    "text": "Mr. Natsuki, I had no idea you felt so strongly about me...!"
+  },
+  "146": {
+    "text": "Could you be quiet?! I'm trying to look cool here!"
+  },
+  "147": {
+    "text": "Mr. Natsuki, we're about to leave the forest!"
+  },
+  "148": {
+    "text": "They were on the highway. It wouldn't be long before they caught up with Emilia."
+  },
+  "149": {
+    "text": "He couldn't let Petelgeuse get anywhere near her or the others."
+  },
+  "150": {
+    "text": "On that road, Natsuki Subaru put his life on the line."
+  },
+  "151": {
+    "text": "Love! For love! In love! Love alone is everythiiing!"
+  },
+  "152": {
+    "text": "There's no way I'm bringing you to Emilia!"
+  },
+  "153": {
+    "text": "Burn, Petelgeuse."
+  },
+  "154": {
+    "text": "...I'm borrowing your power, Julius Juukulius."
+  },
+  "155": {
+    "text": "Youuu are the one who—"
+  },
+  "156": {
+    "text": "Rental Goa!"
+  },
+  "158": {
+    "text": "That should—gah!"
+  },
+  "159": {
+    "text": "The moment he thought he might win, a jet-black hand flashed above him."
+  },
+  "160": {
+    "text": "It smashed into the carriage bed, grazing Subaru as he jumped away."
+  },
+  "161": {
+    "text": "The carriage lurched violently. The planks burst apart as though a beast had torn into them."
+  },
+  "162": {
+    "text": "Splinters sprayed across Subaru as he rolled into the back of the carriage."
+  },
+  "163": {
+    "text": "The blow had torn into his calf. He gritted his teeth against the burning pain."
+  },
+  "164": {
+    "text": "Gah! Damn it, that hurts!"
+  },
+  "165": {
+    "text": "Giiive it to me! Haaand it ooover..."
+  },
+  "166": {
+    "text": "Petelgeuse hauled himself into the rocking carriage, his twisted face aflame. He no longer looked human."
+  },
+  "167": {
+    "text": "Look at the state of you. ...I guess I can't talk, though."
+  },
+  "168": {
+    "text": "My body... can't disappear... I cannot be made to disappear..."
+  },
+  "169": {
+    "text": "I told you! Taking my body will only bring you more pain!"
+  },
+  "170": {
+    "text": "...The Witch. Satella."
+  },
+  "171": {
+    "text": "For a moment, Petelgeuse's voice was clear. He lifted his head."
+  },
+  "172": {
+    "text": "His face was half gone, the cheekbone exposed. But reason returned to his eyes."
+  },
+  "173": {
+    "text": "You're dangerous... Dangerous, dangerous, dangerous, DANGEROUS!"
+  },
+  "174": {
+    "text": "What?!"
+  },
+  "175": {
+    "text": "She favors you, yet you reject her love! And you put me... me, ME in this state!"
+  },
+  "177": {
+    "text": "Death, death, death, death, deeeath!"
+  },
+  "178": {
+    "text": "His head shook as he screamed incoherently."
+  },
+  "179": {
+    "text": "The hands spread across the carriage, taking away the ground beneath Subaru's feet."
+  },
+  "180": {
+    "text": "If they came at him where there was nowhere to go, Subaru didn't stand a chance."
+  },
+  "181": {
+    "text": "Petelgeuse had regained his senses. He was cornering Subaru by design now, not instinct."
+  },
+  "182": {
+    "text": "Subaru backed away from that cruel advance. One possibility came to him. Then..."
+  },
+  "183": {
+    "text": "The Witch... Satella... Satella! You made me who I am! I haven't forgotten for a moment!"
+  },
+  "184": {
+    "text": "Even if you have forgotten, I... I—!"
+  },
+  "185": {
+    "text": "Tears welled up. Real tears, free of blood."
+  },
+  "186": {
+    "text": "For the first time in all their encounters, Petelgeuse was sane as he cried out for love."
+  },
+  "187": {
+    "text": "Love and passion had drawn him back from the edge of madness."
+  },
+  "188": {
+    "text": "He glared at Subaru. His clouded eyes now held a sharp, deliberate resolve."
+  },
+  "189": {
+    "text": "You're a danger to the Witch's Cult! Before you can threaten it, before you can lay a hand on Satella..."
+  },
+  "190": {
+    "text": "Here and now, by my hand and my diligence, I cast off my Sloth and repay her love. Die!"
+  },
+  "191": {
+    "text": "...If you'd stayed a monster, I probably would've lost."
+  },
+  "192": {
+    "text": "Subaru drew his hand from his coat. Petelgeuse's eyes widened at what he held."
+  },
+  "193": {
+    "text": "Something in Subaru strained at that look. He gritted his teeth, swallowed the feeling, and raised his arm."
+  },
+  "194": {
+    "text": "The black-bound book flew up from his hand. The Gospel."
+  },
+  "195": {
+    "text": "Ah... Satella."
+  },
+  "196": {
+    "text": "Raaaaah!"
+  },
+  "197": {
+    "text": "Subaru seized the moment and charged with a roar."
+  },
+  "198": {
+    "text": "He sprang forward, forgetting the pain in his leg. He had no great technique to decide the fight."
+  },
+  "199": {
+    "text": "All he had to get right was the moment to strike."
+  },
+  "200": {
+    "text": "Wilhelm taught me two things."
+  },
+  "201": {
+    "text": "First, I don't have a shred of talent for the sword."
+  },
+  "202": {
+    "text": "Second, keep your damn eyes open when you get hit!"
+  },
+  "203": {
+    "text": "Raaaaaaah!"
+  },
+  "204": {
+    "text": "Blood sprayed and flesh tore. The Unseen Hands ripped away too. Petelgeuse began to fall apart."
+  },
+  "205": {
+    "text": "Dragged upside down behind the carriage, he lifted his ruined face to glare at Subaru with hatred."
+  },
+  "206": {
+    "text": "Over? It can't, can't... It isn't over, is it?!"
+  },
+  "207": {
+    "text": "No. This is as far as you go."
+  },
+  "208": {
+    "text": "This is where..."
+  },
+  "209": {
+    "text": "...you end!"
+  },
+  "210": {
+    "text": "In the I-script, in big red letters across the blank pages, he wrote “The End.”"
+  },
+  "211": {
+    "text": "One last Unseen Hand stretched to within an inch of Subaru's nose."
+  },
+  "212": {
+    "text": "The palm stopped just short of his face, then vanished, starting with the tips of its fingers."
+  },
+  "213": {
+    "text": "And that was the end of Petelgeuse Romanee-Conti, in the truest sense."
+  },
+  "214": {
+    "text": "This time, sleep for good, Petelgeuse."
+  },
+  "215": {
+    "text": "Nobody's going to try to understand you. You had it coming. You deserved to die."
+  },
+  "216": {
+    "text": "Nobody will ever forgive you. But I pity you. That's all."
+  },
+  "217": {
+    "text": "A lonesome monster, understood by no one, unloved by the one he loved."
+  },
+  "218": {
+    "text": "Petelgeuse Romanee-Conti was gone for good. He left nothing behind in anyone's heart."
+  },
+  "219": {
+    "text": "Only in Subaru did he leave something, the dull ache of pity. Then he was truly gone."
+  },
+  "220": {
+    "text": "It sounds awful and looks worse. You're better off not looking."
+  },
+  "221": {
+    "text": "You're making it extremely difficult not to look!"
+  },
+  "222": {
+    "text": "Answer me!"
+  },
+  "223": {
+    "text": "Don't say that with such a straight face! What am I supposed to do with that?!"
+  },
+  "224": {
+    "text": "No, seriously. I'm counting on you, Otto."
+  },
+  "225": {
+    "text": "Julius entrusted the little red quasi-spirit to Subaru."
+  },
+  "226": {
+    "text": "It glowed faintly, then faded from sight as it matched his Gate, just as before."
+  },
+  "227": {
+    "text": "Ia is kind and fond of you. I'd regret sending you off on your own when you have so little training."
+  },
+  "229": {
+    "text": "He'd gone through this world four times. He wasn't about to let all that go to waste now."
+  },
+  "230": {
+    "text": "I've got enough grit left for one last push. I'll get through it!"
+  },
+  "20397": {
+    "text": "—!"
+  },
+  "73658": {
+    "text": "—?"
+  },
+  "87740": {
+    "text": "—!"
+  },
+  "33394": {
+    "text": "[Can you tell how many there are?]"
+  },
+  "15843": {
+    "text": "—"
+  },
+  "37377": {
+    "text": "—"
+  },
+  "56386": {
+    "text": "—"
+  },
+  "51911": {
+    "text": "—!"
+  },
+  "48804": {
+    "text": "—"
+  },
+  "17266": {
+    "text": "—"
+  },
+  "39857": {
+    "text": "—!"
+  },
+  "59905": {
+    "text": "—!"
+  },
+  "85139": {
+    "text": "—!"
+  }
+}

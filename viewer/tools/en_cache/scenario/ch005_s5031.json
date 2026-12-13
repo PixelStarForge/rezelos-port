@@ -1,0 +1,749 @@
+{
+  "1": {
+    "text": "The Witch's Cult falls at a terrible cost, or so Subaru thinks. He dies again, and a new loop begins."
+  },
+  "2": {
+    "text": "—Lifaus Plains, Morning"
+  },
+  "3": {
+    "text": "...Pal?"
+  },
+  "4": {
+    "text": "Hey, pal. What's wrong?"
+  },
+  "5": {
+    "text": "Huh?"
+  },
+  "6": {
+    "text": "A voice called to him and a hand shook his shoulder. Subaru came back to himself."
+  },
+  "7": {
+    "text": "He'd died. Once again, Subaru had died."
+  },
+  "8": {
+    "text": "The whale hunt, the strike force coming together, the fight with the Cult and the return to Arlam Village."
+  },
+  "9": {
+    "text": "Every joy, every grief, every flash of anger at the end of that struggle. It had all gone to waste."
+  },
+  "10": {
+    "text": "Waaaaaah?!"
+  },
+  "11": {
+    "text": "You were staring into space, so I thought I'd tease you. What a lovely reaction, nya!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ferris?",
+        "quote": "Is that you, Ferris?"
+      },
+      {
+        "i": 1,
+        "subject": "Where Am I?",
+        "quote": "Where am I...?"
+      }
+    ]
+  },
+  "12": {
+    "text": "Who else did you think it was? Breathe in too much of the White Whale's fog?"
+  },
+  "13": {
+    "text": "...No, I'm okay. That answered what I needed to know."
+  },
+  "14": {
+    "text": "He let out a breath, relaxed his shoulders, and ran his palm over the cool dirt and grass."
+  },
+  "15": {
+    "text": "This was the Lifaus Highway. The meeting right after the White Whale hunt."
+  },
+  "16": {
+    "text": "You nearly gave me a heart attack. I thought I was back at the Appa stand."
+  },
+  "17": {
+    "text": "Guess the save point updated."
+  },
+  "18": {
+    "text": "He muttered it to himself. Losing and Returning by Death was bad enough."
+  },
+  "19": {
+    "text": "But it could be worse. He could have to face the White Whale all over again."
+  },
+  "20": {
+    "text": "There were problems to deal with. He couldn't think how to explain any of them."
+  },
+  "21": {
+    "text": "There was the Sin Archbishop's troublesome Authority, and the new problems it had brought to light."
+  },
+  "22": {
+    "text": "How could he possibly explain enough for the others to believe him?"
+  },
+  "23": {
+    "text": "...No, wait. That's wrong. Right. I almost forgot again."
+  },
+  "24": {
+    "text": "He looked round at the fifty members of the strike force gathered in a circle."
+  },
+  "25": {
+    "text": "They were tense, but nobody doubted him. He saw expectation, hope, and no fear of being let down."
+  },
+  "26": {
+    "text": "After a Return by Death, that trust was the only way Subaru could share what he knew of the future."
+  },
+  "27": {
+    "text": "I've actually figured out a few more things about the Witch's Cult."
+  },
+  "28": {
+    "text": "Has anyone heard of a power that lets you overwrite someone else's mind and take control?"
+  },
+  "29": {
+    "text": "You suspect the Sin Archbishop can do such a thing?"
+  },
+  "30": {
+    "text": "Yeah. I call it possession. That's how he survives. It'd explain how he can turn up everywhere."
+  },
+  "31": {
+    "text": "I once read an old study about something similar. That magic has long since been lost."
+  },
+  "32": {
+    "text": "What did the lost magic do?"
+  },
+  "33": {
+    "text": "It transcribed the soul."
+  },
+  "34": {
+    "text": "The idea is quite simple. Gather the caster's memories, experience, traits, perhaps even their fate."
+  },
+  "35": {
+    "text": "Treat all of that as a soul, and imprint the whole thing on top of someone else's soul."
+  },
+  "36": {
+    "text": "So you end up with a person whose memories and mind have been overwritten. Is that it?"
+  },
+  "37": {
+    "text": "But the caster couldn't simply take over anyone they chose."
+  },
+  "38": {
+    "text": "That makes sense. Overwriting a person's Gate isn't easy, nya."
+  },
+  "39": {
+    "text": "They probably have to be related, right?"
+  },
+  "40": {
+    "text": "A relative would be ideal. If the new soul didn't take to the Gate, the body might reject it altogether."
+  },
+  "41": {
+    "text": "Even with a new soul, the body keeps traces of the old one. Those traces could affect the mind."
+  },
+  "42": {
+    "text": "...Sounds like that kind of magic has a lot of flaws."
+  },
+  "43": {
+    "text": "His hosts couldn't all have been blood relatives. After all, the Archbishop had possessed Subaru."
+  },
+  "44": {
+    "text": "I doubt it's that soul magic, then. Possession looks a lot like it, but it must work differently."
+  },
+  "45": {
+    "text": "Still, possession presumably has strict conditions of its own."
+  },
+  "46": {
+    "text": "Conditions...?"
+  },
+  "47": {
+    "text": "I suspect only certain Witch Cultists can be used for it."
+  },
+  "48": {
+    "text": "So, the Fingers?"
+  },
+  "49": {
+    "text": "Spare bodies of his own, most likely. In abominable taste. All too fitting for a Sin Archbishop."
+  },
+  "50": {
+    "text": "His closest followers... We have to wipe out his Fingers."
+  },
+  "51": {
+    "text": "With nowhere for his soul to go, he'll have no escape. That may be the end of him."
+  },
+  "52": {
+    "text": "We eliminate the Fingers in the forest first. Then we settle the score with Sloth."
+  },
+  "53": {
+    "text": "Julius spoke with conviction. Subaru admired it, and hated being outdone. The others looked ready to act."
+  },
+  "54": {
+    "text": "Knowing their next move and their goal were the same brought the strike force together again."
+  },
+  "55": {
+    "text": "Everyone, there's one more thing I've got to tell you."
+  },
+  "56": {
+    "text": "Sorry, but I think he can possess me too. It isn't just the Fingers..."
+  },
+  "57": {
+    "text": "What do you think I should do about that?"
+  },
+  "58": {
+    "text": "Huh?"
+  },
+  "59": {
+    "text": "—Emilia's Room, Roswaal Manor, Morning"
+  },
+  "60": {
+    "text": "I was hoping, you know. Maybe you... Maybe you'd be the one person who didn't treat me differently."
+  },
+  "61": {
+    "text": "I can't do that. You're the one person I could never see the same way I see anyone else."
+  },
+  "62": {
+    "text": "—"
+  },
+  "63": {
+    "text": "Lia, you're frowning."
+  },
+  "64": {
+    "text": "Good morning, Puck. You're up early today."
+  },
+  "65": {
+    "text": "Morning, Lia. I thought I'd try going to bed early and waking up early... No, that's a lie."
+  },
+  "66": {
+    "text": "Honestly, I was worried about you. It's been one thing after another, especially yesterday."
+  },
+  "67": {
+    "text": "Emilia lowered her eyes. Yesterday was what had weighed on her most and kept her up."
+  },
+  "68": {
+    "text": "The villagers had refused to evacuate, turning down both her warning and her offer of help."
+  },
+  "69": {
+    "text": "To put the guilt of leaving Subaru in the capital behind her, she'd worked harder than ever."
+  },
+  "70": {
+    "text": "Then, two days ago, everything changed."
+  },
+  "71": {
+    "text": "Something strange in the woods...?"
+  },
+  "72": {
+    "text": "Yes. Unpleasant people. My clairvoyance hasn't been able to find them."
+  },
+  "73": {
+    "text": "It isn't anything to do with mabeasts, is it?"
+  },
+  "74": {
+    "text": "The wards are back in place. I don't think it's mabeasts. What will you do?"
+  },
+  "75": {
+    "text": "I can't ignore it. If we can't do anything about the cause, we can at least keep the villagers safe."
+  },
+  "76": {
+    "text": "To keep them safe... Shall we evacuate the villagers?"
+  },
+  "77": {
+    "text": "I think that's best. There's room at the manor for them."
+  },
+  "78": {
+    "text": "...We cannot do as you ask. We are all in agreement."
+  },
+  "79": {
+    "text": "He'd refused her outright. It hurt, and Emilia was surprised that she still felt it."
+  },
+  "80": {
+    "text": "She'd been rejected over and over before. It was something she'd come to expect."
+  },
+  "81": {
+    "text": "Yet it still stung. In that moment she realized why."
+  },
+  "82": {
+    "text": "She'd been hoping something had changed."
+  },
+  "83": {
+    "text": "She'd entered the Royal Selection and taken a step toward changing the way she lived."
+  },
+  "84": {
+    "text": "Some part of her had thought the way people looked at her might change as well."
+  },
+  "85": {
+    "text": "The time she'd spent with the villagers over the last two months had raised her hopes."
+  },
+  "86": {
+    "text": "But she'd always hidden who she really was with presence concealment."
+  },
+  "87": {
+    "text": "Who would open their heart to someone who'd never shown them her real face?"
+  },
+  "88": {
+    "text": "She'd mistaken those pleasant days for friendship. But the smiles weren't for her."
+  },
+  "89": {
+    "text": "They were for the boy who'd taken her hand and led her into the village."
+  },
+  "90": {
+    "text": "She hadn't earned any of it herself. How had she let herself believe she had?"
+  },
+  "91": {
+    "text": "...What am I even doing?"
+  },
+  "92": {
+    "text": "...I already knew."
+  },
+  "93": {
+    "text": "Even if you know you're going to fall, it still hurts. You still bleed."
+  },
+  "94": {
+    "text": "What do you think I should do, Puck? How can I get things right? For me, and for everyone else?"
+  },
+  "95": {
+    "text": "How do I help them do their part, too...?"
+  },
+  "96": {
+    "text": "Do what you want, Lia. Whatever you do, I'm with you."
+  },
+  "97": {
+    "text": "Either way, you can't just abandon that village, can you?"
+  },
+  "98": {
+    "text": "Ram went there again early this morning. Why don't we wait for her to report back?"
+  },
+  "99": {
+    "text": "But maybe things would go more smoothly if I weren't there..."
+  },
+  "100": {
+    "text": "Part of her felt she couldn't leave the matter to someone else. She had a duty to act."
+  },
+  "101": {
+    "text": "She was just as afraid that they'd shun her and make the situation worse."
+  },
+  "102": {
+    "text": "If she went along, the villagers would be afraid and reject her offer."
+  },
+  "103": {
+    "text": "That was the reality of the prejudice she'd lived with for so long."
+  },
+  "104": {
+    "text": "Yet that was the very thing she'd left the forest to fight."
+  },
+  "105": {
+    "text": "Oh, Lia. Someone's just come back to the manor."
+  },
+  "106": {
+    "text": "...Maybe it's Ram. I need to ask how things went in the village."
+  },
+  "107": {
+    "text": "I'll go look in on Betty."
+  },
+  "108": {
+    "text": "Oh, okay. Say hello to Beatrice for me."
+  },
+  "109": {
+    "text": "Had the villagers agreed to go? Eager to find out, Emilia dressed and hurried downstairs."
+  },
+  "110": {
+    "text": "There she found someone she hadn't expected to see."
+  },
+  "111": {
+    "text": "Lady Emilia. We have a visitor."
+  },
+  "112": {
+    "text": "You're with Lady Crusch, aren't you...?"
+  },
+  "113": {
+    "text": "I am Wilhelm Trias. I come on behalf of my lady."
+  },
+  "114": {
+    "text": "Lady Crusch sent you? We received a blank letter from her yesterday..."
+  },
+  "115": {
+    "text": "A blank letter meant its sender saw no point in talking to the person it was sent to."
+  },
+  "116": {
+    "text": "Neither that message nor the way it reached them sounded like Crusch."
+  },
+  "117": {
+    "text": "...I see. As we suspected."
+  },
+  "118": {
+    "text": "Huh...?"
+  },
+  "119": {
+    "text": "I'm embarrassed to say that wasn't the message my lady meant to send."
+  },
+  "120": {
+    "text": "Oh, so it was a mistake?"
+  },
+  "121": {
+    "text": "It hadn't seemed like Crusch. Even so, Emilia had wondered if her being a half-elf was the reason."
+  },
+  "122": {
+    "text": "Fear gave rise to doubts where there didn't need to be any. Emilia felt it happening now."
+  },
+  "123": {
+    "text": "Yes. Lady Emilia, Miss Ram, I ask that the residents of the manor and village evacuate for the time being."
+  },
+  "124": {
+    "text": "That is Lady Crusch's wish."
+  },
+  "125": {
+    "text": "—?!"
+  },
+  "126": {
+    "text": "As Crusch's envoy, Wilhelm asks Emilia to evacuate the villagers. Meanwhile, Subaru..."
+  },
+  "127": {
+    "text": "—Roswaal Manor Entrance Hall, Morning"
+  },
+  "128": {
+    "text": "A band of criminals in the woods...?"
+  },
+  "129": {
+    "text": "They've earned some notoriety in the kingdom of late. I represent the force assembled to stop them."
+  },
+  "130": {
+    "text": "So that was the presence Ram couldn't see with her clairvoyance. Emilia stared in surprise."
+  },
+  "131": {
+    "text": "The envoy's troops are already posted near the village, ready for the enemy."
+  },
+  "132": {
+    "text": "The notorious bandit king may put up quite a fight. People nearby could be in danger."
+  },
+  "133": {
+    "text": "A bandit king...? So that's why you want us to evacuate? You even brought dragon carriages for us."
+  },
+  "134": {
+    "text": "As soon as everyone is clear, the strike force will move to defeat them."
+  },
+  "135": {
+    "text": "You have my word that once the danger has passed, you'll all be able to return home safely."
+  },
+  "136": {
+    "text": "But why would Lady Crusch go to such lengths for this domain?"
+  },
+  "137": {
+    "text": "The Margrave proposed an alliance with my lady for this Royal Selection."
+  },
+  "138": {
+    "text": "She was offered a share of the mining rights to Elior Forest. Do you understand, my lady?"
+  },
+  "139": {
+    "text": "Oh... I see how it is."
+  },
+  "140": {
+    "text": "But moving the whole village to the capital will be difficult. For now, we can take half."
+  },
+  "141": {
+    "text": "I'll guide the other half to the Sanctuary. Master Roswaal has already gone there."
+  },
+  "142": {
+    "text": "I-I see. You've already worked everything out..."
+  },
+  "143": {
+    "text": "It was remarkably efficient. She couldn't find fault with any of it."
+  },
+  "144": {
+    "text": "She ought to have been glad. Instead, Emilia couldn't shake the feeling that she was powerless."
+  },
+  "145": {
+    "text": "All the more so when the terms involved Elior Forest, her home."
+  },
+  "146": {
+    "text": "Every question had its answer. There was nothing left for her to do but follow the arrangements."
+  },
+  "147": {
+    "text": "Doesn't it still seem strange? It's all a little too convenient..."
+  },
+  "148": {
+    "text": "Excuse me!"
+  },
+  "149": {
+    "text": "The men in the forest are on the move! We're out of time, and they'll turn the whole area into a bloodbath!"
+  },
+  "150": {
+    "text": "What are your orders, Captain...? Ah, I mean..."
+  },
+  "151": {
+    "text": "Sir Wilhelm, the Sword Devil!"
+  },
+  "152": {
+    "text": "Lady Emilia..."
+  },
+  "153": {
+    "text": "Some of what they'd said still bothered her."
+  },
+  "154": {
+    "text": "But Ram had noticed something in the woods. And she trusted Crusch to vouch for Wilhelm and the letter."
+  },
+  "155": {
+    "text": "With Roswaal away, Emilia was responsible for the manor and the village."
+  },
+  "156": {
+    "text": "Her decision could cost many lives. She had to make it herself."
+  },
+  "157": {
+    "text": "I understand. We're grateful for your help. About explaining this to the villagers..."
+  },
+  "158": {
+    "text": "Already taken care of, Lady Emilia."
+  },
+  "159": {
+    "text": "I see..."
+  },
+  "160": {
+    "text": "Betty says she's staying."
+  },
+  "161": {
+    "text": "Puck?!"
+  },
+  "162": {
+    "text": "Betty can't go, in fact. I'll wait for Bubby to return. You needn't worry, I suppose."
+  },
+  "163": {
+    "text": "You heard her. Besides, Betty's much safer in the Forbidden Library."
+  },
+  "164": {
+    "text": "And she can't leave the manor because of her contract. You understand that, Lia?"
+  },
+  "165": {
+    "text": "...It's not fair when you put it like that."
+  },
+  "166": {
+    "text": "So, there we have it."
+  },
+  "167": {
+    "text": "My little sister's staying, so leave the manor alone. Betty's a sweetheart, but she won't go easy on you."
+  },
+  "168": {
+    "text": "I understand, Great Spirit."
+  },
+  "169": {
+    "text": "Wilhelm bowed solemnly. Puck watched with satisfaction, then spoke for Emilia's ears alone."
+  },
+  "170": {
+    "text": "Do what you want to do. I'm on your side. Only yours."
+  },
+  "171": {
+    "text": "We'll evacuate. I don't want the villagers to get hurt."
+  },
+  "172": {
+    "text": "That's the Emilia I know."
+  },
+  "173": {
+    "text": "By the time Emilia and the others joined them, the villagers were already preparing to leave."
+  },
+  "174": {
+    "text": "The villagers followed directions without complaint or alarm. They boarded the dragon carriages calmly."
+  },
+  "175": {
+    "text": "Wilhelm and his people really are amazing."
+  },
+  "176": {
+    "text": "He and his allies had earned the villagers' trust on their first meeting. She hadn't managed that."
+  },
+  "177": {
+    "text": "The bigger surprise came when she was led to the dragon carriage she'd been assigned."
+  },
+  "178": {
+    "text": "It's nice to see you again!"
+  },
+  "179": {
+    "text": "Um... There must be some mistake here."
+  },
+  "180": {
+    "text": "No, Lady Emilia. Given how many people and carriages we have, you'll need to ride with these children."
+  },
+  "181": {
+    "text": "It can't be helped."
+  },
+  "182": {
+    "text": "Couldn't the children ride in another carriage? They'd be happier if—"
+  },
+  "183": {
+    "text": "Because nobody would want to ride with you?"
+  },
+  "184": {
+    "text": "Have you asked them whether that's how they feel?"
+  },
+  "185": {
+    "text": "Or have you decided all on your own that they hate you and don't want you there?"
+  },
+  "186": {
+    "text": "That's not... I don't need to ask. I already know it would be better for everyone."
+  },
+  "187": {
+    "text": "Six kids and one carriage. If you give up here, how are you going to make your wish come true?"
+  },
+  "188": {
+    "text": "You are...?"
+  },
+  "189": {
+    "text": "Well, Petra? Do you really mind riding with her?"
+  },
+  "190": {
+    "text": "Of course I don't mind."
+  },
+  "191": {
+    "text": "...What?"
+  },
+  "192": {
+    "text": "You're the lady who stamps our hands! You always came with Subaru to watch our radio exercises."
+  },
+  "193": {
+    "text": "That's..."
+  },
+  "194": {
+    "text": "I couldn't see your face before. But I saw you talking with Subaru. You always looked so happy."
+  },
+  "195": {
+    "text": "The child's open, innocent gaze offered her a kindness untouched by that senseless hatred."
+  },
+  "196": {
+    "text": "Emilia had come to expect rejection. She expected to be singled out and hated."
+  },
+  "197": {
+    "text": "She couldn't find any of it in Petra's voice, or her eyes, or her warm hand. Her chest ached."
+  },
+  "198": {
+    "text": "Ride with us, okay?"
+  },
+  "199": {
+    "text": "Me too!"
+  },
+  "200": {
+    "text": "I wanna go with you!"
+  },
+  "201": {
+    "text": "Come on, let's go!"
+  },
+  "202": {
+    "text": "She found herself smiling. The children took her hands. She could feel their warmth."
+  },
+  "204": {
+    "text": "Ram, take care of things at the Sanctuary. Make sure the villagers are safe."
+  },
+  "205": {
+    "text": "Please be careful on the road, Lady Emilia."
+  },
+  "206": {
+    "text": "I should thank you, too... Huh?"
+  },
+  "207": {
+    "text": "She looked for the boy in the robe."
+  },
+  "208": {
+    "text": "Where did he go?"
+  },
+  "209": {
+    "text": "He was gone."
+  },
+  "210": {
+    "text": "—Forest Near Arlam Village, Morning"
+  },
+  "211": {
+    "text": "He hid among the trees. Just outside the forest, the villagers were being guided out."
+  },
+  "212": {
+    "text": "They were escaping the trial. The offerings weren't supposed to do that. His comrades needed to know."
+  },
+  "213": {
+    "text": "He pulled out a communication mirror, a Metia that could communicate with its twin over long distances."
+  },
+  "214": {
+    "text": "...I see."
+  },
+  "215": {
+    "text": "I only missed how you were talking to the others. Metia really are handy, aren't they?"
+  },
+  "216": {
+    "text": "You robbed me of my heartwarming reunion with Emilia, Witch Cultist. That's a serious crime."
+  },
+  "217": {
+    "text": "You...?!"
+  },
+  "218": {
+    "text": "Ketty drew his sword in a flash, but—"
+  },
+  "219": {
+    "text": "Too slow."
+  },
+  "220": {
+    "text": "A cold blade touched the back of his neck. His chance had passed."
+  },
+  "221": {
+    "text": "And the comrades on either side of him..."
+  },
+  "222": {
+    "text": "We've known you were the spy all along. How we found out is a trade secret."
+  },
+  "223": {
+    "text": "We figured we'd lay a trap, seeing as you're the Witch's Cult's messenger."
+  },
+  "224": {
+    "text": "Two hours. The schedule you gave your friends is two hours behind."
+  },
+  "225": {
+    "text": "In that time, we'll get Emilia and the others out and take out every Finger whose location we know."
+  },
+  "226": {
+    "text": "And we'll get ready to put your dear Archbishop down."
+  },
+  "227": {
+    "text": "You'll get to learn how it feels to have somebody cut you off at every turn."
+  },
+  "229": {
+    "text": "Grass stretched beneath his feet. Overhead, dawn hadn't yet crept across the whole sky."
+  },
+  "230": {
+    "text": "All eyes were on Subaru. To his left was the wild presence of a beast."
+  },
+  "231": {
+    "text": "...So you were the first one to say something just now."
+  },
+  "232": {
+    "text": "Huh? What're you on about, pal? You looked completely out of it. Come on."
+  },
+  "233": {
+    "text": "Had Ricardo seen his face as he Returned by Death? Subaru scratched his cheek, looked around, and nodded."
+  },
+  "10853": {
+    "text": "—"
+  },
+  "13300": {
+    "text": "—"
+  },
+  "11140": {
+    "text": "—"
+  },
+  "45380": {
+    "text": "—"
+  },
+  "27455": {
+    "text": "—"
+  },
+  "18278": {
+    "text": "Ngh."
+  },
+  "37426": {
+    "text": "...Ah."
+  },
+  "74884": {
+    "text": "—"
+  },
+  "57920": {
+    "text": "—"
+  },
+  "76052": {
+    "text": "—?!"
+  },
+  "10208": {
+    "text": "—"
+  },
+  "34453": {
+    "text": "—?"
+  },
+  "52710": {
+    "text": "—"
+  },
+  "75151": {
+    "text": "—"
+  }
+}

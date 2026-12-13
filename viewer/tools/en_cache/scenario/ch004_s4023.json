@@ -1,0 +1,443 @@
+{
+  "1": {
+    "text": "—Emilia's speech transforms the mood in the chamber. Then Subaru calls himself a knight, and it freezes over."
+  },
+  "2": {
+    "text": "—Throne Room — Day"
+  },
+  "3": {
+    "text": "Hmm. A \"knight,\" you say..."
+  },
+  "4": {
+    "text": "Ah, he's a little ignorant of the ways of the world."
+  },
+  "5": {
+    "text": "Forgive me for interrupting, but there's a question I must ask him."
+  },
+  "6": {
+    "text": "That is, if you truly call yourself Lady Emilia's knight."
+  },
+  "7": {
+    "text": "...And what's that supposed to mean?"
+  },
+  "8": {
+    "text": "You have just declared yourself a knight, here before the assembled Royal Guard of Lugunica."
+  },
+  "10": {
+    "text": "Y-You moved in perfect sync there. Did you all practice extra hard for today?"
+  },
+  "11": {
+    "text": "Indeed. We hold ourselves to the highest standard each day because we represent the kingdom."
+  },
+  "12": {
+    "text": "Have you made a commitment that compares?"
+  },
+  "13": {
+    "text": "I..."
+  },
+  "14": {
+    "text": "I want Lady Emilia to become ruler. No, I will see her on the throne!"
+  },
+  "15": {
+    "text": "You believe you have the resolve to see it through, and the strength to make it happen?"
+  },
+  "16": {
+    "text": "I won't go putting fancy words to my resolve, and I know I'm not strong enough. But..."
+  },
+  "17": {
+    "text": "I'll see Emilia on the throne. I'm going to make her wish come true."
+  },
+  "18": {
+    "text": "Doesn't that strike you as an exceedingly arrogant answer?"
+  },
+  "19": {
+    "text": "You just admitted you lack the strength. What do you expect to gain by saying so?"
+  },
+  "20": {
+    "text": "Weakness is something to be ashamed of. It is nothing to boast about."
+  },
+  "21": {
+    "text": "Have you worked to earn your place here? Have you worked hard enough to disparage the Royal Guard?"
+  },
+  "22": {
+    "text": "Ngh... Even so..."
+  },
+  "23": {
+    "text": "Even so, I'll see Emilia on the throne...!"
+  },
+  "24": {
+    "text": "I don't understand. After hearing all this, why do you still insist on standing here?"
+  },
+  "25": {
+    "text": "Because she..."
+  },
+  "26": {
+    "text": "I see."
+  },
+  "27": {
+    "text": "I accept your reason for standing there. But..."
+  },
+  "28": {
+    "text": "I still cannot acknowledge you as a knight."
+  },
+  "29": {
+    "text": "What did you...?!"
+  },
+  "30": {
+    "text": "Look behind you."
+  },
+  "31": {
+    "text": "Behind me?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Turn around",
+        "quote": "――――"
+      },
+      {
+        "i": 1,
+        "subject": "Don't turn around",
+        "quote": "――！"
+      }
+    ]
+  },
+  "32": {
+    "text": "Emilia..."
+  },
+  "33": {
+    "text": "Why? Why, Emilia...?"
+  },
+  "34": {
+    "text": "I'm doing this for you... Why are you looking at me like that?"
+  },
+  "35": {
+    "text": "A knight does not put that look on the face of the person he wishes to stand beside."
+  },
+  "36": {
+    "text": "You think knights are all that great? You were born to the right people, that's all!"
+  },
+  "38": {
+    "text": "Do you know what expression Lady Emilia is wearing right now?"
+  },
+  "39": {
+    "text": "Emilia...?!"
+  },
+  "40": {
+    "text": "(...No. I can't turn around.)"
+  },
+  "41": {
+    "text": "(Why? I said all that for Emilia's sake. I stood up for her. And yet...)"
+  },
+  "42": {
+    "text": "(Right now, I can't look her in the face.)"
+  },
+  "43": {
+    "text": "Quit acting so important just because you were born into—"
+  },
+  "44": {
+    "text": "—Natsuki Subaru."
+  },
+  "45": {
+    "text": "That is unbecoming."
+  },
+  "46": {
+    "text": "That's enough, Subaru."
+  },
+  "47": {
+    "text": "—Emilia."
+  },
+  "48": {
+    "text": "I apologize for wasting your time. I'll have him leave at once."
+  },
+  "49": {
+    "text": "I... I only..."
+  },
+  "50": {
+    "text": "Lady Emilia."
+  },
+  "51": {
+    "text": "At the very least, he has shown us all that you are not the person the world fears."
+  },
+  "52": {
+    "text": "You have a fine attendant."
+  },
+  "53": {
+    "text": "Subaru is..."
+  },
+  "54": {
+    "text": "...no attendant of mine."
+  },
+  "55": {
+    "text": "Natsuki Subaru. Leave the chamber."
+  },
+  "56": {
+    "text": "Subaru is escorted out of the throne room."
+  },
+  "57": {
+    "text": "Beyond the doors, another incident is about to unfold in the commotion."
+  },
+  "58": {
+    "text": "—Beneath the Throne Room — Day"
+  },
+  "60": {
+    "text": "Cough, cough... What the hell...?"
+  },
+  "61": {
+    "text": "Felt, over here!"
+  },
+  "62": {
+    "text": "Old Man Rom!"
+  },
+  "63": {
+    "text": "—No."
+  },
+  "64": {
+    "text": "I'm sorry, but I can't let you go that way."
+  },
+  "65": {
+    "text": "Ngh..."
+  },
+  "66": {
+    "text": "I don't know who you are. Sneaking into the royal palace is punishable by death."
+  },
+  "67": {
+    "text": "Stop! Let Old Man Rom go!"
+  },
+  "68": {
+    "text": "I'm afraid I cannot obey."
+  },
+  "69": {
+    "text": "Lady Felt, you have stated publicly that you do not intend to stand in the Royal Selection."
+  },
+  "70": {
+    "text": "The Royal Guard has no reason to obey any order you give, Lady Felt."
+  },
+  "71": {
+    "text": "What, then, would Felt have to do to save the old man?"
+  },
+  "72": {
+    "text": "Okay, okay, I get it now. ...You really piss me off."
+  },
+  "73": {
+    "text": "...Heh, fine. If that's how it is—"
+  },
+  "74": {
+    "text": "—Yes, Felt! Save me, quickly!"
+  },
+  "75": {
+    "text": "—?!"
+  },
+  "76": {
+    "text": "I don't want to die! Have you forgotten? Whenever you got into trouble in the slums, I helped you!"
+  },
+  "77": {
+    "text": "Again and again! Pay me back for that now! Hurry! Do something, will you?!"
+  },
+  "78": {
+    "text": "Old Man Rom..."
+  },
+  "79": {
+    "text": "...Look at him. Have you ever seen anything so pitiful?"
+  },
+  "80": {
+    "text": "And that pleading face! It kills any sympathy I might've had. The nerve of some thieves."
+  },
+  "81": {
+    "text": "At the old man's wretched pleas, the crowd breaks into murmurs. It takes only one voice to silence them..."
+  },
+  "82": {
+    "text": "Shut the hell up, you spineless bastards!!"
+  },
+  "83": {
+    "text": "It is a shrill, furious shout."
+  },
+  "84": {
+    "text": "What was that, Old Man Rom? Begging for your life? That was pathetic. I hate seeing that."
+  },
+  "85": {
+    "text": "Sure, we can be a sorry bunch in the slums. Most of us are rotten through and through, me included."
+  },
+  "86": {
+    "text": "But we've always managed to hang on to a little pride, haven't we?"
+  },
+  "87": {
+    "text": "Begging and wagging your tail just to scrape by... You can't call that living. So—"
+  },
+  "88": {
+    "text": "I'm not saving you."
+  },
+  "89": {
+    "text": "Felt..."
+  },
+  "90": {
+    "text": "I apologize for this disturbance. We shall have this man taken away at once..."
+  },
+  "91": {
+    "text": "And there it is. I was waiting for someone to jump to that conclusion."
+  },
+  "92": {
+    "text": "Felt cuts Marcos off as he turns to leave. For once, the knight captain is taken aback and falls silent."
+  },
+  "93": {
+    "text": "Pleased to see that stony expression change, Felt grins and turns to face the astonished room."
+  },
+  "94": {
+    "text": "Let go of him, Captain."
+  },
+  "95": {
+    "text": "As I said before, Lady Felt, I have no reason to obey your orders..."
+  },
+  "96": {
+    "text": "If I don't enter the Royal Selection, right? Well, that's simple enough."
+  },
+  "97": {
+    "text": "I'll do your damn Royal Selection! I just have to aim for the throne, right?!"
+  },
+  "98": {
+    "text": "Wh-What are you saying, Felt...?!"
+  },
+  "99": {
+    "text": "What a pathetic act, you old bastard. I've known you a long time. I know all sorts of things about you."
+  },
+  "100": {
+    "text": "For one, every time you lie, that swirl on your head turns the other way."
+  },
+  "101": {
+    "text": "You're kidding!"
+  },
+  "102": {
+    "text": "White as a sheet, Rom lifts his shackled hands and feels around his head. Felt gives him a wicked grin."
+  },
+  "103": {
+    "text": "Yeah, I'm kidding. You look like a complete idiot, by the way. I'm ashamed for you."
+  },
+  "104": {
+    "text": "So let go of Old Man Rom right now. He's my family. Treat him with respect."
+  },
+  "105": {
+    "text": "As you wish."
+  },
+  "106": {
+    "text": "Felt... I'm sorry. I..."
+  },
+  "107": {
+    "text": "You wanted to make sure I wouldn't have to stand here, didn't you? But..."
+  },
+  "108": {
+    "text": "I'd be the worst kind of scum if I abandoned my own family. See you later, Old Man Rom."
+  },
+  "109": {
+    "text": "My downfall was..."
+  },
+  "110": {
+    "text": "I raised too good a kid!"
+  },
+  "111": {
+    "text": "Hey, Reinhard. Was this all part of your master plan, too?"
+  },
+  "112": {
+    "text": "Of course not, Lady Felt."
+  },
+  "113": {
+    "text": "It was much more than that. Fate brought us here."
+  },
+  "114": {
+    "text": "Ha! So you're a slave to fate, are you?"
+  },
+  "115": {
+    "text": "No. From this moment on, I am Lady Felt's knight."
+  },
+  "116": {
+    "text": "Fine by me. I'll work you to the bone."
+  },
+  "117": {
+    "text": "Lady Felt, Knight Reinhard, may I take that as confirmation that you will enter the Royal Selection?"
+  },
+  "118": {
+    "text": "Yeah, you can. But there's one thing I've gotta say."
+  },
+  "119": {
+    "text": "I hate nobles."
+  },
+  "120": {
+    "text": "I hate knights."
+  },
+  "121": {
+    "text": "I hate this kingdom."
+  },
+  "122": {
+    "text": "I hate every damn thing about it. That's why I'm gonna tear it all down."
+  },
+  "123": {
+    "text": "How's that?"
+  },
+  "124": {
+    "text": "Wh-What are you saying?!"
+  },
+  "125": {
+    "text": "(Murmurs...)"
+  },
+  "126": {
+    "text": "(Murmurs rise...)"
+  },
+  "127": {
+    "text": "When I'm on the throne, I'll tear the whole thing down!"
+  },
+  "128": {
+    "text": "I'll throw the lot of you out and let a little fresh air into this kingdom!"
+  },
+  "129": {
+    "text": "Knight Reinhard. Your lady is a formidable young woman."
+  },
+  "130": {
+    "text": "In time, Lady Felt's words will reach everyone."
+  },
+  "131": {
+    "text": "In any case, this time, all the candidates have come forward."
+  },
+  "132": {
+    "text": "Let the Royal Selection begin!"
+  },
+  "47913": {
+    "text": "—Ah."
+  },
+  "17153": {
+    "text": "—!"
+  },
+  "59468": {
+    "text": "Uh..."
+  },
+  "16611": {
+    "text": "——"
+  },
+  "70755": {
+    "text": "——"
+  },
+  "59976": {
+    "text": "Ngh...!"
+  },
+  "55320": {
+    "text": "——"
+  },
+  "11462": {
+    "text": "—Ah."
+  },
+  "88955": {
+    "text": "——"
+  },
+  "19133": {
+    "text": "——!"
+  },
+  "16046": {
+    "text": "——"
+  },
+  "66854": {
+    "text": "——"
+  },
+  "73626": {
+    "text": "—Ah."
+  },
+  "48554": {
+    "text": "Well, well..."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "7:b0:subject": "To Wilhelm",
+  "7:b0:quote": "I'm sorry I asked so much of you, Mr. Wilhelm.",
+  "7:b1:subject": "To Mimi",
+  "7:b1:quote": "Sorry I made you do that.",
+  "25:b0:subject": "Ask Ferris",
+  "25:b0:quote": "Ferris, can you read this?",
+  "25:b1:subject": "Ask Wilhelm",
+  "25:b1:quote": "Mr. Wilhelm, can you make any of this out?",
+  "44:b0:subject": "Could He Revive?",
+  "44:b0:quote": "He's not going to come back to life when I look away, is he...?",
+  "44:b1:subject": "He's Dead",
+  "44:b1:quote": "He's dead... He has to be. Definitely dead... right?",
+  "195:b0:subject": "Emilia's Group",
+  "195:b0:quote": "Emilia and the villagers. We need to evacuate the manor and the village. Right now.",
+  "195:b1:subject": "Our Group",
+  "195:b1:quote": "Us. Let's get out of here. We could be attacked again at any moment."
+}

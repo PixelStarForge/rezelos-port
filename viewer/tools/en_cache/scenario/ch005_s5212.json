@@ -1,0 +1,674 @@
+{
+  "1": {
+    "text": "—With Priscilla and Al as unexpected reinforcements, Subaru heads to the village to put his plan into action."
+  },
+  "2": {
+    "text": "—Arlam Village, morning."
+  },
+  "3": {
+    "text": "He knew Arlam well, but it had been a while since he'd seen it before the slaughter. Everyone was still alive."
+  },
+  "4": {
+    "text": "They weren't exactly welcoming, though. The sight of the armed force left them worried and confused."
+  },
+  "5": {
+    "text": "Subaru, they appear to be frightened. Be mindful of that."
+  },
+  "6": {
+    "text": "Subaru was just getting ready to persuade them when..."
+  },
+  "7": {
+    "text": "What a dreary village. There is nothing worth looking at."
+  },
+  "8": {
+    "text": "Can you just be quiet?!"
+  },
+  "9": {
+    "text": "If trouble broke out now, they'd never get everyone out. Subaru decided to get straight to the point."
+  },
+  "10": {
+    "text": "All right, listen up! It's been a while. How's everybody doing?"
+  },
+  "11": {
+    "text": "Sorry to spring this on you, but I need your help with something."
+  },
+  "12": {
+    "text": "Apparently mabeasts are causing trouble around these woods again."
+  },
+  "13": {
+    "text": "I've brought people to deal with them. While they work, I need everyone to leave the village."
+  },
+  "14": {
+    "text": "Don't lie to us!"
+  },
+  "15": {
+    "text": "You're putting on a brave face, Sir Subaru, but everyone's scared!"
+  },
+  "16": {
+    "text": "We've been afraid the Witch's Cult was going to do something for a long time!"
+  },
+  "17": {
+    "text": "The Witch's Cult? Nobody told me about that."
+  },
+  "18": {
+    "text": "You're not denying it, are you?"
+  },
+  "19": {
+    "text": "Then it really is true..."
+  },
+  "20": {
+    "text": "Why a village out in the middle of nowhere like ours?"
+  },
+  "21": {
+    "text": "Isn't it obvious? It's because of the half-elf!"
+  },
+  "22": {
+    "text": "The lord went and put a half-elf up for the throne. Now look..."
+  },
+  "23": {
+    "text": "How do you get from one thing to the other?! The half-elf... Emilia didn't do anything!"
+  },
+  "24": {
+    "text": "Of course she's involved! Where there are half-elves, the Witch's Cult attacks. Even our children know that!"
+  },
+  "25": {
+    "text": "Is that what you all really think? That everything's the fault of the half-elf at the manor?"
+  },
+  "26": {
+    "text": "When Subaru asked them that..."
+  },
+  "27": {
+    "text": "Nobody answered. The silence was as clear an answer as he could have asked for."
+  },
+  "28": {
+    "text": "These people he knew so well. The people he'd been trying so desperately to save..."
+  },
+  "29": {
+    "text": "If I stay with you, I'll only make trouble for you, Subaru..."
+  },
+  "30": {
+    "text": "Am I just being selfish again? Is that what this is?"
+  },
+  "31": {
+    "text": "He thought he and the villagers had understood one another..."
+  },
+  "32": {
+    "text": "Is that all? What a tedious little farce."
+  },
+  "33": {
+    "text": "A farce, you say?"
+  },
+  "34": {
+    "text": "That's enough, bro. You could have a hundred lives and still lose them all talking back to the princess.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Hold It In",
+        "quote": "Ngh...! But I... I...!"
+      },
+      {
+        "i": 1,
+        "subject": "Snap Back",
+        "quote": "Don't give me that! This was all Priscil—"
+      }
+    ]
+  },
+  "35": {
+    "text": "I said enough."
+  },
+  "36": {
+    "text": "Urgh?!"
+  },
+  "37": {
+    "text": "Keep struggling and your arm'll break. Going up against the princess is a bad idea."
+  },
+  "38": {
+    "text": "Damn you...!"
+  },
+  "39": {
+    "text": "Hold it in, bro. If the act didn't work, try telling the truth."
+  },
+  "40": {
+    "text": "Hmph. Such mediocrity. You are quite beyond hope, fool."
+  },
+  "41": {
+    "text": "Even the commoners here know what ties a half-devil to the Witch's Cult. It is common knowledge to a child."
+  },
+  "42": {
+    "text": "You tell a shabby lie to conceal it, and when they call it out, you would deny it to suit yourself."
+  },
+  "43": {
+    "text": "Sh-she's right. A little harsh about it, maybe."
+  },
+  "44": {
+    "text": "But the half-elf—"
+  },
+  "45": {
+    "text": "Quiet."
+  },
+  "46": {
+    "text": "Eep?!"
+  },
+  "47": {
+    "text": "Her sharp gaze held him in place. He and all the other villagers trembled."
+  },
+  "48": {
+    "text": "You lot are no better."
+  },
+  "49": {
+    "text": "It was obvious the Cult would act when your lord threw his support behind a half-devil. A half-elf."
+  },
+  "50": {
+    "text": "You knew that. What have you done about it all this time?"
+  },
+  "51": {
+    "text": "Well..."
+  },
+  "52": {
+    "text": "Did you warn your lord that the half-devil might pose a danger, to protect yourselves and the village?"
+  },
+  "53": {
+    "text": "Did you so much as try to throw her out?"
+  },
+  "54": {
+    "text": "You knew the Cult was coming. Did you train to fight? Make weapons and hire mercenaries?"
+  },
+  "55": {
+    "text": "Did you at least make up your minds to leave and save your lives?"
+  },
+  "56": {
+    "text": "Silence? So you did nothing but let the problem sit and fester."
+  },
+  "57": {
+    "text": "Know that your own sloth brought you here."
+  },
+  "58": {
+    "text": "Stop laying the blame on others, you fools. No..."
+  },
+  "59": {
+    "text": "You witless subjects."
+  },
+  "60": {
+    "text": "Priscilla spat the words in contempt. No one ventured a reply."
+  },
+  "61": {
+    "text": "Oof. That one hit hard, Princess."
+  },
+  "62": {
+    "text": "If I wasn't already smitten, calling out another lord's subjects like that would do it."
+  },
+  "63": {
+    "text": "One day they will all be my subjects. Why should I not teach them a thing or two now?"
+  },
+  "64": {
+    "text": "...What do you mean by that?"
+  },
+  "65": {
+    "text": "I see the particulars of the Royal Selection haven't made it out to this backwater."
+  },
+  "66": {
+    "text": "Al."
+  },
+  "67": {
+    "text": "Yeah, yeah."
+  },
+  "68": {
+    "text": "You stand before a candidate for the throne of the Kingdom of Lugunica..."
+  },
+  "69": {
+    "text": "Lady Priscilla Barielle."
+  },
+  "70": {
+    "text": "Murmurs spread at once."
+  },
+  "71": {
+    "text": "She's one of the candidates?!"
+  },
+  "72": {
+    "text": "Just like Lady Emilia?!"
+  },
+  "73": {
+    "text": "Do not compare me to a half-devil. The Royal Selection is unnecessary. Naturally, I will win."
+  },
+  "74": {
+    "text": "As an amusement, it will do. Four rivals to lose to me ought to entertain the people."
+  },
+  "75": {
+    "text": "You really do just say whatever you want."
+  },
+  "76": {
+    "text": "Well? What will you do, witless subjects?"
+  },
+  "77": {
+    "text": "Sit here and wait for the Witch's Cult to kill you? Or..."
+  },
+  "78": {
+    "text": "Will you take the carriages this fool set his feeble mind to acquiring for you and leave?"
+  },
+  "79": {
+    "text": "The choice is obvious. This fool has done everything he can to keep you people alive."
+  },
+  "80": {
+    "text": "Sir Subaru..."
+  },
+  "81": {
+    "text": "For our sake...?"
+  },
+  "82": {
+    "text": "You were trying to spare us the worry, weren't you?"
+  },
+  "83": {
+    "text": "...I'm sorry I lied about the mabeasts."
+  },
+  "84": {
+    "text": "I heard you. I know how you feel."
+  },
+  "85": {
+    "text": "I won't ask you to change your opinion of Emilia on the spot. I haven't any right to ask."
+  },
+  "86": {
+    "text": "You have a right to your own opinions. It hurt, but I understand that now."
+  },
+  "87": {
+    "text": "Please put that aside for now and listen to me. It really isn't safe here."
+  },
+  "88": {
+    "text": "The villagers looked at one another without a word as Subaru made his earnest appeal."
+  },
+  "89": {
+    "text": "In the end, they nodded and agreed to leave the village."
+  },
+  "90": {
+    "text": "Lady Priscilla is right. We have not done all we should."
+  },
+  "91": {
+    "text": "Even so, you've done all you can to save us, Sir Subaru."
+  },
+  "92": {
+    "text": "I know we're asking a great deal, but... may we accept your help, even now?"
+  },
+  "93": {
+    "text": "Yeah! Start packing right away!"
+  },
+  "94": {
+    "text": "They began evacuating. Fifteen dragon carriages would carry the entire village and what little they could take."
+  },
+  "95": {
+    "text": "It was no easy undertaking, but for now, things were going smoothly."
+  },
+  "96": {
+    "text": "It worked out, so I can't complain, but seriously, Priscilla says whatever she damn well pleases."
+  },
+  "97": {
+    "text": "Does she? I think it's dangerous to dismiss her as simply arrogant."
+  },
+  "98": {
+    "text": "What?"
+  },
+  "99": {
+    "text": "Lady Anastasia saw at once that Lady Priscilla was a woman of exceptional ability."
+  },
+  "100": {
+    "text": "Among the candidates, her ability to command people sets her apart."
+  },
+  "101": {
+    "text": "She laughed at your proposal, yes. But that's how she saved a plan that was one wrong word from failing."
+  },
+  "102": {
+    "text": "I really don't know if I can agree with that."
+  },
+  "103": {
+    "text": "I think the situation was closer to falling apart than you realize."
+  },
+  "104": {
+    "text": "I hope it's nothing to worry about, but keep it in mind. Once this battle is over..."
+  },
+  "105": {
+    "text": "We'll go right back to being rivals, I know."
+  },
+  "106": {
+    "text": "Hey, bro. Looks like things are going well."
+  },
+  "107": {
+    "text": "Oh, speak of the devil."
+  },
+  "108": {
+    "text": "What a sour face. Do you regret being unable to persuade a few foolish peasants?"
+  },
+  "109": {
+    "text": "Maybe I do. Actually, that's exactly it this time..."
+  },
+  "110": {
+    "text": "You do get on my nerves, but I have to give you credit for this one. What I'm trying to say is...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Thank Her",
+        "quote": "You saved me there. Thanks."
+      },
+      {
+        "i": 1,
+        "subject": "Ask Why",
+        "quote": "I want to thank you, but why did you help me persuade the villagers?"
+      }
+    ]
+  },
+  "111": {
+    "text": "Because they're going to be your subjects someday, right?"
+  },
+  "112": {
+    "text": "You are beginning to understand. Precisely—"
+  },
+  "113": {
+    "text": "The fools had their chance, but a ruler shares the blame for letting it slip away."
+  },
+  "114": {
+    "text": "That is why I take pity on them."
+  },
+  "115": {
+    "text": "You say that with a straight face… It's almost refreshing how sure you are."
+  },
+  "116": {
+    "text": "It'll grow on you, bro."
+  },
+  "117": {
+    "text": "Never gonna happen. Hard pass."
+  },
+  "118": {
+    "text": "—Lady Priscilla, do you have a moment?"
+  },
+  "119": {
+    "text": "Blue, is it? What do you want?"
+  },
+  "120": {
+    "text": "If you bore me, I shall make no exception for you."
+  },
+  "121": {
+    "text": "Of course. There's someone I've had my eye on…"
+  },
+  "122": {
+    "text": "What a coincidence. I noticed as well."
+  },
+  "123": {
+    "text": "Subaru tilts his head as Ferris and Priscilla confer."
+  },
+  "124": {
+    "text": "What's this about? Let me in on it."
+  },
+  "125": {
+    "text": "We are finished. It was a trifling matter, hardly worth repeating."
+  },
+  "126": {
+    "text": "Too bad, Subaru dear. Just watch, meow."
+  },
+  "127": {
+    "text": "Huh?"
+  },
+  "128": {
+    "text": "—You there, merchant."
+  },
+  "129": {
+    "text": "Huh? Me?"
+  },
+  "130": {
+    "text": "What is your name?"
+  },
+  "131": {
+    "text": "Ketty… I'm honored that you'd speak to me, Lady Priscilla."
+  },
+  "132": {
+    "text": "What's going on, Priscilla? Did he do something?"
+  },
+  "133": {
+    "text": "Have I done something…?"
+  },
+  "134": {
+    "text": "You told the villagers nobody had warned you we'd face the Witch's Cult. Did you not?"
+  },
+  "135": {
+    "text": "Uh… Yes, I did."
+  },
+  "136": {
+    "text": "Yet you neither fled nor demanded more pay. Every other merchant had something to say about it."
+  },
+  "137": {
+    "text": "Some might call you brave. Had we been facing anyone but the Witch's Cult, I might agree."
+  },
+  "138": {
+    "text": "If you truly thought the cult a threat, I would expect you to do one or the other. Would I not?"
+  },
+  "139": {
+    "text": "What you're saying is—"
+  },
+  "140": {
+    "text": "Wait, you?!"
+  },
+  "141": {
+    "text": "Wait, you've got it wrong! I was just about to ask for more—"
+  },
+  "142": {
+    "text": "Enough of this dreadful performance. Al!"
+  },
+  "143": {
+    "text": "There we go!"
+  },
+  "144": {
+    "text": "Gah?!"
+  },
+  "145": {
+    "text": "With one hand, Al twists Ketty's arm, sweeps his legs out, and pins him."
+  },
+  "146": {
+    "text": "We need only search his pockets. Shall we, Blue?"
+  },
+  "147": {
+    "text": "All right, hold still a meowment."
+  },
+  "148": {
+    "text": "Wha— Stop—"
+  },
+  "149": {
+    "text": "And what's this?"
+  },
+  "150": {
+    "text": "—A Witch's Cult cross sword?!"
+  },
+  "151": {
+    "text": "You're a Witch Cultist?! You hid among the merchants?!"
+  },
+  "152": {
+    "text": "And what's this one, meow? A communication mirror?"
+  },
+  "153": {
+    "text": "A Metia for sending messages. You must have used it to coordinate with your fellow Witch Cultists."
+  },
+  "154": {
+    "text": "Working apart from the main force, you likely sent reports on the road and the village through a go-between."
+  },
+  "155": {
+    "text": "You have run out of excuses, fool."
+  },
+  "156": {
+    "text": "In that case…!"
+  },
+  "157": {
+    "text": "Give it up, you third-rate actor."
+  },
+  "158": {
+    "text": "Gah?! Aaaah!"
+  },
+  "159": {
+    "text": "In a flash, Priscilla cuts Ketty across the torso. A magical blade has appeared in her hand—"
+  },
+  "160": {
+    "text": "Get off the stage. I can bear no more of you."
+  },
+  "161": {
+    "text": "Aaaah…!"
+  },
+  "162": {
+    "text": "Flames rise from Ketty's body and consume him."
+  },
+  "163": {
+    "text": "Urgh… Aaaaaah!"
+  },
+  "164": {
+    "text": "Whoa, what's got you so worked up?"
+  },
+  "165": {
+    "text": "That's what happens when you cross the princess. You're looking a little pale, bro."
+  },
+  "166": {
+    "text": "Hah, hah… Even so, you didn't have to kill him on the spot!"
+  },
+  "167": {
+    "text": "Spineless. You knew what to expect. This is no White Whale hunt. People die when you fight the Witch's Cult."
+  },
+  "168": {
+    "text": "I knew that… but this? We could've taken him prisoner and made him talk."
+  },
+  "169": {
+    "text": "Naive. His kind carry poison to kill themselves or spells that take everyone nearby with them."
+  },
+  "170": {
+    "text": "More trouble alive than dead. Once you know what they are, I'd say you're better off cutting them down."
+  },
+  "171": {
+    "text": "Maybe you're right…"
+  },
+  "172": {
+    "text": "Enough, Subaru dear. Lady Priscilla was right."
+  },
+  "173": {
+    "text": "Getting a Witch Cultist to talk is next to impossible. And this one was on his guard."
+  },
+  "174": {
+    "text": "That's why Ferris asked for Lady Priscilla's help instead of doing it alone."
+  },
+  "175": {
+    "text": "Did you have to ask Priscilla, though? There's gotta be someone else."
+  },
+  "176": {
+    "text": "The best way to make someone drop their guard is to give them something else to look at."
+  },
+  "177": {
+    "text": "And who draws more attention than Lady Priscilla?"
+  },
+  "178": {
+    "text": "Ferris wanted someone no one could ignore. It had to work."
+  },
+  "179": {
+    "text": "Priscilla draws attention… No one can ignore her… It had to work, huh?"
+  },
+  "180": {
+    "text": "…Okay. I get it. You did me a favor and all I've done is give you a hard time. Sorry."
+  },
+  "181": {
+    "text": "You are fortunate. One more spineless remark and I would have washed my hands of this."
+  },
+  "182": {
+    "text": "In any event, if they had a man among the merchants, the Witch's Cult will know our every move."
+  },
+  "183": {
+    "text": "So even if we evacuate, they'll know where to strike."
+  },
+  "184": {
+    "text": "Once the cultists in the forest learn the White Whale is dead, they'll change their plans."
+  },
+  "185": {
+    "text": "Still better than sitting here waiting to die, but our plans must change as well."
+  },
+  "186": {
+    "text": "Well then, what is your next move, fool?"
+  },
+  "187": {
+    "text": "Priscilla tests Subaru again, her lips curving into a cruel, delighted smile."
+  },
+  "188": {
+    "text": "This time, Subaru smiles right back."
+  },
+  "189": {
+    "text": "—I've got an idea. Assuming it doesn't make you mad."
+  },
+  "190": {
+    "text": "Oh? Let us hear it."
+  },
+  "191": {
+    "text": "You know this could get you a one-way ticket to a bad ending, right, bro?"
+  },
+  "192": {
+    "text": "Yeah, I figured as much…"
+  },
+  "193": {
+    "text": "I trust this plan will at least amuse me."
+  },
+  "194": {
+    "text": "I can't promise it'll be your kind of fun, but hear me out. See—"
+  },
+  "195": {
+    "text": "Subaru's cheek twitches as he explains his plan—"
+  },
+  "197": {
+    "text": "As I said, they will be my subjects someday. I ought to show them some mercy."
+  },
+  "198": {
+    "text": "—There will be no next time. I have no mercy for those who refuse to learn."
+  },
+  "199": {
+    "text": "That's scary. But there's one thing—"
+  },
+  "200": {
+    "text": "…Just so we're clear, Emilia's the one who's going to be king."
+  },
+  "201": {
+    "text": "If that is a joke, make it a funny one. You are a third-rate jester, too."
+  },
+  "202": {
+    "text": "I'm never backing down on that!"
+  },
+  "204": {
+    "text": "Okay. Way to keep your cool, bro. Good job."
+  },
+  "205": {
+    "text": "Damn it…!"
+  },
+  "21440": {
+    "text": "——"
+  },
+  "66684": {
+    "text": "Ngh—"
+  },
+  "34728": {
+    "text": "Uh…"
+  },
+  "27702": {
+    "text": "——"
+  },
+  "39616": {
+    "text": "——"
+  },
+  "86478": {
+    "text": "——"
+  },
+  "20272": {
+    "text": "——"
+  },
+  "50041": {
+    "text": "——"
+  },
+  "81819": {
+    "text": "—!!"
+  },
+  "55346": {
+    "text": "——"
+  },
+  "66245": {
+    "text": "——"
+  },
+  "53802": {
+    "text": "—!!"
+  },
+  "84057": {
+    "text": "——"
+  }
+}

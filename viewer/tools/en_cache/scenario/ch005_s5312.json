@@ -1,0 +1,632 @@
+{
+  "1": {
+    "text": "—After the defeat of the White Whale and the Witch's Cult, Subaru is invited to celebrate at Crusch's estate..."
+  },
+  "2": {
+    "text": "—Crusch's Estate — Night"
+  },
+  "3": {
+    "text": "Oh, man. The tracksuit really was a bad idea..."
+  },
+  "4": {
+    "text": "A banquet celebrating the victory is underway at Crusch's estate."
+  },
+  "5": {
+    "text": "As one would expect from House Karsten, it's a grand party, with sumptuous dishes and fine wine."
+  },
+  "6": {
+    "text": "All the guests are dressed for the occasion. In his tracksuit, Subaru couldn't stand out more."
+  },
+  "7": {
+    "text": "I blew it. Have I always been this bad at reading the room?"
+  },
+  "8": {
+    "text": "Subaru."
+  },
+  "9": {
+    "text": "Hmm?"
+  },
+  "10": {
+    "text": "There you are. I've been looking for you."
+  },
+  "11": {
+    "text": "Oh, Rem! That dress..."
+  },
+  "12": {
+    "text": "Um, does it look strange?"
+  },
+  "13": {
+    "text": "They said I'd distinguished myself against the White Whale and should come in formal attire...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Cute",
+        "quote": "No, it really suits you. You're so cute."
+      },
+      {
+        "i": 1,
+        "subject": "Beautiful",
+        "quote": "No, you look beautiful. What a nice surprise."
+      }
+    ]
+  },
+  "14": {
+    "text": "Hehe, thank you."
+  },
+  "15": {
+    "text": "I worked extra hard to make sure I looked worthy of being Sister's little sister."
+  },
+  "16": {
+    "text": "Hahaha. What's that supposed to mean?"
+  },
+  "17": {
+    "text": "You may praise Sister's beauty a little more if you like."
+  },
+  "18": {
+    "text": "Can you please just let me give you a compliment, Rem?!"
+  },
+  "19": {
+    "text": "I wish my sister could have come with us, though."
+  },
+  "20": {
+    "text": "We can't leave the manor empty. Doesn't sound like Roswaal's back yet, either."
+  },
+  "21": {
+    "text": "Roswaal has yet to return from a place called the Sanctuary."
+  },
+  "22": {
+    "text": "That's why only the bare minimum from the Emilia camp are here, Subaru included."
+  },
+  "23": {
+    "text": "Considering what they did to help win, he wonders if that will do."
+  },
+  "24": {
+    "text": "I do wish Sister and Master Roswaal could have come."
+  },
+  "25": {
+    "text": "You're right. We don't have nearly enough people in Emilia's camp. Even here, I feel out of place."
+  },
+  "26": {
+    "text": "Oh, that wasn't what I meant..."
+  },
+  "27": {
+    "text": "This is a celebration of the victory. I'm sure all anyone's talking about is you, Subaru."
+  },
+  "28": {
+    "text": "It would've been a chance for both of them to see how amazing you are all over again."
+  },
+  "29": {
+    "text": "I did my best, but I screwed up a few times too. I don't know if I helped that much."
+  },
+  "30": {
+    "text": "That's not true. I know how much you did, Subaru. So does everyone here."
+  },
+  "31": {
+    "text": "That's a little bit of wishful thinking, isn't it, Rem?"
+  },
+  "32": {
+    "text": "Perhaps it is."
+  },
+  "33": {
+    "text": "But I'm sure a man like you can do far more than live up to what I expect from you, Subaru."
+  },
+  "34": {
+    "text": "No pressure or anything!"
+  },
+  "35": {
+    "text": "But if I've got you saying all that, I'll do my best to live up to at least a little of it."
+  },
+  "36": {
+    "text": "Yes. I'll be right by your side to help, Subaru."
+  },
+  "37": {
+    "text": "—Oh."
+  },
+  "38": {
+    "text": "Hmm?"
+  },
+  "39": {
+    "text": "Over there... Isn't that...?"
+  },
+  "40": {
+    "text": "Subaru! Rem! Over here, over here!"
+  },
+  "41": {
+    "text": "Oh, it's Ferris."
+  },
+  "42": {
+    "text": "What's with that outfit, Subaru? You couldn't have looked more like your usual self, meow!"
+  },
+  "43": {
+    "text": "I knew this was a bad idea. I can feel everybody staring..."
+  },
+  "44": {
+    "text": "You certainly do stand out, Natsuki Subaru."
+  },
+  "45": {
+    "text": "I-I'm sorry! I'll get out of your way right now..."
+  },
+  "46": {
+    "text": "—Hang on, you look familiar."
+  },
+  "47": {
+    "text": "What, have you forgotten my face?"
+  },
+  "48": {
+    "text": "Subaru, that's rude."
+  },
+  "49": {
+    "text": "But she looks so splendid you hardly recognized her. Ferris's heart is racing too, meow!"
+  },
+  "50": {
+    "text": "—Lady Crusch. Thank you very much for inviting us this evening."
+  },
+  "51": {
+    "text": "And thank you both for coming."
+  },
+  "52": {
+    "text": "...Wait, Crusch?!"
+  },
+  "53": {
+    "text": "Is it really such a surprise? I suppose you're not used to seeing me dressed like this."
+  },
+  "54": {
+    "text": "No, I'm shocked because it looks great on you. I thought you were some princess. Which you sort of are..."
+  },
+  "55": {
+    "text": "I haven't been a duke's daughter for some time. I'm Duchess Karsten now. Princess doesn't quite fit."
+  },
+  "56": {
+    "text": "I should apologize for my oversight, though. I ought to have arranged something for you to wear."
+  },
+  "57": {
+    "text": "Lady Crusch, you have nothing to apologize for. Subaru's the one who came in the wrong clothes."
+  },
+  "58": {
+    "text": "I ought to have thought of it..."
+  },
+  "59": {
+    "text": "Nah, Ferris is right, Rem. Showing up in a tracksuit was my mistake."
+  },
+  "60": {
+    "text": "I figured it'd be a private party for the scruffy lot who fought in the battle. Didn't expect everyone else."
+  },
+  "61": {
+    "text": "Defeating the White Whale and the Witch Cult's Sloth will go down in history. Of course the nobility came."
+  },
+  "62": {
+    "text": "—Natsuki Subaru, that is the measure of what you achieved."
+  },
+  "63": {
+    "text": "What I did wasn't really..."
+  },
+  "64": {
+    "text": "Crusch looks him straight in the eye. Subaru instinctively takes a step back."
+  },
+  "65": {
+    "text": "You've drawn a great many eyes tonight, and your clothes are only part of it."
+  },
+  "66": {
+    "text": "They're interested in you and what you accomplished."
+  },
+  "67": {
+    "text": "We only took them down because everyone worked together."
+  },
+  "68": {
+    "text": "That's true. But persuading people with very different interests to cooperate is an achievement in itself."
+  },
+  "69": {
+    "text": "...I see. If that's how little thought you give it, no wonder you didn't come in formal attire."
+  },
+  "70": {
+    "text": "You'll be going to more functions like this. You should learn how to dress for the occasion."
+  },
+  "71": {
+    "text": "If you intend to keep calling yourself Emilia's knight, that is."
+  },
+  "72": {
+    "text": "So I'd better get used to it... Is that what you're saying?"
+  },
+  "73": {
+    "text": "Ferris agrees with Lady Crusch!"
+  },
+  "74": {
+    "text": "You always agree with her."
+  },
+  "75": {
+    "text": "This time, that's not the only reason, meow."
+  },
+  "76": {
+    "text": "You did use a few tricks to get the camps to work together. Even if you didn't mean it to turn out that way."
+  },
+  "77": {
+    "text": "\"Tricks\" makes it sound bad!"
+  },
+  "78": {
+    "text": "There's our side, Lady Crusch's camp. Then you lot, Lady Emilia's camp, right?"
+  },
+  "79": {
+    "text": "Then Lady Anastasia's camp. And who else was there...?"
+  },
+  "80": {
+    "text": "More people gathered at your side than we could count."
+  },
+  "81": {
+    "text": "Indeed. Without you, Master Subaru, we could never have defeated the White Whale or Sloth."
+  },
+  "82": {
+    "text": "Wilhelm."
+  },
+  "83": {
+    "text": "Forgive me for greeting you so late. Hold your head high, Master Subaru."
+  },
+  "84": {
+    "text": "No one can deny what you achieved."
+  },
+  "85": {
+    "text": "That's quite right."
+  },
+  "86": {
+    "text": "You too, Conwood?!"
+  },
+  "87": {
+    "text": "You did it, Master Subaru. By the gods, you did it."
+  },
+  "88": {
+    "text": "Argh, please stop! If everyone keeps singing my praises at once, I'm gonna break out in hives!"
+  },
+  "89": {
+    "text": "—Hehe. You're an interesting man. Does it give you no pride to hear your achievements praised?"
+  },
+  "90": {
+    "text": "I'm just not used to this kind of thing."
+  },
+  "91": {
+    "text": "Then permit me to say just one thing."
+  },
+  "92": {
+    "text": "I told you after the battle with the White Whale, but let me say it again here tonight."
+  },
+  "93": {
+    "text": "Thank you, Natsuki Subaru."
+  },
+  "94": {
+    "text": "Thanks to you, two of the calamities that have plagued our kingdom for four centuries are gone at once."
+  },
+  "95": {
+    "text": "With the royal line ended, I, Duchess Karsten, offer you my deepest thanks on the kingdom's behalf."
+  },
+  "96": {
+    "text": "...Crusch."
+  },
+  "97": {
+    "text": "I would like our alliance with you and Emilia's camp to continue."
+  },
+  "98": {
+    "text": "Yes. Thank you very much! I will pass that along to Lady Emilia."
+  },
+  "99": {
+    "text": "Rem, your efforts against the White Whale were remarkable as well."
+  },
+  "100": {
+    "text": "Oh, there's no need. All I did was..."
+  },
+  "101": {
+    "text": "Don't sell yourself short, Rem. We'd never have won without you."
+  },
+  "102": {
+    "text": "I could say the exact same thing about you."
+  },
+  "103": {
+    "text": "Even so, no one can deny what you accomplished, either, Rem."
+  },
+  "104": {
+    "text": "It may not be my place to ask, but please continue to stand by Natsuki Subaru."
+  },
+  "105": {
+    "text": "I too would ask that of you."
+  },
+  "106": {
+    "text": "Everyone..."
+  },
+  "107": {
+    "text": "Yes! You can all leave Subaru to me!"
+  },
+  "108": {
+    "text": "Sorry to break up the moment, but Lady Crusch, it's nearly time..."
+  },
+  "109": {
+    "text": "Yes. There are others I need to greet, so you will have to excuse me now."
+  },
+  "110": {
+    "text": "Thank you for coming tonight. We'll have a proper talk later, Natsuki Subaru. Rem."
+  },
+  "111": {
+    "text": "Yeah..."
+  },
+  "112": {
+    "text": "On behalf of Master Roswaal, allow me to thank you again, Lady Crusch."
+  },
+  "113": {
+    "text": "Yes. Until later, then."
+  },
+  "114": {
+    "text": "See you, meow!"
+  },
+  "115": {
+    "text": "Should you ever need anything, please come to me. —Excuse me."
+  },
+  "116": {
+    "text": "Thank you, everyone."
+  },
+  "117": {
+    "text": "Rem bows deeply to each member of Crusch's camp as they go."
+  },
+  "118": {
+    "text": "I never thought Crusch would thank me like that. It feels kind of strange."
+  },
+  "119": {
+    "text": "I'm happy. People are finally seeing what you're capable of, Subaru."
+  },
+  "120": {
+    "text": "Come on. I'm not as impressive as all that."
+  },
+  "121": {
+    "text": "Let's go say hello to everyone else. I'd like to see them praise you some more, Subaru."
+  },
+  "122": {
+    "text": "Are you trying to embarrass me to death?"
+  },
+  "123": {
+    "text": "Then perhaps I'll die of embarrassment along with you."
+  },
+  "124": {
+    "text": "Hehe. We'll go together."
+  },
+  "125": {
+    "text": "You've definitely got that yandere streak, haven't you, Rem?!"
+  },
+  "126": {
+    "text": "But you're right. We should go say hello to everybody."
+  },
+  "127": {
+    "text": "An awful lot of people helped us this time."
+  },
+  "128": {
+    "text": "—Oh, isn't that...?"
+  },
+  "129": {
+    "text": "—Subaru and Rem go on to seek out others they know..."
+  },
+  "130": {
+    "text": "—Crusch's Estate — Night"
+  },
+  "131": {
+    "text": "To chatter about such vulgar trifles in my presence. You must have grown tired of living."
+  },
+  "132": {
+    "text": "I-I'm terribly sorry, Lady Priscilla!"
+  },
+  "133": {
+    "text": "Priscilla... Doesn't look like she's in the best mood."
+  },
+  "134": {
+    "text": "Hey, bro. Watch yourself. The princess is in a foul mood right now."
+  },
+  "135": {
+    "text": "Al?! Did something happen?"
+  },
+  "136": {
+    "text": "Ah, some fool let her overhear a nasty little story."
+  },
+  "137": {
+    "text": "And as it happens, you might be interested in what it was about."
+  },
+  "138": {
+    "text": "Huh? What are you talking about?"
+  },
+  "139": {
+    "text": "You didn't notice? In between all the other chatter tonight, your name's been going around a lot, bro."
+  },
+  "140": {
+    "text": "Really?"
+  },
+  "141": {
+    "text": "Yeah. For better or worse, you've stood out."
+  },
+  "142": {
+    "text": "Some say you're gutsy, or pretty sharp. That's all well and good. Then there's the rest..."
+  },
+  "143": {
+    "text": "\"That boy made a fool of himself at the castle. How'd he pull it off? Luck, or something shady? Uppity servant.\""
+  },
+  "144": {
+    "text": "And he went out of his way to tell Priscilla all that?"
+  },
+  "145": {
+    "text": "No, of course not. Everyone kisses up to the princess when they're talking to her."
+  },
+  "146": {
+    "text": "The second he walked away, this guy started talking about you. Let's say he wasn't passing along compliments."
+  },
+  "147": {
+    "text": "If that upset her... does that mean Lady Priscilla is defending you, Subaru?"
+  },
+  "148": {
+    "text": "—You fool. I heard that, maid."
+  },
+  "149": {
+    "text": "—? Isn't that why?"
+  },
+  "150": {
+    "text": "I have no patience for people who make themselves feel important by slandering others behind their backs."
+  },
+  "151": {
+    "text": "An admirable principle, my lady."
+  },
+  "152": {
+    "text": "Hardly. To sully the mouth that addressed me with such vulgarity is an insult to my person."
+  },
+  "153": {
+    "text": "Only death can atone for it."
+  },
+  "154": {
+    "text": "In case you're wondering, she's not trying to hide a soft spot for you. She means every word."
+  },
+  "155": {
+    "text": "H-Help! Somebody! She's going to kill me!"
+  },
+  "156": {
+    "text": "Give up already. You made the princess angry. Ain't much you can do about it now."
+  },
+  "157": {
+    "text": "Al, come on, stop her! He doesn't deserve to die for that!"
+  },
+  "158": {
+    "text": "No chance. If I step in, she'll kill me instead."
+  },
+  "159": {
+    "text": "You're really no help at all, are you?!"
+  },
+  "160": {
+    "text": "Oh, fine. I guess I'll have to stop her myself."
+  },
+  "161": {
+    "text": "How noble of you, Subaru... Helping someone who spoke ill of you."
+  },
+  "162": {
+    "text": "Priscilla, I'm the one he was talking about, right? It doesn't bother me. Let it go."
+  },
+  "163": {
+    "text": "I don't care about you. I care that a common fool expected me to listen to a story about another common fool."
+  },
+  "164": {
+    "text": "Still, I see there's a pig here bold enough to tell me what to do."
+  },
+  "165": {
+    "text": "Uh-oh."
+  },
+  "166": {
+    "text": "...Lady Priscilla, I do believe it's you who's taken this too far."
+  },
+  "167": {
+    "text": "Hold on, Rem!"
+  },
+  "168": {
+    "text": "A mere maid standing before me? I see you're equally eager to die."
+  },
+  "169": {
+    "text": "My life isn't so precious to me."
+  },
+  "170": {
+    "text": "...Oh?"
+  },
+  "171": {
+    "text": "There's resolve in your eyes. I can respect that. Though I see something dangerous there, too."
+  },
+  "172": {
+    "text": "Is that for this common fool's sake?"
+  },
+  "173": {
+    "text": "You were under the impression I was defending him a moment ago."
+  },
+  "174": {
+    "text": "Is that why you come at me now? Did you think I was about to take him from you?"
+  },
+  "175": {
+    "text": "Hehe, how amusing. Those eyes, all for a common fool. You'd risk your life over a misunderstanding."
+  },
+  "176": {
+    "text": "Very well, maid. For your sake, I'll overlook this insult. Be grateful for my generosity."
+  },
+  "177": {
+    "text": "I've seen a fine jester tonight."
+  },
+  "178": {
+    "text": "...I shall take that as a compliment."
+  },
+  "179": {
+    "text": "It's a miracle, bro. Seriously, I didn't see that coming."
+  },
+  "180": {
+    "text": "That was your job to handle. Step up next time."
+  },
+  "181": {
+    "text": "Don't expect too much from an old guy past his prime. It's easier to stay clear of trouble."
+  },
+  "182": {
+    "text": "I don't need life advice from a washed-up old man."
+  },
+  "184": {
+    "text": "Th-Thank you for saving me."
+  },
+  "185": {
+    "text": "Um, by the way... From what I just heard, might you be...?"
+  },
+  "186": {
+    "text": "Yeah. I'm Natsuki Subaru."
+  },
+  "187": {
+    "text": "If you're going to spread rumors, make them good ones."
+  },
+  "188": {
+    "text": "Y-Yes, sir! I'm terribly sorry!"
+  },
+  "189": {
+    "text": "Sheesh... Anyway, Rem."
+  },
+  "190": {
+    "text": "...Yes, Subaru? What is it?"
+  },
+  "191": {
+    "text": "Don't give me that. You went too far. What if she'd hurt you?"
+  },
+  "192": {
+    "text": "I'm sorry. I simply couldn't keep silent."
+  },
+  "193": {
+    "text": "Well, at least nothing came of it. And one more thing..."
+  },
+  "194": {
+    "text": "One more thing?"
+  },
+  "195": {
+    "text": "Thank you, Rem. You stood your ground against Priscilla. That was pretty cool."
+  },
+  "196": {
+    "text": "Of course. I'm your Rem, Subaru!"
+  },
+  "197": {
+    "text": "Woo, woo! Things are sure heating up!"
+  },
+  "198": {
+    "text": "You're still here?! Get going, you washed-up old man!"
+  },
+  "199": {
+    "text": "Tch. Later, bro."
+  },
+  "200": {
+    "text": "You too, miss."
+  },
+  "201": {
+    "text": "Um..."
+  },
+  "202": {
+    "text": "I was a little worried it wouldn't suit me, to be honest."
+  },
+  "203": {
+    "text": "I'm so used to seeing you in a maid uniform. It's a nice change. This suits you, too."
+  },
+  "204": {
+    "text": "I wish Sister and Master Roswaal had been here to hear you say that."
+  },
+  "205": {
+    "text": "Thank you."
+  },
+  "35954": {
+    "text": "—?"
+  },
+  "16692": {
+    "text": "——"
+  }
+}

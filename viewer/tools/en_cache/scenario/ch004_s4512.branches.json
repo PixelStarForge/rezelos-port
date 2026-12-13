@@ -1,0 +1,14 @@
+{
+  "11:b0:subject": "It suits you",
+  "11:b0:quote": "It suits you, miss.",
+  "11:b1:subject": "It doesn't suit you",
+  "11:b1:quote": "It doesn't suit you at all, actually.",
+  "51:b0:subject": "Hesitate",
+  "51:b0:quote": "Come on. Now's really not the time.",
+  "51:b1:subject": "Go along",
+  "51:b1:quote": "I guess I don't have a choice. If that's how it is, I'll come with you...",
+  "85:b0:subject": "Report it?",
+  "85:b0:quote": "That's too much for us to handle on our own. Should we back off and report it?",
+  "85:b1:subject": "Fight them?",
+  "85:b1:quote": "Should we take them down ourselves and protect the city?"
+}

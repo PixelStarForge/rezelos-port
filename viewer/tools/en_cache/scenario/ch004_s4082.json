@@ -1,0 +1,404 @@
+{
+  "1": {
+    "text": "Crusch leads her army out of the capital at last. They march to slay the White Whale."
+  },
+  "2": {
+    "text": "—Lifaus Highway, Day"
+  },
+  "4": {
+    "text": "The squad leaders are the veterans Subaru met before. But they're far from the only ones coming."
+  },
+  "5": {
+    "text": "Russell sent the supply train ahead to Flügel's Tree, where the battle will take place. In addition..."
+  },
+  "6": {
+    "text": "Anastasia has lent them thirty demi-human mercenaries of the Iron Fang, led by Ricardo."
+  },
+  "7": {
+    "text": "And at that very moment, the vice captain happens to be riding near Subaru."
+  },
+  "8": {
+    "text": "I'm Mimi! Nice to meet ya!"
+  },
+  "9": {
+    "text": "I'm Hetaro. It's a pleasure to meet you."
+  },
+  "10": {
+    "text": "Hey, nice to meet you. I mean, I never doubted it, but..."
+  },
+  "11": {
+    "text": "I heard. You really are the vice captain."
+  },
+  "12": {
+    "text": "Hmmm? Have I met you somewhere, mister? Mmm, this is a cuh-lamity! Mimi can't remember!"
+  },
+  "13": {
+    "text": "B-Big Sis, please sit properly..."
+  },
+  "14": {
+    "text": "Never mind, I'm thinking out loud. I'm Natsuki Subaru. So you two are brother and sister?"
+  },
+  "15": {
+    "text": "Yes. Big Sis and I will give it our—"
+  },
+  "16": {
+    "text": "Mimi and Hetaro are the strongest! And with the captain, we're the super strongest!"
+  },
+  "17": {
+    "text": "I see... Must be rough, huh?"
+  },
+  "18": {
+    "text": "The younger one picks up the older sister's slack. Just like a certain pair of maids."
+  },
+  "19": {
+    "text": "Were all twins in this world like this? While Subaru is mulling that over, another familiar face approaches."
+  },
+  "20": {
+    "text": "Oh, what's with the long face, lad?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Who's to blame?",
+        "quote": "And whose fault is that? Some captain you are, making trouble for your own guys."
+      },
+      {
+        "i": 1,
+        "subject": "I'm not sulking",
+        "quote": "I wasn't making a face. I just felt bad for Hetaro, having to put up with all that."
+      }
+    ]
+  },
+  "21": {
+    "text": "Oh! That's a fine ground dragon you've got."
+  },
+  "22": {
+    "text": "Are you even listening?! Honestly. But..."
+  },
+  "23": {
+    "text": "Hm? Your ground dragon's got a fine look about her."
+  },
+  "24": {
+    "text": "Are you even listening?! Honestly. But..."
+  },
+  "25": {
+    "text": "Think so? She took a liking to me, so I borrowed her. Come to think of it, what're you guys riding?"
+  },
+  "26": {
+    "text": "Ligers. You don't see them much around here."
+  },
+  "27": {
+    "text": "They're weaker than ground dragons, but a lot nimbler. Wait till you see what they can do in a melee."
+  },
+  "28": {
+    "text": "Behind Ricardo and his company, a team of ligers pulls a loaded carriage like a pack of sled dogs."
+  },
+  "29": {
+    "text": "We look after our own gear. Assume the White Whale's your only enemy and you could get caught off guard."
+  },
+  "30": {
+    "text": "Indeed, especially for Subaru. His real enemy isn't the White Whale at all."
+  },
+  "31": {
+    "text": "It's that man..."
+  },
+  "32": {
+    "text": "Could be bandits along the way or something."
+  },
+  "33": {
+    "text": "...Anybody brave enough to attack a heavily armed force like this wouldn't be wasting time as a bandit."
+  },
+  "34": {
+    "text": "Fair point!"
+  },
+  "35": {
+    "text": "Ricardo gives a booming laugh, leaves Subaru and the others, and calls out to someone else."
+  },
+  "36": {
+    "text": "I think Mr. Ricardo is going around helping everyone relax."
+  },
+  "37": {
+    "text": "...Subaru?"
+  },
+  "38": {
+    "text": "I thought I'd made up my mind, but..."
+  },
+  "39": {
+    "text": "I said I'd become a hero. Turns out it's pretty damn hard."
+  },
+  "40": {
+    "text": "They reach Flügel's Tree that night, right on schedule."
+  },
+  "41": {
+    "text": "A white moon is rising over the battlefield."
+  },
+  "44": {
+    "text": "Three hours to go. Ready for battle, everyone passes the time in their own way. Subaru..."
+  },
+  "45": {
+    "text": "It's huuuuge!"
+  },
+  "46": {
+    "text": "He can't contain himself in front of the enormous tree."
+  },
+  "47": {
+    "text": "You look happy, Subaru."
+  },
+  "48": {
+    "text": "Hang on, somebody carved their name in it. What is this, a school trip? Show some respect!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Hug the tree",
+        "quote": "Whoa, look how big it is! How many people would it take to get all the way around it?"
+      },
+      {
+        "i": 1,
+        "subject": "Carve my name",
+        "quote": "Rem, lend me a carving knife."
+      }
+    ]
+  },
+  "49": {
+    "text": "Even if it were you, Subaru, I'd get angry. And so would everyone else."
+  },
+  "50": {
+    "text": "The White Whale will appear here, won't it? ...To tell you the truth, I wish you wouldn't do this."
+  },
+  "51": {
+    "text": "Drawing it in with the Witch's scent is too dangerous."
+  },
+  "52": {
+    "text": "I'll use anything I've got. Even a tiny edge is worth it."
+  },
+  "53": {
+    "text": "I've got a lot of catching up to do. This is the only way I can make up for it."
+  },
+  "54": {
+    "text": "You're wonderful, Subaru."
+  },
+  "55": {
+    "text": "He just smiles at that and checks the time on his cell phone."
+  },
+  "56": {
+    "text": "That Metia will tell us when the White Whale is coming..."
+  },
+  "57": {
+    "text": "Yeah, it's set to ring when it's time. Honestly, without this—"
+  },
+  "58": {
+    "text": "That's a lie, isn't it?"
+  },
+  "59": {
+    "text": "Rem catches him so off guard that his heart skips a beat. He lets out a breath before it starts up again."
+  },
+  "60": {
+    "text": "W-What're ya on about? If I was lyin', what'd that make me, eh?"
+  },
+  "61": {
+    "text": "That sounds vaguely Kararagi. It's really not you, Subaru."
+  },
+  "62": {
+    "text": "N-No, seriously. How could this be a lie? Even Crusch and the others—"
+  },
+  "63": {
+    "text": "It's all right, Subaru."
+  },
+  "64": {
+    "text": "I know you're lying. I also know you can't tell me why."
+  },
+  "65": {
+    "text": "You don't have to push yourself to make people believe you, or try to talk your way around it."
+  },
+  "66": {
+    "text": "I believe in you, Subaru. Every part of you."
+  },
+  "67": {
+    "text": "Subaru's throat tightens. She believes in him this much, even though he can't tell her the truth."
+  },
+  "68": {
+    "text": "He quickly tilts his head up toward the towering tree."
+  },
+  "69": {
+    "text": "Ahhh! Looking up at a big tree like this always gets me fired up!"
+  },
+  "70": {
+    "text": "Yes, it does."
+  },
+  "71": {
+    "text": "I'm gonna have to look up a while longer before I settle down. No way I can look down right now."
+  },
+  "72": {
+    "text": "Yes, of course."
+  },
+  "73": {
+    "text": "Subaru keeps looking up, putting on a brave face so the tears won't fall."
+  },
+  "74": {
+    "text": "Rem sees through it, and is kind enough to let him keep pretending."
+  },
+  "75": {
+    "text": "...This is where I should say thank you, isn't it? No more apologizing."
+  },
+  "76": {
+    "text": "You're welcome. And I have much, much more to thank you for anyway."
+  },
+  "77": {
+    "text": "So we're even."
+  },
+  "78": {
+    "text": "A sniffle breaks the quiet under the stars."
+  },
+  "79": {
+    "text": "The White Whale's arrival draws closer. Crusch's forces take up their positions."
+  },
+  "80": {
+    "text": "—Foot of Flügel's Tree, Night"
+  },
+  "81": {
+    "text": "Um... Wilhelm?"
+  },
+  "82": {
+    "text": "...Ferris told me a little. You've been hunting the White Whale ever since it took your wife."
+  },
+  "83": {
+    "text": "...Please forget it. An old man's dreary obsession, and a long time wasted."
+  },
+  "84": {
+    "text": "You love your wife, don't you?"
+  },
+  "85": {
+    "text": "...I do. More than anything or anyone, however much time passes."
+  },
+  "86": {
+    "text": "—My wife loved flowers."
+  },
+  "87": {
+    "text": "She disliked the sword, but it loved her more than anyone. She was allowed no other life, and she accepted it."
+  },
+  "88": {
+    "text": "I took her sword and the title of Sword Saint from her. She became my wife. But the sword never let her go."
+  },
+  "89": {
+    "text": "—My thanks again, Master Subaru. In this battle, my sword may finally give me an answer."
+  },
+  "90": {
+    "text": "Perhaps then I can bring myself to visit her grave. To see my wife at last."
+  },
+  "91": {
+    "text": "...Let's take that damn whale down, together. I'll give you all the help I can."
+  },
+  "92": {
+    "text": "—Expected Site of the White Whale's Appearance, Night"
+  },
+  "95": {
+    "text": "The ground around the tree is taut with the tension of an impending battle."
+  },
+  "96": {
+    "text": "The clouds move quickly tonight. Each time a cloud blocks the moon, someone thinks they see the White Whale."
+  },
+  "97": {
+    "text": "One after another, they look up. The whole force is on edge."
+  },
+  "98": {
+    "text": "Not long till the appointed time."
+  },
+  "99": {
+    "text": "Everyone holds their breath and waits in silence, until..."
+  },
+  "100": {
+    "text": "The alarm on Subaru's phone breaks the quiet."
+  },
+  "101": {
+    "text": "Everyone, on guard!"
+  },
+  "102": {
+    "text": "The hunting force braces. According to Subaru, the White Whale appears seconds after the Metia's warning."
+  },
+  "103": {
+    "text": "It should have shown itself by now, but..."
+  },
+  "104": {
+    "text": "I don't see it..."
+  },
+  "105": {
+    "text": "All is still. There's no trace of the enormous mabeast."
+  },
+  "106": {
+    "text": "Still nothing...?"
+  },
+  "107": {
+    "text": "A minute passes. Anxiety gives way to confusion, then doubt. Even Crusch shows a rare flicker of unease."
+  },
+  "108": {
+    "text": "Is it not coming...?"
+  },
+  "109": {
+    "text": "The Lifaus Highway remains still. Not an enemy in sight."
+  },
+  "110": {
+    "text": "A broad shadow crosses the plains as a cloud blocks the moon. A stir runs through the ranks."
+  },
+  "111": {
+    "text": "There—!"
+  },
+  "112": {
+    "text": "A shadow lies across the moonless plains. The cloud that blocked the light comes slowly down toward them."
+  },
+  "113": {
+    "text": "A shadow swims through the moonlight."
+  },
+  "116": {
+    "text": "—All units..."
+  },
+  "117": {
+    "text": "She draws breath to order the attack. A split second before she can speak..."
+  },
+  "118": {
+    "text": "Let 'em have it!"
+  },
+  "119": {
+    "text": "Al Huma!"
+  },
+  "120": {
+    "text": "A voice other than Crusch's opens the battle."
+  },
+  "123": {
+    "text": "Everyone, follow those fools!"
+  },
+  "124": {
+    "text": "Their battle cry echoes beneath the night sky. At the order, the entire force attacks."
+  },
+  "125": {
+    "text": "And so, with all in place, the battle against the White Whale begins."
+  },
+  "126": {
+    "text": "You look like you're having fun."
+  },
+  "127": {
+    "text": "Guys get all emotional when we see something huge and powerful. Nature is wild!"
+  },
+  "128": {
+    "text": "Then wouldn't it have made more sense to let ground dragons carry your stuff?"
+  },
+  "129": {
+    "text": "Well... Big Sis and the captain tend to get ahead of themselves... so I'll give the orders sometimes..."
+  },
+  "10534": {
+    "text": "?"
+  },
+  "80130": {
+    "text": "—!"
+  },
+  "83473": {
+    "text": "——"
+  },
+  "14605": {
+    "text": "......"
+  },
+  "45600": {
+    "text": "——"
+  },
+  "89942": {
+    "text": "——!"
+  }
+}

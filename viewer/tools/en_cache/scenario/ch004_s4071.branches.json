@@ -1,0 +1,18 @@
+{
+  "44:b0:subject": "Answer",
+  "44:b0:quote": "What are you...?",
+  "44:b1:subject": "Stay silent",
+  "44:b1:quote": "——",
+  "96:b0:subject": "Stop",
+  "96:b0:quote": "Sorry. I was in a panic and skipped over the explanation. My fault.",
+  "96:b1:subject": "Keep going",
+  "96:b1:quote": "I've gotta hurry...",
+  "116:b0:subject": "The warmer west",
+  "116:b0:quote": "I don't like the cold, so I'd pick the west.",
+  "116:b1:subject": "Northern food",
+  "116:b1:quote": "I don't like the cold, but the food up north sounds better.",
+  "209:b0:subject": "Get angry",
+  "209:b0:quote": "Go to hell...! You think giving up is easy?!",
+  "209:b1:subject": "Deny it",
+  "209:b1:quote": "You think I haven't tried everything I can?! You're telling me to keep trying?!"
+}

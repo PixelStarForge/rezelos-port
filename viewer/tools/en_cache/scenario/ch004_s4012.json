@@ -1,0 +1,1823 @@
+{
+  "1": {
+    "text": "—Two days later, Subaru reaches the capital. He and Emilia set out to thank the people who helped him there."
+  },
+  "2": {
+    "text": "—Capital Main Street — Day"
+  },
+  "3": {
+    "text": "Hey, Emilia-tan... I've got mixed feelings about this..."
+  },
+  "4": {
+    "text": "About what?"
+  },
+  "5": {
+    "text": "Well, you know..."
+  },
+  "6": {
+    "text": "The holding hands part...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Get embarrassed",
+        "quote": "It's embarrassing. Let's call it off, okay?"
+      },
+      {
+        "i": 1,
+        "subject": "Get excited",
+        "quote": "I'm over the moon! Who even says that anymore?! But seriously, I'm thrilled!"
+      }
+    ]
+  },
+  "7": {
+    "text": "Absolutely nooot."
+  },
+  "8": {
+    "text": "I know you, Subaru. If I look away for a second, you'll do something strange."
+  },
+  "9": {
+    "text": "You're treating me like a little kid here!"
+  },
+  "10": {
+    "text": "But you were so eager to hold hands when we went on a date in the village."
+  },
+  "11": {
+    "text": "I was ready in mind and body then! I'm not ready now! My hand is sweating buckets!"
+  },
+  "12": {
+    "text": "—Hey, you two!"
+  },
+  "14": {
+    "text": "Walking down the street holding hands with a girl for everyone to see! What every man dreams of!"
+  },
+  "15": {
+    "text": "But my hand's sweating like crazy. Is it grossing you out, Emilia-tan?!"
+  },
+  "16": {
+    "text": "Um, I don't quite understand what you're saying."
+  },
+  "17": {
+    "text": "Just don't wander off on your own, all right?"
+  },
+  "18": {
+    "text": "I'm five years old now?!"
+  },
+  "19": {
+    "text": "—Hey, you two!"
+  },
+  "20": {
+    "text": "Would you quit flirting in front of my shop already? You're scaring off the customers!"
+  },
+  "21": {
+    "text": "Hey, come on, Mr. Appa Man."
+  },
+  "22": {
+    "text": "Don't tell me you don't remember me.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Show disappointment",
+        "quote": "I came all this way to keep my promise, and that's the welcome I get?"
+      },
+      {
+        "i": 1,
+        "subject": "Jog his memory",
+        "quote": "Come on, don't you recognize this face? Look at the eyes."
+      }
+    ]
+  },
+  "23": {
+    "text": "—Huh? Oh, the kid without a coin to his name."
+  },
+  "24": {
+    "text": "You came all this way to see me?"
+  },
+  "25": {
+    "text": "Pretty much. Thought I'd come by and thank the people who helped me."
+  },
+  "26": {
+    "text": "Heh, I didn't do a thing for you."
+  },
+  "27": {
+    "text": "Still, I appreciate you keeping your word and buying something."
+  },
+  "28": {
+    "text": "Here, the appas I promised you."
+  },
+  "29": {
+    "text": "That's the Appa Stand Owner taken care of."
+  },
+  "30": {
+    "text": "Next up... Felt and Old Man Rom."
+  },
+  "31": {
+    "text": "At first we agreed to let them go without pressing charges..."
+  },
+  "32": {
+    "text": "Then Reinhard suddenly went pale and took the girl away."
+  },
+  "33": {
+    "text": "Put it like that, and he sounds like a kidnapper..."
+  },
+  "34": {
+    "text": "Damn, handsome guys really can get away with anything."
+  },
+  "35": {
+    "text": "If we want to get word to Reinhard, we should try the guard post just outside the nobles' quarter."
+  },
+  "36": {
+    "text": "Got it. Oh, Emilia-tan, can I ask you something?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "The Royal Selection",
+        "quote": "It's about the Royal Selection that's supposed to start tomorrow..."
+      },
+      {
+        "i": 1,
+        "subject": "The Appas",
+        "quote": "I'm pretty sure I just bought ten Appas from the fruit guy."
+      }
+    ]
+  },
+  "37": {
+    "text": "I told you, Subaru."
+  },
+  "38": {
+    "text": "I brought you to the capital so you could keep your promises and get the treatment you need."
+  },
+  "39": {
+    "text": "You don't have to worry about me."
+  },
+  "40": {
+    "text": "This is the post for the guards who patrol the capital."
+  },
+  "41": {
+    "text": "I think they also check the identities of people coming and going from the nobles' quarter."
+  },
+  "42": {
+    "text": "Hmm. A police station, or maybe a neighborhood cop box."
+  },
+  "43": {
+    "text": "—Well, this is a rare sight."
+  },
+  "44": {
+    "text": "Huh?"
+  },
+  "45": {
+    "text": "I had not expected to see you here. It has been a while, Lady Emilia."
+  },
+  "46": {
+    "text": "Oh, it really is a coincidence."
+  },
+  "47": {
+    "text": "Do you know him, Emilia-tan?"
+  },
+  "48": {
+    "text": "Yes, I do. It's been a while, Julius. I'm reeeally glad to see you looking well."
+  },
+  "49": {
+    "text": "I'm honored that you remember me."
+  },
+  "50": {
+    "text": "You grow more lovely every time I see you, Lady Emilia."
+  },
+  "51": {
+    "text": "(Did he just kiss Emilia's hand?!)"
+  },
+  "52": {
+    "text": "Thank you, Julius. Sorry to ask out of the blue, but could you put me in touch with someone at the castle?"
+  },
+  "53": {
+    "text": "Does your business concern the young man with you?"
+  },
+  "54": {
+    "text": "Your manner hardly befits your clothes. I would advise better manners when meeting someone."
+  },
+  "55": {
+    "text": "Thanks for the advice. I've got a piece of advice for you, too.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Her outfit",
+        "quote": "I'd skip the curry udon in that outfit. Every little splash'll show."
+      },
+      {
+        "i": 1,
+        "subject": "Her hair",
+        "quote": "Keep growing those bangs and you'll slurp them up with your ramen. I'd trim them."
+      }
+    ]
+  },
+  "56": {
+    "text": "I have no idea what curry udon is, but I'll bear it in mind."
+  },
+  "57": {
+    "text": "Now, let me show you to the communication mirror."
+  },
+  "58": {
+    "text": "A communication mirror?"
+  },
+  "59": {
+    "text": "It's a Metia. You use one of a pair of mirrors to talk to the person looking into the other."
+  },
+  "60": {
+    "text": "Got it. Mirrors are pretty magical. So we'll use it to get in touch with—"
+  },
+  "61": {
+    "text": "Oh, I'm sorry. Could you wait here, Subaru?"
+  },
+  "62": {
+    "text": "...Huh?"
+  },
+  "63": {
+    "text": "I'd like you to come, but I think you'd wind up having a bad time.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I've had enough",
+        "quote": "I've already had plenty of bad experiences, thanks!"
+      },
+      {
+        "i": 1,
+        "subject": "What bad experience?",
+        "quote": "Why would I have a bad time? Are you looking out for me or something?"
+      }
+    ]
+  },
+  "64": {
+    "text": "That bastard acted like it was nothing to slobber all over Emilia-tan's adorable hand!"
+  },
+  "65": {
+    "text": "I'll be back as soon as I can. Please, be good and wait for me."
+  },
+  "66": {
+    "text": "Emilia-tan..."
+  },
+  "67": {
+    "text": "—Left behind, Subaru is feeling sorry for himself when a strange girl catches his eye..."
+  },
+  "68": {
+    "text": "—Capital Commercial District — Day"
+  },
+  "69": {
+    "text": "Sigh..."
+  },
+  "70": {
+    "text": "...I'm so lame."
+  },
+  "71": {
+    "text": "—You little bitch!"
+  },
+  "72": {
+    "text": "...Huh?"
+  },
+  "73": {
+    "text": "—Subaru looks up and happens to see what unfolds."
+  },
+  "74": {
+    "text": "A girl in a red dress is being dragged into an alley by a gang of filthy men."
+  },
+  "75": {
+    "text": "Shut your mouth and get over here!"
+  },
+  "76": {
+    "text": "Bold move in front of a guard post. Then again, it might be the last place they'd look."
+  },
+  "77": {
+    "text": "You think this is a joke, bitch?!"
+  },
+  "78": {
+    "text": "Want me to rearrange that pretty face of yours, huh?!"
+  },
+  "79": {
+    "text": "Do stop making such a racket, you common fools."
+  },
+  "80": {
+    "text": "No refinement, even when you're trying to start a quarrel."
+  },
+  "81": {
+    "text": "What'd you say?!"
+  },
+  "82": {
+    "text": "(This could get ugly any second. How do I get her out of here in one piece?)",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Play her boyfriend",
+        "quote": "Sorry I kept you waiting, honey!"
+      },
+      {
+        "i": 1,
+        "subject": "Play her servant",
+        "quote": "My lady! There you are!"
+      }
+    ]
+  },
+  "83": {
+    "text": "Sounds like there's been a misunderstanding. How about you let her go, as a favor to me?"
+  },
+  "84": {
+    "text": "Come on, honey. Our whirlwind romance awaits!"
+  },
+  "85": {
+    "text": "Do not presume to lay hands on me."
+  },
+  "86": {
+    "text": "Cliffhanger?!"
+  },
+  "87": {
+    "text": "Whenever I go out, it's always the same. Common fools drooling at my heels."
+  },
+  "88": {
+    "text": "Read the room! That's the classic way to save a girl from a gang of thugs!"
+  },
+  "89": {
+    "text": "As for you gentlemen, how about we all calm down and— Wait, what?!"
+  },
+  "90": {
+    "text": "Yeah?"
+  },
+  "91": {
+    "text": "You guys again?! Are you seriously the only thugs in this entire city?"
+  },
+  "92": {
+    "text": "This guy... In the alley off the market street..."
+  },
+  "93": {
+    "text": "It's that lunatic kid from before!"
+  },
+  "94": {
+    "text": "So you remember me. Then how about you do me a favor and let us go?"
+  },
+  "95": {
+    "text": "Are you stupid?"
+  },
+  "96": {
+    "text": "It just went from three on one to three on two."
+  },
+  "97": {
+    "text": "A correction."
+  },
+  "98": {
+    "text": "It's three against one against one."
+  },
+  "99": {
+    "text": "Would you be quiet for a second, please?!"
+  },
+  "100": {
+    "text": "...You leave me no choice. I didn't want to do this.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Name-drop Reinhard",
+        "quote": "I'm warning you... I know Reinhard, you punks!"
+      },
+      {
+        "i": 1,
+        "subject": "Use magic",
+        "quote": "(Shamak. Yin magic, and the only spell I know.)"
+      }
+    ]
+  },
+  "101": {
+    "text": "If I call for him, he'll be here in a flash!"
+  },
+  "102": {
+    "text": "—What?!"
+  },
+  "103": {
+    "text": "Secret technique: the fox borrows the tiger's might!"
+  },
+  "104": {
+    "text": "What's it gonna be? I can still end this with a word, easy as that."
+  },
+  "105": {
+    "text": "What do we do? He said Reinhard."
+  },
+  "106": {
+    "text": "H-He's bluffing! Of course he is!"
+  },
+  "107": {
+    "text": "Yeah, but what if he's telling the truth...?"
+  },
+  "108": {
+    "text": "(Well? What'll it be...?)"
+  },
+  "109": {
+    "text": "(If they don't back down, I'm in real trouble...)"
+  },
+  "110": {
+    "text": "(I could use Shamak to blind them and beat the hell out of them.)"
+  },
+  "111": {
+    "text": "(But they said I pushed my Gate too hard. I'm supposed to be in bad shape.)"
+  },
+  "112": {
+    "text": "(That's the whole reason I came to the capital for treatment.)"
+  },
+  "113": {
+    "text": "(Should I really be using magic here?!)"
+  },
+  "114": {
+    "text": "...Hm?"
+  },
+  "115": {
+    "text": "Haven't seen you in a while, boy. What are you up to now?"
+  },
+  "116": {
+    "text": "Old Man Rom!!"
+  },
+  "117": {
+    "text": "Damn it! We'll get you for this!"
+  },
+  "118": {
+    "text": "Whew. You saved us, Old Man Rom."
+  },
+  "119": {
+    "text": "It might've turned pretty ugly if it was just me and her."
+  },
+  "120": {
+    "text": "I imagine it would have. Still—"
+  },
+  "121": {
+    "text": "—Don't get the wrong idea, the lot of you."
+  },
+  "122": {
+    "text": "I would have managed perfectly well without you."
+  },
+  "123": {
+    "text": "What's that supposed to mean?"
+  },
+  "124": {
+    "text": "\"Oh, I never needed any help. I would've been just fine because I'm sooo powerful!\" Something like that?"
+  },
+  "125": {
+    "text": "No."
+  },
+  "126": {
+    "text": "This world is arranged to suit my convenience. Nothing can happen to my detriment."
+  },
+  "127": {
+    "text": "...I-I see."
+  },
+  "128": {
+    "text": "My mistake for stepping in. Sorry I got in the way."
+  },
+  "129": {
+    "text": "By the way, boy, do you know where Felt went?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Answer seriously",
+        "quote": "Haven't you heard? Word is Reinhard took her with him."
+      },
+      {
+        "i": 1,
+        "subject": "Mess with him",
+        "quote": "Oh, someone's curious! You like gossip, Old Man Rom? Old folks love their daytime talk shows."
+      }
+    ]
+  },
+  "130": {
+    "text": "Reinhard..."
+  },
+  "131": {
+    "text": "...House Astrea, of all people."
+  },
+  "132": {
+    "text": "Is something wrong?"
+  },
+  "133": {
+    "text": "No, just thinking out loud."
+  },
+  "134": {
+    "text": "Anyway, I heard what I needed to hear. I've got things to do now, so I'll be on my way."
+  },
+  "135": {
+    "text": "Watch yourself, boy. Whatever trouble you get into next time, I won't bail you out."
+  },
+  "136": {
+    "text": "O-Okay...? If it's serious, want a hand?"
+  },
+  "137": {
+    "text": "No, this is my problem. I appreciate the offer, though."
+  },
+  "138": {
+    "text": "He's gone... Why'd he look so serious at the end?"
+  },
+  "139": {
+    "text": "If Old Man Rom hasn't seen Felt again either, that's a little worrying."
+  },
+  "140": {
+    "text": "How long do you intend to ignore me, commoner? Such an insolent attitude."
+  },
+  "141": {
+    "text": "Speaking of trouble, I sure blundered my way into a big pile of it..."
+  },
+  "142": {
+    "text": "You don't want me to ignore you? I don't even know what I'm supposed to do with you."
+  },
+  "143": {
+    "text": "If I'd known this was going to happen, I'd have stuck with Emilia-tan."
+  },
+  "144": {
+    "text": "—Subaru! I finally found you!"
+  },
+  "145": {
+    "text": "—?! That voice! The angel I was just thinking about! My Emilia-ta..."
+  },
+  "146": {
+    "text": "Ah, there he is. This the guy, miss?"
+  },
+  "147": {
+    "text": "Pbbbffft?! Who are you?!"
+  },
+  "148": {
+    "text": "Yes, that's him! Thank you for finding him."
+  },
+  "149": {
+    "text": "Nah, don't mention it. Getting to walk with a pretty girl was a perk in itself."
+  },
+  "150": {
+    "text": "Hold it, hold it, hold it!"
+  },
+  "151": {
+    "text": "Who the hell are you?! Don't hit on Emilia-tan while I'm away!"
+  },
+  "152": {
+    "text": "...Hit on her? Huh."
+  },
+  "153": {
+    "text": "That's your opening line, bro? Your friend's got a few screws loose, miss."
+  },
+  "154": {
+    "text": "The kid's more worried I stole his girl than happy to see her. It makes for a fun show, at least."
+  },
+  "155": {
+    "text": "Ain't there something you ought to say to me first?"
+  },
+  "156": {
+    "text": "Oh, right. If I'm going to say anything, it should be...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "His clothes",
+        "quote": "Whoa, where'd you get that fashion sense?!"
+      },
+      {
+        "i": 1,
+        "subject": "Emilia's safety",
+        "quote": "Emilia-tan, I'm here, so you're safe now! You're in shaky but willing hands!"
+      }
+    ]
+  },
+  "157": {
+    "text": "—My fashion sense, huh? Man, you got no manners."
+  },
+  "158": {
+    "text": "I'm a good-natured old guy, so I'll let it slide. Some people would take your head off for that."
+  },
+  "159": {
+    "text": "Don't worry, Subaru."
+  },
+  "160": {
+    "text": "His outfit surprised me, too."
+  },
+  "161": {
+    "text": "Well, I didn't expect you to offer to help me find my missing person. That came out of nowhere for me, too."
+  },
+  "162": {
+    "text": "You're too trusting, Emilia-tan! A guy dressed like that probably looks for lost children to kidnap them!"
+  },
+  "163": {
+    "text": "Who knows if he was even looking for a person? The whole story sounds like an excuse—"
+  },
+  "164": {
+    "text": "Hm."
+  },
+  "165": {
+    "text": "How thoughtful of you to wait along my route. Such admirable devotion, Al."
+  },
+  "166": {
+    "text": "Give me a break, Princess. You took years off my life."
+  },
+  "167": {
+    "text": "Wait, you're the one who got lost?!"
+  },
+  "168": {
+    "text": "(Is there something going on here...?)"
+  },
+  "169": {
+    "text": "Ah, right, then! Looks like we both found our missing person. Shall we go?"
+  },
+  "170": {
+    "text": "Wait. I've been wondering for some time. What is that in your hand?"
+  },
+  "171": {
+    "text": "I thought I might finally get a thank-you. Nope, still all about her..."
+  },
+  "172": {
+    "text": "Answer me."
+  },
+  "173": {
+    "text": "Yeah, yeah. It's an appa, obviously. There's nothing rare about it."
+  },
+  "174": {
+    "text": "Ha! Don't make me laugh. An appa is a white fruit."
+  },
+  "175": {
+    "text": "Yeah, once you peel it... Wait, have you seriously never seen an unpeeled appa?!"
+  },
+  "176": {
+    "text": "...All right, okay. Here, you can have one."
+  },
+  "177": {
+    "text": "And don't go wandering off with strange men again, okay?"
+  },
+  "178": {
+    "text": "Hey, thanks for looking out for the princess. And thanks to you too, miss."
+  },
+  "179": {
+    "text": "Much obliged, bro."
+  },
+  "180": {
+    "text": "Something strikes Subaru as odd about those parting words from the man in the helmet..."
+  },
+  "181": {
+    "text": "...Subaru, let's go."
+  },
+  "182": {
+    "text": "Y-Yeah..."
+  },
+  "183": {
+    "text": "He thinks no more about it."
+  },
+  "184": {
+    "text": "Man, it's been one thing after another today."
+  },
+  "185": {
+    "text": "Subaru..."
+  },
+  "186": {
+    "text": "Hmm?"
+  },
+  "187": {
+    "text": "Subaru, about that girl earlier—"
+  },
+  "188": {
+    "text": "Where did you meet her? How...?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Tease Emilia",
+        "quote": "What's this, Emilia-tan? Jealous?"
+      },
+      {
+        "i": 1,
+        "subject": "Just answer",
+        "quote": "I happened to see some shady thugs giving her trouble, that's all."
+      }
+    ]
+  },
+  "189": {
+    "text": "Hang on, are we getting a little jealous here?"
+  },
+  "190": {
+    "text": "—Subaru."
+  },
+  "191": {
+    "text": "Please don't make a joke of this."
+  },
+  "192": {
+    "text": "H-Huh? What's with the serious face, Emilia-tan?"
+  },
+  "193": {
+    "text": "No, it's fine if you don't know. Forget it."
+  },
+  "194": {
+    "text": "You know I can't just walk past something like that."
+  },
+  "195": {
+    "text": "I... see."
+  },
+  "196": {
+    "text": "But there's nothing to worry about. I'm devoted to you alone, Emilia-tan."
+  },
+  "197": {
+    "text": "You didn't know her before today, did you?"
+  },
+  "198": {
+    "text": "...Huh? Wasn't that what I just said?"
+  },
+  "199": {
+    "text": "I see. All right, then."
+  },
+  "200": {
+    "text": "Try a bite, Princess."
+  },
+  "201": {
+    "text": "Very well."
+  },
+  "202": {
+    "text": "Crunch. Crunch."
+  },
+  "203": {
+    "text": "...Oh?"
+  },
+  "204": {
+    "text": "It is an appa after all."
+  },
+  "205": {
+    "text": "See?"
+  },
+  "206": {
+    "text": "—The royal candidates will gather at the castle tomorrow. Emilia makes Subaru promise to stay out of trouble..."
+  },
+  "207": {
+    "text": "—Capital Guesthouse — Night"
+  },
+  "208": {
+    "text": "What?! I have to stay here tomorrow?!"
+  },
+  "209": {
+    "text": "Of course. We agreed you came to the capital for treatment and to thank the people who helped you."
+  },
+  "210": {
+    "text": "But we never got hold of Reinhard, did we?"
+  },
+  "211": {
+    "text": "So if I go to the castle tomorrow, I might be able to see him—"
+  },
+  "212": {
+    "text": "I'll make sure to ask him about that girl. About Felt."
+  },
+  "213": {
+    "text": "No, but I want to ask him myself—"
+  },
+  "214": {
+    "text": "That's exactly why I can't take you with me."
+  },
+  "215": {
+    "text": "If I take you, I know you'll push yourself too hard again."
+  },
+  "216": {
+    "text": "I don't want to put you through that. Do you understand?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "You don't get it",
+        "quote": "You're the one who doesn't get it, Emilia-tan."
+      },
+      {
+        "i": 1,
+        "subject": "I understand",
+        "quote": "...I get it."
+      }
+    ]
+  },
+  "217": {
+    "text": "If pushing myself means I can help you, Emilia-tan, that's fine. I want to do it."
+  },
+  "218": {
+    "text": "Absolutely not."
+  },
+  "219": {
+    "text": "Until you've recovered, no magic and no overexerting yourself."
+  },
+  "220": {
+    "text": "Promise me, Subaru."
+  },
+  "221": {
+    "text": "...Okay."
+  },
+  "222": {
+    "text": "I promise. No magic. It's not like I know much magic anyway."
+  },
+  "223": {
+    "text": "So, come on. Let me go with—"
+  },
+  "224": {
+    "text": "People with no official business aren't allowed in."
+  },
+  "225": {
+    "text": "So please. Stay here and wait with Rem. All right?"
+  },
+  "226": {
+    "text": "But..."
+  },
+  "227": {
+    "text": "...Please, Subaru."
+  },
+  "228": {
+    "text": "Let me trust you on this..."
+  },
+  "229": {
+    "text": "O-Okay..."
+  },
+  "230": {
+    "text": "—The next morning."
+  },
+  "231": {
+    "text": "Well, are you all ready? It's time to leave, Lady Emilia."
+  },
+  "232": {
+    "text": "Yes... I'll see you later, Subaru, Rem."
+  },
+  "233": {
+    "text": "The dragon carriage carries the two of them toward the castle."
+  },
+  "234": {
+    "text": "—Capital Guesthouse — Day"
+  },
+  "235": {
+    "text": "...There goes Emilia."
+  },
+  "236": {
+    "text": "(I made that promise yesterday, but...)"
+  },
+  "237": {
+    "text": "(Is it really okay for me to stay here...?)",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Protect Emilia",
+        "quote": "There have to be people in the capital who have it in for Emilia."
+      },
+      {
+        "i": 1,
+        "subject": "Keep the promise",
+        "quote": "(I'm worried sick, but I made a promise. I can't let Emilia down.)"
+      }
+    ]
+  },
+  "238": {
+    "text": "(That's why I've gotta be by her side.)"
+  },
+  "239": {
+    "text": "What's the matter, Subaru?"
+  },
+  "240": {
+    "text": "...I'm going to help Emilia."
+  },
+  "241": {
+    "text": "Pardon?"
+  },
+  "242": {
+    "text": "And to do that, I've got to—"
+  },
+  "243": {
+    "text": "—? Wh-What is it, Subaru?"
+  },
+  "244": {
+    "text": "I-I don't know what to do when you look at me with such dashing eyes..."
+  },
+  "245": {
+    "text": "...Sigh."
+  },
+  "246": {
+    "text": "Are you that worried about Lady Emilia? She's at the castle. I'm sure it's well guarded."
+  },
+  "247": {
+    "text": "It's not about the guards."
+  },
+  "248": {
+    "text": "I hate being shut out when something this important is happening to Emilia."
+  },
+  "249": {
+    "text": "Subaru..."
+  },
+  "250": {
+    "text": "I'm only useful when something goes wrong."
+  },
+  "251": {
+    "text": "That's why I want to be beside Emilia when it matters."
+  },
+  "252": {
+    "text": "...Goodness."
+  },
+  "253": {
+    "text": "You're impossible sometimes, Subaru."
+  },
+  "254": {
+    "text": "Rem..."
+  },
+  "255": {
+    "text": "—I have just had a sudden inspiration. I'm going to develop a new recipe that uses appas."
+  },
+  "256": {
+    "text": "It will take all my concentration. I probably wouldn't notice if someone slipped out of the room."
+  },
+  "257": {
+    "text": "...Thank you, Rem!"
+  },
+  "258": {
+    "text": "I beg your pardon? I haven't the slightest idea what you're thanking me for."
+  },
+  "259": {
+    "text": "(I can't just break my promise, can I...?)"
+  },
+  "260": {
+    "text": "(I'll be good and stay here.)"
+  },
+  "261": {
+    "text": "—Subaru decides to keep his promise to Emilia and stay at the guesthouse..."
+  },
+  "262": {
+    "text": "—Capital Guesthouse — Morning"
+  },
+  "263": {
+    "text": "—One hour later"
+  },
+  "264": {
+    "text": "Ngh, nghhh, grrrr...!"
+  },
+  "265": {
+    "text": "Argh! I'm worried, worried, worried!"
+  },
+  "266": {
+    "text": "I'm worried about Emilia-tan!!"
+  },
+  "267": {
+    "text": "Please calm down, Subaru."
+  },
+  "268": {
+    "text": "Easy for you to say, Rem...!"
+  },
+  "269": {
+    "text": "I can't help it. What if they're picking on Emilia-tan at the castle right now?"
+  },
+  "270": {
+    "text": "Master Roswaal is with her. She will be all right."
+  },
+  "271": {
+    "text": "Can we trust Ros to handle this? In that clown makeup, won't they turn him away at the gate?"
+  },
+  "272": {
+    "text": "You're overthinking it. He's been received at the castle a number of times."
+  },
+  "273": {
+    "text": "But... But what if..."
+  },
+  "274": {
+    "text": "I understand you're worried. But Master Roswaal is the Margrave of the West, a pillar of the kingdom."
+  },
+  "275": {
+    "text": "Who would dare mistreat Lady Emilia with Master Roswaal's backing?"
+  },
+  "276": {
+    "text": "Well, that's—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Other candidates",
+        "quote": "The other candidates, for one."
+      },
+      {
+        "i": 1,
+        "subject": "The nobles",
+        "quote": "Big-shot nobles. The nasty old ones."
+      }
+    ]
+  },
+  "277": {
+    "text": "You worry too much. The other candidates are all young women."
+  },
+  "278": {
+    "text": "They might have made friends by now."
+  },
+  "279": {
+    "text": "Emilia-tan making friends...? Rem, do you seriously believe that?"
+  },
+  "280": {
+    "text": "I'll tell Lady Emilia you said that."
+  },
+  "281": {
+    "text": "Could you stop sounding like Ram?!"
+  },
+  "282": {
+    "text": "In any case, I do think you're overthinking this, Subaru."
+  },
+  "283": {
+    "text": "No, no. You can't underestimate how nasty girls can be to each other."
+  },
+  "284": {
+    "text": "\"Oh! There's a thumbtack in my pointe shoes!\" \"Oh, dear. My apologies, but...\""
+  },
+  "285": {
+    "text": "\"A girl as gorgeous as you has no business wearing pointe shoes like those. Know your place!\""
+  },
+  "286": {
+    "text": "—She might be putting up with that kind of bullying right now!"
+  },
+  "287": {
+    "text": "Pointe... shoes?"
+  },
+  "288": {
+    "text": "Um... As I was saying..."
+  },
+  "289": {
+    "text": "Elderly people, Subaru?"
+  },
+  "290": {
+    "text": "Yeah! Just picture this..."
+  },
+  "291": {
+    "text": "\"My miso soup's too salty! Eek, she's trying to kill me! What a terrifyingly pretty girl!\""
+  },
+  "292": {
+    "text": "Oh, you were imagining a woman."
+  },
+  "293": {
+    "text": "I don't know what miso soup is, but I do think you might be overthinking it, Subaru..."
+  },
+  "294": {
+    "text": "Seriously? You don't recognize the evil old hag routine when you hear it?!"
+  },
+  "295": {
+    "text": "From fairy tales to retirement homes, it's one of the eternal themes of the human condition!"
+  },
+  "296": {
+    "text": "Um... As I was saying..."
+  },
+  "297": {
+    "text": "Please calm down, Subaru. You aren't thinking of doing what I think you are, are you?"
+  },
+  "298": {
+    "text": "You wouldn't go check on her just because you're worried, would you?"
+  },
+  "299": {
+    "text": "Gulp!!"
+  },
+  "300": {
+    "text": "Gulp...?"
+  },
+  "301": {
+    "text": "No, no, no, no! Of course not! W-Where'd you get that idea, Rem?"
+  },
+  "302": {
+    "text": "I promised Emilia-tan I'd be good and stay here!"
+  },
+  "303": {
+    "text": "I am absolutely not thinking about sneaking out to check on her. No, ma'am."
+  },
+  "304": {
+    "text": "D-Don't give me that look. I do understand."
+  },
+  "305": {
+    "text": "If I went to see her, I'd probably..."
+  },
+  "306": {
+    "text": "I know I'd do something stupid and make things worse for Emilia-tan."
+  },
+  "307": {
+    "text": "No, you wouldn't. If you went to the castle, I'm sure you'd do something Lugunica would never forget!"
+  },
+  "308": {
+    "text": "Thanks, but there's a difference between \"never seen before\" and \"never heard anything so outrageous\"!"
+  },
+  "309": {
+    "text": "If I got ahead of myself and went to the castle, who knows what I might pull?"
+  },
+  "310": {
+    "text": "I have a natural talent for getting my nose where it doesn't belong!"
+  },
+  "311": {
+    "text": "I don't believe that! And whatever you might do, I would find a way to put it to good use!"
+  },
+  "312": {
+    "text": "Not thrilled you took it for granted I'd mess up, but thanks!!"
+  },
+  "313": {
+    "text": "Anyway, I'm being good and staying here! I have a promise to Emilia-tan to keep."
+  },
+  "314": {
+    "text": "Please just leave me to it. I won't go anywhere."
+  },
+  "315": {
+    "text": "I-I mean it, leave me alone!"
+  },
+  "316": {
+    "text": "I couldn't possibly leave you alone, Subaru. That's a cruel thing to ask of me."
+  },
+  "317": {
+    "text": "I wasn't trying to be cruel! Damn it, that look is tearing me apart, Rem!"
+  },
+  "318": {
+    "text": "Ngh, nghhh, grrrr...!"
+  },
+  "319": {
+    "text": "—Roll, roll, roll..."
+  },
+  "320": {
+    "text": "Waiting is agony... Sheer agony...!"
+  },
+  "321": {
+    "text": "Calm down, Subaru. Rolling on the floor will get your clothes dirty. That's the tenth time I've told you."
+  },
+  "322": {
+    "text": "But, come on..."
+  },
+  "323": {
+    "text": "...Honestly, Subaru, you really are impossible."
+  },
+  "324": {
+    "text": "Ahem."
+  },
+  "325": {
+    "text": "I have just had a sudden inspiration. I'm going to develop a new recipe that uses appas."
+  },
+  "326": {
+    "text": "Rem...? Where'd that come from...?"
+  },
+  "327": {
+    "text": "It will take all my concentration. I probably wouldn't notice if someone slipped out of the room."
+  },
+  "328": {
+    "text": "What you're saying is..."
+  },
+  "329": {
+    "text": "Yes. You know what you need to do, Subaru.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Stay behind",
+        "quote": "You mean I should stay here, right?! But wait, Rem! Don't go!"
+      },
+      {
+        "i": 1,
+        "subject": "Now's my chance",
+        "quote": "So now's my chance... Thanks, Rem!"
+      }
+    ]
+  },
+  "330": {
+    "text": "If you leave me alone right now, there's no telling what I'll do!"
+  },
+  "331": {
+    "text": "Don't give up on me and leave me here alone!!"
+  },
+  "332": {
+    "text": "Oh, I would never give up on you, Subaru."
+  },
+  "333": {
+    "text": "Huh? What did you mean, then...?"
+  },
+  "334": {
+    "text": "Well, um..."
+  },
+  "335": {
+    "text": "Anyway! You've got to try harder to stop me!"
+  },
+  "336": {
+    "text": "If I sneak out of this room, I know what I'll do."
+  },
+  "337": {
+    "text": "Some stuffy noble or official will say something awful to Emilia, I'll get mad, and I'll mouth off."
+  },
+  "338": {
+    "text": "Then I'll get so caught up in the argument I'll blurt out something like, \"I'm Lady Emilia's knight!\""
+  },
+  "339": {
+    "text": "And that obnoxious knight from yesterday will get mad and beat me to a pulp."
+  },
+  "340": {
+    "text": "Then Emilia will be mad at me too, and things between us will never be the same again!"
+  },
+  "341": {
+    "text": "—That's exactly how this could end up going!!"
+  },
+  "342": {
+    "text": "It won't! That's far too much to imagine."
+  },
+  "343": {
+    "text": "Besides, even if that did happen, I'd be right there with you, Subaru."
+  },
+  "344": {
+    "text": "I think you ought to have a little more faith in yourself."
+  },
+  "345": {
+    "text": "I can't!!"
+  },
+  "346": {
+    "text": "Who'd trust a guy like me? I'm the last guy in the whole world I'd trust!"
+  },
+  "347": {
+    "text": "You're the man I trust more than anyone, Subaru."
+  },
+  "348": {
+    "text": "You're the exception to every rule! Anyway, this is about me trusting myself!"
+  },
+  "349": {
+    "text": "Whatever. Self-control! I've gotta have self-control!"
+  },
+  "350": {
+    "text": "Natsuki Subaru, man among men, shall grit his teeth and endure!"
+  },
+  "351": {
+    "text": "And that means the only thing I can do right now is...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Be patient!",
+        "quote": "I just have to be patient!"
+      },
+      {
+        "i": 1,
+        "subject": "Cheer her on!",
+        "quote": "I'll cheer for Emilia-tan!"
+      }
+    ]
+  },
+  "352": {
+    "text": "Praise me for being so patient! Tell me I'm doing a good job of staying here!"
+  },
+  "353": {
+    "text": "Yes, Subaru. You're being very good and staying right here."
+  },
+  "354": {
+    "text": "Now say it like you're talking to a cute little kid!"
+  },
+  "355": {
+    "text": "Who's a good boy for staying here, Subaru? You are, you are!"
+  },
+  "356": {
+    "text": "—Great. That'll get me through another fifteen minutes!"
+  },
+  "357": {
+    "text": "Subaru... You're so cute."
+  },
+  "358": {
+    "text": "And so the time goes by..."
+  },
+  "359": {
+    "text": "Okay, first, let's send some cheers to Emilia-tan at the castle."
+  },
+  "360": {
+    "text": "Ready? Go, go, E-MI-LI-A!"
+  },
+  "361": {
+    "text": "Come on, Rem, join in!"
+  },
+  "362": {
+    "text": "I'd rather not. We'll bother the neighbors."
+  },
+  "363": {
+    "text": "And so the time goes by..."
+  },
+  "364": {
+    "text": "Emilia and Roswaal returned two hours later."
+  },
+  "365": {
+    "text": "Yes, your Rem is always the best and most considerate maid, Subaru. After Sister, of course."
+  },
+  "366": {
+    "text": "But... are you sure?"
+  },
+  "367": {
+    "text": "I couldn't say. I'm merely working on a new recipe."
+  },
+  "368": {
+    "text": "Right, of course you are."
+  },
+  "369": {
+    "text": "But let me think about it for a second. It's a big decision."
+  },
+  "370": {
+    "text": "I did make a promise to Emilia..."
+  },
+  "371": {
+    "text": "Thirty minutes later..."
+  },
+  "372": {
+    "text": "...Okay, I've decided! I'm going to see her!"
+  },
+  "373": {
+    "text": "—Those thirty minutes of indecision would change Subaru's fate."
+  },
+  "374": {
+    "text": "He would never realize it."
+  },
+  "375": {
+    "text": "—Subaru decides to wait. In the end, he can't help sneaking out of the guesthouse for the castle..."
+  },
+  "376": {
+    "text": "—Capital Main Street — Day"
+  },
+  "377": {
+    "text": "I've gotta thank Rem for this later."
+  },
+  "378": {
+    "text": "The question is how I get into the castle. This sounds like a job for..."
+  },
+  "379": {
+    "text": "Hitchhiking!"
+  },
+  "380": {
+    "text": "Heeey! You in the wagon! Can I get a ride?"
+  },
+  "381": {
+    "text": "...Of course, none of the dragon carriages stopped."
+  },
+  "382": {
+    "text": "...Yeah, figures."
+  },
+  "383": {
+    "text": "Did you see that gaudy dragon carriage a moment ago? So tasteless."
+  },
+  "384": {
+    "text": "Oh, that was the carriage from that one household. You know the one."
+  },
+  "385": {
+    "text": "—Huh? A gaudy carriage just went by? I kinda wish I'd seen it."
+  },
+  "386": {
+    "text": "Well, never mind that. I've got to figure out how to get in the castle!"
+  },
+  "387": {
+    "text": "If Subaru had left the guesthouse thirty minutes earlier, he would have seen that gaudy dragon carriage..."
+  },
+  "388": {
+    "text": "He'd have had an easy way into the castle. But he had no way of knowing."
+  },
+  "389": {
+    "text": "Let's have a look at the castle first. I'll figure out what to do when I get there."
+  },
+  "390": {
+    "text": "—Royal Castle, Front Gate — Day"
+  },
+  "391": {
+    "text": "Whew, that took a while. I didn't expect a checkpoint between the lower town and the castle."
+  },
+  "392": {
+    "text": "I guess without one, crooks would be coming up here all day. I can't exactly talk, though..."
+  },
+  "393": {
+    "text": "—All that effort blending in with the porters, and now there's a gate."
+  },
+  "394": {
+    "text": "They've got guards all over it, too. They aren't just going to let me in."
+  },
+  "395": {
+    "text": "I can't turn around after one look at the gate. If the front entrance won't work, what's left?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Find a weak spot",
+        "quote": "Somewhere the guards aren't watching too closely."
+      },
+      {
+        "i": 1,
+        "subject": "Look for another way",
+        "quote": "Maybe there's a back way in. Yeah, right..."
+      }
+    ]
+  },
+  "396": {
+    "text": "The front gate's guarded. But what if I hid in a dragon carriage headed to the delivery entrance?"
+  },
+  "397": {
+    "text": "No guarantee they won't check the cargo, but I might as well look for the way in."
+  },
+  "398": {
+    "text": "Subaru follows the castle wall until he comes to a quiet spot around the back..."
+  },
+  "399": {
+    "text": "Is that... Old Man Rom?"
+  },
+  "400": {
+    "text": "What's he doing here?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Watch for now",
+        "quote": "They haven't noticed me. I'll wait and see what they're doing."
+      },
+      {
+        "i": 1,
+        "subject": "Say hello",
+        "quote": "We've met, and I owe them a thank-you for yesterday. I'll go say something."
+      }
+    ]
+  },
+  "401": {
+    "text": "Hmm..."
+  },
+  "402": {
+    "text": "Huh? He keeps looking up at the castle..."
+  },
+  "403": {
+    "text": "Come to think of it, I did tell him Reinhard took Felt away."
+  },
+  "404": {
+    "text": "So that's why he's watching the castle. Reinhard's a knight. He could be inside, but..."
+  },
+  "405": {
+    "text": "Hey, Old Man Rom! What are you—"
+  },
+  "406": {
+    "text": "Just as Subaru opens his mouth—"
+  },
+  "407": {
+    "text": "—! Who's there?!"
+  },
+  "408": {
+    "text": "Whoa?!"
+  },
+  "409": {
+    "text": "Subaru yelps in surprise. Old Man Rom's fierce stare is suddenly right in front of him."
+  },
+  "410": {
+    "text": "Faster than a man his size should be able to move, Rom lunges and closes a huge hand around Subaru's throat."
+  },
+  "411": {
+    "text": "...Ah, it's you."
+  },
+  "412": {
+    "text": "C-Come on, don't scare me like that... I nearly pissed myself."
+  },
+  "413": {
+    "text": "That's what happens when you speak up without warning."
+  },
+  "414": {
+    "text": "Still a bit much! It's not as if I snuck up without a sound. Not that I can do that."
+  },
+  "415": {
+    "text": "Hm... I guess you're right."
+  },
+  "416": {
+    "text": "So? What are you doing here, Old Man Rom?"
+  },
+  "417": {
+    "text": "You seemed pretty interested in the castle."
+  },
+  "418": {
+    "text": "If even you spotted me staring, I must be getting rusty."
+  },
+  "419": {
+    "text": "...So what's the deal with the castle? Have you got business inside?"
+  },
+  "420": {
+    "text": "Aye. I'm in a bit of trouble."
+  },
+  "421": {
+    "text": "...Felt's inside."
+  },
+  "422": {
+    "text": "Huh? Felt is? What's she doing in there?"
+  },
+  "423": {
+    "text": "Do you know what's happening in the castle right now?"
+  },
+  "424": {
+    "text": "Sort of. A ceremony or meeting for the Royal Selection, right? But what's that got to do with..."
+  },
+  "425": {
+    "text": "Felt's involved."
+  },
+  "426": {
+    "text": "Seriously?! How in the world—"
+  },
+  "427": {
+    "text": "There's no time to explain. I have to get Felt back, and the sooner the better."
+  },
+  "428": {
+    "text": "They'll be on their guard, but I'll have to find a way."
+  },
+  "429": {
+    "text": "Hey, are you seriously going to sneak in there?!"
+  },
+  "430": {
+    "text": "I'm taking Felt back from House Astrea."
+  },
+  "431": {
+    "text": "Now you know. Go somewhere else, boy.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Stop them",
+        "quote": "No, no. Hold on a second."
+      },
+      {
+        "i": 1,
+        "subject": "Go along",
+        "quote": "After telling me all that, you can't just leave me out of it. I can't let it go now."
+      }
+    ]
+  },
+  "432": {
+    "text": "I know you're worried about Felt! But sneaking into the castle is insane!"
+  },
+  "433": {
+    "text": "Why tackle it now when the difficulty's set to hell mode—"
+  },
+  "434": {
+    "text": "I'm already late. It has to be now. Every moment counts. I haven't time to stand and argue."
+  },
+  "435": {
+    "text": "If I miss this chance, things will get even worse—"
+  },
+  "436": {
+    "text": "You there! What are you doing?!"
+  },
+  "437": {
+    "text": "Ngh...! They've spotted us! Only one thing for it now..."
+  },
+  "438": {
+    "text": "\"Only one thing\"? What, are you gonna grab the guard the way you grabbed me?"
+  },
+  "439": {
+    "text": "Don't! If you take one down, more will just keep coming!"
+  },
+  "440": {
+    "text": "Making a scene here will only make it harder to get Felt back!"
+  },
+  "441": {
+    "text": "You look like trouble! Oi, everyone! Over here!"
+  },
+  "442": {
+    "text": "Damn, more guards...! They're swarming us."
+  },
+  "443": {
+    "text": "No choice. Run!"
+  },
+  "444": {
+    "text": "Damn it! After all that, I'm turning straight around!"
+  },
+  "445": {
+    "text": "But if they catch me here, I'll just make trouble for Emilia-tan...!"
+  },
+  "446": {
+    "text": "Stop standing around! Want to get caught?"
+  },
+  "447": {
+    "text": "Of course I don't! Aw, damn it!"
+  },
+  "448": {
+    "text": "We'll split up! Take that narrow passage to the alley!"
+  },
+  "449": {
+    "text": "Y-Yeah...!"
+  },
+  "450": {
+    "text": "Keep your head down if you want to keep your head!"
+  },
+  "451": {
+    "text": "Don't say scary things like that! And don't get caught yourself, Old Man Rom!"
+  },
+  "452": {
+    "text": "Hmph. I've been doing this a lot longer than you, boy."
+  },
+  "453": {
+    "text": "Before the words are out, Rom runs the other way, drawing the guards with him."
+  },
+  "454": {
+    "text": "As the guards turn toward Rom, Subaru rounds a corner and ducks out of sight."
+  },
+  "455": {
+    "text": "Hah... Hah... Doesn't sound like they're coming this way."
+  },
+  "456": {
+    "text": "Whew, damn it! How'd it come to this...?"
+  },
+  "457": {
+    "text": "Old Man Rom really wanted to get into that castle, though. Anyone could see how dangerous it was."
+  },
+  "458": {
+    "text": "Why was he that desperate...?"
+  },
+  "459": {
+    "text": "—There he is! Over here!"
+  },
+  "460": {
+    "text": "Gah! Damn it, I've gotta run!"
+  },
+  "461": {
+    "text": "You mean to come with me? To be honest, you'd only get in my way..."
+  },
+  "462": {
+    "text": "And if they catch you, it's your head."
+  },
+  "463": {
+    "text": "Ugh. So that's really what'll happen."
+  },
+  "464": {
+    "text": "But I've got a reason to go with you, too."
+  },
+  "465": {
+    "text": "However it happened, I'm already mixed up in Felt's business."
+  },
+  "466": {
+    "text": "If I ignore it now and something happens to her, I won't sleep easy again."
+  },
+  "467": {
+    "text": "Mind you, I'd rather keep my head, so we'd better make a proper plan."
+  },
+  "468": {
+    "text": "Maybe so, but I'm in a hurry. I don't have time to stand here arguing with you."
+  },
+  "469": {
+    "text": "—Huh? What's up with him? Why's he watching the castle like that?"
+  },
+  "470": {
+    "text": "I might as well look around the back first."
+  },
+  "471": {
+    "text": "If you're that worried about me, Emilia-tan, I guess there's nothing I can do."
+  },
+  "472": {
+    "text": "I'll behave myself tomorrow."
+  },
+  "473": {
+    "text": "—You're lying, aren't you?"
+  },
+  "474": {
+    "text": "Huh?"
+  },
+  "475": {
+    "text": "You're never that agreeable. You're planning to sneak after me, aren't you?"
+  },
+  "476": {
+    "text": "...You really don't trust me, huh?"
+  },
+  "477": {
+    "text": "You've earned that all on your own."
+  },
+  "478": {
+    "text": "You can trust me. You're in safe hands, brother."
+  },
+  "479": {
+    "text": "...Brother?"
+  },
+  "480": {
+    "text": "(Did that Japanese expression just go right past them?)"
+  },
+  "481": {
+    "text": "You can relax too, Subaru. He's a good person."
+  },
+  "482": {
+    "text": "O-Oh..."
+  },
+  "483": {
+    "text": "See? I'm not a bad guy. I just happened to bump into the young lady here."
+  },
+  "484": {
+    "text": "Sure, I'd like to see what kind of welcome Felt got after Reinhard took her away."
+  },
+  "485": {
+    "text": "Reinhard... The Sword Saint. It had to be him, didn't it?"
+  },
+  "486": {
+    "text": "If you have time to act the fool like that, at least things appear safe enough."
+  },
+  "487": {
+    "text": "I turn my back for one second and off you go, milady."
+  },
+  "488": {
+    "text": "Come on, time to go home."
+  },
+  "489": {
+    "text": "Don't presume to address me so familiarly, commoner."
+  },
+  "490": {
+    "text": "I would never have a fool such as you in my employ."
+  },
+  "491": {
+    "text": "You don't have to play along, but couldn't you at least put it a little nicer?!"
+  },
+  "492": {
+    "text": "Your feelings are no concern of mine."
+  },
+  "493": {
+    "text": "I go where I please and do as I wish."
+  },
+  "494": {
+    "text": "Can you at least wait ten seconds before making me regret helping you?!"
+  },
+  "495": {
+    "text": "That kind of thing doesn't bother me."
+  },
+  "496": {
+    "text": "No, Subaru. It hurts when the people around you don't understand."
+  },
+  "497": {
+    "text": "Emilia-tan..."
+  },
+  "498": {
+    "text": "...Ramen? I don't quite understand."
+  },
+  "499": {
+    "text": "But you were clearly offering some advice. I shall keep it in mind."
+  },
+  "500": {
+    "text": "There's eleven in here for some reason."
+  },
+  "501": {
+    "text": "Maybe he counted wrong. We should go back and return it."
+  },
+  "502": {
+    "text": "No way a merchant would miscount, Emilia-tan. He threw one in for free."
+  },
+  "503": {
+    "text": "That old guy gave me an extra appa for keeping my promise. He's way too generous to be a good merchant."
+  },
+  "504": {
+    "text": "...Yes. Keeping a promise is very important."
+  },
+  "505": {
+    "text": "It sure is!"
+  },
+  "506": {
+    "text": "Hmm? That face looks like it'd scare a hardened criminal... Yeah, I've seen you before."
+  },
+  "507": {
+    "text": "Hardened criminal?! That's rich coming from you!"
+  },
+  "508": {
+    "text": "Subaru, you couldn't blame him for forgetting. How many people do you think he sees every day?"
+  },
+  "509": {
+    "text": "Come on, Emilia-tan. A guy that scary can't be doing much business."
+  },
+  "510": {
+    "text": "Subaru, honestly! Don't be rude!"
+  },
+  "511": {
+    "text": "Ow, ow, Emilia-tan! Don't pull my ear! I'm sorry! My fault!"
+  },
+  "512": {
+    "text": "Oh, I remember that pitiful face. The penniless brat who left without buying a thing. Ungrateful little..."
+  },
+  "513": {
+    "text": "However you remembered, I'm here to pay you back now!"
+  },
+  "514": {
+    "text": "Is that so? I like a man who keeps his word. You're all right, kid."
+  },
+  "515": {
+    "text": "—? Emilia-tan?"
+  },
+  "64820": {
+    "text": "—!"
+  },
+  "27973": {
+    "text": "——."
+  },
+  "29657": {
+    "text": "—Another hour goes by"
+  },
+  "15615": {
+    "text": "Stare..."
+  },
+  "81581": {
+    "text": "——"
+  },
+  "38395": {
+    "text": "—!!"
+  },
+  "10465": {
+    "text": "Nggggh..."
+  },
+  "30330": {
+    "text": "——"
+  },
+  "84980": {
+    "text": "——."
+  },
+  "21841": {
+    "text": "——"
+  },
+  "72555": {
+    "text": "—?"
+  },
+  "37393": {
+    "text": "—?"
+  },
+  "70229": {
+    "text": "——"
+  },
+  "79289": {
+    "text": "—?"
+  },
+  "71451": {
+    "text": "Stare."
+  },
+  "85627": {
+    "text": "Stare..."
+  },
+  "49418": {
+    "text": "Stare..."
+  },
+  "70366": {
+    "text": "Stare..."
+  },
+  "72868": {
+    "text": "Go, Emilia-tan! You can do it! E.M.T.! E.M.T.!"
+  },
+  "65455": {
+    "text": "——"
+  },
+  "29974": {
+    "text": "——"
+  }
+}

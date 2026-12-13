@@ -1,0 +1,653 @@
+{
+  "1": {
+    "text": "—Subaru stays with Crusch to have his Gate treated. He takes sword lessons from Wilhelm, still in turmoil."
+  },
+  "2": {
+    "text": "—This is Subaru's third day under Crusch Karsten's roof."
+  },
+  "3": {
+    "text": "Hah... Hah..."
+  },
+  "4": {
+    "text": "...Shall we call it a day?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "One more!",
+        "quote": "One more!"
+      },
+      {
+        "i": 1,
+        "subject": "That's enough",
+        "quote": "Yeah. Let's call it a day."
+      }
+    ]
+  },
+  "5": {
+    "text": "One more exchange, please!"
+  },
+  "6": {
+    "text": "...Very well."
+  },
+  "7": {
+    "text": "You're far too tense. Your hands, feet, neck, waist. And your face."
+  },
+  "8": {
+    "text": "Gwah!"
+  },
+  "9": {
+    "text": "The royal candidate Crusch is served by Ferris, a renowned practitioner of healing magic."
+  },
+  "10": {
+    "text": "Emilia arranged for Subaru to stay at Crusch's estate while his Gate was treated."
+  },
+  "11": {
+    "text": "Now, however, he's learning the basics of swordsmanship from Wilhelm, one of Crusch's retainers."
+  },
+  "12": {
+    "text": "Everything turned out all right because of me!"
+  },
+  "13": {
+    "text": "If I hadn't been there, it would've been so much worse! It was me! It was all because I was there!"
+  },
+  "14": {
+    "text": "You owe me more than you could ever repay!!"
+  },
+  "15": {
+    "text": "(Emi... lia...)"
+  },
+  "16": {
+    "text": "Master Subaru."
+  },
+  "17": {
+    "text": "...You say that, but you are raising your sword again."
+  },
+  "18": {
+    "text": "...Oops. I didn't even realize I was doing it."
+  },
+  "19": {
+    "text": "Maybe I'm starting to pick up some real fighting spirit, huh?"
+  },
+  "20": {
+    "text": "...One can only hope."
+  },
+  "21": {
+    "text": "Hyaaaa!"
+  },
+  "22": {
+    "text": "Then I'll pay it all back, and we'll put an end to this."
+  },
+  "23": {
+    "text": "Lady Crusch, do you mind that he's doing this day after day?"
+  },
+  "24": {
+    "text": "Grandpa Wil's already busy preparing for that other business."
+  },
+  "25": {
+    "text": "He asked for the instruction in earnest. I won't deny a guest his request."
+  },
+  "26": {
+    "text": "If that's what he wants to do, it's fine, meow."
+  },
+  "27": {
+    "text": "...But it looks to me like he's making excuses."
+  },
+  "28": {
+    "text": "Excuses?"
+  },
+  "29": {
+    "text": "\"I'm okay.\" \"I'm working so hard.\" That sorta thing."
+  },
+  "30": {
+    "text": "...I can hardly blame him."
+  },
+  "31": {
+    "text": "In his place, I would find the grief and anger difficult to bear."
+  },
+  "32": {
+    "text": "I see no shame in showing that one's resolve still holds."
+  },
+  "33": {
+    "text": "If you say so, Lady Crusch. Ferris doesn't quite buy it, meow."
+  },
+  "34": {
+    "text": "Subaru."
+  },
+  "35": {
+    "text": "Rem had stayed behind in the capital to look after Subaru."
+  },
+  "36": {
+    "text": "Sir Reinhard is outside to see you."
+  },
+  "37": {
+    "text": "Reinhard is?"
+  },
+  "38": {
+    "text": "Subaru, I'm sorry."
+  },
+  "39": {
+    "text": "H-Hang on. What do you have to apologize for?"
+  },
+  "40": {
+    "text": "Subaru had thought he was the one who couldn't face Reinhard."
+  },
+  "41": {
+    "text": "You didn't do anything wrong."
+  },
+  "42": {
+    "text": "...But I am a friend to both you and Julius."
+  },
+  "43": {
+    "text": "Two friends fell out, and I couldn't put an end to it. That failure was mine."
+  },
+  "44": {
+    "text": "Two friends, huh? I guess that's how it looks to you..."
+  },
+  "45": {
+    "text": "Anyway, I'm glad you came to see me."
+  },
+  "46": {
+    "text": "If I'd missed you tonight, it might have been quite a while before I could apologize in person."
+  },
+  "47": {
+    "text": "Quite a while...? Are you going somewhere?"
+  },
+  "48": {
+    "text": "I'm taking Lady Felt out of the capital to my family estate."
+  },
+  "49": {
+    "text": "Lady Felt has much to learn. There are new people in her service who need training as well."
+  },
+  "50": {
+    "text": "Think things will work out with Felt?"
+  },
+  "51": {
+    "text": "She's unusual, and she sees things in a new way. Once she has the skills to match, she'll surprise everyone."
+  },
+  "52": {
+    "text": "I intend to do whatever I can to help her get there."
+  },
+  "53": {
+    "text": "...I see. I'm glad to hear it."
+  },
+  "54": {
+    "text": "Hearing him answer without hesitation, Subaru looks away. He can't meet Reinhard's gaze."
+  },
+  "55": {
+    "text": "The red-haired youth shows no distress at hardship and has no qualms about serving his lady."
+  },
+  "56": {
+    "text": "He has no doubts about his chosen duty. Subaru can hardly imagine feeling the same way right now."
+  },
+  "57": {
+    "text": "Do you regret it?"
+  },
+  "58": {
+    "text": "As Subaru averts his eyes, Reinhard furrows his brow in concern."
+  },
+  "59": {
+    "text": "Subaru always has regrets. Life is one choice after another. He can't help wishing things had gone differently."
+  },
+  "60": {
+    "text": "I'm ashamed of what happened, too. As I said, I regret it."
+  },
+  "61": {
+    "text": "The words miss the mark of Subaru's own regrets. Of course they do. Reinhard sees it from where he stands."
+  },
+  "62": {
+    "text": "Subaru thought he had braced himself for whatever Reinhard might say. —Until then."
+  },
+  "63": {
+    "text": "There was no meaning in that duel. It's troubled me ever since that I stood by and watched.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask what he means",
+        "quote": "It doesn't... mean anything?"
+      },
+      {
+        "i": 1,
+        "subject": "Get irritated",
+        "quote": "...I guess not."
+      }
+    ]
+  },
+  "64": {
+    "text": "What came of the two of you fighting? You got hurt, and Julius disgraced himself."
+  },
+  "65": {
+    "text": "You really don't get it, do you, Reinhard?"
+  },
+  "66": {
+    "text": "Reinhard's sky-blue eyes betray no anger or ill will. He means every word."
+  },
+  "67": {
+    "text": "He truly can't see what the duel meant. Two men had clashed in a fight neither could yield."
+  },
+  "68": {
+    "text": "Julius can be hard to read sometimes, but he's an honest and reasonable man."
+  },
+  "69": {
+    "text": "Would you sit down with him and talk it through calmly? Then I'm sure any misunderstanding would soon be—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Refuse",
+        "quote": "Hold on."
+      },
+      {
+        "i": 1,
+        "subject": "Set a condition",
+        "quote": "I have one condition."
+      }
+    ]
+  },
+  "70": {
+    "text": "Reinhard, I know how you feel, and I'm grateful."
+  },
+  "71": {
+    "text": "You're a genuinely good guy."
+  },
+  "72": {
+    "text": "Then— Then..."
+  },
+  "73": {
+    "text": "But I won't take you up on it."
+  },
+  "74": {
+    "text": "Subaru..."
+  },
+  "75": {
+    "text": "I won't let you take away what that duel meant."
+  },
+  "76": {
+    "text": "We're done talking. Go home."
+  },
+  "77": {
+    "text": "Subaru, why? What did you gain from that duel? Didn't it only cost you things?"
+  },
+  "78": {
+    "text": "There's Lady Emilia, too—"
+  },
+  "79": {
+    "text": "Go home, Reinhard. Please."
+  },
+  "80": {
+    "text": "Before your lady gets lonely and starts making a fuss."
+  },
+  "81": {
+    "text": "The Sword Saint has spoken the one name Subaru least wants to hear. Subaru barely bothers to be civil."
+  },
+  "82": {
+    "text": "—Wait, Subaru!"
+  },
+  "83": {
+    "text": "...I said it wasn't any of your business."
+  },
+  "84": {
+    "text": "—Crusch's Estate, Garden — Day"
+  },
+  "85": {
+    "text": "One more! One more round, please!"
+  },
+  "86": {
+    "text": "...Very well."
+  },
+  "87": {
+    "text": "Ugh... Ngh...!!"
+  },
+  "88": {
+    "text": "You're too tense."
+  },
+  "89": {
+    "text": "...Shall we call it a day?"
+  },
+  "90": {
+    "text": "—Crusch's Estate, Garden — Evening"
+  },
+  "91": {
+    "text": "Well done at practice today, Subaru."
+  },
+  "92": {
+    "text": "...Rem. Don't you think I'm pathetic?"
+  },
+  "93": {
+    "text": "I do."
+  },
+  "94": {
+    "text": "...You do?"
+  },
+  "95": {
+    "text": "Then why'd you stay behind with a pathetic guy like me? Because someone told you to?"
+  },
+  "96": {
+    "text": "I can think that and still stay with you."
+  },
+  "97": {
+    "text": "And even without orders, I'm sure I'd have stayed."
+  },
+  "98": {
+    "text": "...Why?"
+  },
+  "99": {
+    "text": "Because I want to."
+  },
+  "100": {
+    "text": "The answer is so plain and direct that Subaru can't think what to say."
+  },
+  "101": {
+    "text": "As he searches for words, he realizes how much lighter he feels."
+  },
+  "102": {
+    "text": "Would you like to go out tomorrow, Subaru?"
+  },
+  "103": {
+    "text": "It's been three days. You haven't gone anywhere since you arrived."
+  },
+  "104": {
+    "text": "Leaning on Rem's endless kindness, Subaru sinks into a comfortable place where he needn't think."
+  },
+  "105": {
+    "text": "Three days have passed since the Royal Selection began, since Subaru and Emilia parted ways."
+  },
+  "106": {
+    "text": "Natsuki Subaru is well on his way to rotting."
+  },
+  "107": {
+    "text": "—Subaru and Rem head into town for a change of scenery. There, he learns a truth he would rather not know."
+  },
+  "108": {
+    "text": "—Capital Commercial District — Day"
+  },
+  "109": {
+    "text": "He knows it's a painful memory, but his thoughts keep returning to that evening."
+  },
+  "110": {
+    "text": "Every time he hears that door shut in his mind, he wonders what he failed to do. He knows he went too far."
+  },
+  "111": {
+    "text": "He'd shouted words that were far from what he'd meant to say."
+  },
+  "112": {
+    "text": "Had he lashed out in the moment, or were those feelings always there inside him?"
+  },
+  "113": {
+    "text": "By now, he can't even tell what he really felt that day."
+  },
+  "114": {
+    "text": "They were walking down the familiar market street."
+  },
+  "115": {
+    "text": "—They finally started the Royal Selection."
+  },
+  "116": {
+    "text": "—Who do you think's going to win?"
+  },
+  "117": {
+    "text": "—Let's see. My money's on..."
+  },
+  "118": {
+    "text": "Everyone in town is talking about the Royal Selection."
+  },
+  "119": {
+    "text": "They are indeed."
+  },
+  "120": {
+    "text": "You two interested in the Royal Selection, too?"
+  },
+  "121": {
+    "text": "Don't sneak up on me with that face..."
+  },
+  "122": {
+    "text": "Let's have a look myself. Five candidates, eh?"
+  },
+  "123": {
+    "text": "Duchess Karsten, the head of the Hoshin Company, and some young noblewomen..."
+  },
+  "124": {
+    "text": "...But a half-elf in the running? Whoever decided that must be mad."
+  },
+  "125": {
+    "text": "What?"
+  },
+  "126": {
+    "text": "Subaru never expected such words from the good-natured shopkeeper with the scarred face."
+  },
+  "127": {
+    "text": "And he can't pretend he didn't hear them."
+  },
+  "128": {
+    "text": "Want to bet on who's going to win? Who's your pick?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Who will win?",
+        "quote": "I barely know the candidates. How would I bet on one? Who's ahead?"
+      },
+      {
+        "i": 1,
+        "subject": "Emilia will win",
+        "quote": "Wh-What about that girl, Emilia? How's she doing?"
+      }
+    ]
+  },
+  "129": {
+    "text": "Emilia? You mean the half-devil girl?"
+  },
+  "130": {
+    "text": "What are you talking about? No kin of the Witch is going to be ruler."
+  },
+  "131": {
+    "text": "It's a bad joke, even by your standards. Give the nonsense a rest."
+  },
+  "132": {
+    "text": "Not every half-elf is connected to this Witch or whatever, right?"
+  },
+  "133": {
+    "text": "Huh?"
+  },
+  "134": {
+    "text": "Y-You can't just lump her in with the others and write her off because she's a half-elf!"
+  },
+  "135": {
+    "text": "Hey... Don't go defending half-devils out in the street like this."
+  },
+  "136": {
+    "text": "M-Maybe this girl Emilia actually cares about the kingdom or something."
+  },
+  "137": {
+    "text": "Hang on. Why're you taking this so personally?"
+  },
+  "138": {
+    "text": "I—"
+  },
+  "139": {
+    "text": "It was for yourself, wasn't it?"
+  },
+  "140": {
+    "text": "Why? Is it the Witch of Envy?"
+  },
+  "141": {
+    "text": "Just because your precious Witch was a half-elf, you think every other half-elf is dangerous?"
+  },
+  "142": {
+    "text": "—That's right."
+  },
+  "143": {
+    "text": "Subaru bristles as the argument resumes. Kadomon's blunt answer sounds cold. There's fear in his eyes."
+  },
+  "144": {
+    "text": "People fear the Witch. It's natural. Every last one of us knows what she is."
+  },
+  "145": {
+    "text": "With people thinking like that, the girl never stood a chance."
+  },
+  "146": {
+    "text": "I don't know who thought they should put her up to this."
+  },
+  "147": {
+    "text": "No way..."
+  },
+  "148": {
+    "text": "Kadomon is angry at whoever put Emilia forward. It speaks well of him, but it hardly comforts Subaru."
+  },
+  "149": {
+    "text": "The prejudice against half-elves remains just as entrenched."
+  },
+  "150": {
+    "text": "And don't say \"witch\" so openly out here. You never know who's listening."
+  },
+  "151": {
+    "text": "A silver-haired half-elf. The Witch of Envy. He'd had no idea what those words could do."
+  },
+  "152": {
+    "text": "What did she ever do to deserve that kind of burden?"
+  },
+  "153": {
+    "text": "Subaru knows nothing about this world's history, the Witch, or even half-elves."
+  },
+  "154": {
+    "text": "But he knows Emilia."
+  },
+  "155": {
+    "text": "Her clear, steady voice saved him when he lay there crawling in pain and humiliation."
+  },
+  "156": {
+    "text": "—That's enough, you villains."
+  },
+  "157": {
+    "text": "—My name is Emilia. Just Emilia. Thank you, Subaru."
+  },
+  "158": {
+    "text": "He knows her heart. The world was never kind to her, yet she still finds it in her to be kind to others."
+  },
+  "159": {
+    "text": "However harshly this world treats Emilia, Subaru, at least, will—"
+  },
+  "160": {
+    "text": "—It was for yourself, wasn't it?"
+  },
+  "161": {
+    "text": "Her cold voice interrupts his thoughts. His blood runs cold."
+  },
+  "162": {
+    "text": "—I want to believe you, but... You're the one who wouldn't let me!"
+  },
+  "163": {
+    "text": "Her anguish at having her trust betrayed echoes inside his head."
+  },
+  "164": {
+    "text": "He thought he understood, acted as if he knew, and broke his promises on a whim. Her words wound him again."
+  },
+  "165": {
+    "text": "If you don't tell me, I can't understand, Subaru."
+  },
+  "166": {
+    "text": "...And if you don't tell me, I can't understand either."
+  },
+  "167": {
+    "text": "Well, the early favorite is Duchess Crusch Karsten, I reckon."
+  },
+  "168": {
+    "text": "She took over her house at a young age. They say there's hardly been a woman like her in all our history."
+  },
+  "169": {
+    "text": "Then there's the head of the Hoshin Company, Anastasia Hoshin."
+  },
+  "170": {
+    "text": "The best merchant of her age, they say. Hoshin of the Wastes come again."
+  },
+  "171": {
+    "text": "Those two are the favorites."
+  },
+  "172": {
+    "text": "Lady Crusch has the edge, I'd say. She's a pillar of the kingdom, while Anastasia comes from abroad."
+  },
+  "173": {
+    "text": "Nobody's ever heard of the other three."
+  },
+  "174": {
+    "text": "Especially this Emilia. A silver-haired half-elf, for heaven's sake."
+  },
+  "175": {
+    "text": "On one condition? What is it? If I can help, I will."
+  },
+  "176": {
+    "text": "Swords."
+  },
+  "177": {
+    "text": "—Swords?"
+  },
+  "178": {
+    "text": "He and I can't settle this with words."
+  },
+  "179": {
+    "text": "With swords, I'd be willing to talk to him once more."
+  },
+  "180": {
+    "text": "But then we'd be right back where we started, Subaru."
+  },
+  "181": {
+    "text": "Reinhard, you're a hell of a good guy. I know you're saying all this out of pure kindness."
+  },
+  "182": {
+    "text": "I get that, really. But I can't."
+  },
+  "183": {
+    "text": "I got beat to hell. All those injuries and nothing to show for it."
+  },
+  "184": {
+    "text": "Did you know Julius was suspended after the duel?"
+  },
+  "185": {
+    "text": "Suspended...? No, I didn't know that."
+  },
+  "186": {
+    "text": "By now, Julius must be regretting what he did."
+  },
+  "187": {
+    "text": "—Regretting it? What does that mean?"
+  },
+  "188": {
+    "text": "Exactly what I said, Subaru."
+  },
+  "189": {
+    "text": "Exactly what you..."
+  },
+  "190": {
+    "text": "Shall we call it a day?"
+  },
+  "75269": {
+    "text": "—?"
+  },
+  "37167": {
+    "text": "——"
+  },
+  "30824": {
+    "text": "——"
+  },
+  "31528": {
+    "text": "?"
+  },
+  "62493": {
+    "text": "——"
+  },
+  "51822": {
+    "text": "——"
+  },
+  "41915": {
+    "text": "——"
+  },
+  "75003": {
+    "text": "...Ngh."
+  },
+  "13579": {
+    "text": "Ngh...!"
+  },
+  "24195": {
+    "text": "Ngh...!"
+  },
+  "56617": {
+    "text": "—Right."
+  }
+}

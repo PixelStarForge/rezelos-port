@@ -1,0 +1,602 @@
+{
+  "1": {
+    "text": "They've rescued Wilhelm, but the battle isn't going their way. Then Subaru realizes something..."
+  },
+  "2": {
+    "text": "—Lifaus Plains, Night"
+  },
+  "3": {
+    "text": "It split, you say?"
+  },
+  "4": {
+    "text": "Yeah. The left eye Wilhelm gouged out, and how hard they can hit. That's what gave it away."
+  },
+  "5": {
+    "text": "Explain.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Their left eyes",
+        "quote": "Take a good look at their left eyes."
+      },
+      {
+        "i": 1,
+        "subject": "Their strength",
+        "quote": "You and your troops have been fighting them yourselves, Crusch. Can't you feel it?"
+      }
+    ]
+  },
+  "6": {
+    "text": "The fog and their moving around make it hard to see, but all three are missing an eye. Same wound, same spot."
+  },
+  "7": {
+    "text": "It was one White Whale that split apart. The one up in the air made two copies."
+  },
+  "8": {
+    "text": "So that explains why it's weaker than before. But now that we know, what do we do?"
+  },
+  "9": {
+    "text": "To kill three White Whales is easy to say and a great deal harder to do."
+  },
+  "10": {
+    "text": "We shouldn't need to kill all three. One should do it."
+  },
+  "11": {
+    "text": "What do you think that bastard hanging back is doing while it makes its copies fight for it?"
+  },
+  "12": {
+    "text": "Mabeast or not, it seems to obey the same rules as any other animal."
+  },
+  "13": {
+    "text": "It can't heal its wounds in an instant, at least. So what is the one up in the sky doing?"
+  },
+  "14": {
+    "text": "It's the original, then."
+  },
+  "15": {
+    "text": "I think it's staying up there because it can't afford to take a hit."
+  },
+  "16": {
+    "text": "However..."
+  },
+  "17": {
+    "text": "Even my blade won't do much at this range. I might manage a cut, but it wouldn't bring down the Whale."
+  },
+  "18": {
+    "text": "I've got a plan, but it's one hell of a gamble..."
+  },
+  "19": {
+    "text": "You in?"
+  },
+  "20": {
+    "text": "—You can't be serious."
+  },
+  "21": {
+    "text": "Were we in our right minds when we decided to hunt something this big?"
+  },
+  "22": {
+    "text": "...True. We weren't. Not a single one of us."
+  },
+  "23": {
+    "text": "We'll handle the other two. I'll take that gamble."
+  },
+  "24": {
+    "text": "She came all this way. Of course she wouldn't flinch at another gamble."
+  },
+  "25": {
+    "text": "Subaru already knew she was exactly that sort of fool."
+  },
+  "26": {
+    "text": "—Foot of Flügel's Tree, Night"
+  },
+  "27": {
+    "text": "Here it comes...!"
+  },
+  "28": {
+    "text": "Stay back...!"
+  },
+  "29": {
+    "text": "Run!"
+  },
+  "30": {
+    "text": "—Hyaaaah!"
+  },
+  "31": {
+    "text": "Lady Crusch!"
+  },
+  "32": {
+    "text": "On your feet! Heads up! Take up your weapons! What did you come all this way for?!"
+  },
+  "33": {
+    "text": "Look at that man! He's unarmed. A weakling who'd fall in a stiff breeze."
+  },
+  "34": {
+    "text": "I've seen him beaten with my own eyes. There isn't a weaker man among you!"
+  },
+  "35": {
+    "text": "And that same man is shouting louder than anyone that we can still do this."
+  },
+  "36": {
+    "text": "If even he hasn't given up, what right have we to bow our heads and go to our knees?"
+  },
+  "37": {
+    "text": "Did you come all this way to drown in your shame?!"
+  },
+  "38": {
+    "text": "Who had dealt that blow? They all turned to see..."
+  },
+  "39": {
+    "text": "This old soldier. With his gaunt limbs and his lined face, he'd struck the blow."
+  },
+  "40": {
+    "text": "Follow me!"
+  },
+  "41": {
+    "text": "Yeeeeah!"
+  },
+  "42": {
+    "text": "The soldiers find their courage again and follow Crusch in a fierce attack on the two Whales below."
+  },
+  "43": {
+    "text": "They rally at Crusch's words. Hearing her call, Subaru can't help smiling wryly."
+  },
+  "44": {
+    "text": "Weakling, loser... She really didn't hold back, did she?"
+  },
+  "45": {
+    "text": "She can call him what she wants. Use him however she likes."
+  },
+  "46": {
+    "text": "He'd been powerless, beaten down, and ready to give up all the way here. That much is true."
+  },
+  "47": {
+    "text": "And knowing it is precisely what lets him shout now."
+  },
+  "48": {
+    "text": "—Let's do it, Rem. This is our big moment."
+  },
+  "49": {
+    "text": "Yes, Subaru."
+  },
+  "50": {
+    "text": "Al Huma."
+  },
+  "51": {
+    "text": "Yeah!"
+  },
+  "52": {
+    "text": "—Please!"
+  },
+  "53": {
+    "text": "Rem cries out like she's praying. An ice spear rockets skyward, aimed straight at the passing White Whale's belly."
+  },
+  "54": {
+    "text": "No good! It missed..."
+  },
+  "55": {
+    "text": "The White Whale swings its tail and glides away. That's enough to send the spear wide."
+  },
+  "56": {
+    "text": "The spear flies right past the White Whale and disappears into the sky."
+  },
+  "57": {
+    "text": "—I'm counting on you."
+  },
+  "58": {
+    "text": "—Hey. Up close, you're even more disgusting."
+  },
+  "59": {
+    "text": "The White Whale sees a tiny figure standing on its horn. The source of that unbearable stench."
+  },
+  "60": {
+    "text": "Come and get me. You've been warned. I'm so annoying you'll never be able to ignore me."
+  },
+  "61": {
+    "text": "The stench speaks. It's grinning at the White Whale with malice."
+  },
+  "62": {
+    "text": "There's no mistaking how agitated the beast has become."
+  },
+  "63": {
+    "text": "Subaru takes a deep breath to calm himself. He has no secret move that can knock it out of the sky."
+  },
+  "64": {
+    "text": "He's got one thing to do here now that he's caught hold of it."
+  },
+  "65": {
+    "text": "Okay, here goes...!"
+  },
+  "66": {
+    "text": "Subaru drops into free fall."
+  },
+  "67": {
+    "text": "It could let him fall and keep the upper hand. Instinct tells the Whale to resist the lure of the scent."
+  },
+  "68": {
+    "text": "Good instincts. A problem for Subaru, though. Time to play his last card."
+  },
+  "69": {
+    "text": "Here's a bonus for you, so listen up! Rem died because of you! You left me scarred for life, you bastard!"
+  },
+  "70": {
+    "text": "In an instant, he is cut off from the world. Every sensation fades as he slips into a place without time."
+  },
+  "71": {
+    "text": "\"I love you.\" He could swear he hears a whisper. Then comes the agony of a hand gripping his heart."
+  },
+  "72": {
+    "text": "It squeezes, harshly yet as though holding something precious. Subaru can't even scream. Then..."
+  },
+  "73": {
+    "text": "I'm baaaack!"
+  },
+  "75": {
+    "text": "The taboo admission strengthens the Witch's stench. The White Whale dives after Subaru, its eyes full of hatred."
+  },
+  "76": {
+    "text": "Straight down, faster than even Subaru can fall."
+  },
+  "77": {
+    "text": "—Rem!"
+  },
+  "78": {
+    "text": "Yes!"
+  },
+  "80": {
+    "text": "Ghk!"
+  },
+  "81": {
+    "text": "...That was close!"
+  },
+  "82": {
+    "text": "Thank you for the treat."
+  },
+  "83": {
+    "text": "What are you talking about?!"
+  },
+  "84": {
+    "text": "The White Whale's head rushes past them. Unable to slow itself, it slams headfirst into the ground."
+  },
+  "85": {
+    "text": "The White Whale screams madly. It tears up the earth and lashes its tail, still closing in on Subaru."
+  },
+  "86": {
+    "text": "I need you now, Patrasche! You're a dragon, aren't you?! Show me what you've got!"
+  },
+  "87": {
+    "text": "The beast plows through the earth after him, scraping away the ground. At the same time..."
+  },
+  "88": {
+    "text": "Subaru and the others race straight ahead without looking back."
+  },
+  "89": {
+    "text": "Right toward the spot they agreed on."
+  },
+  "90": {
+    "text": "Eat this, you bastard!"
+  },
+  "91": {
+    "text": "Fire!"
+  },
+  "93": {
+    "text": "Pinned beneath the great tree, the White Whale lets out a long, anguished roar. Yet still..."
+  },
+  "94": {
+    "text": "Not even that can kill it. As it writhes under the terrible weight, there before its nose..."
+  },
+  "95": {
+    "text": "The Sword Devil descends, raising the treasured blade his lady lent him."
+  },
+  "96": {
+    "text": "—For my wife, Theresia van Astrea."
+  },
+  "97": {
+    "text": "Raaaaaaaagh!"
+  },
+  "98": {
+    "text": "—I've won."
+  },
+  "99": {
+    "text": "You don't need to carry a sword anymore. I'm stronger than you."
+  },
+  "100": {
+    "text": "If I don't wield the sword... then who will?"
+  },
+  "101": {
+    "text": "I'll take on what you fought to protect. You can be my reason for wielding the sword."
+  },
+  "102": {
+    "text": "—Tell me. Do you like flowers?"
+  },
+  "103": {
+    "text": "...I don't hate them anymore."
+  },
+  "104": {
+    "text": "Why do you swing a sword?"
+  },
+  "105": {
+    "text": "To protect you."
+  },
+  "106": {
+    "text": "Do you love me?"
+  },
+  "107": {
+    "text": "—You know I do."
+  },
+  "108": {
+    "text": "Some things I want to hear you say."
+  },
+  "109": {
+    "text": "Someday, when I feel like it."
+  },
+  "110": {
+    "text": "Sleep. For eternity."
+  },
+  "112": {
+    "text": "It's over, Theresia. At last..."
+  },
+  "113": {
+    "text": "Wilhelm looks up from the motionless Whale's head. His sword falls from his hand. He covers his face and trembles."
+  },
+  "114": {
+    "text": "Theresia, I..."
+  },
+  "115": {
+    "text": "His voice is hoarse, but the love in it hasn't faded."
+  },
+  "116": {
+    "text": "I love you...!"
+  },
+  "117": {
+    "text": "The words he'd never said. Only Wilhelm knew them."
+  },
+  "118": {
+    "text": "A feeling he'd carried for years and never put into words before he lost her."
+  },
+  "119": {
+    "text": "He should have said it the day she asked. Decades later, Wilhelm finally speaks."
+  },
+  "120": {
+    "text": "The Sword Devil drops his sword and cries atop the Whale's corpse, shouting his love for his late wife."
+  },
+  "121": {
+    "text": "—Here the White Whale fell."
+  },
+  "122": {
+    "text": "For four hundred years, the Mabeast of the Mist threatened the world."
+  },
+  "123": {
+    "text": "It has been slain by Wilhelm van Astrea!"
+  },
+  "124": {
+    "text": "—Yeah!"
+  },
+  "125": {
+    "text": "The battle is ours!"
+  },
+  "126": {
+    "text": "Their lady's declaration rings out. The surviving knights raise their voices in triumph."
+  },
+  "127": {
+    "text": "After centuries, the battle against the White Whale is over."
+  },
+  "128": {
+    "text": "The hunting force has finally slain the White Whale. Subaru's fight isn't over yet."
+  },
+  "129": {
+    "text": "—Lifaus Plains, Morning"
+  },
+  "130": {
+    "text": "Are you all right, Natsuki Subaru?"
+  },
+  "131": {
+    "text": "More or less. Looks like you're all right too, Crusch. I'm glad."
+  },
+  "132": {
+    "text": "I am. But our losses were heavy. Killing the White Whale won't bring back the ones who vanished."
+  },
+  "133": {
+    "text": "You did well, Crusch. People are gonna like you even more now..."
+  },
+  "134": {
+    "text": "Wait. Did I just give you a big boost in the Royal Selection? That could be bad."
+  },
+  "135": {
+    "text": "All of this was to get back to Emilia. Had he overdone it? He starts regretting it much too late."
+  },
+  "136": {
+    "text": "You look rather glum. Hardly the face of the hero who brought down the White Whale."
+  },
+  "137": {
+    "text": "First thing Emilia-tan's gonna do is call me a traitor..."
+  },
+  "138": {
+    "text": "Huh? What did you just say?"
+  },
+  "139": {
+    "text": "I called you the hero who brought down the White Whale. I won't shamelessly claim your deeds for my house."
+  },
+  "140": {
+    "text": "Crusch's gratitude is heartfelt. He can't remember anyone of her station saying such a thing to him."
+  },
+  "141": {
+    "text": "No, I—"
+  },
+  "142": {
+    "text": "He means to say he didn't do much, but..."
+  },
+  "143": {
+    "text": "Her gaze is so direct, so sincere, that Subaru can't get the words out."
+  },
+  "144": {
+    "text": "If anyone embodies sincerity, it's Crusch. There's no trace of a lie in her words or her gratitude."
+  },
+  "145": {
+    "text": "No, I—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Be modest",
+        "quote": "I didn't do anything all that special..."
+      },
+      {
+        "i": 1,
+        "subject": "Freeze up",
+        "quote": "――――"
+      }
+    ]
+  },
+  "146": {
+    "text": "He's never been looked at with such sincerity. Its warmth makes him freeze."
+  },
+  "147": {
+    "text": "You told us when and where the White Whale would appear. You brought us the reinforcements we needed."
+  },
+  "148": {
+    "text": "You rallied our knights, devised a plan that risked your life, and carried it out brilliantly."
+  },
+  "149": {
+    "text": "You showed us the way to victory."
+  },
+  "150": {
+    "text": "When you list it like that, I sound like a guy who'd have to be out of his mind..."
+  },
+  "151": {
+    "text": "It was you who turned the battle. Should anyone belittle your deeds, I swear on my honor I will correct them."
+  },
+  "152": {
+    "text": "Remembering where he stood with Crusch the night before they left, Subaru smiles wryly."
+  },
+  "153": {
+    "text": "...I'm surprised how much your opinion of me has improved."
+  },
+  "154": {
+    "text": "There's no need for modesty. For what you've done, I would like to welcome you into my house and reward you."
+  },
+  "155": {
+    "text": "I'm gonna have to pass on that."
+  },
+  "156": {
+    "text": "Call it whatever you like, but I've already put my trust where it belongs."
+  },
+  "157": {
+    "text": "Crusch would be a sovereign who guided her people with integrity, more so than anyone else."
+  },
+  "158": {
+    "text": "She'd shown him what she was capable of. He'd caught a glimpse of what drove her."
+  },
+  "159": {
+    "text": "To someone as small as Subaru, who'd told so many lies, she was dazzling. He could only look up to her."
+  },
+  "160": {
+    "text": "I'm going to make Emilia ruler."
+  },
+  "161": {
+    "text": "It's what I want to do. I'm doing it for my own sake."
+  },
+  "162": {
+    "text": "...I knew that was coming, but it still stings."
+  },
+  "163": {
+    "text": "...I think you're incredible, Crusch."
+  },
+  "164": {
+    "text": "If I were on my own, I'm sure I'd have taken your hand."
+  },
+  "165": {
+    "text": "But he already has someone to reach for, and someone who steadies him when he starts to waver."
+  },
+  "166": {
+    "text": "That's why he can't take her hand. Still..."
+  },
+  "167": {
+    "text": "I'm counting on you for the alliance. Even if we end up on opposite sides, let's get along until then."
+  },
+  "168": {
+    "text": "—Natsuki Subaru, allow me to correct you on one point."
+  },
+  "169": {
+    "text": "Even when the time comes to settle this between us, I will still be your friend."
+  },
+  "170": {
+    "text": "On the day we must go our separate ways, I will remember what I owe you today."
+  },
+  "171": {
+    "text": "Even if we stand opposed, you will have my respect and friendship to the very end."
+  },
+  "172": {
+    "text": "This time, a shiver runs down Subaru's spine at how she carries herself."
+  },
+  "173": {
+    "text": "It isn't fear or dislike. He's simply in awe of her."
+  },
+  "174": {
+    "text": "...If the top two places in my heart weren't already taken, that would've been dangerous."
+  },
+  "175": {
+    "text": "—Heh. I had no designs on you as a woman, if that's what you're thinking."
+  },
+  "176": {
+    "text": "There were moments that touched my heart. But I've already entrusted it to the dream I'm pursuing."
+  },
+  "177": {
+    "text": "Now then. I would like to carry the wounded and the White Whale's body back to the capital, but..."
+  },
+  "178": {
+    "text": "It seems you still have something to do."
+  },
+  "179": {
+    "text": "...Yeah. No offense, but in a way, I hunted the Whale so I could do that."
+  },
+  "180": {
+    "text": "Oh? Slaying the White Whale was just a step along the way? ...How interesting."
+  },
+  "181": {
+    "text": "For four hundred years, the White Whale, one of the Three Great Mabeasts, had threatened the world."
+  },
+  "182": {
+    "text": "Bringing it down was a great feat. For Subaru, it was one step on the way to something else."
+  },
+  "183": {
+    "text": "His real goal was to return to Emilia in the Roswaal Domain."
+  },
+  "184": {
+    "text": "And that meant facing Petelgeuse, the hateful Sin Archbishop of the Witch's Cult."
+  },
+  "185": {
+    "text": "Once more, he heads into a maelstrom of madness and malice."
+  },
+  "186": {
+    "text": "Rem was fighting with all her might, but... you're right..."
+  },
+  "187": {
+    "text": "I agree that they are weaker than the original. But now that we know, what do we do?"
+  },
+  "188": {
+    "text": "That left eye's proof. Same wound, same spot. The one up in the air split and made the other two."
+  },
+  "189": {
+    "text": "If anyone embodies sincerity, it's Crusch. There's no trace of a lie in her words or her gratitude."
+  },
+  "12152": {
+    "text": "——"
+  },
+  "51915": {
+    "text": "—!"
+  },
+  "62998": {
+    "text": "——"
+  },
+  "39767": {
+    "text": "Ah..."
+  },
+  "34682": {
+    "text": "——"
+  },
+  "58679": {
+    "text": "——"
+  },
+  "32265": {
+    "text": "——"
+  }
+}

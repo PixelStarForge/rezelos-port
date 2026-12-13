@@ -1,0 +1,788 @@
+{
+  "1": {
+    "text": "The Witch's Cult closes in on Subaru and Emilia's body. Then Puck appears."
+  },
+  "2": {
+    "text": "—Deep in the Forest, Night"
+  },
+  "3": {
+    "text": "—My brain... trembles."
+  },
+  "4": {
+    "text": "Puck—!"
+  },
+  "5": {
+    "text": "Quiet, Subaru. You at least don't have to... Hm?"
+  },
+  "6": {
+    "text": "Subaru was trying to warn him. But before he can finish, Puck's little body..."
+  },
+  "7": {
+    "text": "Is caught in seven black hands."
+  },
+  "8": {
+    "text": "Ah..."
+  },
+  "9": {
+    "text": "Carelessness! Neglect! Sloth! You should have killed me at once!"
+  },
+  "10": {
+    "text": "You had the power, yet you neglected your duty!"
+  },
+  "11": {
+    "text": "How ridiculous."
+  },
+  "12": {
+    "text": "In the next instant, before the triumphant, dancing Petelgeuse..."
+  },
+  "13": {
+    "text": "The hands are blown away."
+  },
+  "14": {
+    "text": "If you really want to kill me..."
+  },
+  "16": {
+    "text": "Let's see you stretch out a thousand shadows. Half as many as Satella."
+  },
+  "17": {
+    "text": "What... What have you brought here with you?!"
+  },
+  "18": {
+    "text": "Puck, is that you...?"
+  },
+  "19": {
+    "text": "Can't you tell by looking? Well, that might be a bit mean."
+  },
+  "20": {
+    "text": "Im... possible."
+  },
+  "21": {
+    "text": "It can't be! It mustn't be! A spirit! A mere spirit! Then what does that make me...?!"
+  },
+  "22": {
+    "text": "—Echidna."
+  },
+  "23": {
+    "text": "Subaru doesn't know why, but the moment Petelgeuse hears the name, his face changes and he falls silent."
+  },
+  "24": {
+    "text": "The Witch's Cult knows what that name means, doesn't it?"
+  },
+  "25": {
+    "text": "Filth...!"
+  },
+  "26": {
+    "text": "The very name is abhorrent! Ah, you foolish, pitiful, slothful thing, ignorant of fear! Here before me!"
+  },
+  "27": {
+    "text": "You dare speak the name of a fallen witch other than Satella?!"
+  },
+  "28": {
+    "text": "My faith! My love! You insult everything I've devoted myself to!"
+  },
+  "29": {
+    "text": "—You've only lived a few decades. Don't lecture a spirit about time."
+  },
+  "30": {
+    "text": "The years have no bearing on the depth of one's faith! Fools like you live forever and squander most of it!"
+  },
+  "31": {
+    "text": "Don't lump me in with you! Ah, my brain treeeemmbles!"
+  },
+  "32": {
+    "text": "Even death isn't a punishment for you. That's why I hate your kind."
+  },
+  "33": {
+    "text": "As the cold turns everything white, Petelgeuse freezes too. But even knowing he's about to die..."
+  },
+  "34": {
+    "text": "The Trial is fulfilled! Though my body perish, my devotion will carry me to my beloved Witch and earn her love!"
+  },
+  "35": {
+    "text": "Petelgeuse's cackle doesn't falter."
+  },
+  "36": {
+    "text": "He laughs until the instant his life ends. The sound echoes as he turns to ice."
+  },
+  "37": {
+    "text": "...Ah, I so look forward to seeing her again!"
+  },
+  "38": {
+    "text": "—He went out thinking he'd won."
+  },
+  "39": {
+    "text": "The great beast steps on the terrifying Sin Archbishop, shattering him."
+  },
+  "40": {
+    "text": "Petelgeuse is dead. Subaru watches the man he hated die and feels only emptiness."
+  },
+  "41": {
+    "text": "He lost Rem and Emilia. He wished for death and couldn't get it. Someone else killed the man he blamed."
+  },
+  "42": {
+    "text": "He saved nothing and accomplished nothing. That is all this attempt earned Subaru."
+  },
+  "43": {
+    "text": "—Now then."
+  },
+  "44": {
+    "text": "Let's talk.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Answer",
+        "quote": "What are you...?"
+      },
+      {
+        "i": 1,
+        "subject": "Stay silent",
+        "quote": "――――"
+      }
+    ]
+  },
+  "45": {
+    "text": "About your sins."
+  },
+  "46": {
+    "text": "My sins..."
+  },
+  "49": {
+    "text": "You've committed three sins, Subaru. First, you broke your promise to Lia."
+  },
+  "50": {
+    "text": "You don't seem to understand how much a promise means to a spirit arts user."
+  },
+  "51": {
+    "text": "Second, you ignored what Lia asked of you and came back."
+  },
+  "52": {
+    "text": "And third, you let Lia die."
+  },
+  "53": {
+    "text": "Subaru's mind refuses to take in what Puck is saying. The pain of the cold is all he can think about."
+  },
+  "54": {
+    "text": "Pain, death, and fear break him. Through his slowing thoughts, he hears Puck speak."
+  },
+  "55": {
+    "text": "Under the terms of my contract—"
+  },
+  "56": {
+    "text": "I'm going to destroy the world."
+  },
+  "57": {
+    "text": "Why...?"
+  },
+  "58": {
+    "text": "Lia is my whole reason to exist. In a world without Emilia, there's no reason for me to be here."
+  },
+  "59": {
+    "text": "The cold deepens."
+  },
+  "60": {
+    "text": "Subaru freezes. Even his blood is freezing. He can't keep his eyes open anymore."
+  },
+  "61": {
+    "text": "—Fog's coming in. Looks like something troublesome was drawn here."
+  },
+  "62": {
+    "text": "His ears go numb too. He can't hear what anyone is saying anymore."
+  },
+  "63": {
+    "text": "Gluttony's... Ah, they call it the White Whale now. You drew it out. You let Lia die. And now you'll die yourself."
+  },
+  "64": {
+    "text": "You really can't do anything right, can you?"
+  },
+  "65": {
+    "text": "He can't hear. He can't hear anything. The ice creeps through him."
+  },
+  "66": {
+    "text": "His brain trembles, and the voice echoes there without passing through his ears."
+  },
+  "67": {
+    "text": "Heh heh heh..."
+  },
+  "70": {
+    "text": "A laugh he knows. The voice of the man he hated more than anyone..."
+  },
+  "71": {
+    "text": "Ha ha ha ha ha..."
+  },
+  "74": {
+    "text": "No. It's his own. He's laughing at himself. He let Rem die, killed Emilia, and now will die for nothing. How very..."
+  },
+  "75": {
+    "text": "—Slothful of you, Subaru."
+  },
+  "76": {
+    "text": "Subaru Returns by Death again. He'll live through the same days for the fourth time."
+  },
+  "77": {
+    "text": "—Fruit Stand, Day"
+  },
+  "78": {
+    "text": "He's back again. The cold is gone. The sun shines hot enough to sting his skin."
+  },
+  "79": {
+    "text": "He's not frozen anymore. He's whole. That's a relief, but what puts him most at ease is..."
+  },
+  "80": {
+    "text": "What's wrong, Subaru?"
+  },
+  "81": {
+    "text": "Yes. Your Rem is right here."
+  },
+  "82": {
+    "text": "She's alive. The hand on his cheek is warm."
+  },
+  "83": {
+    "text": "I'm sorry I didn't notice. The crowd must have worn you out."
+  },
+  "84": {
+    "text": "Rem forgot her most important duty. That makes her a failure as a maid."
+  },
+  "85": {
+    "text": "The Rem he thought he'd lost is right here with him."
+  },
+  "86": {
+    "text": "Worn out... Yeah. I guess I am."
+  },
+  "87": {
+    "text": "Falling. Wearing myself down... I'm tired, all right."
+  },
+  "88": {
+    "text": "Subaru?"
+  },
+  "90": {
+    "text": "His eyes are fixed on his goal, and his feet strike the ground with new purpose."
+  },
+  "91": {
+    "text": "Subaru!"
+  },
+  "92": {
+    "text": "His body feels light. All the pressure on his heart has lifted. There's nothing left for him to fear."
+  },
+  "93": {
+    "text": "Subaru, listen to me, please!"
+  },
+  "94": {
+    "text": "The arm he's holding pulls hard. He turns in surprise to find Rem looking at him in confusion."
+  },
+  "95": {
+    "text": "What's wrong? What happened? If you don't explain, I can't..."
+  },
+  "96": {
+    "text": "Please, Subaru... Stop and talk to me properly.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Stop",
+        "quote": "Sorry. I was in a panic and skipped over the explanation. My fault."
+      },
+      {
+        "i": 1,
+        "subject": "Keep going",
+        "quote": "I've gotta hurry..."
+      }
+    ]
+  },
+  "97": {
+    "text": "What am I supposed to do? I know you're thinking about a great many things."
+  },
+  "98": {
+    "text": "...Though I don't mind when you're a little forceful."
+  },
+  "99": {
+    "text": "Sorry I worried you. I'm okay now. I know you've seen me take a lot of hits and make a fool of myself..."
+  },
+  "100": {
+    "text": "But I finally figured it out."
+  },
+  "101": {
+    "text": "You finally figured it out?"
+  },
+  "102": {
+    "text": "I've been agonizing, going in circles, making trouble for everybody. Now I know how to make it work."
+  },
+  "103": {
+    "text": "Actually, people have been telling me the answer from the start. I'm just too stubborn to give up."
+  },
+  "104": {
+    "text": "That's one of the things I like about you, Subaru..."
+  },
+  "105": {
+    "text": "I've been taught a lot the hard way. I've been through a lot. But the answer's been there for a long time."
+  },
+  "106": {
+    "text": "He smiles bitterly. He's swallowed hardship, tasted regret, and cried at the injustice."
+  },
+  "107": {
+    "text": "Fate toyed with him. He was covered in blood, his and other people's. He died over and over like a fool."
+  },
+  "108": {
+    "text": "Now he knows exactly what it all adds up to."
+  },
+  "109": {
+    "text": "I've decided, Rem."
+  },
+  "110": {
+    "text": "Yes?"
+  },
+  "111": {
+    "text": "Subaru slowly holds out a hand to her. He says aloud what he's been feeling."
+  },
+  "112": {
+    "text": "Run away with me. As far as we can go."
+  },
+  "113": {
+    "text": "He admits, in so many words, that fate has beaten him."
+  },
+  "114": {
+    "text": "Taken aback by Subaru's sudden request, Rem..."
+  },
+  "115": {
+    "text": "—Edge of the Shopping District, Day"
+  },
+  "116": {
+    "text": "I'm leaving the capital. Straight west, or north. They say I can't get into the Empire to the south, so...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "The warmer west",
+        "quote": "I don't like the cold, so I'd pick the west."
+      },
+      {
+        "i": 1,
+        "subject": "Northern food",
+        "quote": "I don't like the cold, but the food up north sounds better."
+      }
+    ]
+  },
+  "117": {
+    "text": "Um, no, wait..."
+  },
+  "118": {
+    "text": "I don't know if it'll be a long trip. I haven't got much of a plan at all, so it won't be easy."
+  },
+  "119": {
+    "text": "W-Wait, please!"
+  },
+  "120": {
+    "text": "Run away...? What do you mean?"
+  },
+  "121": {
+    "text": "It sounds like you're saying we should leave Lugunica and go to another country..."
+  },
+  "122": {
+    "text": "—Oh."
+  },
+  "123": {
+    "text": "Knowing you, Subaru, you've come up with something amazing again, haven't you?"
+  },
+  "124": {
+    "text": "Some way to help Lady Emilia or Master Roswaal..."
+  },
+  "125": {
+    "text": "Nothing like that."
+  },
+  "126": {
+    "text": "I said we're running away. I can't do anything in the capital. Back at the manor, I'd be just as useless."
+  },
+  "127": {
+    "text": "—That's what I figured out."
+  },
+  "128": {
+    "text": "Once he accepts there's nothing he can do, that the world's unfair, all his old doubts seem to lift."
+  },
+  "129": {
+    "text": "Run away with me, Rem. I can't stay here. Everybody kept telling me that, one after another."
+  },
+  "130": {
+    "text": "I didn't want to admit it. I tried so hard to deny it... But yeah. I was weak."
+  },
+  "131": {
+    "text": "Nobody needed me there."
+  },
+  "132": {
+    "text": "That's not...!"
+  },
+  "133": {
+    "text": "Yes, it is. They told me outright. They kept telling me."
+  },
+  "134": {
+    "text": "That nobody needed the likes of him."
+  },
+  "135": {
+    "text": "He thought he was the only one who could save them. His arrogance cost people he loved their lives."
+  },
+  "136": {
+    "text": "He was a fool beyond saving."
+  },
+  "137": {
+    "text": "So I've decided to disappear."
+  },
+  "138": {
+    "text": "That's for the best. It really is. All I'd do by getting involved is add another body to the pile..."
+  },
+  "139": {
+    "text": "Maybe more than one. ...I'm sick of it."
+  },
+  "140": {
+    "text": "Three loops. In every one of them, Subaru let Rem die."
+  },
+  "141": {
+    "text": "He can't stop her or change her fate. If he wants to save her, he has to keep her from finding out."
+  },
+  "142": {
+    "text": "Run away with me, Rem. You and I can't stay here. We need to leave this country."
+  },
+  "143": {
+    "text": "You're asking me so suddenly. I don't know what to do..."
+  },
+  "144": {
+    "text": "We don't have time. I'm sorry to spring this on you. I really am. ...But please, choose."
+  },
+  "145": {
+    "text": "Choose..."
+  },
+  "146": {
+    "text": "Me or everybody else. Please choose."
+  },
+  "147": {
+    "text": "We'll get a dragon carriage and head west. Out of Lugunica, straight west..."
+  },
+  "148": {
+    "text": "Kararagi, was it? We can buy a little house and live there together."
+  },
+  "149": {
+    "text": "I could get through the hard times with you. Just knowing you're smiling and waiting for me at home..."
+  },
+  "150": {
+    "text": "No matter how tired I am, if I know you're waiting for me, Rem, I can..."
+  },
+  "151": {
+    "text": "Please choose me... If you choose me, I'll give you everything I have. So please..."
+  },
+  "152": {
+    "text": "Run away with me... Live with me."
+  },
+  "153": {
+    "text": "He can't look at Rem. He doesn't have the courage to see what face she's making. Not a shred of it."
+  },
+  "154": {
+    "text": "He hates putting her on the spot without explaining. But she, at least, mustn't die again."
+  },
+  "155": {
+    "text": "And please, let me run. The plea is selfish, but it comes from his heart."
+  },
+  "156": {
+    "text": "—Subaru."
+  },
+  "157": {
+    "text": "Rem can't run away with you."
+  },
+  "158": {
+    "text": "She refuses him outright."
+  },
+  "159": {
+    "text": "Because..."
+  },
+  "160": {
+    "text": "You have to smile when you talk about the future, remember?"
+  },
+  "161": {
+    "text": "It was something Subaru had said once."
+  },
+  "162": {
+    "text": "I might not be able to smile right now, but..."
+  },
+  "163": {
+    "text": "If we actually do it, I'm sure we'll be able to smile. Yeah, that's it. So, um..."
+  },
+  "164": {
+    "text": "...Rem thought about it, too."
+  },
+  "165": {
+    "text": "We'd rent a room when we arrive in Kararagi. With somewhere to live and work, we'd manage."
+  },
+  "166": {
+    "text": "Thanks to Master Roswaal, Rem has an education. It shouldn't be too difficult to find work in Kararagi."
+  },
+  "167": {
+    "text": "You could look for manual work, Subaru. Or you might end up looking after Rem at home."
+  },
+  "168": {
+    "text": "When we have a steady income, we could find a better place to live."
+  },
+  "169": {
+    "text": "In the meantime, we could have you study for a more suitable job, Subaru..."
+  },
+  "170": {
+    "text": "It would take a year or so before you could start."
+  },
+  "171": {
+    "text": "Then we'd both work, and after we saved enough, we might buy a house of our own."
+  },
+  "172": {
+    "text": "We could open a shop of some sort."
+  },
+  "173": {
+    "text": "Trade is big in Kararagi. I'm sure we'd find a use for those wild ideas of yours, Subaru."
+  },
+  "174": {
+    "text": "He really wishes it could be like that. How happy he'd be to give everything he has to her alone."
+  },
+  "175": {
+    "text": "Once our work was going well... Well, it's embarrassing, but we could have children."
+  },
+  "176": {
+    "text": "Half oni and half human. They'd be a handful. Boys, girls, twins, triplets. They'd be adorable."
+  },
+  "177": {
+    "text": "I'm sure it wouldn't all be easy. Things wouldn't always turn out exactly as we picture them."
+  },
+  "178": {
+    "text": "We might have nothing but girls, and poor Subaru might feel a bit outnumbered at home."
+  },
+  "179": {
+    "text": "...Rem."
+  },
+  "180": {
+    "text": "But even when they're old enough to start giving you a hard time, Rem will be on your side."
+  },
+  "181": {
+    "text": "The neighbors might call us lovebirds. We'd spend our days together and slowly grow old..."
+  },
+  "182": {
+    "text": "...Reeem."
+  },
+  "183": {
+    "text": "I'm sorry, Subaru, but if possible, please let Rem be the first to go."
+  },
+  "184": {
+    "text": "I'd lie in bed with you holding my hand, with our children and their children all around us. And quietly..."
+  },
+  "185": {
+    "text": "I'd tell you, \"Rem was happy.\" And you'd all see me off..."
+  },
+  "186": {
+    "text": "I'd be happy, so happy... right to the end of my life."
+  },
+  "187": {
+    "text": "You thought that far...!"
+  },
+  "188": {
+    "text": "He can't hold up his head. The future Rem describes hurts him, gently and quietly."
+  },
+  "189": {
+    "text": "If you've thought about it that much...!"
+  },
+  "190": {
+    "text": "Then why can't she run anywhere with him? His plea doesn't reach her. She just smiles."
+  },
+  "191": {
+    "text": "If you were smiling, Subaru, if you wanted that future..."
+  },
+  "192": {
+    "text": "I'd truly be happy to die that way."
+  },
+  "193": {
+    "text": "If it meant I could live with you... When you decided to run away,"
+  },
+  "194": {
+    "text": "you wanted me with you. That makes me happy from the bottom of my heart."
+  },
+  "195": {
+    "text": "—But I can't."
+  },
+  "196": {
+    "text": "Because if I run away with you now..."
+  },
+  "197": {
+    "text": "I think we'd leave behind the Subaru that Rem loves most."
+  },
+  "198": {
+    "text": "That's why she turns down a story that could have been happy. Subaru can only stare."
+  },
+  "199": {
+    "text": "What is she saying? Why won't she understand? Nobody believes him."
+  },
+  "200": {
+    "text": "Subaru. Tell Rem what happened."
+  },
+  "201": {
+    "text": "He can't. If he does, Rem will die."
+  },
+  "202": {
+    "text": "If you can't tell me, then please believe in me. I promise..."
+  },
+  "203": {
+    "text": "Rem will find a way to help."
+  },
+  "204": {
+    "text": "...If we can't, could we at least go back for now? If we slow down and think, we might find another answer."
+  },
+  "205": {
+    "text": "He can't. If he takes his time, they'll all die."
+  },
+  "206": {
+    "text": "I already worried about it. I thought it through. I suffered. ...That's why I gave up."
+  },
+  "207": {
+    "text": "—Giving up is easy. But..."
+  },
+  "208": {
+    "text": "...Giving up... is easy?"
+  },
+  "209": {
+    "text": "Subaru...?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Get angry",
+        "quote": "Go to hell...! You think giving up is easy?!"
+      },
+      {
+        "i": 1,
+        "subject": "Deny it",
+        "quote": "You think I haven't tried everything I can?! You're telling me to keep trying?!"
+      }
+    ]
+  },
+  "210": {
+    "text": "You think I just sat on my ass, without a thought, and cut everybody loose? Just threw everything away?"
+  },
+  "211": {
+    "text": "Is that what you think I did when I gave up?!"
+  },
+  "212": {
+    "text": "There was nothing easy about giving up!"
+  },
+  "213": {
+    "text": "It was a hell of a lot easier to think I could fight and make it work! But I can't make it work!"
+  },
+  "214": {
+    "text": "There's no way forward! Every path just leads back to giving up!"
+  },
+  "215": {
+    "text": "If I could do something... I would! I would...!"
+  },
+  "216": {
+    "text": "Subaru."
+  },
+  "217": {
+    "text": "Giving up is easy."
+  },
+  "218": {
+    "text": "Subaru looks up at her, unable to believe what he's hearing."
+  },
+  "219": {
+    "text": "After all that, does she still have no idea how much he's suffered?"
+  },
+  "220": {
+    "text": "But..."
+  },
+  "221": {
+    "text": "—It doesn't suit you, Subaru."
+  },
+  "222": {
+    "text": "I don't want to suffer anymore!"
+  },
+  "223": {
+    "text": "I wanted to save them too! I tried every damn thing I could think of to protect them!"
+  },
+  "224": {
+    "text": "I did! I tried everything I could! I fought till I was spitting blood to keep everyone safe!"
+  },
+  "225": {
+    "text": "But... I failed. Nothing works. I can't fix it."
+  },
+  "226": {
+    "text": "Every time I refuse to give up, more bodies pile up..."
+  },
+  "227": {
+    "text": "The harder I fight, the more the people I love suffer and die..."
+  },
+  "228": {
+    "text": "Subaru..."
+  },
+  "229": {
+    "text": "But... all of a sudden like this..."
+  },
+  "230": {
+    "text": "Where would we go...?"
+  },
+  "231": {
+    "text": "First, a dragon carriage. No, should we get the bare essentials for the trip first? Wait, before that—"
+  },
+  "232": {
+    "text": "Wait, please, Subaru. I don't understand what's happening."
+  },
+  "233": {
+    "text": "—Ah, sorry. There's just so much to think about. I got ahead of myself."
+  },
+  "234": {
+    "text": "But I finally figured it out."
+  },
+  "235": {
+    "text": "Oh dear. You're bleeding rather badly. Let me stop that for you."
+  },
+  "236": {
+    "text": "—Gah!!"
+  },
+  "237": {
+    "text": "Pain that had faded returns in a burst of searing heat."
+  },
+  "238": {
+    "text": "Subaru watches frost form with a crackle over his wounds."
+  },
+  "239": {
+    "text": "He can't. If he lets her do that, Rem will die."
+  },
+  "47416": {
+    "text": "—?!"
+  },
+  "76137": {
+    "text": "——"
+  },
+  "52680": {
+    "text": "——"
+  },
+  "45685": {
+    "text": "——"
+  },
+  "37036": {
+    "text": "......"
+  },
+  "63578": {
+    "text": "........."
+  },
+  "86571": {
+    "text": "—Ah."
+  },
+  "86937": {
+    "text": "——"
+  },
+  "68808": {
+    "text": "Huh..."
+  },
+  "80614": {
+    "text": "——"
+  },
+  "82390": {
+    "text": "——"
+  },
+  "78156": {
+    "text": "——"
+  },
+  "40064": {
+    "text": "......"
+  },
+  "21893": {
+    "text": "......"
+  },
+  "39336": {
+    "text": "——"
+  }
+}

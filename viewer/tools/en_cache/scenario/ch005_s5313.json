@@ -1,0 +1,335 @@
+{
+  "1": {
+    "text": "—Subaru and Rem have made their rounds. As the celebration draws to a close..."
+  },
+  "2": {
+    "text": "—Crusch's Estate — Night"
+  },
+  "3": {
+    "text": "Okay, have I thanked everyone who helped me?"
+  },
+  "4": {
+    "text": "Hard to say for certain. It's a big room, and some guests may be arriving late."
+  },
+  "5": {
+    "text": "Hmm?"
+  },
+  "6": {
+    "text": "—Subaru."
+  },
+  "7": {
+    "text": "I know that voice...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Emilia",
+        "quote": "That beautiful voice, like tinkling bells! It's got to be Emilia-tan!"
+      },
+      {
+        "i": 1,
+        "subject": "Who Is It?",
+        "quote": "Who is it?"
+      }
+    ]
+  },
+  "8": {
+    "text": "Take a good look, me! It's Emilia-tan in a dress!"
+  },
+  "9": {
+    "text": "Oh! You shouted out of nowhere. You gave me quite a fright!"
+  },
+  "10": {
+    "text": "Who says \"quite a fright\" these days...?"
+  },
+  "11": {
+    "text": "Anyway, that dress really suits you. You look amazing, Emilia-tan."
+  },
+  "12": {
+    "text": "Hehe, thank you, Subaru."
+  },
+  "13": {
+    "text": "Oh? But you're wearing your usual clothes."
+  },
+  "14": {
+    "text": "I was just starting to forget about that! Can we please not talk about it?"
+  },
+  "15": {
+    "text": "But seeing you like this is a relief. This is the Subaru I know."
+  },
+  "16": {
+    "text": "Rem, thanks for keeping an eye on Subaru."
+  },
+  "17": {
+    "text": "It was my pleasure, Lady Emilia."
+  },
+  "18": {
+    "text": "Could you stop talking like you're handing me back from daycare? I'm not a kid."
+  },
+  "19": {
+    "text": "But what if you got lost or made trouble for the other guests?"
+  },
+  "20": {
+    "text": "He was fine with me beside him."
+  },
+  "21": {
+    "text": "Yes, I knew I could rely on you."
+  },
+  "22": {
+    "text": "Something about this still bugs me..."
+  },
+  "23": {
+    "text": "It's strange, though. I keep passing people who are talking about you, Subaru."
+  },
+  "24": {
+    "text": "Oh, that... Feels strange to me, too."
+  },
+  "25": {
+    "text": "People I don't even know are talking about me. Honestly, I don't know what to do with that."
+  },
+  "26": {
+    "text": "Perhaps you could hold your head a little higher."
+  },
+  "27": {
+    "text": "...I'm sorry, Subaru. I said some awful things to you..."
+  },
+  "28": {
+    "text": "No, you didn't... I'm the one who ought to apologize."
+  },
+  "29": {
+    "text": "Actually, let's not get gloomy tonight. We're at a party, after all."
+  },
+  "30": {
+    "text": "You're right. We'll have plenty of chances to talk from now on."
+  },
+  "31": {
+    "text": "—Yeah!"
+  },
+  "32": {
+    "text": "Knowing he'll still get to spend time with Emilia makes Subaru happier than anything."
+  },
+  "33": {
+    "text": "But let me say just this one thing, Subaru."
+  },
+  "34": {
+    "text": "I worry about you. You're so quick to put yourself in danger."
+  },
+  "35": {
+    "text": "I heard how reckless you were with the White Whale and then again with the Witch's Cult."
+  },
+  "36": {
+    "text": "You've been like that since we met. At the loot house, and with those mabeasts."
+  },
+  "37": {
+    "text": "Please take care of yourself too, Subaru."
+  },
+  "38": {
+    "text": "...Thanks for worrying about me, Emilia-tan."
+  },
+  "39": {
+    "text": "But I'd do anything for you, Emilia-tan."
+  },
+  "40": {
+    "text": "Whatever the danger, I'd face it. And I'd get through it."
+  },
+  "41": {
+    "text": "Oh, we're talking past each other again. We always seem to end up like this, Subaru."
+  },
+  "42": {
+    "text": "Sorry. It's how I really feel, though."
+  },
+  "43": {
+    "text": "And we'll have as many chances to talk about this as we need, right?"
+  },
+  "44": {
+    "text": "Yes... I'll let you off for tonight."
+  },
+  "45": {
+    "text": "But next time, I'll wag my finger at you, okay?"
+  },
+  "46": {
+    "text": "You're still treating me like a kid?! We've gotta talk about that too!"
+  },
+  "47": {
+    "text": "Anyway, please don't leave my side for the rest of the party."
+  },
+  "48": {
+    "text": "I'm not going to get lost!"
+  },
+  "49": {
+    "text": "I will be here too, so I'm sure he'll be fine."
+  },
+  "50": {
+    "text": "That isn't what I meant..."
+  },
+  "51": {
+    "text": "Huh?"
+  },
+  "52": {
+    "text": "How can I introduce you to everyone if you're not standing beside me?"
+  },
+  "53": {
+    "text": "—Does that mean...?"
+  },
+  "54": {
+    "text": "As your first knight? Subaru almost asks it, then swallows the words."
+  },
+  "55": {
+    "text": "He still doesn't know if he's become any more worthy of being Emilia's knight."
+  },
+  "56": {
+    "text": "Even so, he'll stand tall at her side."
+  },
+  "57": {
+    "text": "If trouble comes, he'll step forward and be her shield."
+  },
+  "58": {
+    "text": "—He isn't doing it for a title."
+  },
+  "59": {
+    "text": "He wants to protect Emilia. He wants to stay beside her and support her."
+  },
+  "60": {
+    "text": "—Oh, Lady Crusch has stepped onto the dais."
+  },
+  "61": {
+    "text": "Forgive me for interrupting your conversations, everyone."
+  },
+  "62": {
+    "text": "I'd like to invite the person to whom we owe the most for this victory to say a few words."
+  },
+  "63": {
+    "text": "I wonder who it is."
+  },
+  "64": {
+    "text": "Probably Wilhelm."
+  },
+  "65": {
+    "text": "I'm sure it's you, Subaru."
+  },
+  "66": {
+    "text": "No, it couldn't possibly be—"
+  },
+  "67": {
+    "text": "Natsuki Subaru! Would you come up here, please?"
+  },
+  "68": {
+    "text": "Huh?! Me?!"
+  },
+  "69": {
+    "text": "Every eye turns toward him. A great wave of applause fills the room."
+  },
+  "70": {
+    "text": "I knew it, Subaru!"
+  },
+  "71": {
+    "text": "Hehe. Good luck, Subaru."
+  },
+  "72": {
+    "text": "Wait, why would she call me...?"
+  },
+  "73": {
+    "text": "What's the matter? Come on up, Natsuki Subaru."
+  },
+  "74": {
+    "text": "Subaru may be bad at reading the room, but even he knows he's expected to go up there."
+  },
+  "75": {
+    "text": "His legs won't move, though. He doesn't deserve the most credit."
+  },
+  "76": {
+    "text": "What he really feels is that he shouldn't have to accept the praise alone."
+  },
+  "77": {
+    "text": "He couldn't have done a thing on his own."
+  },
+  "78": {
+    "text": "Subaru... Are you all right?"
+  },
+  "79": {
+    "text": "Subaru? Would you like me to go with you?"
+  },
+  "80": {
+    "text": "—No."
+  },
+  "81": {
+    "text": "He is just about to turn down the invitation."
+  },
+  "82": {
+    "text": "...If you feel you don't deserve to take all the credit..."
+  },
+  "83": {
+    "text": "Huh?"
+  },
+  "84": {
+    "text": "I think you should go up there and tell them how you feel."
+  },
+  "85": {
+    "text": "If everyone helped you, tell them everyone helped you."
+  },
+  "86": {
+    "text": "Is that a strange idea?"
+  },
+  "87": {
+    "text": "—No, you're exactly right, Emilia-tan."
+  },
+  "88": {
+    "text": "What was he hesitating for? He just has to tell them honestly how he feels."
+  },
+  "89": {
+    "text": "The victory belongs to all of them."
+  },
+  "90": {
+    "text": "That did it. Thanks."
+  },
+  "91": {
+    "text": "Of course."
+  },
+  "92": {
+    "text": "I'm glad, Subaru."
+  },
+  "93": {
+    "text": "Thanks, Rem. I appreciate you looking out for me, too."
+  },
+  "94": {
+    "text": "Here I go! See you both in a bit!"
+  },
+  "95": {
+    "text": "The applause thunders around Subaru as he makes his way up to the dais."
+  },
+  "96": {
+    "text": "He knows how far he still has to go. Even so..."
+  },
+  "97": {
+    "text": "To protect their smiles, he'd do it again. As many times as it took."
+  },
+  "98": {
+    "text": "(Subaru...)"
+  },
+  "99": {
+    "text": "I'm so happy I got to see the man you've become, Subaru."
+  },
+  "100": {
+    "text": "(Lady Emilia, please forgive me. Just for this moment...)"
+  },
+  "101": {
+    "text": "(Just for this moment, let me call you this...)"
+  },
+  "102": {
+    "text": "...My Subaru."
+  },
+  "104": {
+    "text": "It's me, Subaru."
+  },
+  "105": {
+    "text": "E-Emilia... tan!"
+  },
+  "106": {
+    "text": "What's the matter? You seem surprised. ...Do I look strange in this?"
+  },
+  "107": {
+    "text": "No way! You look cute! Gorgeous! Pretty! Perfect! You're absolutely E.M.T.!"
+  },
+  "17174": {
+    "text": "Ah—"
+  }
+}

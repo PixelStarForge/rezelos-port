@@ -1,0 +1,407 @@
+{
+  "1": {
+    "text": "Emilia comes back to the guesthouse looking dejected. Subaru wonders what he can do to cheer her up."
+  },
+  "2": {
+    "text": "—Capital Guesthouse, Day"
+  },
+  "3": {
+    "text": "Well, well, sorry for the wait. Were you two good while I was awaaay?"
+  },
+  "4": {
+    "text": "Welcome back, Master Roswaal, Lady Emilia."
+  },
+  "5": {
+    "text": "Emilia-tan! You're back!"
+  },
+  "6": {
+    "text": "Tell me what a good boy I was! Nobody thought I could stay in this room the whole time, but—"
+  },
+  "7": {
+    "text": "...Emilia-tan?"
+  },
+  "8": {
+    "text": "Oh, sorry. Right now I'm a little—"
+  },
+  "9": {
+    "text": "I'll be in my room, all right?"
+  },
+  "10": {
+    "text": "Emilia..."
+  },
+  "11": {
+    "text": "Hey. What's got her looking like that? Roswaal! What happened at the castle?"
+  },
+  "12": {
+    "text": "Ah. I thought you'd come after me for this."
+  },
+  "13": {
+    "text": "Of course I did! I couldn't go, but I thought she'd be all right with you there."
+  },
+  "14": {
+    "text": "The reception at the castle was harsher than I'd expected. I think it got to Lady Emilia, strong as she is."
+  },
+  "15": {
+    "text": "To put forward a silver-haired half-devil... Filthy. Does he not see what an affront it is to let her in here?"
+  },
+  "16": {
+    "text": "You go too far, Sage Bordeaux."
+  },
+  "17": {
+    "text": "Are you blind, Sage Miklotov? A silver-haired half-devil looks exactly like the Witch of Envy of legend!"
+  },
+  "18": {
+    "text": "...That's how it weeent."
+  },
+  "19": {
+    "text": "I'm afraid it left Lady Emilia rather downhearted."
+  },
+  "20": {
+    "text": "Damn. It went exactly how I thought it would..."
+  },
+  "21": {
+    "text": "Subaru..."
+  },
+  "22": {
+    "text": "If I'd known it'd go like this, I would've—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Better I stayed",
+        "quote": "...No, maybe that's not true."
+      },
+      {
+        "i": 1,
+        "subject": "I should've gone",
+        "quote": "I should've gone with her, no matter how much Emilia objected..."
+      }
+    ]
+  },
+  "23": {
+    "text": "Do you suppose anything would've changed if you'd been there?"
+  },
+  "24": {
+    "text": "Well... I might've been able to do something!"
+  },
+  "25": {
+    "text": "At least I wouldn't have stood by and watched without a word!"
+  },
+  "26": {
+    "text": "I did more than stand by, myself. Though I imagine you'll find that hard to belieeeve."
+  },
+  "27": {
+    "text": "I did everything I could to keep my promise. I gritted my teeth and stayed put, and this is what happens."
+  },
+  "28": {
+    "text": "Damn it. Now, how do I make those people at the castle eat their words...?"
+  },
+  "29": {
+    "text": "—You don't have to."
+  },
+  "30": {
+    "text": "I already gave the people at the castle a good scare."
+  },
+  "31": {
+    "text": "Puck!"
+  },
+  "32": {
+    "text": "Where've you been all this—no, what? You scared the people at the castle?"
+  },
+  "33": {
+    "text": "Yep. Poor Lia. I don't like taking that sort of thing lying down, either, so I gave them a proper scare."
+  },
+  "34": {
+    "text": "A proper scare...?"
+  },
+  "35": {
+    "text": "Quite the display, yes. I'd say he made the castle's esteemed assembly run cold, literally."
+  },
+  "36": {
+    "text": "O-Oh, right..."
+  },
+  "37": {
+    "text": "I forgot you're more than a mascot."
+  },
+  "38": {
+    "text": "Ahem!"
+  },
+  "39": {
+    "text": "Besides... Is getting even really what Lia needs from you right now, Subaru?"
+  },
+  "40": {
+    "text": "Yeah... You're right."
+  },
+  "41": {
+    "text": "So what I can do for Emilia now is...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Make her smile",
+        "quote": "All right, Puck! Come with me! We're gonna make Emilia-tan smile!"
+      },
+      {
+        "i": 1,
+        "subject": "Be there for her",
+        "quote": "...I'm going to see her."
+      }
+    ]
+  },
+  "42": {
+    "text": "Looks like you've thought of something, Subaru."
+  },
+  "43": {
+    "text": "Yeah. It's finally time for me to use my modern knowledge to blow everybody's mind!"
+  },
+  "44": {
+    "text": "I don't quite know what that means, but your schemes are always fun, Subaru."
+  },
+  "45": {
+    "text": "All right. I'll help."
+  },
+  "46": {
+    "text": "A silver-haired half-devil... I thought I understood what it meant, but—"
+  },
+  "47": {
+    "text": "Whisper, whisper..."
+  },
+  "48": {
+    "text": "(Whispering) You think the joke might be a little too obscure?"
+  },
+  "49": {
+    "text": "(Whispering) It'll be fine. It'll work."
+  },
+  "50": {
+    "text": "Is somebody there?"
+  },
+  "51": {
+    "text": "Okay, now!"
+  },
+  "52": {
+    "text": "Okay!"
+  },
+  "53": {
+    "text": "Hellooo, everybody!"
+  },
+  "54": {
+    "text": "Subaru? Puck?"
+  },
+  "55": {
+    "text": "Hellooo, everybody! Today, we'd like to perform a little manzai comedy for you."
+  },
+  "56": {
+    "text": "Mm-hmm."
+  },
+  "57": {
+    "text": "...Manzai?"
+  },
+  "58": {
+    "text": "Puck, anything you've always wanted to do?"
+  },
+  "59": {
+    "text": "Actually, I've always wanted to drive a taxi."
+  },
+  "60": {
+    "text": "A tax-ee?"
+  },
+  "61": {
+    "text": "I'll be the driver. Can you be the passenger?"
+  },
+  "62": {
+    "text": "Okay, a taxi. —Taxi!"
+  },
+  "63": {
+    "text": "Screeeech!"
+  },
+  "64": {
+    "text": "Who might you be?"
+  },
+  "65": {
+    "text": "I'm a passenger! Why are you asking that? You're supposed to say, \"Where to?\""
+  },
+  "66": {
+    "text": "Okay, okay, I get it. Go ahead, driver, start the car."
+  },
+  "67": {
+    "text": "Then who are you supposed to be?! I thought you were the driver!"
+  },
+  "68": {
+    "text": "Never mind. Just take me to the station."
+  },
+  "69": {
+    "text": "The station, sure. —Bzzzz."
+  },
+  "70": {
+    "text": "Bzzzz..."
+  },
+  "71": {
+    "text": "...There's a bee in the car."
+  },
+  "72": {
+    "text": "You mean you haven't started the car?!"
+  },
+  "73": {
+    "text": "That screech earlier wasn't the brakes either. It was a monkey."
+  },
+  "74": {
+    "text": "A monkey?! So the car hadn't even stopped? What was any of that about?!"
+  },
+  "75": {
+    "text": "Ah ha ha! What are you two even doing?"
+  },
+  "76": {
+    "text": "Yes! We got a laugh!"
+  },
+  "77": {
+    "text": "See? I told you she'd laugh."
+  },
+  "78": {
+    "text": "Ah ha ha, come on! Manzai, tax-ee..."
+  },
+  "79": {
+    "text": "I've never heard any of those words before. Oh, that's funny."
+  },
+  "80": {
+    "text": "Huh? I think she's laughing at a different part than we wanted her to."
+  },
+  "81": {
+    "text": "Thank you, both of you... You were trying to make me feel better, weren't you?"
+  },
+  "82": {
+    "text": "Uh... Yeah, I guess..."
+  },
+  "83": {
+    "text": "Well, thank you. I feel better now."
+  },
+  "84": {
+    "text": "I'll work even harder from now on!"
+  },
+  "85": {
+    "text": "Emilia-tan..."
+  },
+  "86": {
+    "text": "Subaru understood, too."
+  },
+  "87": {
+    "text": "Emilia hadn't laughed because their act was funny."
+  },
+  "88": {
+    "text": "She had two people who would go out of their way to do something for her."
+  },
+  "89": {
+    "text": "That had made her happy. Even Subaru, hopeless at reading a room, could see that much."
+  },
+  "90": {
+    "text": "And that..."
+  },
+  "91": {
+    "text": "I'm all right now."
+  },
+  "92": {
+    "text": "I see..."
+  },
+  "93": {
+    "text": "Made Subaru happy too."
+  },
+  "94": {
+    "text": "A silver-haired half-devil... People have always called me that, but—"
+  },
+  "95": {
+    "text": "Knock, knock."
+  },
+  "96": {
+    "text": "...Who is it?"
+  },
+  "97": {
+    "text": "It's me."
+  },
+  "98": {
+    "text": "Subaru...?"
+  },
+  "99": {
+    "text": "I'm sorry. I'd like to be alone right now..."
+  },
+  "100": {
+    "text": "...Okay. Sorry."
+  },
+  "101": {
+    "text": "I'll be right outside the door, then..."
+  },
+  "102": {
+    "text": "You don't have to wait..."
+  },
+  "103": {
+    "text": "I want to."
+  },
+  "104": {
+    "text": "Even if you'd rather be alone, Emilia-tan, there's somebody who wants to be here with you."
+  },
+  "105": {
+    "text": "I just want you to know that."
+  },
+  "106": {
+    "text": "Am I bothering you?"
+  },
+  "107": {
+    "text": "No. It's okay..."
+  },
+  "108": {
+    "text": "Time passes..."
+  },
+  "109": {
+    "text": "Subaru, are you still there...?"
+  },
+  "110": {
+    "text": "...Yeah. I'm here, Emilia-tan."
+  },
+  "111": {
+    "text": "Subaru, I just wanted to say..."
+  },
+  "112": {
+    "text": "Thank you."
+  },
+  "113": {
+    "text": "...Yeah."
+  },
+  "114": {
+    "text": "Knowing me, I might've just made things harder for Emilia."
+  },
+  "115": {
+    "text": "If people had mocked her, I would've snapped back and made a mess of the whole thing."
+  },
+  "116": {
+    "text": "Surprisingly level-headed of you, isn't it?"
+  },
+  "117": {
+    "text": "No, I'm not calm at all. I'm so mad you could boil tea in my gut."
+  },
+  "60223": {
+    "text": "All right, partner. We're going to get that Emilia-tan, Major Angel smile for sure!"
+  },
+  "28862": {
+    "text": "——"
+  },
+  "70853": {
+    "text": "——"
+  },
+  "33097": {
+    "text": "————"
+  },
+  "87682": {
+    "text": "——"
+  },
+  "72602": {
+    "text": "—!"
+  },
+  "74916": {
+    "text": "—?"
+  },
+  "47210": {
+    "text": "——"
+  },
+  "74248": {
+    "text": "——"
+  },
+  "17760": {
+    "text": "——"
+  }
+}

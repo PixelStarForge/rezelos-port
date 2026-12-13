@@ -1,0 +1,602 @@
+{
+  "1": {
+    "text": "—Priscilla's sudden offer has Subaru and the others stumped. Should they let her join them?"
+  },
+  "2": {
+    "text": "—Lifaus Plains, morning."
+  },
+  "3": {
+    "text": "If I may, Lady Priscilla."
+  },
+  "4": {
+    "text": "What is it, Sword Devil?"
+  },
+  "5": {
+    "text": "As Lady Emilia's representative, Sir Subaru is allied with Lady Crusch and Lady Anastasia on equal terms."
+  },
+  "6": {
+    "text": "Each camp has chosen to remain here even though the White Whale has been defeated."
+  },
+  "7": {
+    "text": "Though we ended up going along with what Subaru dear wanted."
+  },
+  "8": {
+    "text": "Joining this fight would mean joining that alliance."
+  },
+  "9": {
+    "text": "With that in mind, do you still wish to take part, Lady Priscilla?"
+  },
+  "10": {
+    "text": "We are riding side by side for the moment. There is no need to make such a grand thing of it."
+  },
+  "11": {
+    "text": "What I want now is what my camp wants."
+  },
+  "12": {
+    "text": "As for what comes after the battle, who can say?"
+  },
+  "13": {
+    "text": "If you mean to fight the Witch's Cult, use all the strength you have. Do not fret over formalities."
+  },
+  "14": {
+    "text": "Your frankness took me rather by surprise, milady. But your words are plain enough."
+  },
+  "15": {
+    "text": "We need all the help we can get, even from a cat. I appreciate the offer itself, at least."
+  },
+  "16": {
+    "text": "Oh? You compare me to a cat? You forget your place, fool."
+  },
+  "17": {
+    "text": "I don't know about a cat, but I'd be all for a princess with cat ears!"
+  },
+  "18": {
+    "text": "Quiet, Al."
+  },
+  "19": {
+    "text": "It is indeed a dangerous gamble for commoners like you to take me as an ally."
+  },
+  "20": {
+    "text": "More than anyone could answer for if they weren't prepared to stake everything on the fight."
+  },
+  "21": {
+    "text": "Even if we wished to ally, there is no time to formalize it."
+  },
+  "22": {
+    "text": "Obviously. The battle has already begun."
+  },
+  "23": {
+    "text": "Oh, crap. Bro, this is bad."
+  },
+  "24": {
+    "text": "What are you so scared of?"
+  },
+  "25": {
+    "text": "Come on, can't you tell the princess is in a really foul mood?"
+  },
+  "26": {
+    "text": "At this point, we need somebody to cover our asses, rules or no rules."
+  },
+  "27": {
+    "text": "Rules or no rules?"
+  },
+  "28": {
+    "text": "The guy who set this whole thing in motion could take us on and answer for it. Right, bro?"
+  },
+  "29": {
+    "text": "You're saying I should take responsibility for you."
+  },
+  "30": {
+    "text": "Oh, quick on the uptake. Let's see how much you're willing to risk, bro."
+  },
+  "31": {
+    "text": "Stop putting me to the test!"
+  },
+  "32": {
+    "text": "It was a sudden offer, but her insight would be a useful weapon against the Witch's Cult's schemes."
+  },
+  "33": {
+    "text": "Yeah. Hearing her call Emilia a half-devil still gets under my skin..."
+  },
+  "34": {
+    "text": "But this isn't the time to pick a fight with each other."
+  },
+  "35": {
+    "text": "I've decided. We'll take you both as reinforcements. On one condition."
+  },
+  "36": {
+    "text": "You're reinforcements for Emilia's camp!"
+  },
+  "37": {
+    "text": "What?!"
+  },
+  "38": {
+    "text": "Oh! You made up your mind, bro."
+  },
+  "39": {
+    "text": "Oh? You would make me the half-devil's reinforcement?"
+  },
+  "40": {
+    "text": "You would have me serve beneath her, never mind as her equal? You insolent fool."
+  },
+  "41": {
+    "text": "You were the one who said to use all our strength and forget about formalities!"
+  },
+  "42": {
+    "text": "You don't get to complain now! Besides..."
+  },
+  "43": {
+    "text": "You'd come along even if I said no!"
+  },
+  "44": {
+    "text": "Of course. If you had refused, your head would be rolling on the ground before you could blink."
+  },
+  "45": {
+    "text": "I could've died over that choice?!"
+  },
+  "46": {
+    "text": "The princess route can go to a dead end at any time, bro. Everyone knows that."
+  },
+  "47": {
+    "text": "Never mind a bad ending, a literal dead end?! That's not common sense!"
+  },
+  "48": {
+    "text": "...What do you think, Old Man Wil?"
+  },
+  "49": {
+    "text": "I consider myself here to assist Sir Subaru in a personal capacity. The remaining decisions are yours, Ferris."
+  },
+  "50": {
+    "text": "Oh, sure, dump it all on Ferris! All right, I get it."
+  },
+  "51": {
+    "text": "I trust Lady Priscilla's judgment more than Subaru dear's, so I don't mind."
+  },
+  "52": {
+    "text": "What about you, Julius?"
+  },
+  "53": {
+    "text": "Juli. I'm merely a wandering mercenary at the moment. Please remember that."
+  },
+  "54": {
+    "text": "Yes, yes, I get it. Well, Mr. Juli?"
+  },
+  "55": {
+    "text": "He has a point. There is little to gain by squabbling over a formal alliance here."
+  },
+  "56": {
+    "text": "I'll treat her as a tactician he invited on his own authority, as he did me."
+  },
+  "57": {
+    "text": "Oh, I see. A rather fancy tactician, isn't she?"
+  },
+  "58": {
+    "text": "I hate letting Subaru dear get away with this, but it's the Witch's Cult we're up against. It'll have to do."
+  },
+  "59": {
+    "text": "If we are to fight together, you can count on my full cooperation."
+  },
+  "60": {
+    "text": "It is my duty as a knight... as a mercenary, that is."
+  },
+  "61": {
+    "text": "You have made up your minds, then."
+  },
+  "62": {
+    "text": "I will do what I must. Those who stand in my way will be cut down. See that you remember it."
+  },
+  "63": {
+    "text": "I feel like I just agreed to lug around one hell of a bomb."
+  },
+  "64": {
+    "text": "You sure did, bro. Just watch where it goes off. Their side or ours."
+  },
+  "65": {
+    "text": "—With Priscilla Barielle and her knight Aldebaran as reinforcements, Subaru prepares to brief the group."
+  },
+  "66": {
+    "text": "—Lifaus Plains, morning."
+  },
+  "67": {
+    "text": "Somehow I'm responsible for you two now. Can I count on you?"
+  },
+  "68": {
+    "text": "Me? I've let my parents down at every turn. What do you expect from me, bro?"
+  },
+  "69": {
+    "text": "That's a lot to put on me! I'm asking if you can fight!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Al Will Fight?",
+        "quote": "Is Al going to fight alongside us?"
+      },
+      {
+        "i": 1,
+        "subject": "Priscilla Will Fight?",
+        "quote": "You're not saying Priscilla's going to fight with us, are you?"
+      }
+    ]
+  },
+  "70": {
+    "text": "I'll tell you this much. The princess is a whole lot stronger than me, so don't worry."
+  },
+  "71": {
+    "text": "Then what are you here for? Aren't you her first knight?"
+  },
+  "72": {
+    "text": "Nothing so fancy. Just her jester, right, Princess?"
+  },
+  "73": {
+    "text": "Do not take that tone with me. Have you no respect, you cur?"
+  },
+  "74": {
+    "text": "Huh. Did I just get demoted from jester?"
+  },
+  "75": {
+    "text": "I'm starting to get a bad feeling about this."
+  },
+  "76": {
+    "text": "Fear not. I will not steal what little glory you might stand to gain."
+  },
+  "77": {
+    "text": "Take command if you wish. With me here, the outcome is already decided."
+  },
+  "78": {
+    "text": "...You're pretty confident."
+  },
+  "79": {
+    "text": "This world is made to suit me."
+  },
+  "80": {
+    "text": "Struggle all you like. See that you amuse me."
+  },
+  "81": {
+    "text": "There you have it. Looking forward to it, bro."
+  },
+  "82": {
+    "text": "For the last time, this isn't a game. We need you to take it seriously. Do you get that?"
+  },
+  "83": {
+    "text": "Insolent. I take everything seriously."
+  },
+  "84": {
+    "text": "Says the woman who keeps a jester."
+  },
+  "85": {
+    "text": "Everything in the world is entertainment to me."
+  },
+  "86": {
+    "text": "But I don't give anything less than my best. Do not confuse the two, fool."
+  },
+  "87": {
+    "text": "I'm fighting for real too. I don't want to die. This isn't a game to me, bro."
+  },
+  "88": {
+    "text": "You're just so hard to trust when you come off like a walking gimmick."
+  },
+  "89": {
+    "text": "Sir Subaru, I don't wish to interrupt your reunion, but time is short."
+  },
+  "90": {
+    "text": "Ferris agrees! Subaru dear, you do talk too much."
+  },
+  "91": {
+    "text": "The Sword Devil and the Blue are right. I will overlook your insolence. Be grateful and get on with it."
+  },
+  "92": {
+    "text": "Your little lecture on how to hunt Witch Cultists, even if you have the brains of an ape."
+  },
+  "93": {
+    "text": "This is my fault now...? Damn, you throw me off my game."
+  },
+  "94": {
+    "text": "Subaru scratched the back of his head in frustration, then turned to face the others."
+  },
+  "95": {
+    "text": "The Witch's Cult. Priscilla's already said it, and some of you probably guessed before that..."
+  },
+  "96": {
+    "text": "They were my target from the start."
+  },
+  "97": {
+    "text": "Sorry, Mr. Wilhelm, but the White Whale was only one step on the way to fighting the Cult."
+  },
+  "98": {
+    "text": "I'd just like to clarify where we stand, yes I would..."
+  },
+  "99": {
+    "text": "Can we trust the information linking the White Whale to the Witch's Cult? We came to fight the White Whale—"
+  },
+  "100": {
+    "text": "Yipe!"
+  },
+  "101": {
+    "text": "Wh-what are you doing, Big Sis?!"
+  },
+  "102": {
+    "text": "If you don't trust this guy, Tivey, you can just trust Big Sis and follow me!"
+  },
+  "103": {
+    "text": "I'd appreciate it if you'd trust me too."
+  },
+  "104": {
+    "text": "You are suggesting that the White Whale and the appearance of the Witch's Cult are connected."
+  },
+  "105": {
+    "text": "Yeah. I don't like thinking about it, but I ran into the Witch's Cult once. They told me themselves."
+  },
+  "106": {
+    "text": "When the White Whale moves, so does the Witch's Cult."
+  },
+  "107": {
+    "text": "You looked into that too, didn't you, Old Man Wil?"
+  },
+  "108": {
+    "text": "It isn't conclusive, but the Whale's sightings and the Cult's activities often coincide."
+  },
+  "109": {
+    "text": "I have records for the fourteen years since the Great Expedition. Before that, only vague accounts."
+  },
+  "110": {
+    "text": "If the old Sword Devil worked it all out, I'd say there's something to it."
+  },
+  "111": {
+    "text": "A connection to the White Whale would explain how those fools have run amok for so long."
+  },
+  "112": {
+    "text": "But the Cult is inside the Roswaal Domain, cut off by the mist. Their rear is exposed."
+  },
+  "113": {
+    "text": "If we strike before word reaches them that the White Whale is dead, we can take advantage of that."
+  },
+  "114": {
+    "text": "If your assessment is correct, Lady Priscilla, then we have a grave situation on our hands."
+  },
+  "115": {
+    "text": "Yeah. They're out to burn down the manor and the whole village nearby."
+  },
+  "116": {
+    "text": "First we've got to do something to get those bastards away from the village."
+  },
+  "117": {
+    "text": "Have you got a plan, bro?"
+  },
+  "118": {
+    "text": "Yeah. The way to beat them is simple."
+  },
+  "119": {
+    "text": "We hit them before they see us coming. Take their leader's head and the battle in one blow!"
+  },
+  "120": {
+    "text": "They lie in wait in the forest, ready to strike first. You plan to beat them at their own game?"
+  },
+  "121": {
+    "text": "Ngh. Sure, it won't be easy to find every one of them and hit them all..."
+  },
+  "122": {
+    "text": "But the best way to avoid casualties is to strike before they move, right?"
+  },
+  "123": {
+    "text": "You fool. This is no time for ideals. Spare me your imagining and look at the situation we have."
+  },
+  "124": {
+    "text": "We're pretty sure they're hiding in the woods around the village and manor, getting ready."
+  },
+  "125": {
+    "text": "But they're split into groups. Hitting all of them at once would be..."
+  },
+  "126": {
+    "text": "They've been making trouble all over the world for four hundred years without getting caught, bro."
+  },
+  "127": {
+    "text": "Indeed. Then we must plan around what they are already trying to do."
+  },
+  "128": {
+    "text": "Huh?!"
+  },
+  "129": {
+    "text": "Well, fool? What do you make of it?"
+  },
+  "130": {
+    "text": "We get ahead of them and take up a position in Arlam Village, just outside the manor they're after!"
+  },
+  "131": {
+    "text": "We meet the Witch's Cult on their way to the manor."
+  },
+  "132": {
+    "text": "That gives us about fifty, between the survivors of the White Whale hunt and the Iron Fang."
+  },
+  "133": {
+    "text": "Do you really think the fight would favor us?"
+  },
+  "134": {
+    "text": "We're few, but we're good. If we can counter quickly, it'll be better than holing up in the manor."
+  },
+  "135": {
+    "text": "The Witch's Cult excels at striking from nowhere. They will be difficult to defend against."
+  },
+  "136": {
+    "text": "Right. Then we've got to evacuate the villagers first."
+  },
+  "137": {
+    "text": "At last you have thought as far as striking back..."
+  },
+  "138": {
+    "text": "And yet your plan is still to make it up as you go. Just what I would expect of a fool."
+  },
+  "139": {
+    "text": "Hang on. I might be a fool, but I've got a plan."
+  },
+  "140": {
+    "text": "I'll split off and be bait. I'll draw the Witch's Cult to me."
+  },
+  "141": {
+    "text": "If they're focused on attacking me, they won't get much use out of a surprise attack."
+  },
+  "142": {
+    "text": "So you'll make yourself a target on purpose. Really putting yourself on the line, bro."
+  },
+  "143": {
+    "text": "Any trick's better than letting this turn into a straight-up siege, I suppose."
+  },
+  "144": {
+    "text": "But how are you going to make yourself a decoy, Subaru dear?"
+  },
+  "146": {
+    "text": "And what do you mean by bait?"
+  },
+  "147": {
+    "text": "Same as with the White Whale. It came after me because of my scent, remember?"
+  },
+  "148": {
+    "text": "Like the White Whale...?"
+  },
+  "149": {
+    "text": "I don't know why, but apparently it works on the Witch's Cult as well as mabeasts."
+  },
+  "150": {
+    "text": "I'll use that scent to draw them in. Rough as it sounds, that's the plan."
+  },
+  "151": {
+    "text": "If you can take them out while I'm running around, I think it'll work."
+  },
+  "152": {
+    "text": "What do you say?"
+  },
+  "153": {
+    "text": "It worked on the Whale. Why do you think the same trick will work on the Witch's Cult?"
+  },
+  "154": {
+    "text": "I know it sounds like nonsense. I get why it would be hard to believe. But..."
+  },
+  "155": {
+    "text": "Intriguing."
+  },
+  "156": {
+    "text": "You've gotta trust m—Wait. What?"
+  },
+  "157": {
+    "text": "Do you hear him, Al? This fool boasts that he naturally attracts vermin."
+  },
+  "158": {
+    "text": "Like a walking roach trap? That's pretty gross, bro."
+  },
+  "159": {
+    "text": "Glad you believe me, but did you have to put it like that?"
+  },
+  "160": {
+    "text": "And what kind of condition is that?! A walking roach trap?"
+  },
+  "161": {
+    "text": "You said it yourself. Your scent draws the Witch Cultists."
+  },
+  "162": {
+    "text": "Why are you so certain? How did you learn of it?"
+  },
+  "163": {
+    "text": "Someone whose village the Witch's Cult destroyed told me. I smell the same as they do."
+  },
+  "164": {
+    "text": "Nobody else noticed it, but Rem did. The stench that clung to Subaru, the Witch's miasma."
+  },
+  "165": {
+    "text": "The same scent as a Witch Cultist..."
+  },
+  "166": {
+    "text": "Then that must be why the White Whale, created by the Witch, was drawn to you, Sir Subaru."
+  },
+  "167": {
+    "text": "I see. If you smell like the cultists, they surely will recognize the scent themselves."
+  },
+  "168": {
+    "text": "It is reasonable, then, to build on what you did against the White Whale."
+  },
+  "169": {
+    "text": "Yeah. That's why I made it part of the plan. I don't know why they and I smell alike."
+  },
+  "170": {
+    "text": "Maybe the reason is something horrible. Right now it's the best thing we've got, so I'll use it."
+  },
+  "171": {
+    "text": "That's what I've decided. I want your help."
+  },
+  "172": {
+    "text": "Please. Lend me your strength."
+  },
+  "173": {
+    "text": "Sir Subaru, a man should not bow his head so readily."
+  },
+  "174": {
+    "text": "We defeated the White Whale because you risked your life drawing it in. Everyone there saw it."
+  },
+  "175": {
+    "text": "You have won their trust, Sir Subaru."
+  },
+  "176": {
+    "text": "Mr. Wilhelm..."
+  },
+  "177": {
+    "text": "Course, that doesn't mean I take everything Subaru dear says as gospel."
+  },
+  "178": {
+    "text": "But if your scent did help us defeat the Whale, it is worth trying."
+  },
+  "179": {
+    "text": "You guys too..."
+  },
+  "180": {
+    "text": "At Subaru's words Wilhelm nodded. Ferris and Julius followed, and then the others did too."
+  },
+  "181": {
+    "text": "It struck him that this was what it meant to live up to people's trust and have it returned."
+  },
+  "182": {
+    "text": "Hmph. It seems you are decided."
+  },
+  "183": {
+    "text": "If the plan is settled, we go to the village. Quit dawdling, commoners."
+  },
+  "184": {
+    "text": "You're the one giving orders after all?! You said I was in command!"
+  },
+  "185": {
+    "text": "Sheesh. Is your princess always like that?"
+  },
+  "186": {
+    "text": "Nah, she looks happier than usual."
+  },
+  "187": {
+    "text": "Probably glad she found such a good way to kill time."
+  },
+  "188": {
+    "text": "The rest of us are dead serious here."
+  },
+  "189": {
+    "text": "Well, try not to end up dead."
+  },
+  "190": {
+    "text": "If it looks dangerous, I might make a run for it."
+  },
+  "191": {
+    "text": "Are you going to help us or not?!"
+  },
+  "29041": {
+    "text": "—"
+  },
+  "58948": {
+    "text": "—"
+  },
+  "50216": {
+    "text": "—"
+  },
+  "71855": {
+    "text": "—"
+  },
+  "73002": {
+    "text": "—"
+  },
+  "68420": {
+    "text": "—"
+  }
+}

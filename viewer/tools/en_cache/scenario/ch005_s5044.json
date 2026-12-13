@@ -1,0 +1,167 @@
+{
+  "1": {
+    "text": "With the ordeal behind them, the convoy of dragon carriages turns back toward Arlam Village..."
+  },
+  "2": {
+    "text": "—Highway, Day"
+  },
+  "3": {
+    "text": "Hey, uh..."
+  },
+  "4": {
+    "text": "Aren't you sitting a little close, Petra?"
+  },
+  "5": {
+    "text": "She had you all to herself just now, and that's not fair. So I can, right?"
+  },
+  "6": {
+    "text": "Um, that's not what happened, Petra. Subaru and I just had something important to talk about..."
+  },
+  "7": {
+    "text": "Bleh. I'm never going to lose to you!"
+  },
+  "8": {
+    "text": "Emilia-tan, she's just a kid.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Laugh It Off",
+        "quote": "Smile, smile, smile! Just laugh it off."
+      },
+      {
+        "i": 1,
+        "subject": "Take It Seriously?",
+        "quote": "Or do I take her seriously on purpose?"
+      }
+    ]
+  },
+  "9": {
+    "text": "Although I have to say, it's pretty cute seeing you take a kid so seriously."
+  },
+  "10": {
+    "text": "I think that's very, very rude."
+  },
+  "11": {
+    "text": "As if you think I'm a child too."
+  },
+  "12": {
+    "text": "Besides, Petra's a little grown-up, whatever she looks like."
+  },
+  "13": {
+    "text": "Haven't heard “little grown-up” in a while..."
+  },
+  "14": {
+    "text": "Hmph. There you go making fun of me again."
+  },
+  "15": {
+    "text": "I'm not a kid."
+  },
+  "16": {
+    "text": "Sorry, sorry. I do owe you thanks, Petra. You kept your promise not to leave Emilia-tan alone."
+  },
+  "17": {
+    "text": "When things settle down, there's a whole list of people I've got to thank..."
+  },
+  "18": {
+    "text": "I owe Crusch and Anastasia, and their people, a huge thank-you."
+  },
+  "19": {
+    "text": "Annoying as it is to admit, I couldn't have done it without Julius."
+  },
+  "20": {
+    "text": "And I owe Otto one now, too."
+  },
+  "21": {
+    "text": "Did you say something, Mr. Natsuki?"
+  },
+  "22": {
+    "text": "Nothing. Just that I'm really grateful to you, too."
+  },
+  "23": {
+    "text": "...What's brought this on all of a sudden?"
+  },
+  "24": {
+    "text": "You're making me blush."
+  },
+  "26": {
+    "text": "What's the matter, Subaru?"
+  },
+  "27": {
+    "text": "Oh. Right. Subaru still had one last conversation ahead of him, the hardest one of all."
+  },
+  "28": {
+    "text": "Um, Emilia-tan. There's something really important I need to talk to you about."
+  },
+  "29": {
+    "text": "Of course. What is it?"
+  },
+  "30": {
+    "text": "It's hard to say, but I'd like you to hear me out."
+  },
+  "31": {
+    "text": "I'll tell Ram the same thing, obviously. I'm prepared for her to knock me flat..."
+  },
+  "32": {
+    "text": "But I want to tell you first, Emilia-tan."
+  },
+  "33": {
+    "text": "Hmm?"
+  },
+  "34": {
+    "text": "It's about... Rem. The way Rem feels about me... Y-You kind of know what I mean, right?"
+  },
+  "35": {
+    "text": "You'll still let me stay by your side after this?"
+  },
+  "36": {
+    "text": "Well, she's been saying certain things to me..."
+  },
+  "37": {
+    "text": "Sweat beaded on Subaru's brow as he desperately chose his words."
+  },
+  "38": {
+    "text": "Neither the courage to face the Cult nor Return by Death could help with the world's worst confession."
+  },
+  "39": {
+    "text": "He sounded like he was making excuses. He stammered and broke out in cold sweat."
+  },
+  "40": {
+    "text": "Wait, Subaru. Slow down. I can't follow what you're trying to tell me anymore."
+  },
+  "41": {
+    "text": "I can see you're trying very hard. Come on, be a good boy and take your time."
+  },
+  "42": {
+    "text": "Being called a good boy hurts my pride! It's my fault. Come on, Subaru, have some guts and say it!"
+  },
+  "43": {
+    "text": "The way I said I love you, Emilia... Rem told me she loves me. So—"
+  },
+  "44": {
+    "text": "Subaru."
+  },
+  "45": {
+    "text": "Yes?"
+  },
+  "46": {
+    "text": "He'd just confessed his love with all his heart. Whatever he was about to tell her had to be a shock."
+  },
+  "47": {
+    "text": "That thought made him afraid of how she'd react."
+  },
+  "48": {
+    "text": "Emilia's reaction was nothing like he'd imagined. What she said was beyond anything he understood."
+  },
+  "49": {
+    "text": "...Who's Rem?"
+  },
+  "50": {
+    "text": "And another thing—"
+  },
+  "51": {
+    "text": "No. You can't be that flippant with somebody just because she's a child."
+  },
+  "79546": {
+    "text": "—"
+  }
+}

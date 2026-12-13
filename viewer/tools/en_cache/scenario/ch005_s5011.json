@@ -1,0 +1,1019 @@
+{
+  "1": {
+    "text": "The White Whale falls. Crusch plans to return to the capital, but Subaru's fight has just begun."
+  },
+  "2": {
+    "text": "—Lifaus Plains, Morning"
+  },
+  "3": {
+    "text": "Oh? The White Whale was only a side venture? ...Interesting."
+  },
+  "4": {
+    "text": "Do you need help?"
+  },
+  "5": {
+    "text": "I do. But..."
+  },
+  "6": {
+    "text": "Honestly, I didn't think we'd have it this rough."
+  },
+  "7": {
+    "text": "In that case..."
+  },
+  "9": {
+    "text": "Use this old body however you see fit."
+  },
+  "10": {
+    "text": "Natsuki Subaru, in this battle I was able to fulfill the purpose that's kept me alive all these years."
+  },
+  "11": {
+    "text": "I owe that to you. My thanks. My deepest thanks, with all that I am."
+  },
+  "12": {
+    "text": "P-Please, Wilhelm. You don't have to do that."
+  },
+  "13": {
+    "text": "You won with your own strength. You set out to kill the White Whale and never gave up fighting..."
+  },
+  "14": {
+    "text": "I don't know if it's my place to say this, but... congratulations. And..."
+  },
+  "15": {
+    "text": "You can rest now. You could only have done that because you loved your wife so much."
+  },
+  "16": {
+    "text": "...Thank you."
+  },
+  "17": {
+    "text": "Wilhelm, keep the treasured sword my house lent you a while longer."
+  },
+  "18": {
+    "text": "You won't be much use unarmed where you're going."
+  },
+  "19": {
+    "text": "...Yes, my lady. I am grateful."
+  },
+  "20": {
+    "text": "Ferris!"
+  },
+  "21": {
+    "text": "Yeees, Lady Crusch? How can I help?"
+  },
+  "22": {
+    "text": "Ferris is busy, busy, busy right now! But your requests come first, of course. Top priority, nya!"
+  },
+  "23": {
+    "text": "Pick a lane and stick to it!"
+  },
+  "24": {
+    "text": "Anyone with life-threatening injuries?"
+  },
+  "25": {
+    "text": "Exactly zero, nya! Everyone else is patched up nicely. Ferris did a good job. A little praise, please?"
+  },
+  "26": {
+    "text": "Good. If we can move the remaining wounded, you may stop treating them here, Ferris."
+  },
+  "27": {
+    "text": "You'll accompany Natsuki Subaru and carry out our duties as his ally."
+  },
+  "28": {
+    "text": "...What?!"
+  },
+  "29": {
+    "text": "Crusch was putting Subaru's plans ahead of tending to the wounded in her own camp."
+  },
+  "30": {
+    "text": "It was a sacrifice for her camp. Surely Ferris would object—"
+  },
+  "31": {
+    "text": "Understood. Ferris will be going with you, Subaru, dear."
+  },
+  "32": {
+    "text": "I've got to treat old Wil on the way, after all."
+  },
+  "33": {
+    "text": "I'm sorry to trouble you."
+  },
+  "34": {
+    "text": "Ferris accepted the order without question. Wilhelm seemed just as unsurprised."
+  },
+  "35": {
+    "text": "Subaru couldn't hide his confusion at how calmly all three took it."
+  },
+  "36": {
+    "text": "So that's that! Looking forward to it, nya!"
+  },
+  "38": {
+    "text": "You make it sound so casual! Are you sure? Can you trust my judgment?"
+  },
+  "39": {
+    "text": "Ferris trusts Lady Crusch's judgment in choosing to believe you, Subaru, dear."
+  },
+  "40": {
+    "text": "Don't get those two things mixed up, okay?"
+  },
+  "42": {
+    "text": "Take half the people who are still fit to fight. About twenty, I'd say."
+  },
+  "43": {
+    "text": "Are you sure?"
+  },
+  "44": {
+    "text": "I told you I've no wish to act without shame. And I told you I'd show you respect."
+  },
+  "45": {
+    "text": "Thank you."
+  },
+  "46": {
+    "text": "—Camp for the Wounded, Morning"
+  },
+  "47": {
+    "text": "But why?!"
+  },
+  "48": {
+    "text": "You can barely move, can you?"
+  },
+  "50": {
+    "text": "As your healer, I can't let you push yourself anymore. You're going to the capital with Lady Crusch, Rem."
+  },
+  "51": {
+    "text": "But—"
+  },
+  "52": {
+    "text": "Rem tried to stand and protest. The arm she braced herself against gave out."
+  },
+  "53": {
+    "text": "Her trembling body began to fall. Subaru rushed over and gently caught her by the shoulders."
+  },
+  "54": {
+    "text": "Careful. Please, listen to Ferris. Don't push yourself."
+  },
+  "55": {
+    "text": "I can't bear it. It hurts too much."
+  },
+  "57": {
+    "text": "When you need help, Subaru, I want to be the first one to reach out to you."
+  },
+  "58": {
+    "text": "That's all I want. So..."
+  },
+  "59": {
+    "text": "Then you've got nothing to worry about. You've been saving me all this time."
+  },
+  "60": {
+    "text": "What?"
+  },
+  "61": {
+    "text": "You have any idea how much you've done for me already? I'm going to need your help again."
+  },
+  "62": {
+    "text": "But just this once, leave everything to me."
+  },
+  "63": {
+    "text": "You'll still let me stay by your side after this?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Meet in the Capital",
+        "quote": "I'll get down on my knees and ask. I'll wrap this up and catch up to you in no time."
+      },
+      {
+        "i": 1,
+        "subject": "Wait Nearby",
+        "quote": "What are you talking about? I'll need you by my side again soon enough."
+      }
+    ]
+  },
+  "64": {
+    "text": "Wait for me in a nearby town. I'll come get you as soon as it's done."
+  },
+  "65": {
+    "text": "I'll be the hero who saved them all. And you'll be the first to hear my amazing legend, Rem."
+  },
+  "66": {
+    "text": "Subaru..."
+  },
+  "67": {
+    "text": "Yes! I'll look forward to it!"
+  },
+  "68": {
+    "text": "How interesting. I'd like to hear this story of yours, in which the White Whale was a mere side venture."
+  },
+  "69": {
+    "text": "Lady Crusch?"
+  },
+  "70": {
+    "text": "Normally I'd load the White Whale's head onto a wagon and return to the capital in triumph at once."
+  },
+  "71": {
+    "text": "But it's enormous. We lack the rope to secure it, and we'd be lucky to carry half of it."
+  },
+  "73": {
+    "text": "I shall stop in a nearby town to get more rope and give the wounded some rest."
+  },
+  "74": {
+    "text": "The shortage of rope sounded real enough. Subaru recalled hearing the soldiers mention it."
+  },
+  "75": {
+    "text": "But she must have wanted to know how Subaru's fight would end, too."
+  },
+  "76": {
+    "text": "Well, you've got me there. But..."
+  },
+  "77": {
+    "text": "Leave it to me! I'll bring you a legend that'll knock you flat!"
+  },
+  "78": {
+    "text": "Crusch takes the White Whale's head and leaves the plains with the wounded, including Rem."
+  },
+  "79": {
+    "text": "Half of the remaining fighters go with them as guards."
+  },
+  "80": {
+    "text": "Subaru takes the rest to the Roswaal Domain. Twenty-four in all."
+  },
+  "81": {
+    "text": "That was far fewer than he'd hoped, but Wilhelm and Ferris were still with him. That counted for plenty."
+  },
+  "82": {
+    "text": "Ah, you went and stole all the good bits for yourself there, pal!"
+  },
+  "83": {
+    "text": "Captain! Mimi helped too! Mimi did a super-duper good job!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask Ricardo",
+        "quote": "Weren't you on death's door just a little while ago...?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask Mimi",
+        "quote": "How come you've got all that energy when your brother was so worn out?"
+      }
+    ]
+  },
+  "84": {
+    "text": "Hetaro's puny! He's a wimp! He's such a letdown!"
+  },
+  "85": {
+    "text": "Good to see you're raring to go. The real job's still ahead of us."
+  },
+  "86": {
+    "text": "The real job? You know what I'm trying to—"
+  },
+  "87": {
+    "text": "You're taking on the Witch's Cult, right?"
+  },
+  "88": {
+    "text": "Never underestimate a merchant's contacts... Oh, here they come."
+  },
+  "89": {
+    "text": "Following Ricardo's gaze, Subaru spotted a line of ground dragons and dragon carriages in the distance."
+  },
+  "90": {
+    "text": "The other half of our mercenary band."
+  },
+  "91": {
+    "text": "Half?"
+  },
+  "92": {
+    "text": "The other half kept the highway shut while we went hunting."
+  },
+  "93": {
+    "text": "They're lending a hand too? Who's in charge of them?"
+  },
+  "94": {
+    "text": "My little brother Tivey is!"
+  },
+  "95": {
+    "text": "You've got another one? Now I've really got to know if he takes after you or Hetaro..."
+  },
+  "96": {
+    "text": "As they spoke, the line drew closer."
+  },
+  "97": {
+    "text": "Something about that formation, though...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Flashy",
+        "quote": "A little flashy, isn't it?"
+      },
+      {
+        "i": 1,
+        "subject": "Composed",
+        "quote": "They seem completely unfazed. They're so disciplined and orderly..."
+      }
+    ]
+  },
+  "98": {
+    "text": "No wasted motion at all."
+  },
+  "99": {
+    "text": "You can tell a lot about a commander by how their troops move."
+  },
+  "100": {
+    "text": "The column came close enough for Subaru to make out faces."
+  },
+  "101": {
+    "text": "He saw someone he knew, and the last person he expected to see here."
+  },
+  "102": {
+    "text": "Is that—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "That Man",
+        "quote": "――――"
+      },
+      {
+        "i": 1,
+        "subject": "What's He Doing?",
+        "quote": "Why is he here...?"
+      }
+    ]
+  },
+  "103": {
+    "text": "Hey, Natsuki!"
+  },
+  "104": {
+    "text": "Subaru meets up with reinforcements for the fight against the Witch's Cult. Their leader is a surprise."
+  },
+  "105": {
+    "text": "—Lifaus Plains, Morning"
+  },
+  "106": {
+    "text": "What's with the look, Natsuki? Is there something on my face?"
+  },
+  "107": {
+    "text": "No..."
+  },
+  "108": {
+    "text": "The young woman greeted him with a graceful smile."
+  },
+  "109": {
+    "text": "Subaru knew from painful experience how much scheming she could hide behind a smile like that."
+  },
+  "110": {
+    "text": "Lady Anastasia. What brings you here?"
+  },
+  "111": {
+    "text": "Am I causing trouble by showing up?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "It's a Battlefield",
+        "quote": "Well, no, but... this is a battlefield, you know?"
+      },
+      {
+        "i": 1,
+        "subject": "But Why?",
+        "quote": "It's not a problem. I just don't get why you came all this way."
+      }
+    ]
+  },
+  "112": {
+    "text": "You could've run into the White Whale. I thought you were waiting in the capital."
+  },
+  "113": {
+    "text": "I was going to, sure. Then I saw how hard Crusch was working and thought I'd better do my part."
+  },
+  "114": {
+    "text": "No need to worry about me. I've got a strong escort. There was no reason to stay back."
+  },
+  "115": {
+    "text": "A strong escort, huh?"
+  },
+  "116": {
+    "text": "Julius Juukulius. Or here, I suppose he's “Juli the Mercenary.”"
+  },
+  "117": {
+    "text": "...J-Juli?"
+  },
+  "118": {
+    "text": "“Julius the knight” is suspended thanks to you, Natsuki."
+  },
+  "119": {
+    "text": "And you know just how strong Juli is, don't you? You two got acquainted at swordpoint."
+  },
+  "120": {
+    "text": "Could you quit rubbing salt in the wound?! You're doing it on purpose!"
+  },
+  "121": {
+    "text": "Her barbs brought that humiliating day straight back to him. Then, to make matters worse..."
+  },
+  "122": {
+    "text": "Natsuki Subaru. I am glad to see you looking better than I expected. How are you feeling?"
+  },
+  "123": {
+    "text": "Oh, that does it."
+  },
+  "124": {
+    "text": "It was only a scratch. Nothing a bit of spit couldn't fix."
+  },
+  "125": {
+    "text": "How about you? Busy writing reports for getting serious against an amateur?"
+  },
+  "126": {
+    "text": "I meant the honorable wounds you received fighting the mabeast..."
+  },
+  "127": {
+    "text": "Though I am glad to hear those injuries have healed, too."
+  },
+  "128": {
+    "text": "Ha ha ha ha ha."
+  },
+  "129": {
+    "text": "Heh heh heh heh."
+  },
+  "130": {
+    "text": "Look at you two, the best of friends already. What a happy place to work."
+  },
+  "131": {
+    "text": "Catching up is all well and good, but Ferris thinks we've got more pressing matters, nya."
+  },
+  "132": {
+    "text": "Forgive us for the hurried greeting, Lady Anastasia. I am of the same mind as Ferris."
+  },
+  "133": {
+    "text": "Right, we'll skip the greetings. You're a little short on time, aren't you, Natsuki?"
+  },
+  "134": {
+    "text": "Lady Anastasia, do you know what I'm about to do?"
+  },
+  "135": {
+    "text": "Sure I do. You're going after the Witch's Cult, right?"
+  },
+  "136": {
+    "text": "—! How did you know that?"
+  },
+  "137": {
+    "text": "I told you before. Don't underestimate a merchant's contacts."
+  },
+  "138": {
+    "text": "Rumors in the Roswaal Domain, you running around in a panic, and the face you pulled just now."
+  },
+  "139": {
+    "text": "Ngh! You don't miss a thing, do you?"
+  },
+  "140": {
+    "text": "Oh, scary. No need to look at me like that."
+  },
+  "141": {
+    "text": "I came to give you a hand. I've already got a plan."
+  },
+  "143": {
+    "text": "A hand... and a plan?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Is It Safe?",
+        "quote": "You want to handle this in person? Isn't that dangerous?"
+      },
+      {
+        "i": 1,
+        "subject": "What About Everyone?",
+        "quote": "I'd like to hear what Anastasia has in mind, but..."
+      }
+    ]
+  },
+  "144": {
+    "text": "But Ferris and Wilhelm can't just say yes to that, can they?"
+  },
+  "145": {
+    "text": "Anastasia made it sound simple, but her offer meant more than an extra pair of hands."
+  },
+  "146": {
+    "text": "Most of their soldiers belonged to Crusch, and they'd have to follow Anastasia's plan. It was a big ask."
+  },
+  "147": {
+    "text": "Hmm. What do you think, old Wil?"
+  },
+  "148": {
+    "text": "I'm aiding Subaru in a personal capacity. Beyond that, it's your decision, Ferris."
+  },
+  "149": {
+    "text": "Oh, that's convenient! Fine, I understand."
+  },
+  "150": {
+    "text": "Ferris would feel a lot better taking orders from Lady Anastasia than from you, Subaru. No objections here!"
+  },
+  "151": {
+    "text": "Okay, then. Let's hear this plan of yours, Lady Anastasia."
+  },
+  "152": {
+    "text": "I brought two secret weapons this time."
+  },
+  "153": {
+    "text": "Here's the first."
+  },
+  "154": {
+    "text": "It looked like a hand mirror that could fit in a pocket..."
+  },
+  "155": {
+    "text": "Is that...?"
+  },
+  "156": {
+    "text": "A communication mirror."
+  },
+  "157": {
+    "text": "A type of Metia that lets you talk at a distance. They're pretty valuable, you know."
+  },
+  "158": {
+    "text": "A communication mirror is our secret weapon?"
+  },
+  "159": {
+    "text": "Julius looked at Anastasia in puzzlement."
+  },
+  "160": {
+    "text": "Valuable as they were, he used them all the time to coordinate the knights."
+  },
+  "161": {
+    "text": "I'll start from the beginning. This all happened before you came to me, Natsuki."
+  },
+  "162": {
+    "text": "Someone used several different names to buy Metia on this highway. That's how it started."
+  },
+  "163": {
+    "text": "A traveling merchant who couldn't have been anywhere near here at the time..."
+  },
+  "165": {
+    "text": "...was apparently buying Metia again and again under different names."
+  },
+  "166": {
+    "text": "And there's no sign some crooked noble was snapping them up in secret."
+  },
+  "167": {
+    "text": "...Were the people buying the Metia Witch Cultists, by any chance?"
+  },
+  "168": {
+    "text": "Whoa, wait. How did we get there?!"
+  },
+  "169": {
+    "text": "Communication mirrors are very useful. Our reports say the Witch Cultists use them, too."
+  },
+  "170": {
+    "text": "So why would anyone be stockpiling communication mirrors right now?"
+  },
+  "171": {
+    "text": "If it isn't the knights or some shady noble, that leaves the Witch's Cult."
+  },
+  "172": {
+    "text": "I only put those pieces together after listening to you, Natsuki."
+  },
+  "173": {
+    "text": "I had Russell use his merchant contacts to work out who was where at the time."
+  },
+  "174": {
+    "text": "That's how I finally got a lead."
+  },
+  "175": {
+    "text": "Routes, cargo, dragon fodder, nights at an inn. Merchants gossip about the smallest thing out of place."
+  },
+  "176": {
+    "text": "Compared to the buyer's methods, those details showed habits the culprit hadn't noticed in himself."
+  },
+  "177": {
+    "text": "You could fool a buyer or an inspector. The merchants' network was another matter."
+  },
+  "178": {
+    "text": "I am impressed."
+  },
+  "179": {
+    "text": "You've already identified the merchant who passed the communication mirrors to the Witch's Cult."
+  },
+  "180": {
+    "text": "That sounds amazing, and I'm sure it is!"
+  },
+  "181": {
+    "text": "Every second counts right now. We can't afford to go around rounding up everyone involved."
+  },
+  "182": {
+    "text": "I reckon the seller and the Witch's Cult are coordinating through the mirrors."
+  },
+  "183": {
+    "text": "No big merchants helped with the deal. Still, they couldn't have managed it alone."
+  },
+  "184": {
+    "text": "So if we catch the seller, we might find out what the Witch's Cult is doing?"
+  },
+  "185": {
+    "text": "That's what I'm thinking."
+  },
+  "186": {
+    "text": "Of course, I didn't have time to find hard evidence."
+  },
+  "187": {
+    "text": "We'll have to put on a little show so they can't talk their way out of it."
+  },
+  "188": {
+    "text": "If they covered their tracks that well, it's going to have to be one hell of a performance..."
+  },
+  "189": {
+    "text": "Don't worry. I got that all set up on the way here."
+  },
+  "190": {
+    "text": "Wait, seriously? How far ahead were you planning this?"
+  },
+  "191": {
+    "text": "You've got it backward, Natsuki. Thinking like that will get you into trouble."
+  },
+  "192": {
+    "text": "The main event is just the ending. The important part happens before the fight."
+  },
+  "193": {
+    "text": "Battles and deals work the same way. What matters is how well you've prepared."
+  },
+  "194": {
+    "text": "I did object, for what it's worth..."
+  },
+  "195": {
+    "text": "And Lady Anastasia talked you around. So much for the Finest Knight."
+  },
+  "196": {
+    "text": "Flattery won't get you anything, you know."
+  },
+  "197": {
+    "text": "That wasn't a compliment!"
+  },
+  "198": {
+    "text": "...If she means to come, I shall do all I can to protect her. That is a knight's... a mercenary's duty."
+  },
+  "199": {
+    "text": "Aye! We'll keep the boss safe. You don't need to worry about her."
+  },
+  "200": {
+    "text": "Yeah! Captain's right! Mimi and Tivey and Julius will do our best!"
+  },
+  "201": {
+    "text": "It's Juli! Call him Juli!"
+  },
+  "202": {
+    "text": "Seriously, though, thanks for sending help. I'd take a paw from a cat at this point."
+  },
+  "203": {
+    "text": "I just didn't think you were the fighting type, Lady Anastasia..."
+  },
+  "204": {
+    "text": "You're right there. I'm terrible with a sword, and no good at casting spells."
+  },
+  "205": {
+    "text": "Best leave that to the people who know how."
+  },
+  "206": {
+    "text": "People who know how..."
+  },
+  "207": {
+    "text": "Wait. Why is she here?"
+  },
+  "208": {
+    "text": "They're mostly plain carriages, so why is one of them all decked out like that?"
+  },
+  "209": {
+    "text": "What's that bright-red carriage? I've never seen it before."
+  },
+  "210": {
+    "text": "Reinforcements arrive for the fight against the Witch's Cult, led by someone Subaru never saw coming..."
+  },
+  "211": {
+    "text": "—Lifaus Plains, Morning"
+  },
+  "212": {
+    "text": "Eh? What's this? That's quite a young lady striding out at the head of the column."
+  },
+  "213": {
+    "text": "So red! So pretty! She could give the boss a run for her money!"
+  },
+  "214": {
+    "text": "What...?! What's she doing here?"
+  },
+  "215": {
+    "text": "The woman who walked up to them had no business being here..."
+  },
+  "216": {
+    "text": "Hey, Princess. Looks like we've arrived."
+  },
+  "217": {
+    "text": "Indeed."
+  },
+  "218": {
+    "text": "What are you doing here, Priscilla?"
+  },
+  "219": {
+    "text": "What is it, commoner?"
+  },
+  "220": {
+    "text": "It is disrespectful to stare at my face so openly.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Of Course I'd Look",
+        "quote": "Of course I'm staring!"
+      },
+      {
+        "i": 1,
+        "subject": "Sorry",
+        "quote": "Oh. Yeah, sorry about that..."
+      }
+    ]
+  },
+  "221": {
+    "text": "Wait, why am I the one who has to apologize?!"
+  },
+  "222": {
+    "text": "Oh? You admitted your fault a moment ago, and now you take it back."
+  },
+  "223": {
+    "text": "I know this. That's the joke where you play along and then snap back, isn't it?"
+  },
+  "224": {
+    "text": "Aaagh, I can't talk to her! Al! Why are you and Priscilla here?!"
+  },
+  "225": {
+    "text": "It's exactly what it looks like. The princess took an interest, bro."
+  },
+  "226": {
+    "text": "That explains precisely nothing..."
+  },
+  "227": {
+    "text": "I was passing a pleasant day in the capital when an unusually noisy company caught my eye."
+  },
+  "228": {
+    "text": "I listened and found it was a party of uncouth mabeast hunters. I came to see the hunt."
+  },
+  "229": {
+    "text": "Yet you made no move to disperse afterward. You stayed to await the arrival of a knight."
+  },
+  "230": {
+    "text": "No, my lady."
+  },
+  "231": {
+    "text": "I've already explained the misunderstanding. I'm a wandering mercenary."
+  },
+  "232": {
+    "text": "You little...!"
+  },
+  "233": {
+    "text": "Dressed and standing like that? Learn to see yourself as others see you before you try such lies again."
+  },
+  "234": {
+    "text": "The handsome man answered Priscilla's sharp gaze with perfect courtesy."
+  },
+  "235": {
+    "text": "Julius Juukulius led the troops behind Priscilla. Subaru knew him all too well."
+  },
+  "236": {
+    "text": "Priscilla kind of stole the show, but you're our backup? Lady Anastasia's got a mean streak."
+  },
+  "237": {
+    "text": "Once she decided to help, Lady Anastasia committed herself fully. Why wouldn't she send me?"
+  },
+  "238": {
+    "text": "There are plenty of reasons, starting with you and me—"
+  },
+  "239": {
+    "text": "Cease your chirping. You're in my presence."
+  },
+  "240": {
+    "text": "Now answer me. The hunt is over. Why do you linger here? What else are you plotting?"
+  },
+  "241": {
+    "text": "That's..."
+  },
+  "242": {
+    "text": "Silence, fool. I did not ask you. Answer me, Finest Knight."
+  },
+  "243": {
+    "text": "...The White Whale has been slain. But our fight is not yet over."
+  },
+  "244": {
+    "text": "As I thought."
+  },
+  "245": {
+    "text": "As you thought? You knew the answer before you even asked?!"
+  },
+  "246": {
+    "text": "Who gave you leave to speak, commoner? It was plain as day. I'd have been on time if not for him."
+  },
+  "247": {
+    "text": "Come on, Princess. If I hadn't had that stomachache, I'd have gotten dragged into the hunt. I saved us!"
+  },
+  "248": {
+    "text": "I thought I got off lucky, and now look at you. That's a pretty serious face for overtime."
+  },
+  "249": {
+    "text": "Be glad, Al. Had there been nothing here for me, I'd have taken your head for spoiling the fun."
+  },
+  "250": {
+    "text": "Scary stuff. Don't get so mad, Princess. It's bad for your skin."
+  },
+  "251": {
+    "text": "So how about it, bro? Give me a chance to show you what I can do?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "What Do You Mean?",
+        "quote": "What do you mean, a chance to shine?"
+      },
+      {
+        "i": 1,
+        "subject": "Do You Know?",
+        "quote": "A chance to shine? Do you know what we're about to do?"
+      }
+    ]
+  },
+  "252": {
+    "text": "You've kept the White Whale's hunters together. Your next enemy must be every bit as formidable."
+  },
+  "253": {
+    "text": "And you, of all fools, stand at the center of it."
+  },
+  "254": {
+    "text": "There's a whiff of trouble coming from the Roswaal Domain nearby, too."
+  },
+  "255": {
+    "text": "How much do you two know...?"
+  },
+  "256": {
+    "text": "Your real battle is about to begin. Am I wrong?"
+  },
+  "257": {
+    "text": "Forget about me. You'd be wise to take the princess seriously."
+  },
+  "258": {
+    "text": "She's got a sharp eye. You'd be amazed how often she sees right through things."
+  },
+  "259": {
+    "text": "Hmph. The brains of ordinary folk are simply slow. Think as long as you like. You cannot hide from me."
+  },
+  "260": {
+    "text": "That's about the size of it, bro. The princess would like to stick her nose into your fight."
+  },
+  "261": {
+    "text": "...Yeah. Once she's made up her mind, I don't think anybody's moving her."
+  },
+  "262": {
+    "text": "Well? We'd be some help, at least."
+  },
+  "263": {
+    "text": "I could use every fighter I can get. But I can't just say yes."
+  },
+  "264": {
+    "text": "Oh, bold move. What's your reasoning?"
+  },
+  "265": {
+    "text": "Isn't it obvious? I have reasons to trust the others here. I've got none to trust you or Priscilla."
+  },
+  "266": {
+    "text": "Subaru..."
+  },
+  "267": {
+    "text": "Ferris and Wilhelm fought the White Whale with me. So did Lady Anastasia's Iron Fang."
+  },
+  "268": {
+    "text": "We want the same things. I can work with those two camps. But you, Priscilla..."
+  },
+  "269": {
+    "text": "If you intend to fight the Witch's Cult in the Roswaal Domain, you need every soldier you can get."
+  },
+  "270": {
+    "text": "Drive those cultists out of the forest, and you may well face a Sin Archbishop."
+  },
+  "271": {
+    "text": "How do you know that...?"
+  },
+  "272": {
+    "text": "Anyone with a working brain could have worked it out."
+  },
+  "273": {
+    "text": "With a half-devil put forward for the Royal Selection, the Witch's Cult was bound to act eventually."
+  },
+  "274": {
+    "text": "Even a child could see as much."
+  },
+  "275": {
+    "text": "Mark my words, fool. I do not ask your permission. I do as I please, as is my right."
+  },
+  "276": {
+    "text": "Whether you accept my offer or not, I've already decided to intervene."
+  },
+  "277": {
+    "text": "I could always throw in my lot with the other side."
+  },
+  "278": {
+    "text": "Wh-What? That's not something you get to joke about..."
+  },
+  "279": {
+    "text": "Do you truly believe I'm joking?"
+  },
+  "280": {
+    "text": "Subaru fell silent. He wanted to insist she was joking."
+  },
+  "281": {
+    "text": "But Priscilla's commanding presence hadn't wavered for even a moment."
+  },
+  "282": {
+    "text": "Subaru knew in his gut that she was capable of it."
+  },
+  "283": {
+    "text": "That's the scary thing about Lady Priscilla, nya. She really could do it..."
+  },
+  "284": {
+    "text": "Oh, stop playing dumb."
+  },
+  "285": {
+    "text": "You brought in more troops after the hunt. Whatever's next is gonna be rough, isn't it?"
+  },
+  "286": {
+    "text": "And a fool like you is at the center of it. It must be some trouble involving the half-devil."
+  },
+  "287": {
+    "text": "Our battle's only just begun!"
+  },
+  "288": {
+    "text": "...Don't say it like that. It sounds ominous. Anyway..."
+  },
+  "289": {
+    "text": "I am a beauty beyond earthly standards. Naturally, a fool like you can't take his eyes off me."
+  },
+  "290": {
+    "text": "I'm not saying you're ugly, but that is NOT why I can't take my eyes off you!"
+  },
+  "292": {
+    "text": "I wasn't much use at the end of the whale hunt, but don't worry. I've got my orders from the boss."
+  },
+  "293": {
+    "text": "I'll show you what I can do when the real fight starts."
+  },
+  "294": {
+    "text": "...I'll hold you to that. No taking it back now."
+  },
+  "295": {
+    "text": "Rem felt helpless and worried for Subaru, but she still looked up to him and believed in him."
+  },
+  "296": {
+    "text": "Once, Subaru might not have been able to face that mixture of feelings. But now..."
+  },
+  "297": {
+    "text": "...It's all right, Rem. I'll take care of everything. Every last bit."
+  },
+  "298": {
+    "text": "I'm your hero. I decided I'd take that first step. You've got nothing to worry about."
+  },
+  "299": {
+    "text": "Subaru flashed her a grin, fierce and toothy."
+  },
+  "300": {
+    "text": "We pulled off the whale hunt, didn't we? Your hero's downright oni-inspired!"
+  },
+  "301": {
+    "text": "Subaru..."
+  },
+  "302": {
+    "text": "...Yes. My hero is the best in the world."
+  },
+  "70112": {
+    "text": "—"
+  },
+  "89687": {
+    "text": "—"
+  },
+  "22045": {
+    "text": "—"
+  },
+  "53854": {
+    "text": "—"
+  },
+  "51738": {
+    "text": "—"
+  },
+  "74389": {
+    "text": "?"
+  },
+  "88330": {
+    "text": "—"
+  },
+  "89685": {
+    "text": "Ngh—"
+  },
+  "84078": {
+    "text": "—!"
+  },
+  "21673": {
+    "text": "—!"
+  },
+  "50901": {
+    "text": "—"
+  },
+  "52737": {
+    "text": "—"
+  },
+  "35993": {
+    "text": "—"
+  },
+  "46286": {
+    "text": "—"
+  }
+}

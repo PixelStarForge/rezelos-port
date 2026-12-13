@@ -1,0 +1,548 @@
+{
+  "1": {
+    "text": "—Anastasia arrives with help and a plan to catch the merchant who sold the Cult its communication mirrors."
+  },
+  "2": {
+    "text": "—Lifaus Plains, morning."
+  },
+  "3": {
+    "text": "Well? Is the carriage we're looking for here?"
+  },
+  "4": {
+    "text": "Yes. They don't appear to suspect anything."
+  },
+  "5": {
+    "text": "Then shall we send word to Margrave Mathers and Emilia while we can?"
+  },
+  "6": {
+    "text": "If we take troops into the domain, it could cause a fuss. Best to give them a little warning, eh?"
+  },
+  "7": {
+    "text": "No. I don't think we should do that. I'll explain it in person later."
+  },
+  "8": {
+    "text": "Wouldn't it be better to explain things properly now?"
+  },
+  "9": {
+    "text": "No..."
+  },
+  "10": {
+    "text": "I don't want to give Emilia and everyone any more reason to worry."
+  },
+  "11": {
+    "text": "Is that right?"
+  },
+  "12": {
+    "text": "Besides, I already sent a letter on behalf of Crusch. That covers a lot of it."
+  },
+  "13": {
+    "text": "Hmm. Then I suppose you've followed the proper channels, at least."
+  },
+  "14": {
+    "text": "But what do you really want, Mr. Natsuki?"
+  },
+  "15": {
+    "text": "Is it just that you don't want to be told off?"
+  },
+  "16": {
+    "text": "What did you say?"
+  },
+  "17": {
+    "text": "You're going off on your own again, aren't you?"
+  },
+  "18": {
+    "text": "Maybe you just don't want her to object or get angry. Like a little kid."
+  },
+  "19": {
+    "text": "At the castle, you went on about being Emilia's first knight."
+  },
+  "20": {
+    "text": "Emilia said you weren't. I wonder which of you was telling the truth."
+  },
+  "21": {
+    "text": "I..."
+  },
+  "22": {
+    "text": "Do the two of you really trust each other?"
+  },
+  "23": {
+    "text": "You don't hold back, do you?"
+  },
+  "24": {
+    "text": "Don't change the subject. This matters."
+  },
+  "25": {
+    "text": "If we're going to work together, and if we're going to send soldiers into the Roswaal Domain..."
+  },
+  "26": {
+    "text": "Don't you think the relationship between you and Emilia is rather important?"
+  },
+  "27": {
+    "text": "Yeah... You're right about that. I don't have a comeback."
+  },
+  "28": {
+    "text": "But..."
+  },
+  "29": {
+    "text": "What do you think about what you did at the castle now? Do you wish you hadn't?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I Regret It",
+        "quote": "Yeah... I regret it. I did wrong by Emilia."
+      },
+      {
+        "i": 1,
+        "subject": "I Wasn't Wrong",
+        "quote": "No. I don't think I was wrong. I did what I thought was right."
+      }
+    ]
+  },
+  "30": {
+    "text": "But what I feel isn't wrong. I'm absolutely sure about that."
+  },
+  "31": {
+    "text": "Either way, I have to see Emilia again."
+  },
+  "32": {
+    "text": "There's something I need to tell her face to face."
+  },
+  "33": {
+    "text": "But before I do, I've got to deal with what's happening right in front of us."
+  },
+  "34": {
+    "text": "Otherwise I won't be able to tell her how I really feel. I know I won't."
+  },
+  "35": {
+    "text": "Maybe this is my problem and I'm just being selfish about it!"
+  },
+  "36": {
+    "text": "...Hmm."
+  },
+  "37": {
+    "text": "You've given it some thought. Maybe it is selfish, but I've never minded a person wanting a little more."
+  },
+  "38": {
+    "text": "If the plan doesn't suffer, I can respect you wanting Emilia to see you at your best."
+  },
+  "39": {
+    "text": "Anastasia... Thanks."
+  },
+  "40": {
+    "text": "Lady Anastasia. Everyone is here."
+  },
+  "41": {
+    "text": "Right, then! Let's go, Mr. Natsuki!"
+  },
+  "42": {
+    "text": "Dragon carriages waited in a clearing. Was one of these merchants really helping the Cult?"
+  },
+  "43": {
+    "text": "Hello, everyone! Thanks for coming on such short notice."
+  },
+  "44": {
+    "text": "The traveling merchants who worked the surrounding area had gathered in front of her."
+  },
+  "45": {
+    "text": "We couldn't very well turn down an invitation from Anastasia of the Hoshin Company."
+  },
+  "46": {
+    "text": "Absolutely! We'd be happy to have your business!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "You Were Here?",
+        "quote": "Otto! You were here? I'd completely forgotten about you."
+      },
+      {
+        "i": 1,
+        "subject": "Tease Otto",
+        "quote": "If it isn't Otto. Did you sniff out another business opportunity?"
+      }
+    ]
+  },
+  "47": {
+    "text": "Well? How have you been?"
+  },
+  "48": {
+    "text": "Who are you?! Why are you talking to me like you know me?"
+  },
+  "49": {
+    "text": "Come on, it's me. We're practically old friends."
+  },
+  "50": {
+    "text": "Uh, that's odd. Have we met? I can't say I remember."
+  },
+  "51": {
+    "text": "Nope. First time. I just happen to know a bit about you. Don't worry about it."
+  },
+  "52": {
+    "text": "How am I not supposed to worry when you put it like that?! What exactly do you know about me?!"
+  },
+  "53": {
+    "text": "You two seem to know each other, but can I ask you to catch up later?"
+  },
+  "54": {
+    "text": "Oh, yes! I'm sorry!"
+  },
+  "55": {
+    "text": "See you, Otto."
+  },
+  "56": {
+    "text": "See me? Who is that man?"
+  },
+  "57": {
+    "text": "Well, Lady Anastasia. With all these merchants here, can we expect a rather profitable proposition?"
+  },
+  "58": {
+    "text": "Oh, of course."
+  },
+  "59": {
+    "text": "I have a major business proposal for all of you."
+  },
+  "60": {
+    "text": "That certainly sounds promising. I hope it's for goods we carry."
+  },
+  "61": {
+    "text": "Of course it's something you can provide. What I want from you is..."
+  },
+  "62": {
+    "text": "The truth, and a bit of safety."
+  },
+  "63": {
+    "text": "The truth...? Safety...?"
+  },
+  "64": {
+    "text": "You might call it cleaning up the market."
+  },
+  "65": {
+    "text": "Um, I'm sorry... Could you put that in terms we can understand?"
+  },
+  "66": {
+    "text": "I'll get straight to the point."
+  },
+  "67": {
+    "text": "One of the merchants here has been making money selling goods under the table to the Witch's Cult."
+  },
+  "68": {
+    "text": "Selling to the Witch's Cult."
+  },
+  "69": {
+    "text": "As soon as Anastasia said it, the merchants broke into even louder talk."
+  },
+  "70": {
+    "text": "Th-that can't be right!"
+  },
+  "71": {
+    "text": "Who was it?! That's a disgrace to the trade!"
+  },
+  "72": {
+    "text": "Whoa. They're actually furious..."
+  },
+  "73": {
+    "text": "Aiding the Witch's Cult is illegal for reasons of public safety."
+  },
+  "74": {
+    "text": "As fellow merchants, they would consider looking the other way a betrayal of the profession."
+  },
+  "75": {
+    "text": "We've got another engagement after this, so I won't keep you in suspense."
+  },
+  "76": {
+    "text": "Someone used other people's names, even dead people's, and kept the goods off the manifests..."
+  },
+  "78": {
+    "text": "Then sold a large number of communication mirrors to the Witch's Cult."
+  },
+  "79": {
+    "text": "Mr. Ketty Muttart."
+  },
+  "80": {
+    "text": "Wh-what?!"
+  },
+  "81": {
+    "text": "At the mention of his name, the merchants began to murmur again."
+  },
+  "82": {
+    "text": "What did she say...?!"
+  },
+  "83": {
+    "text": "No! Mr. Ketty?!"
+  },
+  "84": {
+    "text": "I-I'm innocent! What proof do you have?!"
+  },
+  "85": {
+    "text": "The merchants I've asked to come here have two things in common."
+  },
+  "86": {
+    "text": "First, you all do most of your business in this area."
+  },
+  "87": {
+    "text": "That includes you, doesn't it?"
+  },
+  "88": {
+    "text": "Second, the kingdom's trade guild says each of you made sales in two distant places at the same time."
+  },
+  "89": {
+    "text": "That means somebody borrowed your names without asking."
+  },
+  "90": {
+    "text": "But there's one merchant whose name matches every sale in the records."
+  },
+  "91": {
+    "text": "I don't have to tell you whose name that is, do I?"
+  },
+  "93": {
+    "text": "I imagine you didn't want anyone getting suspicious. You were a bit too careful for your own good."
+  },
+  "94": {
+    "text": "You can test a stone bridge all you like. It's no help if it collapses when you cross."
+  },
+  "95": {
+    "text": "Th-this is a mistake! Lots of deals never make it into the records at all!"
+  },
+  "96": {
+    "text": "Merchants use false names to get one up on each other all the time!"
+  },
+  "97": {
+    "text": "Th-they do?!"
+  },
+  "98": {
+    "text": "B-besides, anyone could go around using someone else's name!"
+  },
+  "99": {
+    "text": "You could have done the same thing yourself!"
+  },
+  "100": {
+    "text": "Names you knew well, so you could avoid the real person turning up where you'd used their name."
+  },
+  "101": {
+    "text": "Anyway, I figured you'd say that, so I brought the best help I could find."
+  },
+  "102": {
+    "text": "Ferris, if you would."
+  },
+  "103": {
+    "text": "Coming!"
+  },
+  "104": {
+    "text": "Ferris appeared at her call and passed Anastasia the communication mirror he was holding."
+  },
+  "105": {
+    "text": "I'm sorry for calling you away from your rest like this."
+  },
+  "106": {
+    "text": "Think nothing of it, Anastasia Hoshin. We are allies now."
+  },
+  "107": {
+    "text": "Th-that voice...!"
+  },
+  "108": {
+    "text": "Recognize it? The famous Valkyrie..."
+  },
+  "109": {
+    "text": "Duchess Crusch Karsten."
+  },
+  "110": {
+    "text": "Anastasia smiled and turned the mirror toward Ketty. Crusch's face looked out at him."
+  },
+  "113": {
+    "text": "Eek!"
+  },
+  "114": {
+    "text": "So you're Ketty Muttart, the man accused of selling the Witch's Cult its communication mirrors."
+  },
+  "115": {
+    "text": "I can read the wind of a lie. Say your piece if you're innocent."
+  },
+  "116": {
+    "text": "Prove it to me, then."
+  },
+  "117": {
+    "text": "Ah... ngh!"
+  },
+  "118": {
+    "text": "Ketty managed only a groan, his lips trembling."
+  },
+  "119": {
+    "text": "After a while, his shoulders sank, and he dropped to his knees."
+  },
+  "120": {
+    "text": "Thanks, Crusch. It looks like he's run out of excuses."
+  },
+  "121": {
+    "text": "No need for thanks. You've done me a service by taking over where I left off."
+  },
+  "122": {
+    "text": "The Witch's Cult threatens us all. As a merchant and a candidate, I've reason to get involved."
+  },
+  "123": {
+    "text": "We've a lot to talk about, but maybe we should do it at leisure some other time."
+  },
+  "124": {
+    "text": "Agreed. I look forward to good news."
+  },
+  "125": {
+    "text": "Crusch vanished from the mirror. Anastasia handed it back to Ferris."
+  },
+  "126": {
+    "text": "The merchants, who had watched with bated breath, began to shout again."
+  },
+  "127": {
+    "text": "M-Mr. Ketty really was selling to the Witch's Cult?!"
+  },
+  "128": {
+    "text": "You're a disgrace to every merchant here!"
+  },
+  "129": {
+    "text": "Now, shall we have a little talk over there?"
+  },
+  "130": {
+    "text": "I won't let you."
+  },
+  "131": {
+    "text": "What?"
+  },
+  "132": {
+    "text": "Ketty had drawn a dagger in an instant. He held it tight in his fist."
+  },
+  "133": {
+    "text": "With a murderous look, he lunged straight at Anastasia."
+  },
+  "134": {
+    "text": "Anastasia!"
+  },
+  "135": {
+    "text": "Too slow."
+  },
+  "136": {
+    "text": "Before the dagger could reach Anastasia, Julius's blade flashed and knocked it from Ketty's hand."
+  },
+  "137": {
+    "text": "Wilhelm pinned Ketty in place."
+  },
+  "138": {
+    "text": "Oh, that gave me a fright. Thanks, Juli."
+  },
+  "139": {
+    "text": "I simply did my duty as a mercenary. More importantly..."
+  },
+  "141": {
+    "text": "I know we ruined your life as a merchant, but I'm surprised you went that far."
+  },
+  "142": {
+    "text": "I wondered before. You're a Witch Cultist yourself, aren't you?"
+  },
+  "143": {
+    "text": "What shall we do with him?"
+  },
+  "144": {
+    "text": "Well, I wanted to have a proper talk, but I doubt he'll tell us a thing now."
+  },
+  "145": {
+    "text": "Let's knock him out for the moment. We don't want him taking his own life."
+  },
+  "146": {
+    "text": "Very well."
+  },
+  "147": {
+    "text": "Gah!"
+  },
+  "148": {
+    "text": "Is that sufficient?"
+  },
+  "149": {
+    "text": "Aye, that's it. Thank you."
+  },
+  "150": {
+    "text": "Juli, check Mr. Ketty's carriage. We don't know what he's got in there, so be careful."
+  },
+  "151": {
+    "text": "Yes, milady."
+  },
+  "152": {
+    "text": "And let's get the merchants who witnessed all that somewhere safe for now."
+  },
+  "153": {
+    "text": "What's wrong, Mr. Natsuki? That's quite a face you're making."
+  },
+  "154": {
+    "text": "I never had a chance to get a word in. I'm just kind of stunned."
+  },
+  "155": {
+    "text": "A merchant can't afford to give you an opening, Mr. Natsuki."
+  },
+  "156": {
+    "text": "I'd hate that, honestly."
+  },
+  "157": {
+    "text": "Yeah, figures..."
+  },
+  "158": {
+    "text": "While we're on the subject of things you'd hate, can I ask something?"
+  },
+  "159": {
+    "text": "I'm not sure we were on that subject, but go ahead. Make it quick."
+  },
+  "160": {
+    "text": "Could Crusch's Divine Protection of Wind Reading actually spot a lie through a communication mirror?"
+  },
+  "161": {
+    "text": "She said we wouldn't know till we tried it."
+  },
+  "162": {
+    "text": "...Huh?"
+  },
+  "163": {
+    "text": "I told you we were putting on a little show, didn't I?"
+  },
+  "164": {
+    "text": "I asked the merchants to come because I needed them to witness his confession."
+  },
+  "165": {
+    "text": "You could say they were in the business of bearing witness."
+  },
+  "166": {
+    "text": "You're ending this on a dad joke?!"
+  },
+  "167": {
+    "text": "We're not ending anything yet. Time to get Act Two ready."
+  },
+  "168": {
+    "text": "Come on. We've got a lot to do. We might as well enjoy it!"
+  },
+  "171": {
+    "text": "Yeah..."
+  },
+  "172": {
+    "text": "Watch what you're saying! You make me sound like a greedy miser!"
+  },
+  "173": {
+    "text": "\"Sound like.\" Sure. Anyway..."
+  },
+  "174": {
+    "text": "What are you even talking about?! Do I know you? I don't remember meeting you!"
+  },
+  "175": {
+    "text": "...But I do regret it. I want to apologize to Emilia."
+  },
+  "55975": {
+    "text": "—"
+  },
+  "14909": {
+    "text": "Ah!"
+  },
+  "69684": {
+    "text": "—"
+  },
+  "23250": {
+    "text": "—"
+  },
+  "28724": {
+    "text": "—"
+  },
+  "79846": {
+    "text": "—"
+  }
+}

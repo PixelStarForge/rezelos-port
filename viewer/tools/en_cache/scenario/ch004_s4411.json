@@ -1,0 +1,269 @@
+{
+  "1": {
+    "text": "—Looking for a way to help Emilia, Subaru thinks of the Sword Saint. He and Rem visit Reinhard's estate..."
+  },
+  "2": {
+    "text": "—Outside Reinhard's estate, night."
+  },
+  "3": {
+    "text": "Rem asked the servant at the gate if they could see Reinhard. But..."
+  },
+  "4": {
+    "text": "That is the situation. I'm sorry, but my master isn't here..."
+  },
+  "5": {
+    "text": "I see..."
+  },
+  "6": {
+    "text": "Rem, any luck?"
+  },
+  "7": {
+    "text": "Well... Sir Reinhard went back to his domain with Lady Felt several days ago..."
+  },
+  "8": {
+    "text": "Of all the times...!"
+  },
+  "9": {
+    "text": "Now what? Think we can catch them if we hurry?"
+  },
+  "10": {
+    "text": "I doubt it..."
+  },
+  "11": {
+    "text": "Hmm. How else can we get hold of him? A carrier pigeon, maybe?"
+  },
+  "12": {
+    "text": "Communication mirrors and other ways to reach people at that distance are hard to come by..."
+  },
+  "13": {
+    "text": "Why did Reinhard go back to his domain, anyway?"
+  },
+  "14": {
+    "text": "Apparently the capital isn't a safe place for Lady Felt, or the best place for her education."
+  },
+  "15": {
+    "text": "So she was moved to the domain for the time being."
+  },
+  "16": {
+    "text": "I guess she'd be more likely to be targeted if she stayed here..."
+  },
+  "17": {
+    "text": "Yes. Perhaps for the same reason Lady Emilia went back to the manor."
+  },
+  "18": {
+    "text": "Sir Reinhard himself seems to travel back and forth often, though."
+  },
+  "19": {
+    "text": "Right. He must have Royal Selection business. Looking after the capital and his domain sounds rough."
+  },
+  "20": {
+    "text": "But it's unlikely he'd turn right around and come back after escorting Lady Felt there..."
+  },
+  "21": {
+    "text": "...Yeah. What do we do now?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Go together",
+        "quote": "Guess it's just the two of us, then..."
+      },
+      {
+        "i": 1,
+        "subject": "Wait a bit longer",
+        "quote": "No, maybe we should wait a little longer..."
+      }
+    ]
+  },
+  "22": {
+    "text": "I can fight and protect you by myself, Subaru!"
+  },
+  "23": {
+    "text": "I appreciate that, believe me, but..."
+  },
+  "24": {
+    "text": "If the village and manor are on high alert, we could be up against a lot of people, right?"
+  },
+  "25": {
+    "text": "It's too much to ask you to fight that many people. It's too dangerous."
+  },
+  "26": {
+    "text": "Especially when we have no idea who they are."
+  },
+  "27": {
+    "text": "Subaru..."
+  },
+  "28": {
+    "text": "If we had someone on the Sword Saint's level backing us, I wouldn't be nearly this worried."
+  },
+  "29": {
+    "text": "—The time to leave was fast approaching, and Subaru had no other ideas."
+  },
+  "30": {
+    "text": "Damn it! I need you, Reinhard...!"
+  },
+  "31": {
+    "text": "Frustrated at his own helplessness, Subaru sent a pebble flying with a hard kick."
+  },
+  "32": {
+    "text": "Did you call?"
+  },
+  "33": {
+    "text": "Whoa! How are you here?!"
+  },
+  "34": {
+    "text": "The Sword Saint was not supposed to be back. Yet in his outstretched palm lay the pebble Subaru had kicked."
+  },
+  "35": {
+    "text": "I-I did call, but even if you heard me, how the heck did you get here that fast?!"
+  },
+  "36": {
+    "text": "A coincidence. Something was on my mind, so I came back and found you two here."
+  },
+  "37": {
+    "text": "O-oh. You're a lifesaver, though! I needed to talk to you!"
+  },
+  "38": {
+    "text": "To me?"
+  },
+  "39": {
+    "text": "Reinhard, I need a favor. Come to Roswaal Manor with us!"
+  },
+  "40": {
+    "text": "It sounds like there is something going on."
+  },
+  "41": {
+    "text": "Subaru explained that the margrave's estate was on high alert and that they had yet to identify the enemy."
+  },
+  "42": {
+    "text": "...And that's where we stand."
+  },
+  "43": {
+    "text": "I understand. Let's go at once."
+  },
+  "44": {
+    "text": "J-just like that? You don't even know who we're up against."
+  },
+  "45": {
+    "text": "Isn't that why you wanted help? So you could find out what all this is about?"
+  },
+  "46": {
+    "text": "Yeah, that's right. If a lot of them show up, Rem and I won't be enough."
+  },
+  "47": {
+    "text": "But you're Felt's knight."
+  },
+  "48": {
+    "text": "I am. But this is a decision I'm making for myself."
+  },
+  "49": {
+    "text": "A friend needs my help. That is reason enough. We ought to hurry, shouldn't we?"
+  },
+  "50": {
+    "text": "Y-yeah. Thanks..."
+  },
+  "51": {
+    "text": "You can thank me once we've solved the problem. I'll do what little I can for a friend."
+  },
+  "52": {
+    "text": "What little...? No! If I stop to talk about every crazy thing you say, it'll be morning before we leave!"
+  },
+  "53": {
+    "text": "The dragon carriage is nearly ready. We can discuss the details on the way."
+  },
+  "54": {
+    "text": "It would take a while to reach Margrave Mathers's estate by dragon carriage."
+  },
+  "55": {
+    "text": "Could you both hold on to me instead?"
+  },
+  "56": {
+    "text": "Hold on to you? What did you mean about the dragon carriage taking too long...?"
+  },
+  "57": {
+    "text": "Huh? Wait. Why are you carrying us under your arms?"
+  },
+  "58": {
+    "text": "I have a really, really bad feeling about this."
+  },
+  "59": {
+    "text": "Here we go. Try not to bite your tongues."
+  },
+  "60": {
+    "text": "H-here we go? You can't mean—"
+  },
+  "61": {
+    "text": "Um, Sir Reinhard..."
+  },
+  "62": {
+    "text": "AAAAAAAAAAAAH!"
+  },
+  "63": {
+    "text": "—Still carrying both of them, Reinhard broke into a headlong sprint."
+  },
+  "64": {
+    "text": "He raced down roads, across open country, and up mountain paths."
+  },
+  "65": {
+    "text": "I'm sorry, you two. I seem to have startled you."
+  },
+  "66": {
+    "text": "Of course you startled us! What is this speed? It's ridiculous!"
+  },
+  "67": {
+    "text": "I knew you were no ordinary guy, but a runaway dragon carriage couldn't keep up with this!"
+  },
+  "68": {
+    "text": "Please tell me if the ride is uncomfortable. I'll see what I can do."
+  },
+  "69": {
+    "text": "The ride? I suppose it's more like being carried... No, I'm quite all right."
+  },
+  "70": {
+    "text": "The fact that this is actually a smooth ride is the freaky part!"
+  },
+  "71": {
+    "text": "We didn't shake on any of those hairpins! Is this some kind of car manga?!"
+  },
+  "72": {
+    "text": "Right now, though, I could kiss you for being superhuman!"
+  },
+  "73": {
+    "text": "Even I have feelings, Subaru."
+  },
+  "74": {
+    "text": "That's what gets to you?! Well, anyway..."
+  },
+  "75": {
+    "text": "Go, Initial R! Hit the gas!"
+  },
+  "76": {
+    "text": "Leave it to me. I'll take a shortcut from here."
+  },
+  "77": {
+    "text": "A friend's asked for my help, and Lady Emilia is in danger. We'll cut straight through the mountains!"
+  },
+  "78": {
+    "text": "Huh? W-wait—"
+  },
+  "79": {
+    "text": "Reinhard picked up speed again, taking a shortcut across the Lifaus Plains."
+  },
+  "80": {
+    "text": "They reached the Roswaal Domain far sooner than they had expected."
+  },
+  "81": {
+    "text": "Subaru, the dragon carriage is almost ready. If we wait any longer, we might not make it in time."
+  },
+  "82": {
+    "text": "Yeah, I know. The longer we wait, the longer Emilia and everyone else are in danger, but..."
+  },
+  "83": {
+    "text": "...Is having only me with you too worrying?"
+  },
+  "84": {
+    "text": "AAAAAAAAAAAAH!"
+  },
+  "35316": {
+    "text": "—"
+  }
+}

@@ -1,0 +1,578 @@
+{
+  "1": {
+    "text": "With Ram's doubts cleared up and her help secured, Subaru and the others can finally evacuate the village."
+  },
+  "2": {
+    "text": "—Arlam Village, Day"
+  },
+  "3": {
+    "text": "Thanks for backing me up back there. Still..."
+  },
+  "4": {
+    "text": "What?"
+  },
+  "5": {
+    "text": "It felt kind of weird having you just come out and take my side."
+  },
+  "6": {
+    "text": "Does this mean you finally approve of me?"
+  },
+  "7": {
+    "text": "Ha!"
+  },
+  "8": {
+    "text": "Subaruuu!"
+  },
+  "9": {
+    "text": "Hey, Petra. What's up?"
+  },
+  "10": {
+    "text": "...Is the lady from the manor coming with us?"
+  },
+  "11": {
+    "text": "She came to the village yesterday."
+  },
+  "12": {
+    "text": "She told us we should go to the manor, like you said we should leave. She said it was dangerous here."
+  },
+  "13": {
+    "text": "But nobody in the village listened to her..."
+  },
+  "14": {
+    "text": "It's okay. She isn't going to hold it against you. Now go on and get to safety."
+  },
+  "15": {
+    "text": "Okay!"
+  },
+  "16": {
+    "text": "...What'd Emilia do after that?"
+  },
+  "17": {
+    "text": "You know Lady Emilia isn't the sort to give up the moment someone turns her down."
+  },
+  "18": {
+    "text": "I also know she's the sort of girl who gets hurt when people are cold to her."
+  },
+  "19": {
+    "text": "She couldn't sit by after the villagers turned her down. She put the wards back up in the woods."
+  },
+  "20": {
+    "text": "She thought it might be mabeasts."
+  },
+  "21": {
+    "text": "That wasn't a bad call, given what she knew..."
+  },
+  "22": {
+    "text": "—Village Outskirts, Day"
+  },
+  "23": {
+    "text": "Julius, come with me. I'm going to explain things to Emilia and the little squirt at the manor."
+  },
+  "24": {
+    "text": "Me?"
+  },
+  "25": {
+    "text": "Yeah. I'll sound a lot more convincing if you're standing next to me."
+  },
+  "26": {
+    "text": "Just stand there and prove I learned my lesson after I screwed up at the castle."
+  },
+  "27": {
+    "text": "I see. Understood. If it will make things go more smoothly, feel free to make use of me."
+  },
+  "28": {
+    "text": "...And, Julius?"
+  },
+  "29": {
+    "text": "Yes?"
+  },
+  "30": {
+    "text": "You're the one who stuck a spirit on me, right? Explain yourself. I know you use the spirit arts."
+  },
+  "31": {
+    "text": "A Spirit Knight, to be precise. I've devoted as much time to the sword as I have to the spirit arts."
+  },
+  "32": {
+    "text": "But yes, I've contracted with them. They're quasi-spirits, buds who've yet to become full spirits."
+  },
+  "33": {
+    "text": "I vowed to become a knight worthy of them when they blossom. That's the contract we made."
+  },
+  "34": {
+    "text": "So you had the little red one spying on me."
+  },
+  "35": {
+    "text": "Spying is a rather unkind way to put it. I asked Ia to watch over you from a distance."
+  },
+  "36": {
+    "text": "...By the way, what was that thing you did to break the illusion?"
+  },
+  "37": {
+    "text": "Nect. A form of advanced magic that joins the Gates of people within range so they can communicate."
+  },
+  "38": {
+    "text": "It did seem to affect you rather strongly."
+  },
+  "39": {
+    "text": "I thought I was going to stop being me."
+  },
+  "40": {
+    "text": "It's rare for them to misjudge an adjustment like that. Perhaps you have a strong affinity for spirits."
+  },
+  "41": {
+    "text": "The only spirit I've gotten along with is a mouse-gray cat."
+  },
+  "42": {
+    "text": "Well? Has Barusu finally gotten over his cowardice?"
+  },
+  "43": {
+    "text": "You're not going to make poor, powerless Ram walk this dangerous path alone after I used up my mana?"
+  },
+  "44": {
+    "text": "You ran out of mana attacking your own side. That's pretty hard to feel sorry for..."
+  },
+  "45": {
+    "text": "At his best, Wilhelm would've beaten me in ten seconds. I'm half as strong as I was. A quarter, even."
+  },
+  "46": {
+    "text": "You just doubled it. Too proud to admit he could take you now?"
+  },
+  "47": {
+    "text": "Dignity."
+  },
+  "48": {
+    "text": "It was as Ram-like an answer as he'd ever heard. And she probably meant every word of it."
+  },
+  "49": {
+    "text": "Impossible to imagine how powerful she'd been before losing her horn."
+  },
+  "50": {
+    "text": "That's probably the thing weighing on Rem..."
+  },
+  "51": {
+    "text": "Did you say something, Barusu?"
+  },
+  "52": {
+    "text": "Nothing, Sister. I've got enough scary people to deal with without telling you about that."
+  },
+  "53": {
+    "text": "Ram eyed him warily. Subaru dropped it. He couldn't have explained how he felt about Rem anyway."
+  },
+  "54": {
+    "text": "Rem meant as much to him as Emilia did now."
+  },
+  "55": {
+    "text": "Explaining those feelings to her own sister, here and now, was out of the question."
+  },
+  "56": {
+    "text": "—Village Square, Day"
+  },
+  "57": {
+    "text": "Well? Did you make up with Julius? Did you?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "…………",
+        "quote": "…………"
+      },
+      {
+        "i": 1,
+        "subject": "Do You Think So?",
+        "quote": "Do you think I actually managed it? Me, being that honest?"
+      }
+    ]
+  },
+  "58": {
+    "text": "I'll take that matter under advisement and give it due consideration."
+  },
+  "59": {
+    "text": "I knew it. You chickened out, didn't you, Subaru, dear?"
+  },
+  "60": {
+    "text": "Anyway, forget about me and Julius for a second."
+  },
+  "61": {
+    "text": "Come to the manor with me. I need someone from Crusch's camp to clear up the mix-up with the letter."
+  },
+  "62": {
+    "text": "After we're done here. You can help me finish."
+  },
+  "63": {
+    "text": "We're paying their asking price for taking a job this dangerous. We still need to inspect the cargo."
+  },
+  "64": {
+    "text": "Huh? That's not our job. This other thing's more important—"
+  },
+  "65": {
+    "text": "Come on. It won't take long."
+  },
+  "66": {
+    "text": "Hey! Don't start a lovers' spat in front of my carriage!"
+  },
+  "67": {
+    "text": "Pfft. Subaru, dear, you got told off!"
+  },
+  "68": {
+    "text": "Honestly, what are we going to do with you?"
+  },
+  "69": {
+    "text": "The man was one of the traveling merchants. Ketty, if Subaru remembered right."
+  },
+  "70": {
+    "text": "He looked rough and sounded rougher, but right now Subaru was grateful to anyone lending a carriage."
+  },
+  "71": {
+    "text": "...There. Got you off guard."
+  },
+  "72": {
+    "text": "Subaru couldn't tell what Ferris had done. Ketty groaned, his eyes rolled back, and he fell sideways."
+  },
+  "73": {
+    "text": "What the—?!"
+  },
+  "74": {
+    "text": "He's a Witch Cultist. I touched him earlier and found the same strange formula as the Finger had."
+  },
+  "75": {
+    "text": "He was hiding among the merchants?!"
+  },
+  "76": {
+    "text": "That's why I climbed into his carriage. I wanted him to drop his guard."
+  },
+  "77": {
+    "text": "I touched him and sent the water in him out of control. Once I've done it, I don't need to touch him again."
+  },
+  "78": {
+    "text": "...So you could do that to me too. I really didn't need to know that."
+  },
+  "79": {
+    "text": "If one merchant was a cultist, there could be more. ...But let's find out."
+  },
+  "80": {
+    "text": "Now spill it. Everything you were planning."
+  },
+  "81": {
+    "text": "Ferris has the gentlest hands in the world. They can do awful things too, you know."
+  },
+  "82": {
+    "text": "Ferris slapped Ketty awake and held up a hand glowing with pale blue light."
+  },
+  "83": {
+    "text": "...eed."
+  },
+  "84": {
+    "text": "He was grinning."
+  },
+  "85": {
+    "text": "What?"
+  },
+  "86": {
+    "text": "...Indeed."
+  },
+  "87": {
+    "text": "Ia! Protect him!"
+  },
+  "88": {
+    "text": "At Ketty's whisper, Ferris sprang to his feet and shouted to the red spirit beside Subaru."
+  },
+  "89": {
+    "text": "Red light enveloped Subaru. He stared, taken aback by the urgency in Ferris's voice."
+  },
+  "90": {
+    "text": "Now the end begins..."
+  },
+  "91": {
+    "text": "Indeed!"
+  },
+  "92": {
+    "text": "A Witch Cultist hiding among the merchants sets off a blast in a dragon carriage. Flames engulf the village."
+  },
+  "93": {
+    "text": "—Village Square, Evening"
+  },
+  "94": {
+    "text": "Thank goodness. Looks like you're awake."
+  },
+  "95": {
+    "text": "I'm glad you and Ferris are both safe, considering."
+  },
+  "96": {
+    "text": "Subaru looked around. He'd seen this hell before."
+  },
+  "97": {
+    "text": "Houses were burning. Carriages lay wrecked, the ground torn up. Charred bodies lay among the dead dragons."
+  },
+  "98": {
+    "text": "The blast hadn't caused all of it. An attack followed."
+  },
+  "99": {
+    "text": "Knights and mercenaries fought black-robed Witch Cultists to shield the villagers and merchants."
+  },
+  "100": {
+    "text": "How did they get into the village...?"
+  },
+  "101": {
+    "text": "They were the cargo in the dragon carriages."
+  },
+  "102": {
+    "text": "I knew there was a Finger among the merchants and I couldn't stop it. It's my fault."
+  },
+  "103": {
+    "text": "The enemy outmaneuvered us. This is no time for regrets."
+  },
+  "104": {
+    "text": "Tivey and Ram are taking the wounded to the manor. Go with them and treat the injuries, Ferris."
+  },
+  "105": {
+    "text": "Understood."
+  },
+  "106": {
+    "text": "All right! We'll take out the rest of the Fingers!"
+  },
+  "107": {
+    "text": "Three left. We get them all together, and this thing is over..."
+  },
+  "108": {
+    "text": "...Huh?!"
+  },
+  "109": {
+    "text": "Unseen Hands spread overhead, so many they blotted out the sky."
+  },
+  "110": {
+    "text": "How? How, how, how, HOW? How could you possibly resist all this?!"
+  },
+  "111": {
+    "text": "My favor grows, yet you cling on! Your diligence fills me with awe! Ah, my brain trembles!"
+  },
+  "112": {
+    "text": "—! —! —!"
+  },
+  "113": {
+    "text": "Wilhelm's treasured sword flashed and pierced the man through the chest."
+  },
+  "114": {
+    "text": "Got him!"
+  },
+  "115": {
+    "text": "The blade met no resistance. The Sword Devil felt it take a life, as it had so many times. But..."
+  },
+  "116": {
+    "text": "So focused on the invisible arms that you forget what you CAN see... How very slothful."
+  },
+  "117": {
+    "text": "—?!"
+  },
+  "118": {
+    "text": "He blew himself up..."
+  },
+  "119": {
+    "text": "Wilhelm!"
+  },
+  "120": {
+    "text": "Wilhelm lay amid the rubble. After taking the blast point-blank, it was a miracle he was still in one piece."
+  },
+  "121": {
+    "text": "We can't leave him like this! I've got to get him to Ferris..."
+  },
+  "122": {
+    "text": "Subaru bent down to lift him. Just then—"
+  },
+  "123": {
+    "text": "Why? Why, why, WHY?!"
+  },
+  "124": {
+    "text": "One after another, at a time like this... How many of you bastards are there?!"
+  },
+  "125": {
+    "text": "Why are you still alive? After all that, why do you still not yield before my diligence?!"
+  },
+  "126": {
+    "text": "I was about to ask you the same damn thing! How many continues do you get?!"
+  },
+  "127": {
+    "text": "Hey, look! This what you're looking for? A little gift from your beloved Witch."
+  },
+  "128": {
+    "text": "You thief! You did have it all along!"
+  },
+  "129": {
+    "text": "Don't yell. You won't like what happens if you keep yelling at me.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "My Brain Trembles",
+        "quote": "My brain trembles."
+      },
+      {
+        "i": 1,
+        "subject": "Burn It",
+        "quote": "I'm gonna burn you, you filthy excuse for a coaster."
+      }
+    ]
+  },
+  "130": {
+    "text": "There wasn't anyone here better than Subaru at getting under someone's skin."
+  },
+  "131": {
+    "text": "...Now, DIE!"
+  },
+  "133": {
+    "text": "Julius! I'll handle this one! You deal with the rest. Take care of Wilhelm!"
+  },
+  "134": {
+    "text": "Exceptionally vague orders. But understood."
+  },
+  "135": {
+    "text": "Julius—"
+  },
+  "136": {
+    "text": "Yes?"
+  },
+  "138": {
+    "text": "...Never mind. We'll talk later, when we've got time."
+  },
+  "139": {
+    "text": "Gospel in hand, Subaru ran for the edge of the village."
+  },
+  "140": {
+    "text": "Indeed, indeed, indeed, indeeeeeed!"
+  },
+  "141": {
+    "text": "Subaru ran through the woods with the woman Petelgeuse on his heels. The Unseen Hand gave her the upper hand."
+  },
+  "142": {
+    "text": "He had the terrain, though. One slender thread of hope left to him."
+  },
+  "143": {
+    "text": "It doesn't matter where you run!"
+  },
+  "144": {
+    "text": "Run and run and run! What do you think you'll find at the end of all that running?!"
+  },
+  "145": {
+    "text": "At last... your end has come!"
+  },
+  "146": {
+    "text": "Now give back my Gospel. It was never yours to hold!"
+  },
+  "147": {
+    "text": "Know what this is?"
+  },
+  "148": {
+    "text": "—?"
+  },
+  "149": {
+    "text": "A magic stone for a ward. They're set in trees all over this forest. Didn't you notice?"
+  },
+  "150": {
+    "text": "What do you think you're doing...?"
+  },
+  "151": {
+    "text": "These woods are full of mabeasts. Only the ward keeps us apart."
+  },
+  "152": {
+    "text": "And the pair of us reek of the Witch. That makes us easy bait."
+  },
+  "153": {
+    "text": "Once I take away Emilia's ward stone, anyway!"
+  },
+  "154": {
+    "text": "Gaaaaaah!"
+  },
+  "155": {
+    "text": "The pack tore the woman apart. She screamed in agony, yet she still managed to smile in the face of death."
+  },
+  "156": {
+    "text": "For now... you may keep it... But I swear, I swear..."
+  },
+  "157": {
+    "text": "...Love will be reclaimed."
+  },
+  "158": {
+    "text": "At those last clear words, her smile collapsed. All that remained was what the mabeasts had left behind."
+  },
+  "159": {
+    "text": "One more Finger. If we can just deal with that one—!"
+  },
+  "160": {
+    "text": "He'd gone far into the forest. Every step up the slope took too long. He had to get back to the village."
+  },
+  "161": {
+    "text": "When Subaru finally staggered back, he found..."
+  },
+  "162": {
+    "text": "The slaughter was still going on. People lay amid the ruins. Fire, cries, and the clash of swords filled the air."
+  },
+  "163": {
+    "text": "Ah... My brain tremble-e-e-es!"
+  },
+  "164": {
+    "text": "SLOTH!"
+  },
+  "165": {
+    "text": "He screamed and nothing happened. He wanted to stop it, but all he could do was scream."
+  },
+  "166": {
+    "text": "Darkness closed over the world. Despair clouded Subaru's eyes. Then..."
+  },
+  "167": {
+    "text": "That's enough, you villain."
+  },
+  "168": {
+    "text": "A voice."
+  },
+  "169": {
+    "text": "Step away, villain. After what you've done here, I won't forgive you."
+  },
+  "170": {
+    "text": "They all saw a pale blue light colder than anything. It burned brighter than the hateful darkness."
+  },
+  "173": {
+    "text": "My favor! My love made manifest! Bow down before it, blasphemer!"
+  },
+  "174": {
+    "text": "You still don't understand how hard I can be to deal with, do you?"
+  },
+  "175": {
+    "text": "Oh, I get it. I figured you'd chicken out, Subaru, dear."
+  },
+  "176": {
+    "text": "You sounded so cool talking to the villagers. You could apologize to Julius while you're on a roll."
+  },
+  "56602": {
+    "text": "Ugh... Ngh..."
+  },
+  "73927": {
+    "text": "Ah..."
+  },
+  "45354": {
+    "text": "—"
+  },
+  "50995": {
+    "text": "—!"
+  },
+  "83706": {
+    "text": "—?"
+  },
+  "81652": {
+    "text": "—"
+  },
+  "69260": {
+    "text": "—?"
+  },
+  "46576": {
+    "text": "Guh—?!"
+  },
+  "20584": {
+    "text": "—!"
+  },
+  "21860": {
+    "text": "—?!"
+  },
+  "23918": {
+    "text": "—"
+  },
+  "57995": {
+    "text": "—"
+  }
+}

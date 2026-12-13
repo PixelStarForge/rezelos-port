@@ -1,0 +1,809 @@
+{
+  "1": {
+    "text": "Subaru lures the Witch's Cult out as planned, and the group brings down Petelgeuse. Around his body..."
+  },
+  "2": {
+    "text": "—Outside the Witch Cultists' Cave, Day"
+  },
+  "3": {
+    "text": "I-It's over, right?"
+  },
+  "4": {
+    "text": "Completely dead. The best healer in the capital guarantees it."
+  },
+  "5": {
+    "text": "I see..."
+  },
+  "6": {
+    "text": "He was a monster, and fighting fair was never going to work against him. Even so..."
+  },
+  "7": {
+    "text": "(That was more than an ambush. We tricked him and hit him when he wasn't looking...)",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "To Wilhelm",
+        "quote": "I'm sorry I asked so much of you, Mr. Wilhelm."
+      },
+      {
+        "i": 1,
+        "subject": "To Mimi",
+        "quote": "Sorry I made you do that."
+      }
+    ]
+  },
+  "8": {
+    "text": "Hmm? What are you talking about?"
+  },
+  "9": {
+    "text": "Well, the ones we buried alive can't have made it..."
+  },
+  "10": {
+    "text": "We're the good guys! We beat up the bad guys!"
+  },
+  "11": {
+    "text": "Uh, yeah... If it doesn't bother you at all, I guess that's... good?"
+  },
+  "12": {
+    "text": "It doesn't bother Ferris. I'd rather play a little dirty than watch our allies die for their honor, nya."
+  },
+  "13": {
+    "text": "Look, maybe I'm the last person who should say this, but thinking that way—"
+  },
+  "14": {
+    "text": "A lot of people died fighting the White Whale. If someone dies, Ferris can't... I can't heal them."
+  },
+  "15": {
+    "text": "Don't think you're the only one who wants to get everyone through this alive."
+  },
+  "16": {
+    "text": "...I think I understand."
+  },
+  "17": {
+    "text": "Hmm. He doesn't seem to be carrying anything important."
+  },
+  "18": {
+    "text": "Y-You just go through a dead guy's pockets like it's nothing, huh, short stuff?"
+  },
+  "19": {
+    "text": "I'm Tivey, thank you. Searching for spoils is our right, isn't it?"
+  },
+  "20": {
+    "text": "...Hm? What's this?"
+  },
+  "21": {
+    "text": "That might be the book Petelgeuse called a Gospel."
+  },
+  "22": {
+    "text": "Mew!"
+  },
+  "23": {
+    "text": "This is a Gospel?! Aaah, I touched it!"
+  },
+  "24": {
+    "text": "With a wry smile, Subaru picked up the book Tivey had tossed aside and turned the pages."
+  },
+  "25": {
+    "text": "I can't read it... Can anybody else?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask Ferris",
+        "quote": "Ferris, can you read this?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask Wilhelm",
+        "quote": "Mr. Wilhelm, can you make any of this out?"
+      }
+    ]
+  },
+  "26": {
+    "text": "Subaru, I would recommend burning that immediately."
+  },
+  "27": {
+    "text": "Even you think it's that dangerous, Wilhelm?"
+  },
+  "28": {
+    "text": "The Gospel is the mark of a Witch Cultist. They treat it as scripture."
+  },
+  "29": {
+    "text": "Scripture...?"
+  },
+  "30": {
+    "text": "They say one gets sent to people who might join the Witch's Cult. And once it arrives..."
+  },
+  "31": {
+    "text": "Wouldn't you know it? One devout little Witch Cultist, nya."
+  },
+  "32": {
+    "text": "That all sounds sketchy as hell..."
+  },
+  "33": {
+    "text": "Still, I'll keep it for now. If we can read it, we might learn something about the Witch's Cult."
+  },
+  "34": {
+    "text": "Subaru thought it might be worth finding out."
+  },
+  "35": {
+    "text": "But as he tucked it into his coat, the others kept looking at him like he'd lost his mind."
+  },
+  "36": {
+    "text": "Hey, hey!"
+  },
+  "37": {
+    "text": "The baddies here are dead. Shouldn't we check if everyone else got to kill theirs?"
+  },
+  "38": {
+    "text": "You look so cute, and then you open your mouth and say the most horrifying things..."
+  },
+  "39": {
+    "text": "Hee hee! You're making me blush with all this “cute” talk!"
+  },
+  "40": {
+    "text": "Petelgeuse had ten groups of followers he called his Fingers, correct?"
+  },
+  "41": {
+    "text": "One should be buried under there."
+  },
+  "42": {
+    "text": "Ten minus one is nine! Nine more to go!"
+  },
+  "43": {
+    "text": "Then shall we get moving?"
+  },
+  "44": {
+    "text": "...But he's really dead, right?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Could He Revive?",
+        "quote": "He's not going to come back to life when I look away, is he...?"
+      },
+      {
+        "i": 1,
+        "subject": "He's Dead",
+        "quote": "He's dead... He has to be. Definitely dead... right?"
+      }
+    ]
+  },
+  "45": {
+    "text": "Stop jumping at shadows, nya! Come on. We've still got plenty to do, remember?"
+  },
+  "46": {
+    "text": "Y-Yeah. You're right. ...Probably."
+  },
+  "47": {
+    "text": "Unless he's waiting for us to look away so he can come back to life?!"
+  },
+  "48": {
+    "text": "Sheesh! If you're that worried, let's make sure!"
+  },
+  "49": {
+    "text": "Mimi blew up Petelgeuse's body and the rock that marked the grave. Sloth was finally in pieces."
+  },
+  "50": {
+    "text": "—Forest, Day"
+  },
+  "51": {
+    "text": "We took out two Fingers. A few of the cultists were skilled, but we defeated them without much trouble."
+  },
+  "52": {
+    "text": "Julius greeted Subaru's group with a cool smile when they returned from defeating Petelgeuse."
+  },
+  "53": {
+    "text": "Glad it went well on your side."
+  },
+  "54": {
+    "text": "From the looks of it, you've good news to share too."
+  },
+  "55": {
+    "text": "Yeah. We got Petelgeuse."
+  },
+  "56": {
+    "text": "He worries a lot, so after we killed him, we went kaboom one more time! Blasted him to bits!"
+  },
+  "57": {
+    "text": "Then all we've got to do is clean up the stragglers. Easy work."
+  },
+  "58": {
+    "text": "Better hurry, or the boss will be a little old granny by the time we get home."
+  },
+  "59": {
+    "text": "Oh, that's one of my best jokes, by the way."
+  },
+  "60": {
+    "text": "We still have to meet up with the dragon carriages you arranged. Don't forget."
+  },
+  "61": {
+    "text": "The carriages had been gathered from nearby merchants to evacuate Emilia and the others."
+  },
+  "62": {
+    "text": "The merchants can hardly march with the strike force. They could go ahead to the village, as agreed."
+  },
+  "63": {
+    "text": "We should take care that so many arrivals don't alarm the villagers. What do you think?"
+  },
+  "64": {
+    "text": "What do I think about what?"
+  },
+  "65": {
+    "text": "If we send someone known to the manor and the village, it could save a great deal of confusion."
+  },
+  "66": {
+    "text": "Subaru bit his lip to keep calm as Julius tried to steer him there ever so gently."
+  },
+  "67": {
+    "text": "He knew exactly what Julius meant. He had a good reason to return to the manor now."
+  },
+  "68": {
+    "text": "In fact, since he was responsible for the arrangements, he was the obvious choice. But..."
+  },
+  "69": {
+    "text": "Don't mix my personal life up in this. I still have work to do here."
+  },
+  "70": {
+    "text": "Nothing can change the past. The stuff I screwed up doesn't just go away."
+  },
+  "71": {
+    "text": "Lady Anastasia told me that. It stung, but I think she's right."
+  },
+  "72": {
+    "text": "Everything I've done adds up to who I am now. Every stupid mistake is still in there."
+  },
+  "73": {
+    "text": "So I can't just leave things halfway fixed and forgive myself for what I did."
+  },
+  "74": {
+    "text": "She said it in the last loop. No one else remembered, but he did. He owed it to himself to remember."
+  },
+  "75": {
+    "text": "If I go back, it'll be once I've cleared every last Witch Cultist out of this forest."
+  },
+  "76": {
+    "text": "If that's what you want, so be it. In any case, we'll be better off with your help."
+  },
+  "77": {
+    "text": "Let's wipe out the remaining Fingers, then celebrate our victory together."
+  },
+  "78": {
+    "text": "Then, Subaru, dear, time to be the bait! Let that stink out! Breathe in... and out..."
+  },
+  "79": {
+    "text": "And out, and out, and out!"
+  },
+  "80": {
+    "text": "Hang on! You can't just ask me to do that on command!"
+  },
+  "81": {
+    "text": "It's weird. When this is over, I'm going right back to being on the opposite side from these guys..."
+  },
+  "82": {
+    "text": "Already worrying about that? You've plenty of time, I see."
+  },
+  "83": {
+    "text": "All right, my bad. It's going so well I think I let my guard—"
+  },
+  "84": {
+    "text": "Subaru felt it. That foul, black presence."
+  },
+  "85": {
+    "text": "A pitch-black hand crept silently between the trees."
+  },
+  "86": {
+    "text": "Get down!"
+  },
+  "87": {
+    "text": "Wilhelm and the strongest fighters reacted at once, dodging the invisible attack. The others..."
+  },
+  "88": {
+    "text": "They all died. The fingers closed and crushed them. Several lives ended before Subaru's eyes."
+  },
+  "89": {
+    "text": "What?! What in blazes is happening?!"
+  },
+  "90": {
+    "text": "It's the Unseen Hand! Petelgeuse is dead, so who's—?!"
+  },
+  "91": {
+    "text": "Just then, with all his attention on the others, Subaru forgot to watch out for himself."
+  },
+  "92": {
+    "text": "A hand slipped up from behind. It caught him by the ankle and—"
+  },
+  "93": {
+    "text": "Ah... my brain trembles."
+  },
+  "94": {
+    "text": "My brain..."
+  },
+  "95": {
+    "text": "Trembles."
+  },
+  "96": {
+    "text": "...What the hell are you?"
+  },
+  "97": {
+    "text": "What... What are you...? You're one of Petelgeuse's..."
+  },
+  "98": {
+    "text": "...Fingers! Indeed!"
+  },
+  "99": {
+    "text": "The Unseen Hand coiled around Subaru like a snake. Its grip tightened."
+  },
+  "100": {
+    "text": "Ngh... Let... go...!"
+  },
+  "101": {
+    "text": "I am a Finger! I repay her favor! I carry out her trials, her faithful, diligent apostle guided by love!"
+  },
+  "102": {
+    "text": "That manic rage, the same fit of temper, the same insults repeated over and over..."
+  },
+  "103": {
+    "text": "The woman shared far too much with Petelgeuse to put it down to the Authority alone."
+  },
+  "104": {
+    "text": "Ngh... A copy...? A double of the original Petelgeuse?"
+  },
+  "105": {
+    "text": "If that's it, then... we're in even worse trouble than I thought..."
+  },
+  "106": {
+    "text": "The favor on you surpasses a plain disciple. It rivals a Sin Archbishop's! Outrageous! Intolerable!"
+  },
+  "107": {
+    "text": "Much as I loathe it, it proves you are Pride!"
+  },
+  "108": {
+    "text": "How many times... do I have to tell you? I'm not Pride. I didn't even get a membership book...!"
+  },
+  "109": {
+    "text": "Such stubbornness! But you'll learn to be honest soon enough—"
+  },
+  "110": {
+    "text": "The woman gave him a fiendish grin. Then she reached for her coat by habit, fell silent, and froze."
+  },
+  "111": {
+    "text": "My Gospel!"
+  },
+  "112": {
+    "text": "My guide to love! The Gospel that teaches my unworthy self to repay her favor! It's gone!"
+  },
+  "113": {
+    "text": "Was it you?! You, you, you, you! Did YOU take it from me?!"
+  },
+  "114": {
+    "text": "The Unseen Hand squeezed harder. It had been a while since Subaru had felt death this close."
+  },
+  "115": {
+    "text": "Ngh... Aaah...!"
+  },
+  "116": {
+    "text": "Just before he was torn apart..."
+  },
+  "117": {
+    "text": "He saw a red light hovering in front of him."
+  },
+  "118": {
+    "text": "What...?"
+  },
+  "119": {
+    "text": "A spirit—!"
+  },
+  "120": {
+    "text": "The light burst out, burning the world white before both their eyes."
+  },
+  "121": {
+    "text": "Tears sprang into his eyes. The pain was like needles. He covered his face, and the grip let go."
+  },
+  "122": {
+    "text": "Gah...!"
+  },
+  "123": {
+    "text": "A black hand swept over him as he looked up. One hit would've taken his head off."
+  },
+  "124": {
+    "text": "The zealot covered her face and flailed her monstrous hands in every direction."
+  },
+  "125": {
+    "text": "Spirit...! Spirit!"
+  },
+  "126": {
+    "text": "Her fury was fixed on the spirit that had tricked her. But..."
+  },
+  "127": {
+    "text": "She only succeeded in tearing through the forest. The spirit went untouched."
+  },
+  "128": {
+    "text": "Then the woman's rage and her Unseen Hands turned back to Subaru."
+  },
+  "129": {
+    "text": "Wah—!"
+  },
+  "130": {
+    "text": "Hah—!"
+  },
+  "131": {
+    "text": "The two roars blew the hands away, along with a tree beside Subaru."
+  },
+  "132": {
+    "text": "They couldn't have seen the hands, but they must have read his face and followed his gaze."
+  },
+  "133": {
+    "text": "Having survived the surprise attack, the woman recovered her composure."
+  },
+  "134": {
+    "text": "Is that all?! What disappointment! What dismay! What a letdown! How very slothful of you!"
+  },
+  "135": {
+    "text": "The roars had thrown up a shower of dirt. That was how they'd make the Unseen Hands visible."
+  },
+  "136": {
+    "text": "Mimi and Tivey weren't the ones delivering the real attack. It was this man..."
+  },
+  "137": {
+    "text": "Life spills from me... My blood is gone. The diligent pulse that sustains me fades... My brain trembles..."
+  },
+  "138": {
+    "text": "Those were the woman's last words. Her breathing stopped."
+  },
+  "139": {
+    "text": "Petelgeuse should be dead, but he's cost Subaru and his allies many lives. Subaru can't help blaming himself."
+  },
+  "140": {
+    "text": "—Deep in the Forest, Day"
+  },
+  "141": {
+    "text": "Was the first Sloth a decoy, then? Was this one the real thing...?"
+  },
+  "142": {
+    "text": "Perhaps it isn't a matter of deciding who's real..."
+  },
+  "143": {
+    "text": "You mean there are multiple Archbishops of Sloth?"
+  },
+  "144": {
+    "text": "Or perhaps the Sin Archbishop of Sloth is all a hundred of them, Fingers included..."
+  },
+  "145": {
+    "text": "Subaru barely heard Julius and the others. All he could think about was one thing."
+  },
+  "146": {
+    "text": "I'm the one who got them killed..."
+  },
+  "147": {
+    "text": "I could've stopped it if I'd noticed sooner. I knew what that power could do. I should've—"
+  },
+  "148": {
+    "text": "Regret swallowed every thought. It churned in his gut."
+  },
+  "149": {
+    "text": "Subaru."
+  },
+  "150": {
+    "text": "I imagine your mind is racing right now. None of those thoughts can be easy to bear."
+  },
+  "152": {
+    "text": "Forgive my lack of tact, but there is something I must say."
+  },
+  "153": {
+    "text": "Fight."
+  },
+  "154": {
+    "text": "Even when you're stricken with regret, fight. If you've resolved to resist, fight with all your being."
+  },
+  "155": {
+    "text": "Don't give up for an instant. Sink your teeth into the victory you've set your sights on."
+  },
+  "156": {
+    "text": "As long as you can stand and move a finger, as long as your fangs are unbroken, stand and fight."
+  },
+  "157": {
+    "text": "Fight."
+  },
+  "158": {
+    "text": "He'd heard much the same thing from Wilhelm before."
+  },
+  "159": {
+    "text": "In Crusch's garden, after knocking Subaru down with a wooden sword, Wilhelm had told him how to fight."
+  },
+  "160": {
+    "text": "He'd called Subaru a man who didn't truly want to grow stronger."
+  },
+  "161": {
+    "text": "He was right. Subaru hadn't been taking him seriously."
+  },
+  "162": {
+    "text": "It was different now. Subaru felt a different conviction behind the same words."
+  },
+  "163": {
+    "text": "Are you telling me to get stronger?"
+  },
+  "164": {
+    "text": "No. I'm telling you to be strong."
+  },
+  "165": {
+    "text": "Wilhelm nodded toward the others. Subaru, at a loss for words, turned his head."
+  },
+  "166": {
+    "text": "Everyone there was looking straight at him."
+  },
+  "167": {
+    "text": "As if to say that he didn't have to fight alone."
+  },
+  "168": {
+    "text": "The cloud over Subaru's thoughts lifted."
+  },
+  "169": {
+    "text": "He'd got it into his head he had to think of everything, handle everything, fight everyone on his own."
+  },
+  "170": {
+    "text": "With these people here, his hands and legs had stopped shaking."
+  },
+  "171": {
+    "text": "He was ready to fight."
+  },
+  "172": {
+    "text": "Shall we go?"
+  },
+  "173": {
+    "text": "Yeah, let's go."
+  },
+  "174": {
+    "text": "I need your strength and your advice."
+  },
+  "175": {
+    "text": "Death didn't get any lighter. As long as he remembered its weight, he'd keep his head up and fight back."
+  },
+  "176": {
+    "text": "Natsuki Subaru took a step forward. His fight began again."
+  },
+  "177": {
+    "text": "Natsuki Subaru and his allies fight on."
+  },
+  "178": {
+    "text": "—Highway to the Roswaal Domain, Day"
+  },
+  "179": {
+    "text": "They met with the allies who'd stayed behind at camp and began to discuss what to do next."
+  },
+  "180": {
+    "text": "The Sin Archbishop of Sloth was still the greatest obstacle in their way."
+  },
+  "181": {
+    "text": "First, here's what I found when I examined the second Sloth's body."
+  },
+  "182": {
+    "text": "All Witch Cultists have a magic stone implanted in them to take their own lives. But besides that..."
+  },
+  "183": {
+    "text": "Something set this body apart from the others. There were traces of another spell formula."
+  },
+  "184": {
+    "text": "Does that formula have something to do with his Authority?"
+  },
+  "185": {
+    "text": "Can't say for sure, nya."
+  },
+  "186": {
+    "text": "But if some bodies were prepared specially, I'd suspect a link to that bizarre power."
+  },
+  "187": {
+    "text": "So we've killed two Sloths. The question now is how many more we've got left."
+  },
+  "188": {
+    "text": "We've seen two so far, but it would be dangerous to assume that's the last of them."
+  },
+  "189": {
+    "text": "We should allow for the possibility that any of the Fingers could be Sloth."
+  },
+  "190": {
+    "text": "So there could be one Sloth per Finger, and Petelgeuse was just the first?"
+  },
+  "191": {
+    "text": "Ten altogether at most. If there was one Sloth at each camp..."
+  },
+  "192": {
+    "text": "...we may have been fortunate enough to take them down before they could fight back. That's optimistic, though."
+  },
+  "193": {
+    "text": "Three camps left, three Fingers. We should be ready for another three at least."
+  },
+  "194": {
+    "text": "And the worst thing that could happen now..."
+  },
+  "195": {
+    "text": "Who's going to be attacked next?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Emilia's Group",
+        "quote": "Emilia and the villagers. We need to evacuate the manor and the village. Right now."
+      },
+      {
+        "i": 1,
+        "subject": "Our Group",
+        "quote": "Us. Let's get out of here. We could be attacked again at any moment."
+      }
+    ]
+  },
+  "196": {
+    "text": "The second Sloth was waiting for us. She noticed us at some point."
+  },
+  "197": {
+    "text": "So the third could do the same. We've more fighters, so I reckon we could handle an ambush, but..."
+  },
+  "198": {
+    "text": "People would die again. And while we were pinned down, they could go after Emilia or the villagers."
+  },
+  "199": {
+    "text": "Right now, the Witch's Cult still doesn't know the plains are wide open."
+  },
+  "200": {
+    "text": "We can get Emilia and the others out in dragon carriages, right down the highway."
+  },
+  "201": {
+    "text": "Once Lady Emilia is safe, we can focus on the cultists. It's hard to fight with an exposed weak spot."
+  },
+  "202": {
+    "text": "Ouch. But yeah, that's the idea."
+  },
+  "203": {
+    "text": "Sorry everybody's always having to look out for me."
+  },
+  "204": {
+    "text": "...Where'd that come from? Eat something funny? Want me to heal you?"
+  },
+  "205": {
+    "text": "Don't dodge it. You told me I'm not the only one who wants to keep people alive."
+  },
+  "206": {
+    "text": "It might not mean much coming from me, but I'm grateful for what you're doing. I mean it."
+  },
+  "207": {
+    "text": "Stop that. Nobody knows how useless I am better than I do."
+  },
+  "208": {
+    "text": "Eleven people died, and I couldn't stop a cultist from taking his own life. I'm all talk..."
+  },
+  "209": {
+    "text": "You did save one. One person's alive right now because of you."
+  },
+  "210": {
+    "text": "You matter more than you think you do. No kidding. I'm serious."
+  },
+  "211": {
+    "text": "...What's this? Are you flirting because Ferris is cute? Have you started going for men?"
+  },
+  "212": {
+    "text": "I'm not doing either of those things?! I'm being serious!"
+  },
+  "213": {
+    "text": "But Ferris smiled and let out a long breath."
+  },
+  "214": {
+    "text": "You should make up with Julius sooner, Subaru, dear. I mean it."
+  },
+  "215": {
+    "text": "What do you mean, sooner? We put that fight behind us. You saw it, right?"
+  },
+  "216": {
+    "text": "That's a start. Underneath it all, you're still pushing back against him."
+  },
+  "217": {
+    "text": "You can rely on Julius. I know he's hard to approach and even harder to read, but you can."
+  },
+  "218": {
+    "text": "So I'm pushing back against him without even realizing it, huh..."
+  },
+  "219": {
+    "text": "Off you go."
+  },
+  "220": {
+    "text": "...Fine, I will!"
+  },
+  "221": {
+    "text": "Some way off, he saw the man's back. Ferris was right. Even Subaru knew that much."
+  },
+  "222": {
+    "text": "He called out to Julius."
+  },
+  "223": {
+    "text": "Uh, hey. There's something else I need to say to you..."
+  },
+  "224": {
+    "text": "He tried to ease into it, stumbling over his words and avoiding Julius's gaze."
+  },
+  "225": {
+    "text": "A breeze carried a petal and the smell of flowers past him. For a second, it drew his attention away."
+  },
+  "226": {
+    "text": "Then he realized the whole column of ground dragons was gone. There was no one else there."
+  },
+  "227": {
+    "text": "What the—?!"
+  },
+  "228": {
+    "text": "Honestly, if you hadn't brought it up, I would have."
+  },
+  "229": {
+    "text": "We don't know if we can remove the biggest threat, Sloth. We must keep them from their original goal."
+  },
+  "230": {
+    "text": "That is, bringing harm to Lady Emilia and the villagers."
+  },
+  "234": {
+    "text": "It can't go this well. It's me, remember? How many times have things gone wrong after I gave it my all?"
+  },
+  "235": {
+    "text": "Going this well... There has to be a catch."
+  },
+  "236": {
+    "text": "Hey, don't point that thing at me! And don't do anything stupid like reading the Gospel, nya!"
+  },
+  "237": {
+    "text": "Is this book really that dangerous...?"
+  },
+  "238": {
+    "text": "You doubt we can do it?"
+  },
+  "239": {
+    "text": "Cutting him down from behind in a sneak attack? That's got to be the worst thing a knight can do, right?"
+  },
+  "240": {
+    "text": "That sort of chivalry is fading already. You needn't concern yourself with it."
+  },
+  "241": {
+    "text": "You'd agreed to help me, and I took advantage of it to ask you to fight dirty."
+  },
+  "45625": {
+    "text": "—"
+  },
+  "21128": {
+    "text": "—?!"
+  },
+  "19415": {
+    "text": "—!"
+  },
+  "45825": {
+    "text": "Ngh...!"
+  },
+  "15388": {
+    "text": "...Damn... it!"
+  },
+  "64481": {
+    "text": "Ngh—"
+  },
+  "89548": {
+    "text": "—"
+  },
+  "36544": {
+    "text": "—!"
+  },
+  "70166": {
+    "text": "—"
+  },
+  "55890": {
+    "text": "—"
+  },
+  "48302": {
+    "text": "—"
+  },
+  "36888": {
+    "text": "—"
+  },
+  "56429": {
+    "text": "—"
+  },
+  "55507": {
+    "text": "—"
+  },
+  "46143": {
+    "text": "—?"
+  },
+  "21589": {
+    "text": "—!"
+  }
+}

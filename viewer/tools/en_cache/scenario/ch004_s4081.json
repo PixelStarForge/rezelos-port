@@ -1,0 +1,743 @@
+{
+  "1": {
+    "text": "Subaru has resolved to start over from zero. Now he sits down to negotiate."
+  },
+  "2": {
+    "text": "—Crusch's Study, Night"
+  },
+  "3": {
+    "text": "...What did you say?"
+  },
+  "4": {
+    "text": "I'll say it again."
+  },
+  "5": {
+    "text": "An alliance between Emilia's camp and yours, on equal terms. Here's what we can offer."
+  },
+  "6": {
+    "text": "I know when and where the White Whale will appear. That's the card I've got to play."
+  },
+  "7": {
+    "text": "For an instant, a swordsman's dark, oppressive presence fills the room. Subaru catches his breath."
+  },
+  "8": {
+    "text": "Then it passes."
+  },
+  "9": {
+    "text": "...I beg your pardon. It seems I still have much to learn."
+  },
+  "10": {
+    "text": "The old swordsman apologizes without a change in expression. He touches his sword, as though ashamed."
+  },
+  "11": {
+    "text": "...Well? The White Whale is a rather unexpected thing to bring up."
+  },
+  "12": {
+    "text": "I wouldn't say that."
+  },
+  "13": {
+    "text": "We already offered magic ore from the Elior Forest in Roswaal's domain as part of the alliance."
+  },
+  "14": {
+    "text": "If a share of the mining rights still isn't enough, we need to give you one more reason to say yes."
+  },
+  "15": {
+    "text": "Crusch, I'm sure the information I have will help with your plan to hunt the White Whale."
+  },
+  "16": {
+    "text": "...... One question, Natsuki Subaru."
+  },
+  "17": {
+    "text": "Where did you get that idea? This isn't the kind of thing you can say on a whim."
+  },
+  "18": {
+    "text": "A few things have been bothering me these last few days."
+  },
+  "19": {
+    "text": "First, the traffic at your manor. An awful lot of people and supplies have been coming and going."
+  },
+  "20": {
+    "text": "Word in the capital is you've been buying up weapons and armor. And on top of that—"
+  },
+  "21": {
+    "text": "If Lady Crusch succeeds, Sir Wilhelm's dearest wish may yet come true. I look forward to it."
+  },
+  "22": {
+    "text": "So I knew you were planning something big."
+  },
+  "23": {
+    "text": "Every scene Subaru says caught his attention took place in another loop."
+  },
+  "24": {
+    "text": "I can't prove it."
+  },
+  "25": {
+    "text": "Maybe I just put the pieces together that way because I know the White Whale will appear soon..."
+  },
+  "26": {
+    "text": "One more question, Natsuki Subaru. On what grounds do you know it will appear?"
+  },
+  "27": {
+    "text": "—This."
+  },
+  "28": {
+    "text": "—What exactly is that?"
+  },
+  "29": {
+    "text": "It had happened then. Right before the White Whale's breath blew him away..."
+  },
+  "30": {
+    "text": "It's a Metia. It tells me where and when the White Whale will show up."
+  },
+  "31": {
+    "text": "...I find that hard to believe."
+  },
+  "32": {
+    "text": "But you aren't lying."
+  },
+  "33": {
+    "text": "I'm glad you believe me, but...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Why trust me?",
+        "quote": "That's it? You're just going to trust me?"
+      },
+      {
+        "i": 1,
+        "subject": "How do you know?",
+        "quote": "You make it sound like you can tell when someone's lying."
+      }
+    ]
+  },
+  "34": {
+    "text": "Lies don't work on Lady Crusch. She has the Divine Protection of Wind Reading, you know."
+  },
+  "35": {
+    "text": "...The what?"
+  },
+  "36": {
+    "text": "A certain wind blows around anyone who speaks falsely. I can see it."
+  },
+  "37": {
+    "text": "There was no such wind around you."
+  },
+  "38": {
+    "text": "Then will you agree to the alliance on the strength of what I know about the White Whale?"
+  },
+  "39": {
+    "text": "Too soon, Natsuki Subaru. Believing you and agreeing to an alliance are separate matters."
+  },
+  "40": {
+    "text": "It may decide the course of the Royal Selection, or even the kingdom's future. I won't decide lightly."
+  },
+  "41": {
+    "text": "Subaru had hoped he could talk her around then and there, but she deflects him. Just then..."
+  },
+  "42": {
+    "text": "—Mind if I hear a little of this myself?"
+  },
+  "43": {
+    "text": "The voice breaks in unexpectedly. A little surprise ripples through the room."
+  },
+  "44": {
+    "text": "I came when you called. It's not fair to start without me. Let me in on it, won't you?"
+  },
+  "45": {
+    "text": "Please excuse the interruption."
+  },
+  "46": {
+    "text": "Anastasia Hoshin. Russell Fellow."
+  },
+  "47": {
+    "text": "You were called? Did Natsuki Subaru invite you?"
+  },
+  "48": {
+    "text": "That young lady there came to get us, to be precise."
+  },
+  "49": {
+    "text": "I've only heard the gist. If the White Whale hunt is really happening, I'm very interested."
+  },
+  "50": {
+    "text": "For us merchants, the White Whale is a matter of life and death."
+  },
+  "51": {
+    "text": "My mercenaries will help, of course."
+  },
+  "52": {
+    "text": "...Did Natsuki Subaru invite you as well?"
+  },
+  "53": {
+    "text": "There's the White Whale, of course. But I'm interested in Mr. Natsuki's offer of mining rights for the magic ore."
+  },
+  "54": {
+    "text": "If the alliance goes ahead, magic stones from untouched veins will reach the capital through Lady Crusch."
+  },
+  "55": {
+    "text": "As a representative of the capital's trade guild, I can't pass that up."
+  },
+  "56": {
+    "text": "—Let me make the offer again."
+  },
+  "57": {
+    "text": "A share of the mining rights for the magic ore. The time and place where the White Whale will appear."
+  },
+  "58": {
+    "text": "In other words, the honor of taking down a mabeast that's threatened the world for years."
+  },
+  "59": {
+    "text": "If I'm way off and none of this means a thing to you, say so and I'll drop it."
+  },
+  "60": {
+    "text": "But if you're after the same thing I want..."
+  },
+  "61": {
+    "text": "Let's take down the White Whale. Let's go hunting."
+  },
+  "63": {
+    "text": "...A few points remain unclear. Nevertheless, seeing through our plans was impressive."
+  },
+  "64": {
+    "text": "Then...?"
+  },
+  "65": {
+    "text": "I have questions and doubts. Too much doesn't add up for me to simply agree. However..."
+  },
+  "66": {
+    "text": "I will trust the resolve it took you to arrange this, and I will trust my own eyes."
+  },
+  "67": {
+    "text": "Then we have an agreement."
+  },
+  "68": {
+    "text": "At that single remark from Russell..."
+  },
+  "69": {
+    "text": "The tension goes out of Subaru. He lets out a long breath and drops onto the sofa."
+  },
+  "70": {
+    "text": "A few moments had me worried, but all's well, Mr. Natsuki. You'll remember our earlier arrangement?"
+  },
+  "71": {
+    "text": "Yeah. Thanks, Russell. I'll give you the Metia once the hunt's over."
+  },
+  "72": {
+    "text": "So you did set it up in advance. You were waiting outside for a chance to come in, weren't you?"
+  },
+  "73": {
+    "text": "You left it to us to decide when. Barely a passing performance as a negotiation, I'd say."
+  },
+  "74": {
+    "text": "You took your sweet time. I thought you were going to leave me hanging."
+  },
+  "75": {
+    "text": "There's a right time to push. Keep the Hoshin Company in mind when you buy supplies for the hunt."
+  },
+  "76": {
+    "text": "...You laid the groundwork before you sat down. You're more cunning than I thought, Natsuki Subaru.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Brush it off",
+        "quote": "I just did my homework and got lucky. I'm honestly so relieved."
+      },
+      {
+        "i": 1,
+        "subject": "Take the compliment",
+        "quote": "Right? I come through when it counts."
+      }
+    ]
+  },
+  "77": {
+    "text": "I mean, you can kinda tell just looking at him."
+  },
+  "78": {
+    "text": "Guess I managed to show it was worth staying in the capital after all, Rem."
+  },
+  "79": {
+    "text": "Yes. I knew you could do it, Subaru."
+  },
+  "80": {
+    "text": "The Witch's Cult..."
+  },
+  "81": {
+    "text": "Yeah. They've started making moves against Emilia."
+  },
+  "82": {
+    "text": "...Master Roswaal did fear that might happen."
+  },
+  "83": {
+    "text": "I want to stop them, but I don't have enough people who can fight."
+  },
+  "84": {
+    "text": "I'll have to negotiate and get all the help I can. Will you back me up?"
+  },
+  "85": {
+    "text": "—Master Subaru."
+  },
+  "86": {
+    "text": "—? What is it, Wilhelm?"
+  },
+  "87": {
+    "text": "My thanks to you."
+  },
+  "88": {
+    "text": "I offer you thanks as profound as those I owe my lady, Duchess Crusch Karsten."
+  },
+  "89": {
+    "text": "Uh, what for...?"
+  },
+  "90": {
+    "text": "I am sure you have already guessed, Master Subaru. Still, allow me to introduce myself properly."
+  },
+  "91": {
+    "text": "I bear the name Astrea, as the unworthy husband of the last Sword Saint, Theresia van Astrea."
+  },
+  "92": {
+    "text": "I am Wilhelm van Astrea."
+  },
+  "93": {
+    "text": "Thank you for giving this old man a chance to slay the hateful mabeast that took his wife."
+  },
+  "94": {
+    "text": "(Wilhelm is from House Astrea...? And his wife was the last Sword Saint...)",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I knew",
+        "quote": "Y-Yeah... O-Of course I knew."
+      },
+      {
+        "i": 1,
+        "subject": "I didn't know",
+        "quote": "No, I didn't know, but..."
+      }
+    ]
+  },
+  "95": {
+    "text": "Naturally, I knew all that and figured Crusch would say yes because of it!"
+  },
+  "96": {
+    "text": "Natsuki Subaru."
+  },
+  "97": {
+    "text": "A wind of lies blows from you."
+  },
+  "98": {
+    "text": "Crusch's forces get ready to depart the next morning."
+  },
+  "99": {
+    "text": "—Crusch's Courtyard, Late Night"
+  },
+  "101": {
+    "text": "...Right. They bought up the dragon carriages for this. That's why it was so hard to get a ride back to the manor."
+  },
+  "102": {
+    "text": "Oh, Subaru."
+  },
+  "103": {
+    "text": "Still up?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Everyone else is working",
+        "quote": "How can I do that? Everyone's staying up to get ready..."
+      },
+      {
+        "i": 1,
+        "subject": "I can't sleep",
+        "quote": "You think I can just relax and go to sleep?"
+      }
+    ]
+  },
+  "104": {
+    "text": "It can't be helped. You don't have a lot of time, do you?"
+  },
+  "105": {
+    "text": "Yeah. The White Whale will appear tomorrow night, around Flügel's Tree."
+  },
+  "106": {
+    "text": "Then we'll only just make it with travel time. And haven't you noticed everyone's faces?"
+  },
+  "107": {
+    "text": "There's not a soul here who minds the work. Everyone's been waiting to take down the White Whale."
+  },
+  "108": {
+    "text": "Everyone's dearest wish, huh...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Wilhelm",
+        "quote": "Wilhelm, you were talking about your wife..."
+      },
+      {
+        "i": 1,
+        "subject": "Crusch",
+        "quote": "Is it something you've always wanted, too, Crusch? Even without the Royal Selection?"
+      }
+    ]
+  },
+  "109": {
+    "text": "...Yeah. Old Man Wil has been after that whale for years."
+  },
+  "110": {
+    "text": "Ever since the White Whale killed his wife, the last Sword Saint."
+  },
+  "111": {
+    "text": "The last Sword Saint..."
+  },
+  "112": {
+    "text": "Anyway, you can stop worrying and go to bed, Subaru."
+  },
+  "113": {
+    "text": "It's not like you can help arrange supplies or assign people to units, is it?"
+  },
+  "114": {
+    "text": "Maybe not. You could be a little less blunt about it, though!"
+  },
+  "115": {
+    "text": "—The next morning."
+  },
+  "116": {
+    "text": "You can tell me to pick whichever one I like, but..."
+  },
+  "117": {
+    "text": "What's that supposed to mean?! Don't you like them?"
+  },
+  "118": {
+    "text": "No! It's great that you're lending me one, but I can't tell a good one from a bad one."
+  },
+  "119": {
+    "text": "Do I look like I've been handling ground dragons for ten years or—"
+  },
+  "120": {
+    "text": "As they talk, he looks over the dragons."
+  },
+  "121": {
+    "text": "A familiar jet-black ground dragon meets his eyes."
+  },
+  "122": {
+    "text": "...Wait, are you the one I met at the manor the other day?"
+  },
+  "123": {
+    "text": "The ground dragon that had pulled Wilhelm and Ferris's carriage to Roswaal Manor."
+  },
+  "125": {
+    "text": "...Yeah, this one's the one for me."
+  },
+  "126": {
+    "text": "...I'm surprised. I thought this breed was known for being quite proud."
+  },
+  "127": {
+    "text": "Ferris, I'll take this one. It was love at first sight."
+  },
+  "128": {
+    "text": "Sure thing. But don't say \"love at first sight.\" You're making Rem sulk."
+  },
+  "129": {
+    "text": "I'm not sulking. I'll get along with her just fine. I can do that."
+  },
+  "130": {
+    "text": "—Crusch's Manor, Main Hall, Morning"
+  },
+  "131": {
+    "text": "It is almost time to depart."
+  },
+  "132": {
+    "text": "One by one, people arrive at Crusch's manor to join the force hunting the White Whale."
+  },
+  "133": {
+    "text": "Subaru is looking over the gathering when..."
+  },
+  "134": {
+    "text": "Someone behind him pats him on the head. He turns to see..."
+  },
+  "135": {
+    "text": "Hey there."
+  },
+  "136": {
+    "text": "Wh—"
+  },
+  "137": {
+    "text": "A huge demi-human stands there, nearly two meters tall."
+  },
+  "138": {
+    "text": "The young miss told me about you! You're the one who got this whale hunt off the ground, eh, lad?"
+  },
+  "139": {
+    "text": "That mark on your pauldron, that Kararagi accent... You must be one of Anastasia's..."
+  },
+  "140": {
+    "text": "Oh, you know us? I'm Ricardo, the captain. Nice to meet the young lady with you too!"
+  },
+  "141": {
+    "text": "You're loud and you're huge! You're gonna twist my head clean off!"
+  },
+  "142": {
+    "text": "Ricardo pays no attention to Subaru's protests and keeps shaking him by the head for his own amusement."
+  },
+  "143": {
+    "text": "Oh, young miss!"
+  },
+  "144": {
+    "text": "He spots his mistress and leaves as suddenly as he came."
+  },
+  "145": {
+    "text": "So that's Anastasia Hoshin's famous Iron Fang. They look like capable fighters."
+  },
+  "146": {
+    "text": "Did you get some rest last night?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Last night was fine",
+        "quote": "Thanks to you, yeah."
+      },
+      {
+        "i": 1,
+        "subject": "I rested, but...",
+        "quote": "Yeah, but I nearly died just now. Ow! My neck still..."
+      }
+    ]
+  },
+  "147": {
+    "text": "So you're fighting too, Crusch?"
+  },
+  "148": {
+    "text": "Do you suppose I could sit in a chair and wait for good news?"
+  },
+  "149": {
+    "text": "I'm more surprised you're coming. Can you fight?"
+  },
+  "150": {
+    "text": "Nope. I'm not much good in a fight, but..."
+  },
+  "151": {
+    "text": "I think I can be useful against the White Whale."
+  },
+  "152": {
+    "text": "I'd like to hear your reasoning."
+  },
+  "153": {
+    "text": "I'm not pleased about it myself, but... I seem to have a way of attracting mabeasts."
+  },
+  "154": {
+    "text": "...What did you say?"
+  },
+  "155": {
+    "text": "It's true."
+  },
+  "156": {
+    "text": "That's how Subaru saved me once before."
+  },
+  "157": {
+    "text": "I'll ride our borrowed ground dragon under the White Whale's nose and keep it looking at me."
+  },
+  "158": {
+    "text": "Then everyone hits it with everything they've got. That's what I'd do, anyway."
+  },
+  "159": {
+    "text": "Under the White Whale's nose...?"
+  },
+  "160": {
+    "text": "Crusch rests a hand on her chin, looking doubtful. She lets out a resigned breath."
+  },
+  "161": {
+    "text": "Astonishingly, I sense no lie. I didn't expect to doubt my Divine Protection so often in the space of half a day."
+  },
+  "162": {
+    "text": "...You've arrived, Conwood."
+  },
+  "163": {
+    "text": "Another party steps into the manor hall to join the White Whale hunt."
+  },
+  "164": {
+    "text": "A dozen or so people, all older. None of them looks to be under fifty."
+  },
+  "165": {
+    "text": "Lady Crusch, I am here. Is that the young man?"
+  },
+  "166": {
+    "text": "Yes, it is."
+  },
+  "167": {
+    "text": "Thank you, young man."
+  },
+  "168": {
+    "text": "You've given us our dearest wish. Nothing could make us happier. Thank you."
+  },
+  "169": {
+    "text": "I imagine each of them has history with the White Whale."
+  },
+  "170": {
+    "text": "So... Like Wilhelm?"
+  },
+  "171": {
+    "text": "Yes. Many of them had retired from active service."
+  },
+  "172": {
+    "text": "They answered Wilhelm's call. Their spirits and skill are the equal of any knight serving Lugunica today."
+  },
+  "173": {
+    "text": "Subaru can't help smiling at the veterans."
+  },
+  "174": {
+    "text": "But he has a part to play too. He gathers himself and goes to speak to a woman a little apart from the others."
+  },
+  "175": {
+    "text": "Anastasia, can I speak to you and Russell for a second?"
+  },
+  "176": {
+    "text": "I know that face. You've got a business proposition, haven't you?"
+  },
+  "177": {
+    "text": "Yeah. Maybe you'll laugh at me for counting my chickens before they hatch."
+  },
+  "178": {
+    "text": "—It's about what we do after the hunt."
+  },
+  "179": {
+    "text": "He's laying the groundwork. It won't pay off for a while yet, but putting in the work now will make it possible."
+  },
+  "180": {
+    "text": "Subaru learned that from this very woman, once."
+  },
+  "181": {
+    "text": "Lady Crusch, it's almost time."
+  },
+  "182": {
+    "text": "Yes."
+  },
+  "183": {
+    "text": "The hour has come. Crusch speaks to the assembled warriors."
+  },
+  "184": {
+    "text": "—Four hundred years."
+  },
+  "185": {
+    "text": "For four centuries, the Witch of Envy's White Whale has roamed the world, preying on the weak."
+  },
+  "186": {
+    "text": "It took countless lives. Its fog is so cruel, the dead cannot even have their names on their graves."
+  },
+  "187": {
+    "text": "—Those days end today."
+  },
+  "188": {
+    "text": "We who stand here will end them. We will slay the White Whale and put an end to untold grief."
+  },
+  "189": {
+    "text": "We will give those denied even the chance to grieve the right to shed their tears."
+  },
+  "190": {
+    "text": "We march for Flügel's Tree on the Lifaus Highway! Tonight, by our own hands, we bring down the White Whale!"
+  },
+  "191": {
+    "text": "The roar of their voices shakes the hall. Without realizing it, Subaru is shouting with them."
+  },
+  "192": {
+    "text": "The White Whale hunt begins, Subaru's biggest undertaking since he was summoned to this world."
+  },
+  "193": {
+    "text": "I felt guilty with you all working so hard, so I didn't really sleep well."
+  },
+  "194": {
+    "text": "You're all dressed for battle yourself, Crusch."
+  },
+  "195": {
+    "text": "Of course it's personal. Slaying the White Whale is the kingdom's dearest wish. So it's Lady Crusch's, too."
+  },
+  "196": {
+    "text": "She's in the Royal Selection and fighting the White Whale for others. None of this is for herself."
+  },
+  "197": {
+    "text": "—His Highness was the same way, I'm sure."
+  },
+  "198": {
+    "text": "His Highness?"
+  },
+  "199": {
+    "text": "Oh, nothing."
+  },
+  "200": {
+    "text": "We're running out of time before we fight the White Whale. Maybe there's something I could do."
+  },
+  "201": {
+    "text": "I'm the one who started this. I got everyone involved. I can't just sit here and do nothing."
+  },
+  "202": {
+    "text": "That's where you're wrong!"
+  },
+  "203": {
+    "text": "I had a feeling, is all! Plus, knowing how to make luck work for you takes skill, right?!"
+  },
+  "204": {
+    "text": "You looked so relieved you went limp. It's a little late to play it cool, you know."
+  },
+  "205": {
+    "text": "Quite so."
+  },
+  "206": {
+    "text": "O-Oh, is that so? I had no idea. No idea at all."
+  },
+  "207": {
+    "text": "You seem shaken, Natsuki Subaru. It would be unfair to negotiate without telling you about my Divine Protection."
+  },
+  "208": {
+    "text": "There was no trace of falsehood in what you said earlier."
+  },
+  "209": {
+    "text": "A boast, perhaps, but yes. It sounds like keen observation, but it's my Divine Protection of Wind Reading."
+  },
+  "210": {
+    "text": "A certain wind blows around anyone who speaks falsely. I can see it."
+  },
+  "16817": {
+    "text": "——"
+  },
+  "16848": {
+    "text": "——"
+  },
+  "20978": {
+    "text": "———"
+  },
+  "64461": {
+    "text": "The White Whale..."
+  },
+  "16122": {
+    "text": "——?!"
+  },
+  "13644": {
+    "text": "Shortly before he happened to glimpse \"15:13.\""
+  },
+  "52606": {
+    "text": "——"
+  },
+  "12418": {
+    "text": "——"
+  },
+  "58823": {
+    "text": "——"
+  },
+  "16060": {
+    "text": "——"
+  },
+  "13448": {
+    "text": "——"
+  },
+  "12732": {
+    "text": "——"
+  },
+  "62198": {
+    "text": "......"
+  },
+  "74387": {
+    "text": "——"
+  },
+  "78582": {
+    "text": "——"
+  },
+  "66029": {
+    "text": "—Oh, really?"
+  }
+}

@@ -1,0 +1,620 @@
+{
+  "1": {
+    "text": "—Still unwilling to let Subaru go, Priscilla changes into her ball gown and whisks him off to their next stop..."
+  },
+  "2": {
+    "text": "—Ballroom, evening."
+  },
+  "3": {
+    "text": "Whoa..."
+  },
+  "4": {
+    "text": "An enormous hall, with a huge, sparkling chandelier..."
+  },
+  "5": {
+    "text": "Food so fancy I can't even tell what it's supposed to taste like. And then there's..."
+  },
+  "6": {
+    "text": "A room full of rich people wearing enough jewels to buy a town. What is this place...?"
+  },
+  "7": {
+    "text": "It's like a ball for nobles straight out of a fairy tale!"
+  },
+  "8": {
+    "text": "Fool. It is a ball."
+  },
+  "9": {
+    "text": "A private ball hosted by some noble whose name is hardly worth learning. I had no plans to attend."
+  },
+  "10": {
+    "text": "But I have found another diversion. See that you entertain me."
+  },
+  "11": {
+    "text": "Easy for you to say..."
+  },
+  "12": {
+    "text": "And so, from the tailor's shop..."
+  },
+  "13": {
+    "text": "Subaru had been brought straight to the party of some prominent noble."
+  },
+  "14": {
+    "text": "It was his first glimpse of such splendor, and he could not hide his unease."
+  },
+  "15": {
+    "text": "What am I supposed to do at a party this fancy? I couldn't stick out more if I tried."
+  },
+  "16": {
+    "text": "Does even a jester worry about people staring? Then listen closely to what the room has to say."
+  },
+  "17": {
+    "text": "The room?"
+  },
+  "18": {
+    "text": "(Whispering) What on earth is that?"
+  },
+  "19": {
+    "text": "(Giggling) Oh, do look over there..."
+  },
+  "20": {
+    "text": "(Muttering) How did he slip in here?"
+  },
+  "21": {
+    "text": "Eugh! I stick out even more than I thought!"
+  },
+  "22": {
+    "text": "Look how amusingly flustered you are. Surely you have not lost your nerve now, fool?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "No way",
+        "quote": "Huh?! I-I seriously have no idea what you're talking about! Who's s-scared?"
+      },
+      {
+        "i": 1,
+        "subject": "I'm scared",
+        "quote": "Yeah, I'm scared! Got a problem with that?!"
+      }
+    ]
+  },
+  "23": {
+    "text": "Oh? Then why do you tremble like a little mouse?"
+  },
+  "24": {
+    "text": "I-I'm not trembling. It's the thrill of battle!"
+  },
+  "25": {
+    "text": "Perhaps. The people around you are trembling with anger, I imagine."
+  },
+  "26": {
+    "text": "You saying my very existence is an insult?! Fine, then! Bring it on!"
+  },
+  "27": {
+    "text": "Do not raise such a din, fool. You have no right to deafen me."
+  },
+  "28": {
+    "text": "But that outfit of yours..."
+  },
+  "29": {
+    "text": "Of course they stare. The host's servants cannot ignore someone dressed like that."
+  },
+  "30": {
+    "text": "Had you committed to looking as peculiar as Al, they might have laughed you off as a jester."
+  },
+  "31": {
+    "text": "You there! How did you get in?!"
+  },
+  "32": {
+    "text": "Oh, someone has noticed you already."
+  },
+  "33": {
+    "text": "M-me?"
+  },
+  "34": {
+    "text": "You don't work for this house. Look at you, gaping in the middle of the hall in that country butler's uniform."
+  },
+  "35": {
+    "text": "This isn't a place for servants from the sticks. Leave quietly or you'll be thrown out!"
+  },
+  "36": {
+    "text": "What?! Hey, you've got no right to—"
+  },
+  "37": {
+    "text": "Quiet, or I shall take your head."
+  },
+  "38": {
+    "text": "Gweh!"
+  },
+  "39": {
+    "text": "That sound was Subaru being jabbed in the throat with a fan."
+  },
+  "40": {
+    "text": "Ow! Don't do that! And could you pick a less vicious threat?!"
+  },
+  "41": {
+    "text": "Oh! Lady Priscilla! I had no idea you were coming."
+  },
+  "42": {
+    "text": "This is my jester. You may laugh at him. I decide whether he is thrown out. Remember it."
+  },
+  "43": {
+    "text": "M-my apologies!"
+  },
+  "44": {
+    "text": "The master of the house will be here shortly to greet you..."
+  },
+  "45": {
+    "text": "That can wait. Withdraw."
+  },
+  "46": {
+    "text": "Cough, cough. Ah, damn, my throat still hurts..."
+  },
+  "47": {
+    "text": "I hear no gratitude from you, jester. I saved you. You should be on your knees praising me."
+  },
+  "48": {
+    "text": "Saved me?! You're the reason I'm here in the first place!"
+  },
+  "49": {
+    "text": "I took you to a tailor to spare you this shame. You threw my kindness back in my face. Here is your reward."
+  },
+  "50": {
+    "text": "Then again, even if you had accepted my gift, it might not have helped."
+  },
+  "51": {
+    "text": "...Meaning what? That nothing would've looked good on me anyway?"
+  },
+  "52": {
+    "text": "No. Apply what little mind you have to the question."
+  },
+  "53": {
+    "text": "I was already the height of beauty. Now, further adorned, I stand before you in my supreme form."
+  },
+  "54": {
+    "text": "Did you just call yourself Super Priscilla?"
+  },
+  "55": {
+    "text": "Beside a beauty like me, a fool in finery is a lump of coal. You should not even be here."
+  },
+  "56": {
+    "text": "I'm too tired and too used to this to argue anymore!"
+  },
+  "57": {
+    "text": "Ah, you have given up all pretense. How shameless."
+  },
+  "58": {
+    "text": "Yeah! Laugh all you want!"
+  },
+  "59": {
+    "text": "I'm already at the party. I'm gonna eat as much fancy food as I can and get my money's worth!"
+  },
+  "60": {
+    "text": "Good. You sound like my jester again. Otherwise, this party would be unbearable."
+  },
+  "61": {
+    "text": "...Only problem is, I have no idea what any of this food is."
+  },
+  "62": {
+    "text": "That's fish, and that's... something like caviar? What's this called, Priscilla?"
+  },
+  "63": {
+    "text": "I do not know."
+  },
+  "64": {
+    "text": "Oh, so you haven't seen it before either."
+  },
+  "65": {
+    "text": "I simply don't learn every name. A nameless flower is still beautiful. I enjoy food and wine the same way."
+  },
+  "66": {
+    "text": "I guess that's how people with actual money think..."
+  },
+  "67": {
+    "text": "I know this dish, though. Try it."
+  },
+  "68": {
+    "text": "This meat? Okay, let's see..."
+  },
+  "69": {
+    "text": "Whoa, that's good! Seriously, it's amazing!"
+  },
+  "70": {
+    "text": "You can taste how expensive it is. Rich and delicate, and it melts on your tongue..."
+  },
+  "71": {
+    "text": "You like it?"
+  },
+  "72": {
+    "text": "Yeah, I love it! Is it chicken or something? The sauce is the best part."
+  },
+  "73": {
+    "text": "Naturally. Can you tell what is in the sauce?"
+  },
+  "74": {
+    "text": "No, I don't know much about cooking. But it's seriously good."
+  },
+  "75": {
+    "text": "It's tart and sweet and refreshing, and it's white..."
+  },
+  "76": {
+    "text": "You cannot place it?"
+  },
+  "77": {
+    "text": "I give up. No idea."
+  },
+  "78": {
+    "text": "Heh. You really cannot, can you? That sauce is..."
+  },
+  "79": {
+    "text": "...Appa."
+  },
+  "80": {
+    "text": "!!"
+  },
+  "81": {
+    "text": "If the look on Royal Selection candidate Priscilla Barielle's face could be put into words..."
+  },
+  "82": {
+    "text": "\"Got you.\""
+  },
+  "83": {
+    "text": "Nothing else could have described it quite so well."
+  },
+  "84": {
+    "text": "Don't tell me you brought me here just for this?!"
+  },
+  "85": {
+    "text": "Someone of no consequence called me a sheltered girl because I did not know an Appa was red."
+  },
+  "86": {
+    "text": "It seems you, too, are a sheltered fool. Is that not so?"
+  },
+  "87": {
+    "text": "Ngh..."
+  },
+  "88": {
+    "text": "Have you nothing to say?"
+  },
+  "89": {
+    "text": "You got me!"
+  },
+  "90": {
+    "text": "Good."
+  },
+  "91": {
+    "text": "As though celebrating Priscilla's victory..."
+  },
+  "92": {
+    "text": "The musicians struck up something like a waltz."
+  },
+  "93": {
+    "text": "One of my favorites. How considerate."
+  },
+  "94": {
+    "text": "It did seem deliberate. The butler from earlier had said something to the musicians."
+  },
+  "95": {
+    "text": "The young host fixed his gaze on Priscilla. He wanted her to dance with him."
+  },
+  "96": {
+    "text": "Etiquette called for granting even an unwelcome partner one dance, especially a noble of his rank."
+  },
+  "97": {
+    "text": "And yet..."
+  },
+  "98": {
+    "text": "Neither a host's rank nor ballroom etiquette could bind Priscilla, the sun of the capital."
+  },
+  "99": {
+    "text": "Come, fool. We shall dance."
+  },
+  "100": {
+    "text": "Huh? Dance with me? This? The waltz?"
+  },
+  "101": {
+    "text": "Not to brag, but I'm hopeless at ballroom dancing."
+  },
+  "102": {
+    "text": "Obviously. That is why I chose you. I have yet to finish schooling you."
+  },
+  "103": {
+    "text": "I shall teach you myself. Come."
+  },
+  "104": {
+    "text": "...Are you for real?"
+  },
+  "105": {
+    "text": "Clumsy. Your feet are too slow. Keep time with the music."
+  },
+  "106": {
+    "text": "Eek... Easy for you to say."
+  },
+  "107": {
+    "text": "Last time I danced was around a campfire!"
+  },
+  "108": {
+    "text": "You will do as I command. And if you step on my toes, do not expect to leave this room alive."
+  },
+  "109": {
+    "text": "First you make me dance, then you threaten my life?! Who are you, God?"
+  },
+  "110": {
+    "text": "Concentrate. You are falling behind again. You have no sense of rhythm."
+  },
+  "111": {
+    "text": "Wait, wait! My feet! They're getting tangled!"
+  },
+  "112": {
+    "text": "Do you do anything but complain? Savor the honor of being my partner."
+  },
+  "113": {
+    "text": "Look at those around you."
+  },
+  "114": {
+    "text": "I'm a little busy here!"
+  },
+  "115": {
+    "text": "They envy you. Every fool who longs to dance with me is glaring at you and drooling."
+  },
+  "116": {
+    "text": "Then anybody, please, trade places with me right now!"
+  },
+  "117": {
+    "text": "I think not. I have found myself a spare jester. You are mine until I tire of you."
+  },
+  "118": {
+    "text": "Apply yourself. You are here for my amusement."
+  },
+  "119": {
+    "text": "A person without grit or ambition is lower than a dog. I despise such weakness."
+  },
+  "120": {
+    "text": "Ngh. Where'd that almost admirable thing come from?"
+  },
+  "121": {
+    "text": "At any rate, I intend to amuse myself with you for the rest of the day, until I am thoroughly satisfied."
+  },
+  "122": {
+    "text": "You have your own carelessness and insolence to thank for that."
+  },
+  "123": {
+    "text": "Heeelp!"
+  },
+  "124": {
+    "text": "—After a day at the mercy of Priscilla's whims, Subaru is finally let go that night..."
+  },
+  "125": {
+    "text": "—Capital main street, night."
+  },
+  "126": {
+    "text": "Hah, hah... F-finally..."
+  },
+  "127": {
+    "text": "I finally made it back... Guh."
+  },
+  "128": {
+    "text": "Subaru?!"
+  },
+  "129": {
+    "text": "Y-yeah... I'm back, Emilia-tan..."
+  },
+  "130": {
+    "text": "You look exhausted! What happened? You were gone so long, I was reeeally worried!"
+  },
+  "131": {
+    "text": "Sorry. Um... how do I put this? Too much happened to explain it in one sentence."
+  },
+  "132": {
+    "text": "Seriously. You could fill a whole light novel with the times I nearly died today."
+  },
+  "133": {
+    "text": "Sorry, I don't quite understand what you're saying."
+  },
+  "134": {
+    "text": "I can see you're reeeally tired, though..."
+  },
+  "135": {
+    "text": "Were you playing around town all day? Subaru, you can't go around acting like a naughty grown-up."
+  },
+  "136": {
+    "text": "Bad Subaru."
+  },
+  "137": {
+    "text": "How are you this cute?!"
+  },
+  "138": {
+    "text": "And you've got it wrong! I wasn't out playing around. An awful woman was playing around with me!"
+  },
+  "139": {
+    "text": "Subaru... What were you really doing?"
+  },
+  "140": {
+    "text": "It's a long story and I don't want to tell it. I didn't do anything bad. Please believe me."
+  },
+  "141": {
+    "text": "All right, then..."
+  },
+  "142": {
+    "text": "Anyway, have you had dinner? Rem still isn't back, so I thought I'd go out for something to eat."
+  },
+  "143": {
+    "text": "An outing with Emilia-tan?!"
+  },
+  "144": {
+    "text": "That means a date, right?! I'm in! Let's go, right now! Come on!"
+  },
+  "145": {
+    "text": "But you look tired, Subaru. I can go by myself..."
+  },
+  "146": {
+    "text": "Perish the thought, Princess!"
+  },
+  "147": {
+    "text": "For a date with Emilia-tan, I, Natsuki Subaru, would get up out of my own grave!"
+  },
+  "148": {
+    "text": "Yes, yes. I get it."
+  },
+  "149": {
+    "text": "This way, Subaru."
+  },
+  "150": {
+    "text": "Right!"
+  },
+  "151": {
+    "text": "(Priscilla really is something else, though...)"
+  },
+  "152": {
+    "text": "(In a way, I guess that's what you'd expect from a noble.)"
+  },
+  "153": {
+    "text": "(Fancy, selfish, absurd. And then she says something pretty impressive. She's got a backbone, somehow.)"
+  },
+  "154": {
+    "text": "(Maybe she has what it takes to be a ruler, in her own way.)"
+  },
+  "155": {
+    "text": "(If Emilia's aiming for the throne, maybe she ought to learn from her...)"
+  },
+  "156": {
+    "text": "No, no, absolutely not!"
+  },
+  "157": {
+    "text": "Anyway, where are we going, Emilia-tan?"
+  },
+  "158": {
+    "text": "Just follow me. I haven't been sitting idle in the capital, you know."
+  },
+  "159": {
+    "text": "\"Sitting idle,\" huh? Who talks like that anymore? Wait... Could it be?"
+  },
+  "160": {
+    "text": "Are you going to a party too, Emilia-tan? A fancy, high-society party?!"
+  },
+  "161": {
+    "text": "That ball was supposed to go all night. If Priscilla was invited as a candidate, why wouldn't Emilia-tan be?"
+  },
+  "162": {
+    "text": "So it's finally your high-society debut. Huh. I'm starting to feel a little lonely already."
+  },
+  "163": {
+    "text": "But you know what? Emilia-tan!"
+  },
+  "164": {
+    "text": "Y-yes?"
+  },
+  "165": {
+    "text": "Even if you go full glamorous high society, you'll still be incredibly cute!"
+  },
+  "166": {
+    "text": "Glamorous...? I don't really understand, but thank you...?"
+  },
+  "167": {
+    "text": "Oh, here it is! I've wanted to come for ages!"
+  },
+  "168": {
+    "text": "Whoa, we're here! Time for another fancy, high-society... party?"
+  },
+  "169": {
+    "text": "Mmm! Delicious!"
+  },
+  "170": {
+    "text": "I've wanted to come to this place for a while. People say the stew is delicious."
+  },
+  "171": {
+    "text": "The stew... So this is a diner?"
+  },
+  "172": {
+    "text": "Yes. It's famous for good, cheap food, and it's open late."
+  },
+  "173": {
+    "text": "Hee hee. Impressed? I feel like I really know my way around now. I'm practically an expert on the capital!"
+  },
+  "174": {
+    "text": "Emilia-tan..."
+  },
+  "175": {
+    "text": "(No! That isn't what Roswaal meant. This is not the kind of getting to know the capital he meant!)"
+  },
+  "176": {
+    "text": "(But...)"
+  },
+  "177": {
+    "text": "Hee hee. Oh, Subaru."
+  },
+  "178": {
+    "text": "You've got stew around your mouth. Let me wipe it off."
+  },
+  "179": {
+    "text": "Emilia-tan...! Ngh...!"
+  },
+  "180": {
+    "text": "Wh-what's wrong? Why are you tearing up?"
+  },
+  "181": {
+    "text": "S-sorry. I got a little stew in my eye."
+  },
+  "182": {
+    "text": "Stew?! Are you all right?!"
+  },
+  "183": {
+    "text": "I'm fine. It was more that this was exactly what I needed to feel better."
+  },
+  "184": {
+    "text": "I'm just really, really glad that Emilia-tan is still Emilia-tan, you know?"
+  },
+  "185": {
+    "text": "Are you teasing me again, Subaru? If you're going to be like that, I'm not talking to you."
+  },
+  "186": {
+    "text": "No, no, I'm not teasing! I swear I'm completely serious!"
+  },
+  "187": {
+    "text": "I take back what I said earlier! Forget glamorous high society. Stay just the way you are!"
+  },
+  "188": {
+    "text": "Oh, you always have to turn everything into a joke."
+  },
+  "189": {
+    "text": "But in Subaru's heart..."
+  },
+  "190": {
+    "text": "He was more determined than ever to help her win the Royal Selection just as she was."
+  },
+  "191": {
+    "text": "Have you heard? It's lively down by the fountain. They say there are street performers there too."
+  },
+  "192": {
+    "text": "Let's go see them sometime."
+  },
+  "193": {
+    "text": "O-oh, yeah! That sounds like fun!"
+  },
+  "194": {
+    "text": "This was a smile worth protecting."
+  },
+  "195": {
+    "text": "E.M.M. Emilia-tan, My Majestic Goddess. That was what Subaru thought to himself."
+  },
+  "196": {
+    "text": "Seriously, do my clothes really look that out of place?"
+  },
+  "197": {
+    "text": "I mean, it's a proper outfit, right? I don't get what's so bad about it."
+  },
+  "198": {
+    "text": "Hm, let us see..."
+  },
+  "199": {
+    "text": "Imagine the rudeness of attending a wedding in mourning clothes. That should give you some idea."
+  },
+  "200": {
+    "text": "That bad?!"
+  },
+  "82843": {
+    "text": "E..."
+  },
+  "58937": {
+    "text": "E.M.F.! No, E.M.M.!"
+  }
+}

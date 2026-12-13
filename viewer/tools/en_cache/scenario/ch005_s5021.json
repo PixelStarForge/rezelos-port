@@ -1,0 +1,566 @@
+{
+  "1": {
+    "text": "Wilhelm tells Subaru to fight, and he takes those words to heart. Then someone traps him in an illusion..."
+  },
+  "2": {
+    "text": "—Unknown Place, Morning"
+  },
+  "3": {
+    "text": "What the hell's going on? Is this the Witch's Cult?"
+  },
+  "4": {
+    "text": "Hey! Anybody there?! Come on, answer me! Somebody—"
+  },
+  "5": {
+    "text": "...What's that? That smell is so strong..."
+  },
+  "6": {
+    "text": "Flowers? Here...?"
+  },
+  "7": {
+    "text": "Gah...?!"
+  },
+  "8": {
+    "text": "Struggling to breathe, Subaru noticed his ground dragon nearby and called out to her."
+  },
+  "9": {
+    "text": "Ngh... Patrasche..."
+  },
+  "10": {
+    "text": "Patrasche had always been so fond of him, but now she simply turned her head away."
+  },
+  "11": {
+    "text": "Ngh... Agh..."
+  },
+  "12": {
+    "text": "That can't be right. A flower like this can't be real. Patrasche would never leave me to die..."
+  },
+  "13": {
+    "text": "It's an illusion. None of it is real...!"
+  },
+  "14": {
+    "text": "It was the red lesser spirit, the one that saved him from the woman in the Witch's Cult."
+  },
+  "15": {
+    "text": "Its fire burned away the blue flower. The vines around Subaru vanished."
+  },
+  "16": {
+    "text": "You saved me again..."
+  },
+  "17": {
+    "text": "Subaru! Are you all right?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "It's You",
+        "quote": "Oh. It's you..."
+      },
+      {
+        "i": 1,
+        "subject": "Another Hallucination?",
+        "quote": "Come on... Is this another hallucination?"
+      }
+    ]
+  },
+  "18": {
+    "text": "I finally escape that illusion, and yours is the first face I see. The last one I wanted."
+  },
+  "19": {
+    "text": "Whoever cast this spell has a rotten sense of humor. Please let this still be an illusion."
+  },
+  "20": {
+    "text": "You're more unpleasant than I expected. At least that assures me you're real."
+  },
+  "21": {
+    "text": "Julius motioned for him to look around. Subaru stared at the motionless strike force in shock."
+  },
+  "22": {
+    "text": "Everyone and every mount stood still. It was as if they were frozen in place."
+  },
+  "23": {
+    "text": "An illusion spell. I lost consciousness for a few seconds. Only you and I have returned. How did you?"
+  },
+  "24": {
+    "text": "Seconds? It felt like minutes in there. Because it was all in my head?"
+  },
+  "25": {
+    "text": "I'd no idea you could resist this kind of magic. How did you get back?"
+  },
+  "26": {
+    "text": "Everyone's still in there? If a few seconds takes minutes, they're sitting ducks. We've got to help!"
+  },
+  "27": {
+    "text": "That's why I'm asking you how you got back!"
+  },
+  "28": {
+    "text": "Subaru had never heard Julius raise his voice. His eyes widened, but this was no time to argue."
+  },
+  "29": {
+    "text": "I burned a flower inside the illusion."
+  },
+  "30": {
+    "text": "I see. The spell uses the flower's scent to plant a suggestion..."
+  },
+  "31": {
+    "text": "Several colored lights gleamed above Julius's palm. Six in all."
+  },
+  "32": {
+    "text": "Among them was the same red light that had saved Subaru."
+  },
+  "33": {
+    "text": "You! That's...!"
+  },
+  "34": {
+    "text": "The light of my buds. I'll tell everyone how to break the illusion."
+  },
+  "35": {
+    "text": "In! Ness!"
+  },
+  "36": {
+    "text": "A white light and a black one sprang from Julius's fingertips. They mingled, glowing brighter."
+  },
+  "37": {
+    "text": "Wh-What's—"
+  },
+  "38": {
+    "text": "Before he could ask what was happening, something hit him inside his skull. He heard voices in his head."
+  },
+  "39": {
+    "text": "Heave-ho! Heave-ho! Nobody's here! Where am I?!"
+  },
+  "40": {
+    "text": "We've been separated... No, divided on purpose. This is bad."
+  },
+  "41": {
+    "text": "Ah, this is the worst. I can smash up the whole forest and it doesn't change a thing!"
+  },
+  "42": {
+    "text": "A trick like this at a time like this... Lady Crusch!"
+  },
+  "43": {
+    "text": "Gah...!"
+  },
+  "44": {
+    "text": "The thoughts kept pouring in, rushing through Subaru's ears like a flood."
+  },
+  "45": {
+    "text": "His brain couldn't make sense of so much at once."
+  },
+  "46": {
+    "text": "Was it pain? Was he suffocating? He couldn't tell. It just felt heavy."
+  },
+  "47": {
+    "text": "Your affinity may be too high. I'm sorry. Take a deep breath and bear with me."
+  },
+  "48": {
+    "text": "Y-You bastard...!"
+  },
+  "49": {
+    "text": "I don't have time to adjust it for you alone. I have to bring everyone back."
+  },
+  "50": {
+    "text": "Julius was doing this, using some kind of magic to tell everyone how to break the illusion."
+  },
+  "51": {
+    "text": "One by one, the blue flowers wilted in their visions and the spell let them go."
+  },
+  "52": {
+    "text": "If everybody gets free this way..."
+  },
+  "53": {
+    "text": "Subaru broke into a cold sweat and held on. Just then..."
+  },
+  "54": {
+    "text": "—?!"
+  },
+  "55": {
+    "text": "A figure in white suddenly moved to drag him away. Subaru knew at once who'd cast the spell."
+  },
+  "56": {
+    "text": "A Witch Cultist, of course. If they took Subaru, nobody else would be able to see the Unseen Hand."
+  },
+  "57": {
+    "text": "Damn it...!"
+  },
+  "58": {
+    "text": "He dug in his heels, but his strength was no match. The figure began to drag him off."
+  },
+  "59": {
+    "text": "...That will be far enough."
+  },
+  "60": {
+    "text": "The attacker seemed to know she couldn't win. She lowered her hood, revealing her face."
+  },
+  "61": {
+    "text": "...Kill me, then. I won't endure any disgrace."
+  },
+  "62": {
+    "text": "Ram!"
+  },
+  "63": {
+    "text": "Ram was the one who cast the illusion. Why would she do such a thing...?"
+  },
+  "64": {
+    "text": "—Highway, Day"
+  },
+  "65": {
+    "text": "Well, Barusu? You'd better explain yourself.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "That's My Line",
+        "quote": "That's my line. You're the one who attacked first. What were you thinking?"
+      },
+      {
+        "i": 1,
+        "subject": "It's Obvious",
+        "quote": "What do you think? I came to protect Emilia and the villagers."
+      }
+    ]
+  },
+  "66": {
+    "text": "You brought an army led by a political rival?"
+  },
+  "67": {
+    "text": "Huh? Wait, how did you get that idea?"
+  },
+  "68": {
+    "text": "The manor is on high alert. You can't bring outsiders near it, you ungrateful wretch."
+  },
+  "69": {
+    "text": "Ungrateful...?"
+  },
+  "70": {
+    "text": "Or was it an act from the start, to ingratiate yourself with us? If so, you fooled me."
+  },
+  "71": {
+    "text": "Wait. We're talking past each other here."
+  },
+  "72": {
+    "text": "So this is what it means to be bitten by your own dog."
+  },
+  "73": {
+    "text": "Listen! The letter! I wrote one to explain everything. Didn't it reach the manor?"
+  },
+  "74": {
+    "text": "A letter did come from the capital. A blank letter, at that. A very interesting choice."
+  },
+  "75": {
+    "text": "A blank letter?!"
+  },
+  "76": {
+    "text": "They even wax-sealed it with the Karsten crest, a lion baring its fangs."
+  },
+  "77": {
+    "text": "I took it as a declaration of war from Duchess Crusch Karsten, a rival for the throne."
+  },
+  "78": {
+    "text": "That's crazy! How did you jump straight to that...?"
+  },
+  "79": {
+    "text": "A blank letter is sometimes sent to tell the recipient there's no wish to negotiate."
+  },
+  "80": {
+    "text": "It's understandable that she took it as a declaration of war."
+  },
+  "81": {
+    "text": "I didn't decide you were an enemy based on a letter alone. But other things had happened too."
+  },
+  "82": {
+    "text": "Other things...? What else happened?!"
+  },
+  "83": {
+    "text": "The woods have been unnaturally quiet for two days. Even my eyes couldn't pick up a thing."
+  },
+  "84": {
+    "text": "Then an armed force appeared. Soldiers of House Karsten, who'd just sent me a blank declaration of war."
+  },
+  "85": {
+    "text": "Can you blame my poor little heart for nearly giving out?"
+  },
+  "86": {
+    "text": "You've got it completely wrong! Do I even look like I could pull off a scheme like that?!"
+  },
+  "87": {
+    "text": "You're still going?!"
+  },
+  "88": {
+    "text": "I haven't said half of what I'd like to say. But I think I understand now."
+  },
+  "89": {
+    "text": "The blank letter was a mistake, and you're still Lady Emilia's dog. Is that right?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Fine",
+        "quote": "It's not fine, but okay."
+      },
+      {
+        "i": 1,
+        "subject": "No Good",
+        "quote": "No, it's not okay."
+      }
+    ]
+  },
+  "90": {
+    "text": "I take it the mutt is mine to train. I can hardly wait."
+  },
+  "91": {
+    "text": "...Could you please treat me as a human being?"
+  },
+  "92": {
+    "text": "Anyway, these people are backup. They're on our side. I brought them to take down the Witch's Cult."
+  },
+  "93": {
+    "text": "...So the scoundrels in the woods are after Lady Emilia."
+  },
+  "94": {
+    "text": "I wrote all of that in the letter, too."
+  },
+  "95": {
+    "text": "But the fact it arrived blank brought another problem into the open."
+  },
+  "96": {
+    "text": "Someone had switched it to drive a wedge between Emilia and Crusch."
+  },
+  "97": {
+    "text": "And you can relax about the enemy in the woods. We've already wiped out seventy percent of them."
+  },
+  "98": {
+    "text": "...Seventy percent, Barusu? That's what we call crushing them."
+  },
+  "99": {
+    "text": "With these people, it doesn't count until we've taken out the last of them."
+  },
+  "100": {
+    "text": "The fewer there are, the longer it takes to find them. And we can't let them get desperate."
+  },
+  "101": {
+    "text": "So you found carriages to evacuate us. We'd be worse off holding out at the manor?"
+  },
+  "102": {
+    "text": "Setting it on fire is nothing to these guys. We should just get out in the open."
+  },
+  "103": {
+    "text": "Sorry for deciding without you. As for who gets the final say... Roswaal isn't at the manor, is he?"
+  },
+  "104": {
+    "text": "No. Master Roswaal is visiting Garf's... the Sanctuary right now."
+  },
+  "105": {
+    "text": "I've been told to follow Lady Emilia's orders in his absence."
+  },
+  "106": {
+    "text": "Did Emilia tell you to cast illusions and attack anyone who came near the village, too?"
+  },
+  "107": {
+    "text": "That was my decision."
+  },
+  "108": {
+    "text": "I figured. I'm sorry I gave you reason to be suspicious, but—"
+  },
+  "109": {
+    "text": "We're short on time. I vouch for everyone here. Please trust me, Ram."
+  },
+  "110": {
+    "text": "...I still have questions and doubts, but it looks like I haven't got much choice."
+  },
+  "111": {
+    "text": "Okay, let's go. We'll start by evacuating the villagers."
+  },
+  "112": {
+    "text": "—Arlam Village, Day"
+  },
+  "113": {
+    "text": "Subaru, they seem uneasy. Be mindful of that.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Nod",
+        "quote": "――――"
+      },
+      {
+        "i": 1,
+        "subject": "Nervous",
+        "quote": "I know... It's only right that I speak first."
+      }
+    ]
+  },
+  "114": {
+    "text": "Ram, how much have you told them?"
+  },
+  "116": {
+    "text": "I told them not to wander around or enter the forest. I haven't given them any details."
+  },
+  "117": {
+    "text": "Good. Smart call."
+  },
+  "118": {
+    "text": "Even a rumor about the Witch's Cult could have thrown the village into a panic."
+  },
+  "119": {
+    "text": "Okay, everyone, listen up! It's been a while. How have you all been?"
+  },
+  "120": {
+    "text": "Sorry to spring this on you, but I have a favor to ask."
+  },
+  "121": {
+    "text": "Sounds like the mabeasts in these woods are causing trouble again."
+  },
+  "122": {
+    "text": "I've brought people to deal with them. We'll need you to leave the village until they're done."
+  },
+  "123": {
+    "text": "Don't try to fool us!"
+  },
+  "124": {
+    "text": "You put on a smile, Lord Subaru, but everyone's scared! We've been expecting the Witch's Cult to come!"
+  },
+  "125": {
+    "text": "The Witch's Cult? Nobody told me anything about that!"
+  },
+  "126": {
+    "text": "You're not denying it."
+  },
+  "127": {
+    "text": "Then it really was true..."
+  },
+  "128": {
+    "text": "Why come to some village in the middle of nowhere?!"
+  },
+  "129": {
+    "text": "You know why! It's the half-elf's fault!"
+  },
+  "130": {
+    "text": "Our lord had to go and put a half-elf forward for the throne..."
+  },
+  "131": {
+    "text": "A half-elf... Why would he back a half-devil?"
+  },
+  "132": {
+    "text": "How do you get from one to the other?! The half-elf... Emilia has nothing to do with it!"
+  },
+  "133": {
+    "text": "Of course she does! The Witch's Cult goes wild whenever a half-elf is involved. Even our kids know that!"
+  },
+  "134": {
+    "text": "Do you all really believe that? All of this is the half-elf at the manor's fault?"
+  },
+  "135": {
+    "text": "Nobody answered Subaru. Their silence said more than they could have put into words."
+  },
+  "136": {
+    "text": "But if I'm with you, Subaru, I might cause you trouble..."
+  },
+  "137": {
+    "text": "Was this just me being selfish too...?"
+  },
+  "138": {
+    "text": "Centuries of fear of the Witch's Cult ran deeper than Subaru had guessed, even in people he'd trusted."
+  },
+  "139": {
+    "text": "Chin up. Lady Crusch would tell you to keep your head high right now."
+  },
+  "140": {
+    "text": "You..."
+  },
+  "141": {
+    "text": "Do you think you did the wrong thing? If you don't, you've got no reason to hang your head."
+  },
+  "142": {
+    "text": "Subaru hadn't expected Ferris to stand beside him, let alone say something like that."
+  },
+  "143": {
+    "text": "Those were the exact words Crusch had told him in a different loop."
+  },
+  "144": {
+    "text": "Or is looking up here harder than making a reckless speech at the castle?"
+  },
+  "145": {
+    "text": "...Hey, come on."
+  },
+  "146": {
+    "text": "You're right. Compared to that, this is nothing."
+  },
+  "147": {
+    "text": "I understand how you feel and what you're saying. I won't ask you to change your minds right now."
+  },
+  "148": {
+    "text": "Lord Subaru..."
+  },
+  "149": {
+    "text": "But please set it aside for now and listen to me. It really is dangerous to stay here."
+  },
+  "150": {
+    "text": "Subaru tried to reach them, looking them in the eye. They stayed silent. Then someone broke the deadlock."
+  },
+  "151": {
+    "text": "When someone of this household speaks, it carries the authority of Master Roswaal, your lord."
+  },
+  "152": {
+    "text": "Ram...?"
+  },
+  "153": {
+    "text": "Please do as you've been told without further delay."
+  },
+  "154": {
+    "text": "You've got every right to have your own opinions. It hurts, but I get that now."
+  },
+  "155": {
+    "text": "Barusu..."
+  },
+  "156": {
+    "text": "I'll talk to them. Give me a second."
+  },
+  "157": {
+    "text": "Subaru took a deep breath and clapped his hands. The villagers looked at him in surprise."
+  },
+  "158": {
+    "text": "A dog's part of the family, right? I'd be fine being Emilia's dog."
+  },
+  "159": {
+    "text": "Surely you might set your sights a little higher than that."
+  },
+  "160": {
+    "text": "What's there to explain? Look who's talking, you ungrateful Barusu."
+  },
+  "161": {
+    "text": "Ungrateful...?"
+  },
+  "162": {
+    "text": "After everything Master Roswaal has done for you..."
+  },
+  "163": {
+    "text": "The moment you have no use for him, you wag your tail for your new master."
+  },
+  "164": {
+    "text": "That sharp tongue sounds like you. I doubt my own mind could recreate it that faithfully."
+  },
+  "165": {
+    "text": "So this is what it means to be bitten by your own dog."
+  },
+  "65430": {
+    "text": "—"
+  },
+  "87091": {
+    "text": "A lesser spirit..."
+  },
+  "47280": {
+    "text": "Ngh."
+  },
+  "21168": {
+    "text": "—"
+  },
+  "51805": {
+    "text": "—"
+  },
+  "31890": {
+    "text": "Uh..."
+  },
+  "71641": {
+    "text": "..."
+  },
+  "89510": {
+    "text": "—"
+  }
+}

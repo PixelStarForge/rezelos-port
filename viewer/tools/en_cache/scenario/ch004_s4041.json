@@ -1,0 +1,443 @@
+{
+  "1": {
+    "text": "—After a long and desperate journey, Subaru reaches the manor. What he finds there is worse than he imagined."
+  },
+  "2": {
+    "text": "—Roswaal Manor, Garden — Day"
+  },
+  "3": {
+    "text": "...Rem."
+  },
+  "4": {
+    "text": "Rem lies face down. Subaru can't bring himself to see what expression she died with."
+  },
+  "5": {
+    "text": "He might as well have killed her himself."
+  },
+  "6": {
+    "text": "Why the storehouse? Is there something inside...?"
+  },
+  "7": {
+    "text": "The village children are inside. Rem died trying to protect them. But..."
+  },
+  "8": {
+    "text": "They were not spared. None of them are alive."
+  },
+  "9": {
+    "text": "—Blergh! Ugh... Hrk!"
+  },
+  "10": {
+    "text": "...No. No, no, no..."
+  },
+  "11": {
+    "text": "(—All I need is an opening. Then I can make every last problem go away...)"
+  },
+  "12": {
+    "text": "No... This isn't what I wanted..."
+  },
+  "13": {
+    "text": "—So this isn't my fault. He wants someone who's still alive to tell him that."
+  },
+  "14": {
+    "text": "Somebody... Somebody, please..."
+  },
+  "15": {
+    "text": "Isn't anybody here...?"
+  },
+  "16": {
+    "text": "Come out... Please, come out..."
+  },
+  "17": {
+    "text": "He needs a story he can believe. Anything to keep from feeling responsible for so many deaths."
+  },
+  "18": {
+    "text": "R-Ram...? ...Petra?"
+  },
+  "19": {
+    "text": "Ahh! Aaaaah...!"
+  },
+  "20": {
+    "text": "No... No... This isn't my... my fault..."
+  },
+  "21": {
+    "text": "...No. It isn't my fault..."
+  },
+  "22": {
+    "text": "Terrified of everything around him, Subaru backs away..."
+  },
+  "23": {
+    "text": "In doing so, he spots a hidden passage behind a bookcase."
+  },
+  "24": {
+    "text": "Roswaal must have prepared it as a way out in case of emergency."
+  },
+  "25": {
+    "text": "(Someone got out through here...?)",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Emilia",
+        "quote": "Emilia..."
+      },
+      {
+        "i": 1,
+        "subject": "Roswaal",
+        "quote": "Roswaal... Right, he..."
+      }
+    ]
+  },
+  "26": {
+    "text": "For a moment he dares to hope, but..."
+  },
+  "27": {
+    "text": "Emi... lia...?"
+  },
+  "28": {
+    "text": "It doesn't have to mean something happened to her. It's enough to fill him with dread all the same."
+  },
+  "29": {
+    "text": "There's no way he would've let himself be killed. He must have gotten Emilia out."
+  },
+  "30": {
+    "text": "A metal door stands at the end of the passage, cold air seeping around its edges. Subaru takes the handle..."
+  },
+  "31": {
+    "text": "—Gwaaagh!"
+  },
+  "32": {
+    "text": "A searing pain shoots through his hand the instant it touches the handle."
+  },
+  "33": {
+    "text": "Subaru screams and pulls his hand away. What he sees is..."
+  },
+  "34": {
+    "text": "—Huh?"
+  },
+  "35": {
+    "text": "His own fingers."
+  },
+  "36": {
+    "text": "They've broken off and stuck to the handle. They froze the instant they touched the cold metal."
+  },
+  "37": {
+    "text": "He tries to get away from the door, but the foot he pivots on..."
+  },
+  "38": {
+    "text": "—Aaaaah!"
+  },
+  "39": {
+    "text": "His foot breaks off at the ankle, stuck to the stone floor. Subaru collapses onto the cold stone."
+  },
+  "41": {
+    "text": "He feels neither pain nor cold now. Whatever pain he feels is only in his head. But even that..."
+  },
+  "42": {
+    "text": "His frozen ears catch one last thing."
+  },
+  "43": {
+    "text": "—You were already too late."
+  },
+  "44": {
+    "text": "—Capital Commercial District — Day"
+  },
+  "45": {
+    "text": "—?!"
+  },
+  "46": {
+    "text": "You listening to me?"
+  },
+  "47": {
+    "text": "...Huh? Ah?"
+  },
+  "48": {
+    "text": "Give me a break, kid. Quit staring into space."
+  },
+  "49": {
+    "text": "...Yeah."
+  },
+  "50": {
+    "text": "—Subaru?"
+  },
+  "51": {
+    "text": "...Rem."
+  },
+  "52": {
+    "text": "...Heh... Hehehe... Hahaha..."
+  },
+  "53": {
+    "text": "What's the matter, Subaru?! Stay with me..."
+  },
+  "54": {
+    "text": "Wh... Huh? Subaru? Um..."
+  },
+  "55": {
+    "text": "Heh... Heh, hehe, hehehe..."
+  },
+  "56": {
+    "text": "Subaru...?"
+  },
+  "57": {
+    "text": "—Shattered by the shock, Subaru is brought to Ferris for further treatment..."
+  },
+  "58": {
+    "text": "—Crusch's Estate — Night"
+  },
+  "59": {
+    "text": "To be honest, there's nothing more I can do, meow."
+  },
+  "60": {
+    "text": "If it were a wound, that'd be one thing. Ferris can't heal the mind, though."
+  },
+  "61": {
+    "text": "Subaru..."
+  },
+  "62": {
+    "text": "...Do we know what caused it?"
+  },
+  "63": {
+    "text": "No. I've examined him from head to toe."
+  },
+  "64": {
+    "text": "Could it be some kind of curse?"
+  },
+  "65": {
+    "text": "I don't see any sign of interference with his mana, meow."
+  },
+  "66": {
+    "text": "...If Ferris cannot help, no one in this house can treat him. I'm sorry we can't do more."
+  },
+  "67": {
+    "text": "No, please. You've shown us a generosity I can hardly put into words."
+  },
+  "68": {
+    "text": "(—It's true. Nothing has affected his mana. But...)"
+  },
+  "69": {
+    "text": "(This is... the Witch's miasma.)"
+  },
+  "70": {
+    "text": "Thank you for all you've done. On behalf of my mistress, please accept my gratitude for your kindness."
+  },
+  "71": {
+    "text": "And tell Emilia this for me. May we both fight in a way that does our souls no shame."
+  },
+  "72": {
+    "text": "I know you're taking him back to the manor, but do you know anyone who can help him?"
+  },
+  "73": {
+    "text": "...Sometimes he says a name. Mine, or Sister's. And..."
+  },
+  "74": {
+    "text": "She's glad he says her name in his delirium. But the name he says most is..."
+  },
+  "75": {
+    "text": "Lady Emilia's."
+  },
+  "76": {
+    "text": "Perhaps seeing her would bring about some change."
+  },
+  "77": {
+    "text": "It's not my place to ask, but I will anyway. How can you devote yourself to Natsuki Subaru so completely?"
+  },
+  "78": {
+    "text": "You and Natsuki Subaru aren't retainers to one another, the way Ferris serves me. But..."
+  },
+  "79": {
+    "text": "The way you look at him and care for him is difficult to describe as romance alone."
+  },
+  "80": {
+    "text": "If you would rather not answer..."
+  },
+  "81": {
+    "text": "No, I don't mind. I'm just not sure how to put it. Let's see..."
+  },
+  "82": {
+    "text": "I suppose it's because Subaru is special."
+  },
+  "83": {
+    "text": "Is something wrong with you two?"
+  },
+  "84": {
+    "text": "...Forgive me. I lost my composure for a moment."
+  },
+  "85": {
+    "text": "—Natsuki Subaru is a fortunate man."
+  },
+  "86": {
+    "text": "He sure is. When he gets better, Ferris will just have to pick on him twice as much."
+  },
+  "87": {
+    "text": "Travel safely."
+  },
+  "88": {
+    "text": "Good luck, meow!"
+  },
+  "89": {
+    "text": "Rem's carriage departs. At the gate, they pass a convoy bringing something into the estate..."
+  },
+  "90": {
+    "text": "Rem pays it no mind and drives the ground dragon onward."
+  },
+  "92": {
+    "text": "Hehe. Oh, Subaru."
+  },
+  "93": {
+    "text": "Let's make camp around here tonight."
+  },
+  "94": {
+    "text": "...I really ought to set my own feelings aside, you know."
+  },
+  "95": {
+    "text": "I got to have you to myself at Lady Crusch's. It made me a little happy."
+  },
+  "96": {
+    "text": "I don't get you all to myself back at the manor."
+  },
+  "97": {
+    "text": "I'm sorry. I knew you were struggling."
+  },
+  "98": {
+    "text": "I heard you'd argued with Lady Emilia. Even then... I'm sorry."
+  },
+  "99": {
+    "text": "...You'll be all right, won't you, Subaru? You always..."
+  },
+  "100": {
+    "text": "You're always incredible. Oni-tier, even."
+  },
+  "101": {
+    "text": "—The next morning"
+  },
+  "102": {
+    "text": "It's far too quiet..."
+  },
+  "103": {
+    "text": "They haven't passed a single traveler. For a while now, there hasn't even been a bird or an insect calling."
+  },
+  "104": {
+    "text": "A storm of feelings that aren't her own suddenly wells up inside Rem."
+  },
+  "105": {
+    "text": "—Sister?"
+  },
+  "106": {
+    "text": "It's Ram. Through the sense they share, Ram's feelings come pouring into Rem."
+  },
+  "107": {
+    "text": "I have to get back. Quickly!"
+  },
+  "108": {
+    "text": "Rem urges the dragon carriage faster. But..."
+  },
+  "109": {
+    "text": "Something attacks the carriage. It overturns and sends Subaru hurtling out."
+  },
+  "110": {
+    "text": "...Uh... Aah..."
+  },
+  "111": {
+    "text": "It isn't Rem standing over Subaru as he groans in pain..."
+  },
+  "112": {
+    "text": "—Aaah! A-Aaah!"
+  },
+  "113": {
+    "text": "—Keep away from Subaru."
+  },
+  "114": {
+    "text": "Don't you dare lay those filthy hands on him!!"
+  },
+  "115": {
+    "text": "Rem can still fight. They're beating her back, but as long as she keeps Subaru safe, she's won."
+  },
+  "116": {
+    "text": "To put her last doubts to rest, she looks back at the boy she's fighting for. But..."
+  },
+  "117": {
+    "text": "Subaru is gone."
+  },
+  "118": {
+    "text": "—Subaru?!"
+  },
+  "119": {
+    "text": "Witch Cultists!"
+  },
+  "120": {
+    "text": "Haven't you... taken enough...?"
+  },
+  "121": {
+    "text": "You took my sister's horn. You took away my reason to live. Wasn't that enough for you?"
+  },
+  "122": {
+    "text": "Now you'll take away the one reason I'd gladly die?!"
+  },
+  "123": {
+    "text": "I seeee... Oh, now this is indeed very interesting."
+  },
+  "124": {
+    "text": "Could you be... Pride, perhaps?"
+  },
+  "125": {
+    "text": "...Heh... Heh, heh..."
+  },
+  "126": {
+    "text": "Hmm... It appears you're unable to answer."
+  },
+  "127": {
+    "text": "Oh, of course. I haven't even introduced myself, have I?"
+  },
+  "128": {
+    "text": "I am a Sin Archbishop of the Witch's Cult..."
+  },
+  "129": {
+    "text": "Petelgeuse Romanee-Conti, and I represent..."
+  },
+  "130": {
+    "text": "Sloth!"
+  },
+  "46984": {
+    "text": "——"
+  },
+  "21311": {
+    "text": "—Hey!"
+  },
+  "42013": {
+    "text": "——"
+  },
+  "53131": {
+    "text": "——"
+  },
+  "38451": {
+    "text": "——!"
+  },
+  "57555": {
+    "text": "——!"
+  },
+  "28895": {
+    "text": "—!"
+  },
+  "84515": {
+    "text": "——?"
+  },
+  "11280": {
+    "text": "——"
+  },
+  "52758": {
+    "text": "——"
+  },
+  "18936": {
+    "text": "——"
+  },
+  "18824": {
+    "text": "—?!"
+  },
+  "81674": {
+    "text": "——"
+  },
+  "48765": {
+    "text": "——"
+  },
+  "62274": {
+    "text": "...Heh."
+  }
+}

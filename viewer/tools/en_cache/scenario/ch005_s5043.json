@@ -1,0 +1,704 @@
+{
+  "1": {
+    "text": "This time, Subaru has put an end to Petelgeuse. He races after Emilia's dragon carriage..."
+  },
+  "2": {
+    "text": "—Lifaus Plains, Day"
+  },
+  "3": {
+    "text": "...So how far behind are we?"
+  },
+  "4": {
+    "text": "No delay at all. The ground dragons both ran for their lives. If anything, we made good time."
+  },
+  "5": {
+    "text": "I'll catch up, no matter what. This time, I'm going to save you."
+  },
+  "6": {
+    "text": "Do you think we'll make it?"
+  },
+  "7": {
+    "text": "I'll make sure of it! Besides, Rem's waited long enough for good news. I've got to live up to her hopes."
+  },
+  "8": {
+    "text": "Is that the name of the woman you love?"
+  },
+  "9": {
+    "text": "It's the name of the girl who's in love with me!"
+  },
+  "10": {
+    "text": "Ah. Then I suppose you've got no choice but to look cool!"
+  },
+  "11": {
+    "text": "Mr. Natsuki! Look!"
+  },
+  "12": {
+    "text": "Wilhelm!"
+  },
+  "13": {
+    "text": "Subaru?!"
+  },
+  "14": {
+    "text": "Where's Emilia?!"
+  },
+  "15": {
+    "text": "Ahead! Straight on! Toward Flügel's Tree!"
+  },
+  "16": {
+    "text": "The Witch Cultists sprang toward the dragon carriage, but Wilhelm stood between them and it."
+  },
+  "17": {
+    "text": "You'll have to fight me."
+  },
+  "18": {
+    "text": "I can repay the man who helped me. Nobody will stand in the way of a man going to see the woman he loves."
+  },
+  "19": {
+    "text": "Mr. Natsuki, I see it! That must be the evacuation carriage!"
+  },
+  "20": {
+    "text": "I swore it back then..."
+  },
+  "21": {
+    "text": "No matter what, I would save you."
+  },
+  "22": {
+    "text": "—"
+  },
+  "23": {
+    "text": "[Yeah... It's still hard to believe, though.]"
+  },
+  "24": {
+    "text": "[If Subaru was leading the strike force, a lot of things start to make sense.]"
+  },
+  "25": {
+    "text": "[It explains why Ram went along with it, and why the villagers agreed to leave.]"
+  },
+  "26": {
+    "text": "[But why...? I hurt him so badly. I put him through so much.]"
+  },
+  "27": {
+    "text": "[After I made him look so sad, why would he still do this for me...?]"
+  },
+  "28": {
+    "text": "At that very moment..."
+  },
+  "29": {
+    "text": "The dragon carriage slammed to a stop, rocking violently."
+  },
+  "30": {
+    "text": "A beautiful girl with silver hair and violet eyes stared at Subaru in shock from the back of the carriage."
+  },
+  "31": {
+    "text": "Everything he felt surged up. It took all his strength to hold it back."
+  },
+  "32": {
+    "text": "Subaru gritted his teeth. He couldn't afford to hesitate."
+  },
+  "33": {
+    "text": "Ia! Where are you?!"
+  },
+  "34": {
+    "text": "The red quasi-spirit appeared at last, bright in one corner. A plank in the floor had discolored."
+  },
+  "35": {
+    "text": "Subaru ripped it up, thrust an arm into the hole, and yanked out what his fingers found."
+  },
+  "36": {
+    "text": "Got you!"
+  },
+  "37": {
+    "text": "Out came a strange sack marked with an intricate pattern."
+  },
+  "38": {
+    "text": "Subaru opened it. It was packed with dimly glowing magic stones, just as Otto had said."
+  },
+  "39": {
+    "text": "But the stones were already heating up. Any second now they were going to blow."
+  },
+  "40": {
+    "text": "Hmm. So this reunion wasn't a surprise after all. I get it now."
+  },
+  "41": {
+    "text": "Of all the times...! There's no time left! What do I do?!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Puck!",
+        "quote": "Puck, can you stop it?!"
+      },
+      {
+        "i": 1,
+        "subject": "Think",
+        "quote": "Think! Think, think, think!"
+      }
+    ]
+  },
+  "42": {
+    "text": "I don't think we can stop them. I could contain the blast, though."
+  },
+  "43": {
+    "text": "Puck shook his head, then glanced at Emilia as if to offer a last resort."
+  },
+  "44": {
+    "text": "Subaru realized he probably meant to let loose his power in his true form."
+  },
+  "45": {
+    "text": "It was drastic, but Puck could probably prevent the worst of the damage. Probably."
+  },
+  "46": {
+    "text": "That won't work!"
+  },
+  "47": {
+    "text": "Seeing Puck's true form as a Great Spirit might make the villagers afraid of Emilia all over again."
+  },
+  "48": {
+    "text": "He'd only ask Puck to do it if nothing else could possibly work."
+  },
+  "49": {
+    "text": "...I know."
+  },
+  "50": {
+    "text": "The moment it came to him, he was already moving."
+  },
+  "51": {
+    "text": "The leather sack was barely light enough to lift. The white-hot stones burned his arms and chest."
+  },
+  "52": {
+    "text": "Ignoring the pain, Subaru leapt from the carriage. From behind him came a voice."
+  },
+  "53": {
+    "text": "Wait...!"
+  },
+  "55": {
+    "text": "Emilia's trembling voice stopped him."
+  },
+  "56": {
+    "text": "His feet stopped when they needed to keep going. He turned when he knew he shouldn't."
+  },
+  "57": {
+    "text": "He looked straight into the eyes he couldn't afford to look at."
+  },
+  "58": {
+    "text": "There was no time to talk, and still he found himself about to speak."
+  },
+  "59": {
+    "text": "Why...?"
+  },
+  "60": {
+    "text": "Why had he climbed into the carriage just now? Why had he arranged all of this?"
+  },
+  "61": {
+    "text": "And going back much further than that..."
+  },
+  "62": {
+    "text": "It was the question they'd left hanging in that room at the castle."
+  },
+  "63": {
+    "text": "All his tangled feelings from that day came rushing back."
+  },
+  "64": {
+    "text": "He'd wanted to tell Emilia a thousand things if he ever got the chance to stand here with her again."
+  },
+  "65": {
+    "text": "Everything he'd felt had built up to this. He'd longed for this moment with his whole being."
+  },
+  "66": {
+    "text": "What should he say? What words should he choose? How should he look at her?"
+  },
+  "67": {
+    "text": "Why...?"
+  },
+  "68": {
+    "text": "She asked him again. Subaru took a small breath and gave her a single answer."
+  },
+  "69": {
+    "text": "I love you, Emilia."
+  },
+  "70": {
+    "text": "It was the only reason he'd gone on living through all those wounds."
+  },
+  "71": {
+    "text": "He wedged the scorching sack between his stomach and Patrasche's saddle and rode straight into the sun."
+  },
+  "72": {
+    "text": "Through the blur of pain, he could see his destination lying ahead."
+  },
+  "73": {
+    "text": "The legendary tree lay where it had fallen, snapped off at the base."
+  },
+  "74": {
+    "text": "Beside the wreck of the ancient tree lay the headless corpse of the mabeast."
+  },
+  "75": {
+    "text": "The huge body had been packed in ice to keep it from rotting. Cold hung all around it."
+  },
+  "76": {
+    "text": "Damn it! Let me make it in time—"
+  },
+  "77": {
+    "text": "When he was as close to the carcass as he could get, Subaru jumped off."
+  },
+  "78": {
+    "text": "He lifted the sack, hotter than ever, and shoved it down the stump of the beast's neck."
+  },
+  "79": {
+    "text": "He jumped back on, took the reins, and rode around the corpse and behind the fallen tree."
+  },
+  "80": {
+    "text": "Patrasche raced over the grass. Subaru could feel only the movement and the wind."
+  },
+  "81": {
+    "text": "Thank you, Subaru. Thank you for saving me."
+  },
+  "82": {
+    "text": "The stones burned past their limit, and the light swelled. Then..."
+  },
+  "83": {
+    "text": "—?!"
+  },
+  "84": {
+    "text": "His hands wouldn't move. His voice wouldn't come."
+  },
+  "85": {
+    "text": "He was exhausted. There was nothing left in him. He couldn't have gone another step."
+  },
+  "86": {
+    "text": "Surely nobody would begrudge him a little rest."
+  },
+  "87": {
+    "text": "Where am I...? I can't see. Can't hear. Damn it... Is it happening again?"
+  },
+  "88": {
+    "text": "Is the Witch coming to grab my heart? ...I don't feel bad, though."
+  },
+  "89": {
+    "text": "...Baru... Subaru! Subaru!"
+  },
+  "90": {
+    "text": "A slight movement of air brushed his skin, and Subaru turned his head without quite knowing why."
+  },
+  "91": {
+    "text": "He couldn't see or hear, but somehow he felt good."
+  },
+  "92": {
+    "text": "He couldn't hear a thing. For now, nothing..."
+  },
+  "93": {
+    "text": "Subaru!"
+  },
+  "94": {
+    "text": "Oh, of course... I heard that..."
+  },
+  "95": {
+    "text": "—"
+  },
+  "96": {
+    "text": "Subaru, you're awake! Thank goodness. Really."
+  },
+  "97": {
+    "text": "I'm lying down. Emilia-tan's kneeling."
+  },
+  "98": {
+    "text": "And judging by how close you are and how heavenly the thing under my head feels..."
+  },
+  "99": {
+    "text": "I'm giving you a lap pillow. You don't have to figure it out like that. Is it uncomfortable?"
+  },
+  "100": {
+    "text": "I've never had a pillow this luxurious. I'm in heaven."
+  },
+  "101": {
+    "text": "Without the slightest reserve, Subaru rested his head and laughed."
+  },
+  "102": {
+    "text": "Emilia had been smiling faintly. Then her lips pressed together, and she quietly looked at him."
+  },
+  "104": {
+    "text": "Uh... Can I ask what happened with everything?"
+  },
+  "105": {
+    "text": "Honestly, I'm the one who wants to ask you that."
+  },
+  "106": {
+    "text": "Is Patrasche okay? I want to ride like the wind with her again."
+  },
+  "107": {
+    "text": "She's badly burned, but she'll live. Ferris is looking after her."
+  },
+  "108": {
+    "text": "So Ferris caught up with us... Have I been out for a long time?"
+  },
+  "109": {
+    "text": "An hour or two, maybe?"
+  },
+  "110": {
+    "text": "So everybody's together, then."
+  },
+  "111": {
+    "text": "Julius too. I was so surprised. I never imagined the two of you together."
+  },
+  "112": {
+    "text": "It's a reason bluer than any mountain and higher than any sea, Emilia-tan."
+  },
+  "113": {
+    "text": "He turned his head and looked into the distance."
+  },
+  "114": {
+    "text": "They were all there. All alive."
+  },
+  "115": {
+    "text": "...I finally made it back."
+  },
+  "116": {
+    "text": "In the silence he heard only the breeze. It was as though they were the only two in the world."
+  },
+  "117": {
+    "text": "In a strange way, it was just like that other time."
+  },
+  "118": {
+    "text": "He'd come to covered in wounds, and the world had seemed to hold no one but the two of them."
+  },
+  "119": {
+    "text": "Feels like I've been dreaming for a long time.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "A Bad Dream...",
+        "quote": "A bad dream..."
+      },
+      {
+        "i": 1,
+        "subject": "A Sweet Dream...",
+        "quote": "Keep dreaming..."
+      }
+    ]
+  },
+  "120": {
+    "text": "Everything since their parting, up to this final loop, felt unreal."
+  },
+  "121": {
+    "text": "He'd spent so long at the edge of what he could endure. Nightmare was the only word for it..."
+  },
+  "122": {
+    "text": "No, that's not right."
+  },
+  "123": {
+    "text": "Was it a good dream?"
+  },
+  "124": {
+    "text": "Subaru closed his eyes. He thought of those days he'd lived over and over, almost calling them a nightmare."
+  },
+  "125": {
+    "text": "They couldn't be undone. Without them, he wouldn't be here."
+  },
+  "126": {
+    "text": "They'd been awful. There were days when it felt as if nothing would ever stop hurting."
+  },
+  "127": {
+    "text": "...It was a good reality."
+  },
+  "128": {
+    "text": "How much have you heard?"
+  },
+  "129": {
+    "text": "Almost nothing. Julius told me to ask you."
+  },
+  "130": {
+    "text": "That damn busybody..."
+  },
+  "131": {
+    "text": "That day, you asked me why. Why I kept helping you."
+  },
+  "133": {
+    "text": "Why I kept trying so hard to do everything for you. Why."
+  },
+  "134": {
+    "text": "Yeah... You said it was because I saved you. But I haven't done that for you."
+  },
+  "135": {
+    "text": "I haven't done anything. You keep helping me, and I can't do anything for you."
+  },
+  "136": {
+    "text": "And then you get hurt saying it's all for my sake..."
+  },
+  "137": {
+    "text": "No, I wasn't thinking straight back then..."
+  },
+  "138": {
+    "text": "He tried to say he'd lost his mind. He knew he couldn't leave it at that."
+  },
+  "139": {
+    "text": "He'd known what he was doing."
+  },
+  "140": {
+    "text": "Natsuki Subaru had been weak and foolish and selfish. At the time, he'd believed he was right."
+  },
+  "141": {
+    "text": "He had assumed she'd accept those feelings he kept forcing on her."
+  },
+  "142": {
+    "text": "He knew how a man who loudly insisted on that kind of selfish love ended up."
+  },
+  "143": {
+    "text": "He'd seen it with his own eyes. He'd been the one to end it."
+  },
+  "144": {
+    "text": "He could also still see the Sword Devil, who had shown him what it meant to love someone well."
+  },
+  "145": {
+    "text": "Back then, all I thought about was myself."
+  },
+  "146": {
+    "text": "I said it was for you, but I was in love with the idea of how hard I was trying for you."
+  },
+  "147": {
+    "text": "I just assumed you'd accept it if I did that."
+  },
+  "148": {
+    "text": "Subaru..."
+  },
+  "149": {
+    "text": "I'm sorry. I used you to make myself feel good. Everything you said to me that day was right."
+  },
+  "150": {
+    "text": "I was wrong."
+  },
+  "151": {
+    "text": "But I wasn't wrong about everything."
+  },
+  "152": {
+    "text": "I want to help you. I want to be there for you. I really, truly mean that."
+  },
+  "153": {
+    "text": "...I know."
+  },
+  "154": {
+    "text": "Emilia's violet eyes wavered. She blinked once and looked at Subaru. Then..."
+  },
+  "155": {
+    "text": "Why do you help me?"
+  },
+  "156": {
+    "text": "The question she'd asked once before, then again a few hours ago. He had one answer now."
+  },
+  "157": {
+    "text": "Because I love you, Emilia."
+  },
+  "158": {
+    "text": "I want to be there for you."
+  },
+  "159": {
+    "text": "He wanted to help her, stand by her, do what he could for her."
+  },
+  "160": {
+    "text": "He wanted to see her smile, to be beside her, to live out the future with her."
+  },
+  "161": {
+    "text": "From head to toe, with all his heart, he loved Emilia."
+  },
+  "162": {
+    "text": "That was why he kept going even when he nearly died, when he did die, when he was hurt and hated."
+  },
+  "163": {
+    "text": "He clawed his way back, held on, and ended up here again."
+  },
+  "164": {
+    "text": "How far had he gone just to find such a simple answer? His own stupidity was almost beyond belief."
+  },
+  "165": {
+    "text": "Emilia pressed her lips shut and listened in silence."
+  },
+  "166": {
+    "text": "Then her face crumpled. She bit her lip, her wide violet eyes filling with tears."
+  },
+  "167": {
+    "text": "She looked like a child about to cry who'd never learned how."
+  },
+  "168": {
+    "text": "I-I'm... a half-elf."
+  },
+  "169": {
+    "text": "I know."
+  },
+  "171": {
+    "text": "I have silver hair, and I'm a half-elf. I look like the Witch. People shun me. They hate me."
+  },
+  "172": {
+    "text": "They really, really hate me."
+  },
+  "173": {
+    "text": "I've seen it. I know. They don't know what they're looking at."
+  },
+  "174": {
+    "text": "I haven't been around people much, so I don't have friends. I say strange things because I don't know any better."
+  },
+  "175": {
+    "text": "And the reason I want to be king is very, very selfish..."
+  },
+  "176": {
+    "text": "Whatever people tell you, and however you feel about yourself, I love you, Emilia."
+  },
+  "177": {
+    "text": "I love you so much. I want to stay beside you. I want to hold your hand forever."
+  },
+  "178": {
+    "text": "If you name ten things you hate about yourself, I'll name two thousand things I love about you."
+  },
+  "179": {
+    "text": "That's what I mean when I say I want to treat you as someone special."
+  },
+  "180": {
+    "text": "...I've never been treated as someone special and been happy about it before."
+  },
+  "181": {
+    "text": "...Why two thousand?"
+  },
+  "182": {
+    "text": "A hundred times as many wouldn't be enough to tell you how I feel."
+  },
+  "183": {
+    "text": "Subaru grinned. Emilia smiled back through her tears."
+  },
+  "184": {
+    "text": "Her smile was so bright. Even the tears falling from her face looked like jewels."
+  },
+  "185": {
+    "text": "One smile could make him this happy. He had to laugh at how little it took."
+  },
+  "186": {
+    "text": "Still laughing, Emilia leaned her cheek against his palm."
+  },
+  "187": {
+    "text": "I'm happy. Really happy. I never dreamed someone would say they loved me one day."
+  },
+  "188": {
+    "text": "What should I do? You've told me how you feel, Subaru, and..."
+  },
+  "189": {
+    "text": "I don't know what I'm supposed to do."
+  },
+  "190": {
+    "text": "You don't have to hurry. I'm not asking for an answer right now."
+  },
+  "191": {
+    "text": "I'll ask you properly someday, and you'll say yes. I've already decided that part."
+  },
+  "192": {
+    "text": "Is it really okay for me, of all people, to have someone do so many lovely things for me?"
+  },
+  "193": {
+    "text": "To get to feel this happy? To have something this wonderful?"
+  },
+  "194": {
+    "text": "Sure it is. Go ahead and enjoy it. You can't have too much happiness. If it spills over, share it."
+  },
+  "195": {
+    "text": "Take your time, Emilia. Fall in love with me as slowly and carefully as you like."
+  },
+  "196": {
+    "text": "I'll walk beside you and do my best to make you fall head over heels."
+  },
+  "197": {
+    "text": "...Thank you, Subaru. Thank you for saving me."
+  },
+  "198": {
+    "text": "She smiled as she said it. These were the same words she'd once spoken to him before."
+  },
+  "199": {
+    "text": "Subaru realized it and laughed. Emilia realized it too, and laughed with him."
+  },
+  "200": {
+    "text": "They laughed and laughed. Then tears began to spill from the corners of her eyes."
+  },
+  "201": {
+    "text": "Subaru reached up and gently combed his fingers through her long silver hair."
+  },
+  "202": {
+    "text": "He kept stroking her hair while she cried, the girl he loved."
+  },
+  "203": {
+    "text": "As evening drew near, the stranger and the silver-haired half-elf sat close and shared their feelings."
+  },
+  "204": {
+    "text": "After so long spent in pain and despair, they'd finally found a quiet moment for the two of them."
+  },
+  "205": {
+    "text": "This was only the story of how they found that moment."
+  },
+  "206": {
+    "text": "They took the long way. They passed each other by. They lost their way. That's the story."
+  },
+  "207": {
+    "text": "A boy who doubted himself told a girl who doubted herself how he felt."
+  },
+  "208": {
+    "text": "That's all he'd worked so hard for."
+  },
+  "209": {
+    "text": "That's all this story is."
+  },
+  "210": {
+    "text": "Although when I think about it, all the things that come to mind are the awful parts."
+  },
+  "211": {
+    "text": "But I wouldn't call it a bad dream, either."
+  },
+  "212": {
+    "text": "Hee hee. What's that supposed to mean?"
+  },
+  "214": {
+    "text": "There were more stones than he had expected. If they went off, the whole area could burn."
+  },
+  "215": {
+    "text": "There's no time! I can't even take them far enough away..."
+  },
+  "216": {
+    "text": "If Puck stopped it, the sight could frighten the villagers and hurt Emilia's chances in the Royal Selection."
+  },
+  "217": {
+    "text": "Before giving up and saying a life mattered more, he had to think as hard as he could."
+  },
+  "218": {
+    "text": "This time, what could he do for Emilia?"
+  },
+  "12584": {
+    "text": "—?!"
+  },
+  "21820": {
+    "text": "[Lia, something's coming up behind us.]"
+  },
+  "14939": {
+    "text": "—!"
+  },
+  "31750": {
+    "text": "—"
+  },
+  "70502": {
+    "text": "—"
+  },
+  "17320": {
+    "text": "—"
+  },
+  "84409": {
+    "text": "—!"
+  },
+  "84934": {
+    "text": "—!"
+  },
+  "14379": {
+    "text": "—"
+  },
+  "23185": {
+    "text": "Ah..."
+  },
+  "61349": {
+    "text": "—"
+  },
+  "35156": {
+    "text": "Ngh."
+  },
+  "52625": {
+    "text": "—"
+  }
+}

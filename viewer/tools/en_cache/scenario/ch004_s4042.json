@@ -1,0 +1,617 @@
+{
+  "1": {
+    "text": "—Petelgeuse, a Sin Archbishop of the Witch's Cult, takes an odd interest in Subaru..."
+  },
+  "2": {
+    "text": "—Witch Cultists' Cave"
+  },
+  "3": {
+    "text": "Heh... Hehe..."
+  },
+  "4": {
+    "text": "Oh, how absurd! What an interesting, interesting, truly fascinating spectacle!"
+  },
+  "5": {
+    "text": "My brain trembles!"
+  },
+  "6": {
+    "text": "Now, what do we make of him?"
+  },
+  "7": {
+    "text": "A dragon carriage! Ground dragons are splendid! So diligent in their obedience and ever so diligent in their work!"
+  },
+  "8": {
+    "text": "You were diligent enough to fell diligence itself! Oh, my brain trembles! It trembles, trembles, trembles!"
+  },
+  "9": {
+    "text": "Ah... That dead ground dragon was most slothful indeed."
+  },
+  "10": {
+    "text": "Clear the scene. We must stay hidden until the Trial. Was anyone else in the carriage?"
+  },
+  "11": {
+    "text": "A girl, fate unknown. ...Her fate is unknown?"
+  },
+  "12": {
+    "text": "You are slothful, aren't you?"
+  },
+  "13": {
+    "text": "You've left a matter unresolved before the Trial! Is this how you serve the Gospel? Sloth, sloth, sloth!"
+  },
+  "14": {
+    "text": "Forgive us the sloth with which we betray your favor! Love! We must repay that love!"
+  },
+  "15": {
+    "text": "Bring her here! If she lives, kill her! If she's dead, bring me her head! We must repay that love!"
+  },
+  "16": {
+    "text": "Now, then."
+  },
+  "17": {
+    "text": "...Now, then, now, then, now, then..."
+  },
+  "18": {
+    "text": "Look at me. Look me in the eyes."
+  },
+  "19": {
+    "text": "Answer me, and think before you do. Why does such an abundance of her favor cling to you?"
+  },
+  "20": {
+    "text": "Do you not have a Gospel?"
+  },
+  "21": {
+    "text": "Ngh... Uh, aah..."
+  },
+  "22": {
+    "text": "How lonely it is to be ignored! And here I am being so very, very, very, very kind to you!"
+  },
+  "23": {
+    "text": "Then perhaps I ought to ask my questions in a different order."
+  },
+  "24": {
+    "text": "Tell me..."
+  },
+  "25": {
+    "text": "—Why are you pretending to be mad?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I can't hear",
+        "quote": "――――？"
+      },
+      {
+        "i": 1,
+        "subject": "I don't understand",
+        "quote": "――――？"
+      }
+    ]
+  },
+  "26": {
+    "text": "...Uh... Ah..."
+  },
+  "27": {
+    "text": "He makes Subaru sick—"
+  },
+  "28": {
+    "text": "No. I'm scared. Forgive me. Help me. I'm scared, scared, scared."
+  },
+  "29": {
+    "text": "No, no, no, no. I really am puzzled."
+  },
+  "30": {
+    "text": "Why? To what end? What is there to be gained from putting on such a show of madness?"
+  },
+  "31": {
+    "text": "Ngh... Ah..."
+  },
+  "32": {
+    "text": "Your madness is far too sane. So clever, so restrained, so eager to solicit sympathy..."
+  },
+  "33": {
+    "text": "Why, it's an insult to madness itself!"
+  },
+  "34": {
+    "text": "Ugh... Aaaaah!"
+  },
+  "35": {
+    "text": "Your performance is a failure. Someone truly mad wouldn't spare a thought for what others might think."
+  },
+  "36": {
+    "text": "Wouldn't you agree?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Cry",
+        "quote": "Bwaaah! Bwaaaah...!"
+      },
+      {
+        "i": 1,
+        "subject": "Get angry",
+        "quote": "Aah! Gwaah! Grrraaah!"
+      }
+    ]
+  },
+  "37": {
+    "text": "Oh, how absurd! Utterly, utterly absurd!"
+  },
+  "38": {
+    "text": "Baaaaaah!"
+  },
+  "39": {
+    "text": "Subaru shakes his head and rattles his shackles as hard as he can, desperate to send his thoughts elsewhere."
+  },
+  "40": {
+    "text": "He tries to blot out the man's words. He forbids himself to listen, to understand, to notice."
+  },
+  "41": {
+    "text": "Pity! I pity you with all my heart, you miserable, ugly, vile, petty sinner! You, who are so very loved!"
+  },
+  "42": {
+    "text": "Instead of repaying that favor, you would rather sit still and slowly rot."
+  },
+  "43": {
+    "text": "You are slothful, aren't you?"
+  },
+  "44": {
+    "text": "Ah... Ngh..."
+  },
+  "45": {
+    "text": "I can't hear anything. I don't understand any of it. It's all nonsense. It has to be. Otherwise I'm..."
+  },
+  "46": {
+    "text": "Petelgeuse's dry cackle echoes through the cave. It goes on and on, until..."
+  },
+  "47": {
+    "text": "...a deafening crash drowns it out."
+  },
+  "48": {
+    "text": "—I found... you."
+  },
+  "49": {
+    "text": "Thank goodness, Subaru..."
+  },
+  "50": {
+    "text": "Ah—"
+  },
+  "51": {
+    "text": "How splendid! A girl. One girl, wounded so terribly, yet on she goes!"
+  },
+  "52": {
+    "text": "Spare me the sermon, Witch Cultist."
+  },
+  "53": {
+    "text": "You are criminals running rampant in Master Roswaal's domain."
+  },
+  "54": {
+    "text": "In my master's absence, I will punish you myself."
+  },
+  "55": {
+    "text": "In that sorry state?"
+  },
+  "56": {
+    "text": "You came here to get this boy back. Spare me the pretty words you've dressed it up in."
+  },
+  "57": {
+    "text": "...Don't."
+  },
+  "58": {
+    "text": "What's that?"
+  },
+  "59": {
+    "text": "I said don't touch him!"
+  },
+  "60": {
+    "text": "Oh, what a fine cry that was!"
+  },
+  "61": {
+    "text": "Why would a disciple of love such as you devote herself to the likes of him?!"
+  },
+  "62": {
+    "text": "What could you possibly know about Subaru?!"
+  },
+  "63": {
+    "text": "Something cries out in Subaru's chest. He doesn't know what, or what it says."
+  },
+  "64": {
+    "text": "...Rem."
+  },
+  "65": {
+    "text": "Subaru puts all the feeling welling up inside him into one short word. It comes out a weak whisper."
+  },
+  "67": {
+    "text": "Oh, splendid. How very splendid... Ah... Ah..."
+  },
+  "68": {
+    "text": "My brain trembles."
+  },
+  "69": {
+    "text": "—Huh?"
+  },
+  "70": {
+    "text": "Her body twists with a sickening crunch. Blood sprays."
+  },
+  "71": {
+    "text": "—The force that did it is invisible."
+  },
+  "72": {
+    "text": "The Authority of Sloth."
+  },
+  "73": {
+    "text": "The Unseen Hand!"
+  },
+  "74": {
+    "text": "Look at her. You must look!"
+  },
+  "75": {
+    "text": "Uh... Aaah..."
+  },
+  "76": {
+    "text": "This is what your actions have wrought! You did nothing! Your sloth killed the girl! You killed her!"
+  },
+  "77": {
+    "text": "...You..."
+  },
+  "78": {
+    "text": "With my arms! With my fingers! It was you, you, you, you who killed her!"
+  },
+  "79": {
+    "text": "...Stop."
+  },
+  "80": {
+    "text": "It hurts, it hurts, help me, help me... Ahh."
+  },
+  "81": {
+    "text": "Subaru?"
+  },
+  "82": {
+    "text": "He delights in stripping her of her dignity before Subaru's very eyes. Subaru forgets to look away."
+  },
+  "83": {
+    "text": "—Petelgeuse!!"
+  },
+  "84": {
+    "text": "It's so vile that Subaru comes back to himself, no longer able to hide from what he's seeing."
+  },
+  "85": {
+    "text": "I'll kill you! I'll kill you, I'll kill you! Die! Just die, damn you!"
+  },
+  "86": {
+    "text": "Ah, you've finally called me by name! I am deeply moved!"
+  },
+  "87": {
+    "text": "I'll kill you! I'll kill you, you bastard! Die! Aaah! Just die!"
+  },
+  "88": {
+    "text": "He spits curses and screams with hatred. Let his arms tear off. Let his legs tear off."
+  },
+  "89": {
+    "text": "He only needs to get free long enough to kill the man in front of him. He hates him. He needs him dead."
+  },
+  "90": {
+    "text": "He mustn't be allowed to live. He has to die, right here, right now."
+  },
+  "91": {
+    "text": "Subaru lunges in rage, but the chain stops him. The shackles bite into his wrists, drawing blood."
+  },
+  "92": {
+    "text": "...Hmm."
+  },
+  "93": {
+    "text": "This place has become rather filthy. We'll abandon it."
+  },
+  "94": {
+    "text": "Resume your duties and regroup with the other Fingers. The Trial will proceed on the appointed day."
+  },
+  "95": {
+    "text": "—Well, now..."
+  },
+  "96": {
+    "text": "I truly cannot make sense of you. I shall leave the decision to her will."
+  },
+  "97": {
+    "text": "I shall leave you here in chains. Should the Gospel come to you, I expect you will be saved."
+  },
+  "98": {
+    "text": "Damn you! Die! Right now! I'll kill you!"
+  },
+  "99": {
+    "text": "The Sin Archbishop says no more to Subaru."
+  },
+  "100": {
+    "text": "Instead, he looks at the blue-haired girl on the ground and makes a gesture like the sign of a cross."
+  },
+  "101": {
+    "text": "Ah, a disciple of love. You gave your life for love and fought your fate. Yet your love went unanswered."
+  },
+  "102": {
+    "text": "Ah, you... were slothful, weren't you?"
+  },
+  "103": {
+    "text": "Petelgeuse leaves the cave. Only the echoes of his dry laughter remain in the darkness."
+  },
+  "104": {
+    "text": "Heh."
+  },
+  "105": {
+    "text": "Hehehehehehehe! Hehehehehehehehehe!"
+  },
+  "106": {
+    "text": "—Aaaaaaaaaaaaah!"
+  },
+  "107": {
+    "text": "—Trapped in the cave with no way out, Subaru can only let his hatred for the Sin Archbishop grow."
+  },
+  "108": {
+    "text": "—Witch Cultists' Cave"
+  },
+  "109": {
+    "text": "Kill... I'll... kill..."
+  },
+  "110": {
+    "text": "How long has it been since then?"
+  },
+  "111": {
+    "text": "At least a whole day, surely. Subaru has spent all of it chained up in the cave."
+  },
+  "112": {
+    "text": "Kill... I'll kill you..."
+  },
+  "113": {
+    "text": "Almost too weak to breathe, Subaru repeats the words over and over."
+  },
+  "114": {
+    "text": "Then he hears something in the darkness. A soft scraping, coming closer..."
+  },
+  "115": {
+    "text": "It's..."
+  },
+  "117": {
+    "text": "R-Rem...?"
+  },
+  "118": {
+    "text": "It should be impossible."
+  },
+  "119": {
+    "text": "After what happened to her, she shouldn't be able to move at all."
+  },
+  "120": {
+    "text": "Her neck was twisted and her limbs were broken. Every trace of life should have been crushed out of her."
+  },
+  "121": {
+    "text": "And still she moves. Toward Natsuki Subaru."
+  },
+  "122": {
+    "text": "Rem, Rem...!"
+  },
+  "123": {
+    "text": "Rem...!"
+  },
+  "124": {
+    "text": "She is dying, but her trembling lips still form a few words..."
+  },
+  "125": {
+    "text": "The air stirs faintly as her words act on the mana around them."
+  },
+  "126": {
+    "text": "—Ngh...!"
+  },
+  "127": {
+    "text": "Subaru's shackles shatter. The blood on them freezes, tearing the iron apart."
+  },
+  "128": {
+    "text": "Rem, you..."
+  },
+  "129": {
+    "text": "Wait, Rem... Please, don't..."
+  },
+  "130": {
+    "text": "Did he mean to ask her not to leave him? Did he mean to ask if she hated him?"
+  },
+  "131": {
+    "text": "Either way, the selfishness of what he feels fills Subaru with despair."
+  },
+  "132": {
+    "text": "Even at a time like this, he still wants to protect himself. Pathetic."
+  },
+  "133": {
+    "text": "Rem has quite literally defied death to save him."
+  },
+  "134": {
+    "text": "L-Live..."
+  },
+  "135": {
+    "text": "I... love... you..."
+  },
+  "136": {
+    "text": "Rem..."
+  },
+  "137": {
+    "text": "Her slight body grows still and heavy in Subaru's arms. The life has gone out of her."
+  },
+  "138": {
+    "text": "She weighs so little, yet he feels her weight crushing his entire body."
+  },
+  "139": {
+    "text": "Her last words were to tell him to live. In the dark cave, Subaru wails."
+  },
+  "140": {
+    "text": "...Let's go, Rem."
+  },
+  "141": {
+    "text": "The village has been ravaged by the same hell he saw before."
+  },
+  "142": {
+    "text": "What had he been doing? He'd looked away to spare himself again. Now he sees what that got him."
+  },
+  "143": {
+    "text": "Petelgeuse..."
+  },
+  "144": {
+    "text": "Petelgeuse!"
+  },
+  "145": {
+    "text": "As snow hides the red of the blood—"
+  },
+  "146": {
+    "text": "...I'll kill you."
+  },
+  "147": {
+    "text": "...I'll kill you, I'll kill you, I'll kill you, I'll kill you."
+  },
+  "148": {
+    "text": "Petelgeuse!"
+  },
+  "149": {
+    "text": "He has to kill that man. Until he does, he can't answer for her death."
+  },
+  "150": {
+    "text": "Only the urge to kill keeps him walking. He can't tell sanity from madness."
+  },
+  "151": {
+    "text": "Soon, he can't even tell who it is he wants to kill anymore."
+  },
+  "152": {
+    "text": "Petelgeuse. That name alone keeps Subaru going. It has to be enough."
+  },
+  "153": {
+    "text": "He'll kill Petelgeuse. After that, hopefully \"——\" will die too. And there, before his bloodshot eyes..."
+  },
+  "155": {
+    "text": "What is that beast? His vision clouds white. Only now does he realize he isn't breathing."
+  },
+  "156": {
+    "text": "He can't feel the cold anymore. He feels almost warm. He lets that warmth take him..."
+  },
+  "157": {
+    "text": "...and forgets the hatred and the grief."
+  },
+  "158": {
+    "text": "Sleep. Sleep with my daughter."
+  },
+  "160": {
+    "text": "—Hey! You listening to me?"
+  },
+  "161": {
+    "text": "—Capital Commercial District — Day"
+  },
+  "162": {
+    "text": "Give me a break, kid. Quit staring into space."
+  },
+  "163": {
+    "text": "—?!"
+  },
+  "164": {
+    "text": "—Subaru?"
+  },
+  "165": {
+    "text": "Are you all right, Subaru?"
+  },
+  "166": {
+    "text": "...Rem."
+  },
+  "167": {
+    "text": "Yes?"
+  },
+  "168": {
+    "text": "She's warm and soft. She's alive. There's none of that lifeless, frozen stiffness."
+  },
+  "169": {
+    "text": "She's alive. She's alive. Something so ordinary is enough to ease the pain in Subaru's broken heart."
+  },
+  "170": {
+    "text": "What's wrong? You look like you've just seen a ghost."
+  },
+  "171": {
+    "text": "Rem... I..."
+  },
+  "172": {
+    "text": "Sorry to interrupt, lovebirds, but..."
+  },
+  "173": {
+    "text": "It's hard to do business with you two making eyes at each other."
+  },
+  "174": {
+    "text": "Let's go."
+  },
+  "175": {
+    "text": "Yes, Subaru. Um..."
+  },
+  "176": {
+    "text": "...Subaru, could I ask you something?"
+  },
+  "177": {
+    "text": "...What is it?"
+  },
+  "178": {
+    "text": "Oh... It may be my imagination. I just thought that unpleasant scent on you had grown a little stronger."
+  },
+  "179": {
+    "text": "An unpleasant scent, huh?"
+  },
+  "180": {
+    "text": "In that case, here..."
+  },
+  "181": {
+    "text": "If you're worried, keep hold of me like this."
+  },
+  "182": {
+    "text": "Pardon?"
+  },
+  "183": {
+    "text": "I'd never beat you in a test of strength. Doesn't this feel a little safer?"
+  },
+  "184": {
+    "text": "Subaru..."
+  },
+  "185": {
+    "text": "Yes."
+  },
+  "186": {
+    "text": "They are walking the same way and even holding hands. Yet their hearts..."
+  },
+  "187": {
+    "text": "...are turned in opposite directions."
+  },
+  "188": {
+    "text": "Don't imagine you can take refuge in saying you were unaware of it."
+  },
+  "189": {
+    "text": "You know perfectly well what you're doing. You understand yourself, and so you pretend to be mad."
+  },
+  "190": {
+    "text": "Gah! Gaaaah!"
+  },
+  "191": {
+    "text": "He doesn't know what was said. He mustn't know."
+  },
+  "192": {
+    "text": "He doesn't understand anything. That's how it ought to be. His mind has been hurt. It ought to be broken."
+  },
+  "193": {
+    "text": "Aaaah..."
+  },
+  "194": {
+    "text": "Still pretending! How stubborn. Or would you have me believe you are truly broken?"
+  },
+  "76824": {
+    "text": "——"
+  },
+  "49308": {
+    "text": "——"
+  },
+  "78874": {
+    "text": "——"
+  },
+  "50690": {
+    "text": "—?"
+  },
+  "36021": {
+    "text": "——"
+  },
+  "30412": {
+    "text": "——!"
+  },
+  "40214": {
+    "text": "——"
+  }
+}

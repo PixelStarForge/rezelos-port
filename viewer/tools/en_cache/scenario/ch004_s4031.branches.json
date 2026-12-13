@@ -1,0 +1,18 @@
+{
+  "4:b0:subject": "One more!",
+  "4:b0:quote": "One more!",
+  "4:b1:subject": "That's enough",
+  "4:b1:quote": "Yeah. Let's call it a day.",
+  "63:b0:subject": "Ask what he means",
+  "63:b0:quote": "It doesn't... mean anything?",
+  "63:b1:subject": "Get irritated",
+  "63:b1:quote": "...I guess not.",
+  "69:b0:subject": "Refuse",
+  "69:b0:quote": "Hold on.",
+  "69:b1:subject": "Set a condition",
+  "69:b1:quote": "I have one condition.",
+  "128:b0:subject": "Who will win?",
+  "128:b0:quote": "I barely know the candidates. How would I bet on one? Who's ahead?",
+  "128:b1:subject": "Emilia will win",
+  "128:b1:quote": "Wh-What about that girl, Emilia? How's she doing?"
+}

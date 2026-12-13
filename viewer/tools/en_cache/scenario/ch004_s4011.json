@@ -1,0 +1,632 @@
+{
+  "1": {
+    "text": "—Peace returns to Arlam Village. To lift everyone's spirits, Subaru teaches them radio calisthenics..."
+  },
+  "2": {
+    "text": "—Arlam Village, Village Square — Morning"
+  },
+  "3": {
+    "text": "And to finish, reach for the sky!"
+  },
+  "4": {
+    "text": "Victory!"
+  },
+  "5": {
+    "text": "Victory!!"
+  },
+  "6": {
+    "text": "Radio calisthenics has become a morning routine in the village. As they finish, Subaru wipes his brow."
+  },
+  "7": {
+    "text": "Subaru had suggested the exercises to help the villagers recover from the mabeast attack."
+  },
+  "8": {
+    "text": "They went down better than he expected. Now the whole village has caught on."
+  },
+  "9": {
+    "text": "All right, line up, line up! Time for your stamps!"
+  },
+  "10": {
+    "text": "Cute kitty!"
+  },
+  "11": {
+    "text": "Pretty kitty!"
+  },
+  "12": {
+    "text": "Poor kitty!"
+  },
+  "13": {
+    "text": "Okay, everyone got a stamp? Whew... I'm beat."
+  },
+  "14": {
+    "text": "Thanks for waiting, Emilia-tan."
+  },
+  "15": {
+    "text": "Oh, I don't mind. You worked hard, Subaru."
+  },
+  "16": {
+    "text": "The villagers seem to have their spirits back."
+  },
+  "17": {
+    "text": "That's thanks to you, Subaru.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Take the credit",
+        "quote": "Heh heh, well, I did put my neck on the line for everyone this time."
+      },
+      {
+        "i": 1,
+        "subject": "Be modest",
+        "quote": "No, no, come on. I hardly did anything."
+      }
+    ]
+  },
+  "18": {
+    "text": "I went into the forest to save the kids and got bitten by a dog."
+  },
+  "19": {
+    "text": "I went back in to save Rem and got bitten by a dog."
+  },
+  "20": {
+    "text": "Then a giant dog nearly bit me again, and Roswaal saved me..."
+  },
+  "21": {
+    "text": "...Wait. Did I actually do anything?"
+  },
+  "22": {
+    "text": "Honestly. Don't dwell on silly things like that."
+  },
+  "23": {
+    "text": "The people who saw how hard you tried know what you did."
+  },
+  "24": {
+    "text": "Roswaal, Ram, Rem especially. And of course..."
+  },
+  "25": {
+    "text": "...I know, too."
+  },
+  "26": {
+    "text": "It takes fifteen minutes to walk back from the village with Emilia at his side."
+  },
+  "27": {
+    "text": "Right now, these quiet minutes in the morning are the best reward Subaru could ask for."
+  },
+  "28": {
+    "text": "Oh, a dragon carriage?"
+  },
+  "29": {
+    "text": "Welcome back."
+  },
+  "30": {
+    "text": "Forgive me for waiting outside your manor."
+  },
+  "31": {
+    "text": "You are...?"
+  },
+  "32": {
+    "text": "I came from the capital. The envoy is already inside."
+  },
+  "33": {
+    "text": "An envoy from the capital... Could it be...?"
+  },
+  "34": {
+    "text": "It is not my place to say. Please ask the envoy for the details."
+  },
+  "35": {
+    "text": "(That old guy looks like somebody important. And if there's an envoy from the capital...)"
+  },
+  "36": {
+    "text": "Guess these easygoing days really are over."
+  },
+  "37": {
+    "text": "—An envoy from the capital arrives at Roswaal Manor. Things are about to change."
+  },
+  "38": {
+    "text": "—Roswaal Manor, Entrance Hall — Morning"
+  },
+  "39": {
+    "text": "Welcome back, Lady Emilia."
+  },
+  "40": {
+    "text": "An envoy from the capital arrived a short while ago."
+  },
+  "41": {
+    "text": "Master Roswaal is receiving the envoy. Please join them, Lady Emilia."
+  },
+  "42": {
+    "text": "Yes, I heard outside. An envoy from the capital means..."
+  },
+  "43": {
+    "text": "Yes."
+  },
+  "44": {
+    "text": "I believe it concerns the Royal Selection."
+  },
+  "45": {
+    "text": "I knew it. The time's finally come...!"
+  },
+  "46": {
+    "text": "Okay! This is a big deal, and my heart knows it. Gotta make sure I don't do anything stupid."
+  },
+  "47": {
+    "text": "Um..."
+  },
+  "48": {
+    "text": "I'm sorry, Subaru, but the discussion is private. It's a very important matter..."
+  },
+  "49": {
+    "text": "This way, Lady Emilia."
+  },
+  "50": {
+    "text": "Sorry, Subaru."
+  },
+  "51": {
+    "text": "No waaay..."
+  },
+  "52": {
+    "text": "I'm being left out?"
+  },
+  "53": {
+    "text": "Come on, Emilia-tan. That's cold."
+  },
+  "54": {
+    "text": "Sure, with how little I know about this world, I'd probably be no help at all."
+  },
+  "55": {
+    "text": "But knowing I'm out of my depth doesn't mean I have to give up."
+  },
+  "56": {
+    "text": "What do I do, then? I don't have a lot of options. That leaves..."
+  },
+  "57": {
+    "text": "The old driver outside..."
+  },
+  "58": {
+    "text": "—I've got it."
+  },
+  "59": {
+    "text": "Excuse me, sir. Have you got a moment?"
+  },
+  "60": {
+    "text": "Is there something I can do for you?"
+  },
+  "61": {
+    "text": "It must get boring waiting out here all this time. How about a cup of tea?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Offer fine tea",
+        "quote": "What do you think?"
+      },
+      {
+        "i": 1,
+        "subject": "Offer it warmly",
+        "quote": "Please, help yourself."
+      }
+    ]
+  },
+  "62": {
+    "text": "That's kind of you. I'm a little thirsty, as it happens."
+  },
+  "63": {
+    "text": "Here you go."
+  },
+  "64": {
+    "text": "Hmm... Very good. This must have been rather expensive."
+  },
+  "65": {
+    "text": "It's the most expensive tea in the manor, seriously."
+  },
+  "66": {
+    "text": "If the pink-haired maid finds out I helped myself to it, she'll hit the roof."
+  },
+  "67": {
+    "text": "And what would you ask of an old man in exchange for this fine tea?"
+  },
+  "68": {
+    "text": "I want to know why you're here today! Even a hint would help..."
+  },
+  "69": {
+    "text": "I see."
+  },
+  "70": {
+    "text": "I don't know what position you hold in this household. I can't speak carelessly."
+  },
+  "71": {
+    "text": "I hope you understand."
+  },
+  "72": {
+    "text": "Oof. I guess so..."
+  },
+  "73": {
+    "text": "I could see one thing, though. You and Lady Emilia are quite close."
+  },
+  "74": {
+    "text": "Oh? Oh, really?"
+  },
+  "75": {
+    "text": "You saw a little something between me and Emilia-tan, did you?"
+  },
+  "76": {
+    "text": "Tan?"
+  },
+  "77": {
+    "text": "Ah, that's how it is... You've chosen a difficult road."
+  },
+  "78": {
+    "text": "Huh?"
+  },
+  "79": {
+    "text": "You do realize she might become the next queen of Lugunica?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "It doesn't matter",
+        "quote": "No, no, that has nothing to do with it."
+      },
+      {
+        "i": 1,
+        "subject": "All the more reason",
+        "quote": "They say the more obstacles love has, the hotter it burns."
+      }
+    ]
+  },
+  "80": {
+    "text": "Right now, she's a really cute girl and I'm a pretty unimpressive servant. That's all."
+  },
+  "81": {
+    "text": "When you asked your wife to marry you, did you ever stop to think..."
+  },
+  "82": {
+    "text": "...that she might be the cutest woman in the world?"
+  },
+  "83": {
+    "text": "My wife..."
+  },
+  "84": {
+    "text": "I see your point. To me, my wife was the most beautiful woman in the world."
+  },
+  "85": {
+    "text": "Right?"
+  },
+  "86": {
+    "text": "You're an interesting young man. I think I should have liked to talk a bit longer."
+  },
+  "87": {
+    "text": "—It seems we've run out of time."
+  },
+  "88": {
+    "text": "Out of time?"
+  },
+  "89": {
+    "text": "—I'm back, Grandpa Wil!"
+  },
+  "90": {
+    "text": "Whoa! New character unlocked?!"
+  },
+  "91": {
+    "text": "A m-mysterious cat-eared beauty! Suddenly this feels like a fantasy world again."
+  },
+  "92": {
+    "text": "Sorry I left you out here, Grandpa Wil. Were you bored?"
+  },
+  "93": {
+    "text": "Not at all. This young man was kind enough to keep me company."
+  },
+  "94": {
+    "text": "Mrrp?"
+  },
+  "95": {
+    "text": "Mrrrp? Mrr?"
+  },
+  "96": {
+    "text": "Wh-What is it? Why's this cat-eared beauty staring at me...?"
+  },
+  "97": {
+    "text": "Oh, meow I see. I get it."
+  },
+  "98": {
+    "text": "You're the boy Lady Emilia was telling me about."
+  },
+  "99": {
+    "text": "Emilia said something about me?"
+  },
+  "100": {
+    "text": "Sounds like nobody's told you a single thing, huh? I see, I see."
+  },
+  "101": {
+    "text": "Well, if that's how it is, fine by me. Shall we, Grandpa Wil?"
+  },
+  "102": {
+    "text": "Yes, of course."
+  },
+  "103": {
+    "text": "See you in the capital, Subaru, sweetie!"
+  },
+  "104": {
+    "text": "In the capital? Hey, what's that supposed to mean?"
+  },
+  "105": {
+    "text": "Why don't you ask for the details yourself? Bye now!"
+  },
+  "106": {
+    "text": "Thank you for the tea. Take care of yourself."
+  },
+  "107": {
+    "text": "Th-They're gone... Damn, no leads. Wait, what they said at the end!"
+  },
+  "108": {
+    "text": "I'd better ask Emilia and the others what that meant!"
+  },
+  "109": {
+    "text": "—Learning of the trip to the capital, Subaru jumps at the chance. What happens next takes him by surprise..."
+  },
+  "110": {
+    "text": "—Roswaal Manor, Hallway — Day"
+  },
+  "111": {
+    "text": "Emilia-tan, Emilia-tan!"
+  },
+  "112": {
+    "text": "Emilia-tan!!"
+  },
+  "113": {
+    "text": "Wh-What's wrong, Subaru? Why are you in such a hurry?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask about the capital",
+        "quote": "You're going to the capital, right? I'm coming with you."
+      },
+      {
+        "i": 1,
+        "subject": "Ask to come along",
+        "quote": "I heard you're going to the capital! Take me too! Please, let me come!"
+      }
+    ]
+  },
+  "114": {
+    "text": "Listen, this isn't a trip for fun. I've been summoned about something important..."
+  },
+  "115": {
+    "text": "If it's that important, all the more reason. It's for the Royal Selection, right?"
+  },
+  "116": {
+    "text": "I want to help you, Emilia-tan. Please!"
+  },
+  "117": {
+    "text": "But..."
+  },
+  "118": {
+    "text": "I don't see why he shouldn't go."
+  },
+  "119": {
+    "text": "There are people in the capital who have done a great deal for you, Subaru."
+  },
+  "120": {
+    "text": "This might be a good chance to thank them in person..."
+  },
+  "121": {
+    "text": "Yes! Nice assist, Rem!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Pat Rem's head",
+        "quote": "Rem, Ree-em, come over here."
+      },
+      {
+        "i": 1,
+        "subject": "Praise Rem",
+        "quote": "That's my Rem! You're the most dependable maid there is!"
+      }
+    ]
+  },
+  "122": {
+    "text": "Hehe..."
+  },
+  "123": {
+    "text": "She's right. A bunch of people helped me out there. I should show them I'm all right."
+  },
+  "124": {
+    "text": "But, Subaru..."
+  },
+  "125": {
+    "text": "What harm could it do? Put the Royal Selection aside for a moment."
+  },
+  "126": {
+    "text": "Subaru can go to the capital to thank his friends. And to receive treatment."
+  },
+  "127": {
+    "text": "Huh? Treatment? What for?"
+  },
+  "128": {
+    "text": "You pushed your exhausted Gate too far when you fought those mabeasts. It needs treatment."
+  },
+  "129": {
+    "text": "Did you meet the envoy earlier, Subaru?"
+  },
+  "130": {
+    "text": "The cat-eared girl who lays the cuteness on thick?"
+  },
+  "131": {
+    "text": "For all that, she's one of the capital's most gifted users of water magic, especially healing magic."
+  },
+  "132": {
+    "text": "She's a rather peculiar one. Getting her to agree was no small effort for Lady Emilia, you know."
+  },
+  "133": {
+    "text": "Roswaal! That was..."
+  },
+  "134": {
+    "text": "...Emilia-tan, seriously? You did that for me?!"
+  },
+  "135": {
+    "text": "W-Well, it's partly my fault you're still hurt."
+  },
+  "136": {
+    "text": "I'm repaying a favor. Or, I mean, I'm making fair restitution for the damage!"
+  },
+  "137": {
+    "text": "You're so embarrassed you're making it sound worse than it is!"
+  },
+  "138": {
+    "text": "Weeell, I think that settles things."
+  },
+  "139": {
+    "text": "Subaru will join us in the capital. We leave the morning after tomorrow. Is that agreeable?"
+  },
+  "140": {
+    "text": "No objections here!!"
+  },
+  "141": {
+    "text": "Subaru, you're going there to get treated. You understand that, right?"
+  },
+  "142": {
+    "text": "I do, I do! Just wait till you see me in action!"
+  },
+  "143": {
+    "text": "Oh, Subaru... I don't think you understand at all."
+  },
+  "144": {
+    "text": "—Meanwhile..."
+  },
+  "145": {
+    "text": "Their errand complete, the two envoys return to the capital by dragon carriage."
+  },
+  "146": {
+    "text": "But, but, I was surprised to see you chatting with that boy, Grandpa Wil."
+  },
+  "147": {
+    "text": "You usually prefer cutting people down to talking to them."
+  },
+  "148": {
+    "text": "You gravely misunderstand me."
+  },
+  "149": {
+    "text": "There was just something about the look in that boy's eyes."
+  },
+  "150": {
+    "text": "—Huh? What was in his eyes?"
+  },
+  "151": {
+    "text": "The look of a man who's come face to face with death more than once."
+  },
+  "152": {
+    "text": "It's a rare look. I wonder what a man his age could have been through to get it."
+  },
+  "153": {
+    "text": "Hmm, I don't quite get it, meow. But..."
+  },
+  "154": {
+    "text": "If Wilhelm van Astrea, the Sword Demon himself, puts it like that..."
+  },
+  "155": {
+    "text": "...That boy must have a rough road ahead."
+  },
+  "156": {
+    "text": "Yes, you can always count on Rem, your loyal maid of all trades, Subaru."
+  },
+  "157": {
+    "text": "Yes. It's important."
+  },
+  "158": {
+    "text": "I know. It's the Royal Selection, right? I realize this is huge for the whole kingdom."
+  },
+  "159": {
+    "text": "And knowing all that, I'm still asking! Take me with you!"
+  },
+  "160": {
+    "text": "But..."
+  },
+  "161": {
+    "text": "Oh, don't concern yourself with me. I think you should do as you see fit."
+  },
+  "162": {
+    "text": "But..."
+  },
+  "163": {
+    "text": "You see?"
+  },
+  "164": {
+    "text": "I suppose so..."
+  },
+  "165": {
+    "text": "I have no idea how hard it'll be to become this country's queen."
+  },
+  "166": {
+    "text": "That's well beyond anything I understand."
+  },
+  "167": {
+    "text": "But I'll be there for Emilia. No matter what happens, no matter when she needs me."
+  },
+  "168": {
+    "text": "I bet getting to marry your wife wasn't exactly smooth sailing either, was it?"
+  },
+  "169": {
+    "text": "—No, it certainly wasn't."
+  },
+  "170": {
+    "text": "I appreciate your concern."
+  },
+  "171": {
+    "text": "But I'm not so poorly trained that a little thing like this would tire me."
+  },
+  "172": {
+    "text": "Oh, come on. My tea-making skills still need work, but give it a try."
+  },
+  "173": {
+    "text": "I see. It would be rude of me to refuse."
+  },
+  "174": {
+    "text": "Hmm... Yes, a very fine taste."
+  },
+  "175": {
+    "text": "Oh, seriously? Did I brew it at oni-tier? Man, I'm glad I put my heart into it!"
+  },
+  "176": {
+    "text": "All I did was get everyone's blood pumping a little with radio calisthenics."
+  },
+  "177": {
+    "text": "And I'm sorry to drag you out with me morning after morning, Emilia-tan."
+  },
+  "178": {
+    "text": "I don't mind. You still haven't fully recovered, Subaru."
+  },
+  "179": {
+    "text": "Besides, I like spending time like this."
+  },
+  "180": {
+    "text": "You like that you get to spend the morning with me?"
+  },
+  "181": {
+    "text": "Bzzt! Wrong!"
+  },
+  "182": {
+    "text": "Getting to know the villagers a little, I suppose. I never had much to do with them before."
+  },
+  "183": {
+    "text": "I think I used to keep them at a distance without really meaning to."
+  },
+  "184": {
+    "text": "Emilia-tan..."
+  },
+  "185": {
+    "text": "Listen, Subaru, this isn't a trip for fun. I've been summoned about something important..."
+  },
+  "84040": {
+    "text": "——"
+  },
+  "72710": {
+    "text": "—?"
+  },
+  "50471": {
+    "text": "I see..."
+  },
+  "48279": {
+    "text": "Huh?"
+  },
+  "63894": {
+    "text": "——"
+  }
+}

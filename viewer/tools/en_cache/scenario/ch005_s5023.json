@@ -1,0 +1,434 @@
+{
+  "1": {
+    "text": "Arlam Village is at the mercy of one Sloth after another. Then Emilia appears."
+  },
+  "2": {
+    "text": "—Arlam Village Square, Evening"
+  },
+  "3": {
+    "text": "Emilia..."
+  },
+  "4": {
+    "text": "Saying her name brought a rush of feelings. Of course she was here. How had he expected anything else?"
+  },
+  "5": {
+    "text": "The fighting was close to the manor. Villagers streamed in for shelter while others fought to protect them."
+  },
+  "6": {
+    "text": "There was no way she would shut herself away and sit quietly."
+  },
+  "7": {
+    "text": "Ah, what a..."
+  },
+  "8": {
+    "text": "What a glorious day! What a blessed day! What fate!"
+  },
+  "9": {
+    "text": "What a magnificent vessel! The very image! How many trials before I see another like her?!"
+  },
+  "10": {
+    "text": "...What are you talking about?"
+  },
+  "11": {
+    "text": "Emilia—"
+  },
+  "12": {
+    "text": "Subaru raced to her side to protect her, but..."
+  },
+  "13": {
+    "text": "Ferris stopped him with a hand on his shoulder."
+  },
+  "14": {
+    "text": "Wait.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Don't Wait",
+        "quote": "What?! This is no time to wait around!"
+      },
+      {
+        "i": 1,
+        "subject": "Why Stop Me?",
+        "quote": "Why are you stopping me?!"
+      }
+    ]
+  },
+  "15": {
+    "text": "You're hurt badly yourself, Subaru, dear. You need rest. That's an order."
+  },
+  "16": {
+    "text": "Are you kidding?! You can't let Emilia fight that thing..."
+  },
+  "17": {
+    "text": "Give her a little credit."
+  },
+  "18": {
+    "text": "The person you want so badly to protect can do more than stand behind you."
+  },
+  "20": {
+    "text": "The zealot's invisible blow came. Just as Ferris had warned Emilia, she couldn't see it."
+  },
+  "21": {
+    "text": "But she could defend herself. She surrounded herself with ice mist and dodged when something stirred it."
+  },
+  "22": {
+    "text": "Puck had suggested it. With her agility, Emilia could pull it off."
+  },
+  "23": {
+    "text": "Oh, oh, my Witch... My Witch! You guide my love!"
+  },
+  "24": {
+    "text": "I can't blame you for staring at my darling daughter, but I've no time for pests."
+  },
+  "25": {
+    "text": "As Puck spoke, dozens of pillars of ice burst from the ground around the man called Sloth."
+  },
+  "26": {
+    "text": "Spirit, spirit, SPIRIT! A puny creature, ignorant of duty and love, clinging sinfully to the vessel!"
+  },
+  "27": {
+    "text": "Ignorance itself is sin! An outrage!"
+  },
+  "28": {
+    "text": "I'm afraid being with her is the reason I exist. I don't need anyone's permission, and I won't ask."
+  },
+  "29": {
+    "text": "...You're the one I find utterly unpleasant."
+  },
+  "30": {
+    "text": "The pillars pinned him in place. The real attack was about to come from elsewhere."
+  },
+  "31": {
+    "text": "There was cruel innocence in Puck's attack, at odds with his adorable face."
+  },
+  "32": {
+    "text": "A rain of ice stakes came down. It should have been impossible for him to dodge. It should have killed him."
+  },
+  "33": {
+    "text": "Weak! Weak, weak, weak, weeeeak! Indeed!"
+  },
+  "34": {
+    "text": "With his roar, the Unseen Hands shattered both the falling stakes and the pillars into fragments."
+  },
+  "35": {
+    "text": "This is the fruit of her favor! My love accomplished! Proof that the Witch has answered my love!"
+  },
+  "36": {
+    "text": "No proof at all. You're in love with someone who doesn't love you back."
+  },
+  "37": {
+    "text": "Ice locked his hands and feet in place. He could no longer move."
+  },
+  "38": {
+    "text": "Ah, this is truly..."
+  },
+  "39": {
+    "text": "Diligence! Indeed!"
+  },
+  "40": {
+    "text": "Thank you. Now stay down."
+  },
+  "41": {
+    "text": "Indeeeeeeed!"
+  },
+  "42": {
+    "text": "Still laughing, the man died in the ice."
+  },
+  "43": {
+    "text": "And with that, Emilia's fight with Sloth was over."
+  },
+  "44": {
+    "text": "See? What did I tell you?"
+  },
+  "45": {
+    "text": "All the Fingers have been defeated. We've won."
+  },
+  "46": {
+    "text": "Yeah..."
+  },
+  "47": {
+    "text": "Emilia never lost control of the fight. She brought down the last Sloth without a scratch."
+  },
+  "48": {
+    "text": "Standing before the Sin Archbishop, frozen like a flower in the ice, Emilia..."
+  },
+  "49": {
+    "text": "...was crying. A single tear glistened on her pale cheek."
+  },
+  "50": {
+    "text": "Had taking a life made her cry? Was it grief for the dead? Whatever it was, she bore no blame."
+  },
+  "51": {
+    "text": "Natsuki Subaru hadn't been enough. It was his fault."
+  },
+  "52": {
+    "text": "Emilia looked surprised at the tear and wiped it away. She didn't seem to know why it had come."
+  },
+  "53": {
+    "text": "Puck said something from her shoulder. Watching from a distance, Subaru saw Emilia frown in confusion."
+  },
+  "54": {
+    "text": "Something strange welled up in Subaru. It felt unlike anything he'd ever felt for her."
+  },
+  "55": {
+    "text": "Like something scratching at his brain from inside his skull..."
+  },
+  "56": {
+    "text": "...Subaru?"
+  },
+  "57": {
+    "text": "Hah... hah... hah!"
+  },
+  "58": {
+    "text": "He ran deeper into the forest, gasping for breath. He had to get as far away as he could."
+  },
+  "59": {
+    "text": "Away from the village, the square, his companions..."
+  },
+  "60": {
+    "text": "Away from Emilia."
+  },
+  "61": {
+    "text": "It wasn't because he was ashamed to face her, or frightened. It was something else."
+  },
+  "62": {
+    "text": "Something far more vile. Something utterly horrifying."
+  },
+  "63": {
+    "text": "Subaru, where are you going?!"
+  },
+  "64": {
+    "text": "Subaru, dear!"
+  },
+  "65": {
+    "text": "Stay back!"
+  },
+  "66": {
+    "text": "Julius, get away from me—"
+  },
+  "67": {
+    "text": "It's too late for that, indeed!"
+  },
+  "68": {
+    "text": "—?!"
+  },
+  "69": {
+    "text": "When Ia was suddenly thrown out of Subaru's body, I feared something like this..."
+  },
+  "70": {
+    "text": "...What are you saying?"
+  },
+  "71": {
+    "text": "That's no longer Subaru..."
+  },
+  "72": {
+    "text": "That's right! I am the Sin Archbishop of the Witch's Cult, charged with Sloth."
+  },
+  "73": {
+    "text": "Petelgeuse Romanee-Conti..."
+  },
+  "74": {
+    "text": "Indeed!"
+  },
+  "75": {
+    "text": "Subaru had it wrong. At the most crucial moment, his enemy had beaten him to it."
+  },
+  "77": {
+    "text": "The most dangerous thing about Petelgeuse Romanee-Conti was the one thing Subaru had overlooked."
+  },
+  "78": {
+    "text": "There weren't ten separate Archbishops of Sloth named for the Fingers. Every one they'd fought..."
+  },
+  "80": {
+    "text": "Excellent! A marvelous body indeed! How many decades since flesh has suited me this well?!"
+  },
+  "81": {
+    "text": "Every one had been Petelgeuse, a spirit who took over other people's bodies."
+  },
+  "83": {
+    "text": "Subaru! Wake up! Don't let that madman take you over!"
+  },
+  "84": {
+    "text": "A fanatic! Yes, I am a fanatic for love! For tenderness, devotion, passion, desire, friendship, love!"
+  },
+  "85": {
+    "text": "Love, love, love, loooove!"
+  },
+  "86": {
+    "text": "No one was talking to you!"
+  },
+  "87": {
+    "text": "Wh-What?! What is—"
+  },
+  "88": {
+    "text": "You're damn right he was talking to me, you idiot...!"
+  },
+  "89": {
+    "text": "Subaru!"
+  },
+  "90": {
+    "text": "Subaru, dear!"
+  },
+  "91": {
+    "text": "Useless! I already control this body! It is my Finger now... Shut up. I am..."
+  },
+  "92": {
+    "text": "He pushed back, again and again, against the blackness that threatened to fill his mind."
+  },
+  "93": {
+    "text": "I... am... Natsuki Subaruuu!"
+  },
+  "94": {
+    "text": "He put up a brave front to pull himself together and keep fighting."
+  },
+  "95": {
+    "text": "Otherwise the urge to destroy himself would swallow him whole."
+  },
+  "96": {
+    "text": "Or he might reach out with the arms growing from his shadow and destroy everything around him."
+  },
+  "97": {
+    "text": "Was this the darkness Petelgeuse lived with constantly?"
+  },
+  "98": {
+    "text": "If it was, Subaru could finally begin to understand why the fanatic had behaved as he did."
+  },
+  "99": {
+    "text": "With madness like this eating at him, hurting himself might be the only way to stay sane."
+  },
+  "100": {
+    "text": "Living with that much madness all the time could unbalance anyone."
+  },
+  "101": {
+    "text": "Was this the world Petelgeuse saw?"
+  },
+  "102": {
+    "text": "I did not ask for your understanding."
+  },
+  "103": {
+    "text": "Then he understood something else. This was a darkness he could never let loose."
+  },
+  "104": {
+    "text": "Do it, Julius. If you don't stop me now, you won't be able to win. Before that happens..."
+  },
+  "106": {
+    "text": "No, Subaru! What are you saying? What about the things you wanted to tell me later?!"
+  },
+  "107": {
+    "text": "Sorry... Looks like I won't get a chance..."
+  },
+  "108": {
+    "text": "...Ferris, please."
+  },
+  "109": {
+    "text": "It's okay to hate me, Subaru. ...I'm going to hate myself, too."
+  },
+  "110": {
+    "text": "Tears pooling in his eyes, Ferris gently reached for Subaru's cheek."
+  },
+  "111": {
+    "text": "Gaaaaaah!"
+  },
+  "112": {
+    "text": "Hot, hot, hot! His blood felt as if it were boiling. Unbearable heat burned through his whole body."
+  },
+  "113": {
+    "text": "Ferris had said his hands were the gentlest in the world, but could do awful things. This was one of them."
+  },
+  "114": {
+    "text": "Aaaaaah?!"
+  },
+  "115": {
+    "text": "One body, two minds. They wouldn't let him escape. They would send both souls to their deaths in this body."
+  },
+  "116": {
+    "text": "Ferris!"
+  },
+  "119": {
+    "text": "Nobody else could do it. This was what Subaru wanted."
+  },
+  "120": {
+    "text": "Even so—"
+  },
+  "121": {
+    "text": "Do you think I wanted to do it?!"
+  },
+  "122": {
+    "text": "This power was for Lady Crusch. I made a promise to His Highness. And now I've used it for this..."
+  },
+  "123": {
+    "text": "Grief and furious regret reached Subaru from far away."
+  },
+  "124": {
+    "text": "He couldn't even turn his head. He apologized to Ferris silently for making him do something he hated."
+  },
+  "125": {
+    "text": "He wished he could have said the words out loud. Just “I'm sorry.”"
+  },
+  "127": {
+    "text": "Aaaaaaah! Impossible! Such a worthy vessel, and the trial so close to completion!"
+  },
+  "129": {
+    "text": "A Finger! A new vessel! If I had another, I could never be destroyed—"
+  },
+  "130": {
+    "text": "It's my own failing that left you and Ferris with a choice neither of you should have had to make."
+  },
+  "131": {
+    "text": "I'll answer for it one day."
+  },
+  "132": {
+    "text": "Shut up. Go to hell."
+  },
+  "133": {
+    "text": "This life was over. Even so, Natsuki Subaru wasn't finished."
+  },
+  "134": {
+    "text": "No matter where he woke up or how much he'd have to face, he would keep fighting. He'd sworn it."
+  },
+  "135": {
+    "text": "Everything sank into darkness. The thread broke, the world dropped away, and then..."
+  },
+  "136": {
+    "text": "...I love you."
+  },
+  "137": {
+    "text": "It came with a gentle breath, so frail and sweet it was almost cruel."
+  },
+  "138": {
+    "text": "And the world began again."
+  },
+  "144": {
+    "text": "You're going to let Emilia fight him?!"
+  },
+  "145": {
+    "text": "Calm down. Ram and I decided to bring Lady Emilia here."
+  },
+  "52602": {
+    "text": "—"
+  },
+  "61095": {
+    "text": "—!"
+  },
+  "42574": {
+    "text": "—?"
+  },
+  "32053": {
+    "text": "—?"
+  },
+  "15617": {
+    "text": "—!"
+  },
+  "77682": {
+    "text": "—"
+  },
+  "62849": {
+    "text": "—"
+  },
+  "74128": {
+    "text": "—"
+  },
+  "31739": {
+    "text": "—"
+  }
+}

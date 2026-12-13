@@ -1,0 +1,752 @@
+{
+  "1": {
+    "text": "—The Royal Selection finally begins. As the candidates gather, Subaru watches..."
+  },
+  "2": {
+    "text": "—Throne Room — Day"
+  },
+  "3": {
+    "text": "Felt...? She's the fifth candidate?"
+  },
+  "4": {
+    "text": "Lady Felt, thank you for coming all this way."
+  },
+  "5": {
+    "text": "Reinhard..."
+  },
+  "6": {
+    "text": "You drag me here without telling me a damn thing! What's the big idea?!"
+  },
+  "7": {
+    "text": "What are you doing so suddenly? You startled me."
+  },
+  "8": {
+    "text": "What am *I* doing?! Seriously?!"
+  },
+  "9": {
+    "text": "This room! The dress! These people! You!"
+  },
+  "10": {
+    "text": "What's the deal with all of it?! I'm about out of patience here!"
+  },
+  "11": {
+    "text": "Is the dress not to your liking? It suits you very well."
+  },
+  "12": {
+    "text": "I'm not talking about the dress, and I'm not embarrassed!!"
+  },
+  "13": {
+    "text": "That girl... Isn't she the one from before?"
+  },
+  "14": {
+    "text": "I thought you were a whole new person. Guess you just changed clothes."
+  },
+  "15": {
+    "text": "People don't change that much deep down, do they? Glad it's not just me!"
+  },
+  "16": {
+    "text": "—Oh, the guy from before! What are you doing here?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Say hello first",
+        "quote": "Hey, long time no see."
+      },
+      {
+        "i": 1,
+        "subject": "What about you?",
+        "quote": "What are you doing here?"
+      }
+    ]
+  },
+  "17": {
+    "text": "How ya doin'— Oof?!"
+  },
+  "18": {
+    "text": "H-Hey, why'd you kick me out of nowhere?"
+  },
+  "19": {
+    "text": "Looks like that cut on your belly healed up fine."
+  },
+  "20": {
+    "text": "If you're worried about me, be gentle! Was that your idea of saying hello?!"
+  },
+  "21": {
+    "text": "Lady Felt, you are welcome to catch up with your acquaintance. Please come this way first."
+  },
+  "22": {
+    "text": "Tch. So what exactly do you want me to do?"
+  },
+  "23": {
+    "text": "Conduct yourself like a lady, I would say. But first..."
+  },
+  "24": {
+    "text": "Please hold this."
+  },
+  "25": {
+    "text": "Oh...!!"
+  },
+  "26": {
+    "text": "As you can see, the dragon jewel recognizes Lady Felt as a Dragon Priestess."
+  },
+  "27": {
+    "text": "With her participation confirmed, the Royal Selection may now begin in earnest."
+  },
+  "28": {
+    "text": "Hmm... And yet..."
+  },
+  "29": {
+    "text": "The Dragon Tablet may approve of her, but could there be a small problem with the choice?"
+  },
+  "30": {
+    "text": "...Are you suggesting the Royal Guard has chosen poorly?"
+  },
+  "31": {
+    "text": "Hey, this is starting to get a little tense, don't you think?"
+  },
+  "32": {
+    "text": "Doesn't bother me."
+  },
+  "33": {
+    "text": "Can't say Ferris is bothered, meow."
+  },
+  "34": {
+    "text": "You're okay with this?"
+  },
+  "35": {
+    "text": "Ferris has already given his loyalty to one person, you see."
+  },
+  "36": {
+    "text": "I feel the same as he does."
+  },
+  "37": {
+    "text": "I've already pledged my sword to Lady Anastasia. I have no reason to concern myself with this."
+  },
+  "38": {
+    "text": "(Even this guy...)"
+  },
+  "39": {
+    "text": "(Well, I've got Emilia...! Nobody cares about her more than I do!)"
+  },
+  "40": {
+    "text": "That girl hasn't the slightest idea what it means to become ruler."
+  },
+  "41": {
+    "text": "An elegant dress won't make up for her lack of breeding. She seems sorely undereducated, too."
+  },
+  "42": {
+    "text": "Quiet, please."
+  },
+  "43": {
+    "text": "Knight Reinhard, may I first ask how you came to find her?"
+  },
+  "44": {
+    "text": "Yes, my lord. I took Lady Felt into my care about a month ago, in the slums."
+  },
+  "45": {
+    "text": "A street urchin from the slums?!"
+  },
+  "46": {
+    "text": "Sorry for being a street urchin! You lot dragged me here!"
+  },
+  "47": {
+    "text": "—On and on you go. I cannot imagine a conversation more tedious."
+  },
+  "48": {
+    "text": "Then again, one so tedious could hardly aspire to more than life in the gutter."
+  },
+  "49": {
+    "text": "What's that...?"
+  },
+  "50": {
+    "text": "You looking for a fight? Because I'll give you one."
+  },
+  "51": {
+    "text": "Lower your head."
+  },
+  "52": {
+    "text": "Have you any idea who I am?"
+  },
+  "53": {
+    "text": "Oh, hell— Princess, don't!"
+  },
+  "54": {
+    "text": "Priscilla's eyes narrow. Something in the air changes, suddenly and unmistakably."
+  },
+  "55": {
+    "text": "Was she about to cast a spell? Subaru, watching from the side, couldn't tell."
+  },
+  "56": {
+    "text": "—Forgive me, Lady Priscilla."
+  },
+  "57": {
+    "text": "Sensing the tension, Reinhard steps between them in an instant."
+  },
+  "58": {
+    "text": "Emilia, too, steps out to shield Felt."
+  },
+  "59": {
+    "text": "What are you thinking, making a scene here of all places?!"
+  },
+  "60": {
+    "text": "Hmph. I meant only to teach an ill-mannered bitch her place."
+  },
+  "61": {
+    "text": "Can't you just say you're sorry?"
+  },
+  "62": {
+    "text": "Then perhaps you would care to say, \"I'm sorry I was born.\""
+  },
+  "63": {
+    "text": "Would you, silver-haired half-elf?"
+  },
+  "64": {
+    "text": "I-I have nothing to do with the Witch..."
+  },
+  "65": {
+    "text": "—! How dare she say that...?!"
+  },
+  "66": {
+    "text": "Whoa. I like your spirit, bro, but you'd better not get involved.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Back down",
+        "quote": "Grr... But come on..."
+      },
+      {
+        "i": 1,
+        "subject": "Snap back",
+        "quote": "How am I supposed to take that and keep my mouth shut?!"
+      }
+    ]
+  },
+  "67": {
+    "text": "(Al's right, damn it. If I make a scene now, it'll only make more trouble for Emilia. But...)"
+  },
+  "68": {
+    "text": "And could you leave it there, Princess? We've got enough enemies already, seriously."
+  },
+  "69": {
+    "text": "What a pitiful thing for my jester to say. Can you not promise to best even the Sword Saint for my sake?"
+  },
+  "70": {
+    "text": "I wouldn't last ten seconds."
+  },
+  "71": {
+    "text": "Has everyone had their say?"
+  },
+  "72": {
+    "text": "Now then, the royal candidates, this way, please."
+  },
+  "73": {
+    "text": "—The five candidates take turns stating their aims before the sages, knights, and officials..."
+  },
+  "74": {
+    "text": "—Throne Room — Day"
+  },
+  "75": {
+    "text": "Each candidate has her own concerns and her own position."
+  },
+  "76": {
+    "text": "First, we ask you to make them known to everyone assembled here."
+  },
+  "77": {
+    "text": "Lady Crusch Karsten, if you please. —Knight Felix Argyle!"
+  },
+  "78": {
+    "text": "Very well."
+  },
+  "79": {
+    "text": "Yeees!"
+  },
+  "80": {
+    "text": "Captain, I keep asking you to call me Ferris. You're hurting Ferris's feelings, you know."
+  },
+  "81": {
+    "text": "I intend to show no favoritism to any of my knights."
+  },
+  "82": {
+    "text": "Crusch Karsten, head of the Ducal House Karsten and candidate for the throne."
+  },
+  "83": {
+    "text": "Ferris of House Argyle, Lady Crusch's number one knight!"
+  },
+  "84": {
+    "text": "Knight Felix Argyle."
+  },
+  "85": {
+    "text": "Ferris aside... Crusch seems really calm for someone in the running for the throne."
+  },
+  "86": {
+    "text": "House Karsten has long served Lugunica. It's a noble house with centuries of loyalty to the kingdom."
+  },
+  "87": {
+    "text": "Lady Crusch has the talent to lead it at her age. There's no stronger favorite in the Royal Selection."
+  },
+  "88": {
+    "text": "...Yeah, I can see why everyone thinks she's going to win."
+  },
+  "89": {
+    "text": "I believe I know what each of you expects of me should I take the throne."
+  },
+  "90": {
+    "text": "House Karsten has long been close to the royal family and held influence in the affairs of state."
+  },
+  "91": {
+    "text": "Under my rule, you expect the transition in government to go smoothly. Is that right?"
+  },
+  "92": {
+    "text": "To those of you who expect that, I'm afraid I can promise you no such thing."
+  },
+  "93": {
+    "text": "A murmur runs through the chamber at Crusch's words."
+  },
+  "94": {
+    "text": "The Dragon Kingdom of Lugunica. Our nation has flourished under the covenant made with the Dragon."
+  },
+  "95": {
+    "text": "And well that it has. The noble Dragon delivers us from every hardship and assures us glory."
+  },
+  "96": {
+    "text": "So I ask you: Have you no shame?"
+  },
+  "97": {
+    "text": "The hall grows tenser still. Anger stirs throughout the room."
+  },
+  "98": {
+    "text": "Yet no one is angrier than Crusch herself, standing before the throne."
+  },
+  "99": {
+    "text": "—You go too far, Lady Crusch!"
+  },
+  "100": {
+    "text": "We cannot allow you to belittle the covenant! Do you mean to deny the history of the kingdom?!"
+  },
+  "101": {
+    "text": "I welcomed our past prosperity. My house has served the kingdom and shared in it. But..."
+  },
+  "102": {
+    "text": "Our future is another matter."
+  },
+  "103": {
+    "text": "We've grown weak relying on the covenant! Can we deal with anything the Dragon Tablet fails to foretell?"
+  },
+  "104": {
+    "text": "That weakness is behind our recent troubles, including the failed expedition fourteen years ago."
+  },
+  "105": {
+    "text": "Complacency begets stagnation, stagnation leads to decadence, and decadence brings ruin. That is my view."
+  },
+  "106": {
+    "text": "If we would perish without the Dragon, then we must become the Dragon ourselves."
+  },
+  "107": {
+    "text": "Once I'm on the throne, I will ask the Dragon to release us from the covenant."
+  },
+  "108": {
+    "text": "The Dragon Kingdom of Lugunica belongs to us, not the Dragon!"
+  },
+  "109": {
+    "text": "The murmuring continues. Yet her words have undeniable weight, and no one raises a voice in objection."
+  },
+  "110": {
+    "text": "She has the bearing to challenge the kingdom's history outright, the bearing of a ruler."
+  },
+  "111": {
+    "text": "There will be hardship. Even so, I intend to live in a way I can take pride in."
+  },
+  "112": {
+    "text": "Hmm. It seems our very first statement has stirred up quite a controversy."
+  },
+  "113": {
+    "text": "Knight Felix Argyle, have you anything to add?"
+  },
+  "114": {
+    "text": "With respect, I have nothing to add."
+  },
+  "115": {
+    "text": "History will prove Lady Crusch right, as will those of us who follow her."
+  },
+  "116": {
+    "text": "Lady Crusch is always so wonderful. Ferris is smitten all over again."
+  },
+  "117": {
+    "text": "Then let us proceed in order, starting with the candidate beside Lady Crusch."
+  },
+  "118": {
+    "text": "Lady Priscilla Barielle, and her attendant, Al."
+  },
+  "119": {
+    "text": "Hmph, at last. It's hyper-me time."
+  },
+  "120": {
+    "text": "Did she just say \"hyper-me time\"?"
+  },
+  "121": {
+    "text": "Nice, Princess. You're getting the hang of it. Love the energy."
+  },
+  "122": {
+    "text": "\"That damned Bloodstained Bride,\" someone mutters. Priscilla herself doesn't seem to care."
+  },
+  "123": {
+    "text": "I've wondered for some time, Lady Priscilla. You're related to Lord Leip Barielle?"
+  },
+  "124": {
+    "text": "If you mean that lecherous old goat, he dropped dead the other day."
+  },
+  "125": {
+    "text": "Lord Leip, dead? I see. What, then, was the nature of your relationship with Lord Leip?"
+  },
+  "126": {
+    "text": "I suppose you could call him my late husband."
+  },
+  "127": {
+    "text": "He never so much as touched my fingertips. It was a marriage in name alone."
+  },
+  "128": {
+    "text": "Princess, don't you think that's a little harsh on the poor guy?"
+  },
+  "129": {
+    "text": "A meaningless death at the end of a worthless life. If the old fool ever served a purpose..."
+  },
+  "130": {
+    "text": "...it was leaving everything he'd hoarded to me. House Barielle is mine now."
+  },
+  "131": {
+    "text": "Hmm. I understand. Then one other matter, concerning Lady Priscilla's knight."
+  },
+  "132": {
+    "text": "Yaaawn... Wait, me?"
+  },
+  "133": {
+    "text": "That is distinctive attire, and not a face we'd see in the Royal Guard. A helmet, then, if you'll pardon me."
+  },
+  "134": {
+    "text": "Oh, you can tell? They made this helmet down south in Vollachia. Wasn't easy to take it with me."
+  },
+  "135": {
+    "text": "It's tough, it's lasted me years, and it looks pretty cool. That's why I wear it."
+  },
+  "136": {
+    "text": "From the Vollachian Empire... So you are not with the Royal Guard."
+  },
+  "137": {
+    "text": "I cut ties with Vollachia. I'm just a wanderer now. Call me Al."
+  },
+  "138": {
+    "text": "I know there've been a few complaints about me keeping my face covered. Bear with me, would you?"
+  },
+  "139": {
+    "text": "Take a look. It's not a pretty face."
+  },
+  "140": {
+    "text": "Ugh—!"
+  },
+  "141": {
+    "text": "Someone gasps at the sight of Al's jaw through the opening of his helmet."
+  },
+  "142": {
+    "text": "Even that glimpse shows years of scars, from burns, cuts, and worse, one over another."
+  },
+  "143": {
+    "text": "You're from Vollachia and bear those scars. Were you a gladiator?"
+  },
+  "144": {
+    "text": "Good eye, Captain. You know an awful lot about that tight-lipped empire's dirty little secrets."
+  },
+  "145": {
+    "text": "You got it. Over ten years in the arena. Made a mistake back when I was young, and there went an arm."
+  },
+  "146": {
+    "text": "I see..."
+  },
+  "147": {
+    "text": "Are you quite satisfied? —Then I shall begin."
+  },
+  "148": {
+    "text": "Heaven has set me on the path to the throne so I may shine."
+  },
+  "149": {
+    "text": "This world does nothing that is not to my advantage. By that alone, I am worthy to rule."
+  },
+  "150": {
+    "text": "All you need do is kneel before me and follow."
+  },
+  "151": {
+    "text": "Suppose we follow you. What do we gain in return?"
+  },
+  "152": {
+    "text": "Simple. To follow me is to be on the winning side. Take as much as you desire. I give you leave."
+  },
+  "153": {
+    "text": "Those who refuse to follow me will receive no such favor. That is all."
+  },
+  "154": {
+    "text": "She has a way with words, but our princess is right."
+  },
+  "155": {
+    "text": "Stick with her and don't cross her, and you'll get your reward. Heaven itself has chosen Priscilla."
+  },
+  "156": {
+    "text": "You've seen the reports, right? The old man... I mean, Lord Leip's lands have turned around."
+  },
+  "157": {
+    "text": "We have indeed confirmed it. After Lord Leip Barielle's death, Lady Priscilla took up his duties..."
+  },
+  "158": {
+    "text": "...and the estate has prospered as never before."
+  },
+  "159": {
+    "text": "Don't mistake her for someone who works hard for others. The princess just has a genius for guessing right."
+  },
+  "160": {
+    "text": "And somehow she gets it right every single time."
+  },
+  "161": {
+    "text": "Join up with her when you like. That's your call."
+  },
+  "162": {
+    "text": "Personally, I say you might as well back the winning horse while the odds are still good."
+  },
+  "163": {
+    "text": "Haha... A pretty boy in a dress, a dashing lady in men's clothes, a rich widow, and another guy from my world."
+  },
+  "164": {
+    "text": "Talk about genre overload."
+  },
+  "165": {
+    "text": "Next, Lady Anastasia Hoshin of the Hoshin Company, and her attendant, Knight Julius Juukulius."
+  },
+  "166": {
+    "text": "All right, I'll speak for myself. Anastasia Hoshin. I'm from abroad, so forgive my manners, would you?"
+  },
+  "167": {
+    "text": "Your accent is quite distinctive. You come from Kararagi, do you not?"
+  },
+  "168": {
+    "text": "That's right. I grew up in the lower quarters of the Kararagi City-States."
+  },
+  "169": {
+    "text": "Hmm. The lower quarters."
+  },
+  "170": {
+    "text": "Under her leadership, the Hoshin Company has become one of the most powerful concerns in Kararagi."
+  },
+  "171": {
+    "text": "The Ryushika Trade Association long held that position in Kararagi. Lady Anastasia..."
+  },
+  "172": {
+    "text": "...bought the association, renamed it the Hoshin Company, and took the chair herself."
+  },
+  "173": {
+    "text": "Hmm. A young merchant born in the lower quarters who's made a name for herself through trade."
+  },
+  "174": {
+    "text": "...It sounds rather like a story about the hero who founded Kararagi."
+  },
+  "175": {
+    "text": "Right, that's exactly it."
+  },
+  "176": {
+    "text": "I always looked up to Hoshin of the Wastes. When I became a merchant, I took his name for my own."
+  },
+  "177": {
+    "text": "Hoshin, the most renowned figure on the continent, even after all these years. Yet you take his name openly."
+  },
+  "178": {
+    "text": "I see. You have an admirable spirit."
+  },
+  "179": {
+    "text": "That's the beauty of Kararagi. Even a girl like me gets a chance."
+  },
+  "180": {
+    "text": "Funny thing is, it turns out I've got a knack for smelling money."
+  },
+  "181": {
+    "text": "Lady Anastasia has a natural gift for trade. It would be no exaggeration to say she rivals Hoshin himself."
+  },
+  "182": {
+    "text": "Well, well. For the Finest of Knights himself to say so, she must be quite extraordinary."
+  },
+  "183": {
+    "text": "Unless I heard that wrong, did he just call him the Finest of Knights?"
+  },
+  "184": {
+    "text": "He did. In Lugunica's Royal Guard, Julius ranks highest after Knight Captain Marcos."
+  },
+  "185": {
+    "text": "We do have a vice-captain, but it's an honorary position. You can think of it as vacant."
+  },
+  "186": {
+    "text": "Skill with sword and mana, family name, a record of service. He's earned the title of Finest of Knights."
+  },
+  "187": {
+    "text": "So, Lady Anastasia, what brings a native of Kararagi to seek our throne?"
+  },
+  "188": {
+    "text": "Ah, where I come from does bother you, then."
+  },
+  "189": {
+    "text": "See, the truth is..."
+  },
+  "190": {
+    "text": "I'm just a little greedier than most folks."
+  },
+  "191": {
+    "text": "...What do you mean by that?"
+  },
+  "192": {
+    "text": "Maybe it's because of where I started. I used to run errands for a little trading company."
+  },
+  "193": {
+    "text": "I offered them an idea, and it paid off big. After a while they brought me in on the bigger deals."
+  },
+  "194": {
+    "text": "Life got so comfortable I could nearly forget the lower quarters. And yet..."
+  },
+  "195": {
+    "text": "Life was easier, but I wasn't any freer. I was more tied down than ever."
+  },
+  "196": {
+    "text": "...Hmm. Why do you suppose that is?"
+  },
+  "197": {
+    "text": "That's what makes greed scary. The more I could see and get my hands on, the more I wanted to have."
+  },
+  "198": {
+    "text": "I want this. I want that. None of it is enough. Whatever I get, I always want more."
+  },
+  "199": {
+    "text": "—And before I knew it, there I was."
+  },
+  "200": {
+    "text": "I'm greedy. I want it all, and I've never had enough. I don't know what it feels like to be content."
+  },
+  "201": {
+    "text": "And that's why... I want a kingdom of my own."
+  },
+  "202": {
+    "text": "You weigh a kingdom on the scales of greed. But what if it turns out to be worth nothing to you?"
+  },
+  "203": {
+    "text": "Like I said, I'm greedy. Once I've got something, it's mine, whatever happens to it."
+  },
+  "204": {
+    "text": "And every last thing that's mine is part of what I care about. I won't throw any of it away."
+  },
+  "205": {
+    "text": "—So you'll be in good hands if you decide to be mine."
+  },
+  "206": {
+    "text": "Hmm..."
+  },
+  "207": {
+    "text": "Knight Julius, have you anything to add?"
+  },
+  "208": {
+    "text": "Yes. Lady Anastasia calls it plain greed. I see ambition and a great capacity for care."
+  },
+  "209": {
+    "text": "Yet as a merchant, she can set her feelings aside when she must. A ruler needs that judgment."
+  },
+  "210": {
+    "text": "Our neighbors still skirmish with us, especially Vollachia, and last year's famine still takes its toll."
+  },
+  "211": {
+    "text": "The kingdom needs her gift for trade now more than ever."
+  },
+  "212": {
+    "text": "On my loyalty to the royal family and to Lugunica, I say Lady Anastasia deserves the throne."
+  },
+  "213": {
+    "text": "—Thank you for your attention."
+  },
+  "214": {
+    "text": "And so the third candidate concludes her statement."
+  },
+  "215": {
+    "text": "You were splendid, Lady Anastasia. Like a flower, you truly bloom on occasions such as these."
+  },
+  "216": {
+    "text": "Yes, yes. Thank you kindly."
+  },
+  "217": {
+    "text": "—And then comes the fourth candidate."
+  },
+  "218": {
+    "text": "Lady Felt and her attendant, Knight Reinhard van Astrea."
+  },
+  "219": {
+    "text": "Felt hears her name but makes no move toward the dais. Instead..."
+  },
+  "220": {
+    "text": "Hang on. You've got the wrong idea."
+  },
+  "221": {
+    "text": "...she calls out from where she stands."
+  },
+  "222": {
+    "text": "How so, my lady?"
+  },
+  "223": {
+    "text": "I never said a damn thing about being ruler! You won't catch me in your Royal Selection!"
+  },
+  "224": {
+    "text": "Then you intend to withdraw your candidacy, Lady Felt?"
+  },
+  "225": {
+    "text": "Damn right I do!"
+  },
+  "226": {
+    "text": "The captain's stern face twitches slightly. Whether in confusion or irritation, no one can tell."
+  },
+  "227": {
+    "text": "—Marcos."
+  },
+  "228": {
+    "text": "—Yes, sir. Well, then..."
+  },
+  "229": {
+    "text": "At Miklotov's prompting, he proceeds to the fifth and final candidate..."
+  },
+  "230": {
+    "text": "Lady Emilia, and her sponsor, Margrave Roswaal L Mathers."
+  },
+  "231": {
+    "text": "Yes."
+  },
+  "232": {
+    "text": "All eyes are on her, though for reasons quite unlike those of the first three."
+  },
+  "233": {
+    "text": "Emilia hasn't done anything wrong! You can't decide what you look like when you're born!"
+  },
+  "234": {
+    "text": "No argument there. There's a time and place for saying that, though."
+  },
+  "235": {
+    "text": "I'd like to know that myself."
+  },
+  "236": {
+    "text": "Reinhard said you're the fifth candidate. Is that really true?"
+  },
+  "237": {
+    "text": "I just said I don't know! None of this makes any sense to me."
+  },
+  "78140": {
+    "text": "——"
+  },
+  "81659": {
+    "text": "——"
+  },
+  "67317": {
+    "text": "——"
+  },
+  "74125": {
+    "text": "Now, then—"
+  },
+  "43173": {
+    "text": "——"
+  }
+}

@@ -1,0 +1,974 @@
+{
+  "1": {
+    "text": "The fight against the Witch's Cult begins. Subaru's rival Julius leads their reinforcements."
+  },
+  "2": {
+    "text": "—Lifaus Plains, Morning"
+  },
+  "3": {
+    "text": "Must be nice turning up this late, Julius."
+  },
+  "4": {
+    "text": "You wound my pride. Though I am not the man you call Julius. Let's see..."
+  },
+  "5": {
+    "text": "You may call me Juli."
+  },
+  "6": {
+    "text": "A knight wouldn't dream of lowering himself to the work of a mercenary, even in a hypothetical."
+  },
+  "7": {
+    "text": "Julius Juukulius the knight isn't here. Just a wanderer named Juli."
+  },
+  "8": {
+    "text": "Meow I see. The chivalry of a proper noble house is as tiresome as ever, huh?"
+  },
+  "9": {
+    "text": "What a load of crap. Wanderer, my ass."
+  },
+  "10": {
+    "text": "You look better than I expected. How are you feeling?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Hold Back",
+        "quote": "――！"
+      },
+      {
+        "i": 1,
+        "subject": "Talk Back",
+        "quote": "Never felt better, thanks to you...!"
+      }
+    ]
+  },
+  "11": {
+    "text": "Somebody left me battered in body and soul, but I've made a miraculous recovery. Thanks!"
+  },
+  "12": {
+    "text": "What is this, some tsundere move where you beat me up so I'll come back stronger?"
+  },
+  "13": {
+    "text": "Weren't you the one in trouble at your age? How embarrassing! Want help writing your apology?"
+  },
+  "14": {
+    "text": "I meant the honorable wounds you received fighting the mabeast..."
+  },
+  "15": {
+    "text": "Though I am glad to see those earlier injuries have healed as well."
+  },
+  "16": {
+    "text": "Ha ha ha ha ha."
+  },
+  "17": {
+    "text": "Heh heh heh heh."
+  },
+  "18": {
+    "text": "Renewing old ties has its place, but might there be more pressing matters at hand?"
+  },
+  "19": {
+    "text": "You look well, Wilhelm. Almost like a different man than the one I last met."
+  },
+  "20": {
+    "text": "I think Reinhard may find some comfort in that."
+  },
+  "21": {
+    "text": "I... suppose so."
+  },
+  "22": {
+    "text": "How much passed through the old man's mind in that brief pause? Subaru had no idea what it meant."
+  },
+  "23": {
+    "text": "I could never look him in the eye."
+  },
+  "24": {
+    "text": "I knew he wasn't at fault. I knew he hadn't meant any harm. I still couldn't forgive him."
+  },
+  "25": {
+    "text": "...One day, I'll answer for that."
+  },
+  "26": {
+    "text": "The fact that you see it that way now would bring him peace, I am sure."
+  },
+  "27": {
+    "text": "Julius turned his gaze, still as a quiet lake, toward Subaru."
+  },
+  "28": {
+    "text": "I owe you my thanks."
+  },
+  "29": {
+    "text": "...Huh?"
+  },
+  "30": {
+    "text": "Slaying the White Whale was a duty the knights of the kingdom should have fulfilled."
+  },
+  "31": {
+    "text": "Thank you for ending a calamity that nations have failed to address for years."
+  },
+  "32": {
+    "text": "Subaru put on a brave face around Julius, but his fear and misgivings hadn't gone anywhere."
+  },
+  "33": {
+    "text": "Even if he got past that, all he had left was the petty urge to fight and throw a tantrum."
+  },
+  "34": {
+    "text": "He was genuinely grateful for reinforcements. The fact it was Julius made him dig in his heels."
+  },
+  "35": {
+    "text": "You really went and did it, didn't you?"
+  },
+  "36": {
+    "text": "Huh?"
+  },
+  "37": {
+    "text": "...Never mind. I'd like to make sure you understand something."
+  },
+  "38": {
+    "text": "Lady Anastasia lent the Iron Fang to Lady Crusch. To you, in practice. Only for the White Whale hunt."
+  },
+  "39": {
+    "text": "With the White Whale gone, we no longer have cause to assist you."
+  },
+  "40": {
+    "text": "And yet you mean to take them somewhere. Where, precisely?"
+  },
+  "41": {
+    "text": "You want me to choose right here whether the Iron Fang goes home or keeps helping?"
+  },
+  "42": {
+    "text": "I've been instructed to ask a high price. Unless you have no need of our help?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Think It Through",
+        "quote": "――――"
+      },
+      {
+        "i": 1,
+        "subject": "Outplayed",
+        "quote": "Dirty trick. Trust someone from Kararagi to play dirty...!"
+      }
+    ]
+  },
+  "43": {
+    "text": "It was a nasty bargaining position. Subaru had no choice but to say yes."
+  },
+  "44": {
+    "text": "But he couldn't simply agree to whatever Julius meant by a high price."
+  },
+  "45": {
+    "text": "He and Crusch had squared their debts. This would leave him wholly indebted to Anastasia."
+  },
+  "46": {
+    "text": "(There has to be a way to bring the Iron Fang into this without changing their contract...)"
+  },
+  "47": {
+    "text": "What if the White Whale hunt isn't over yet?"
+  },
+  "48": {
+    "text": "...An interesting claim."
+  },
+  "49": {
+    "text": "They numbered around fifty. Knights of renown, fighters, veterans. They gathered in a circle."
+  },
+  "50": {
+    "text": "In the middle of it, Natsuki Subaru began to speak."
+  },
+  "51": {
+    "text": "The White Whale may have been working for the Witch's Cult. I heard one of them say as much."
+  },
+  "52": {
+    "text": "After what they pulled, we've got to make them answer for it. Then we can call the hunt over."
+  },
+  "53": {
+    "text": "The Witch's Cult is next?!"
+  },
+  "54": {
+    "text": "Can we trust that the White Whale and the Witch's Cult are connected? We're here to help with the whale—"
+  },
+  "55": {
+    "text": "Yip!"
+  },
+  "56": {
+    "text": "What was that for?!"
+  },
+  "57": {
+    "text": "If you don't trust this guy, Tivey, just trust your big sister and come with us!"
+  },
+  "58": {
+    "text": "I'd really rather you trusted me, too."
+  },
+  "59": {
+    "text": "I'd rather forget it, but I've crossed paths with the Witch's Cult. I heard it straight from them."
+  },
+  "60": {
+    "text": "That would have been at the end of the last loop, in the third version of events."
+  },
+  "61": {
+    "text": "If Petelgeuse had called the White Whale to the highway to cut off the Roswaal Domain..."
+  },
+  "62": {
+    "text": "You looked into that too, didn't you, old Wil?"
+  },
+  "63": {
+    "text": "I could prove nothing, but the White Whale was often seen where the Witch's Cult was active."
+  },
+  "64": {
+    "text": "That makes it twice as likely. The Witch made the mabeasts to begin with, right?"
+  },
+  "65": {
+    "text": "So they say. Only the Black Serpent and the Great Rabbit compare to the White Whale."
+  },
+  "66": {
+    "text": "I feel like I should be asking about a couple things you just said, but anyway..."
+  },
+  "67": {
+    "text": "We're headed to the Roswaal Domain. The Witch's Cult is hiding in the woods there."
+  },
+  "68": {
+    "text": "They're after Emilia, and they'll burn the manor and the whole village down to get to her."
+  },
+  "69": {
+    "text": "So we've got to find a way to drive those bastards out."
+  },
+  "70": {
+    "text": "Drive them out? You're such a softie, Subaru, dear."
+  },
+  "71": {
+    "text": "Why don't we cut them all down?"
+  },
+  "72": {
+    "text": "Subaru's mouth fell open. He was surprised by how soft he'd sounded, not how fierce Ferris was."
+  },
+  "74": {
+    "text": "Perhaps his priorities had changed."
+  },
+  "75": {
+    "text": "Right now, all I want is to protect the people at the manor and in the village."
+  },
+  "76": {
+    "text": "Drive the Cult out, blow them away, crush them, kill them, tear them apart, grind them up, burn them—"
+  },
+  "77": {
+    "text": "I-I understand. You've made your fury with them quite clear."
+  },
+  "78": {
+    "text": "Oh, crap. No, that's not it. I'm not going into this itching for revenge or anything."
+  },
+  "79": {
+    "text": "And if you think that's why I got close to Emilia-tan, you've got it all wrong!"
+  },
+  "80": {
+    "text": "Nobody said anything like that, nya!"
+  },
+  "81": {
+    "text": "Last time they'd doubted his motives. This time, no one even seemed to question them."
+  },
+  "82": {
+    "text": "Subaru tilted his head, wondering what had changed."
+  },
+  "83": {
+    "text": "The Witch's Cult has always been full of lunatics. That's probably all there is to it."
+  },
+  "84": {
+    "text": "What matters is who's leading the cultists after Lady Emilia."
+  },
+  "85": {
+    "text": "A Sin Archbishop, I'd say."
+  },
+  "86": {
+    "text": "Are the Witch's Cult's Sin Archbishops that well known?"
+  },
+  "87": {
+    "text": "People know they exist. There's tales of other witches before the Witch of Envy went on her rampage."
+  },
+  "88": {
+    "text": "Pride, Wrath, Sloth, Greed, Gluttony, and Lust. Six witches named for the deadly sins."
+  },
+  "89": {
+    "text": "Each was said to have been devoured by Satella, the one named for Envy."
+  },
+  "90": {
+    "text": "I hear the Sin Archbishops took the names of those sins in place of the lost witches."
+  },
+  "91": {
+    "text": "Envy belongs to their beloved Satella. That leaves six sins, and six Sin Archbishops."
+  },
+  "92": {
+    "text": "...There are five more like him out there?"
+  },
+  "93": {
+    "text": "We should concern ourselves with the cultists in front of us. Shall we return to the matter at hand?"
+  },
+  "94": {
+    "text": "...You're right. Let's get to it. We're already short on time."
+  },
+  "95": {
+    "text": "How we beat them is simple. Charge in before they know we're coming, and take them out!"
+  },
+  "96": {
+    "text": "Simple enough, aye. If it works, it'll be a hell of a blow to the Witch's Cult."
+  },
+  "97": {
+    "text": "But that's if it works. Anybody can talk big. Right now, you're counting your eggs before they hatch."
+  },
+  "98": {
+    "text": "I've got a plan, obviously. Same trick as we used to catch the White Whale."
+  },
+  "99": {
+    "text": "Nya...?"
+  },
+  "100": {
+    "text": "I used my scent to bait the whale, right? I can do the same thing with the Witch's Cult."
+  },
+  "101": {
+    "text": "Guess it's just something I was born with. Go figure. Ha ha..."
+  },
+  "102": {
+    "text": "Everyone looked uncertain how to respond to Subaru's big revelation."
+  },
+  "103": {
+    "text": "Subaru couldn't explain it himself. He only knew it worked, and that he could use it now."
+  },
+  "104": {
+    "text": "So..."
+  },
+  "105": {
+    "text": "I know this all sounds hard to believe. But..."
+  },
+  "106": {
+    "text": "Please trust me. I've done a lot of stupid things. I'm serious about every word of this."
+  },
+  "107": {
+    "text": "I've only got one head to bow. If that's enough, I'll bow it as many times as it takes."
+  },
+  "108": {
+    "text": "Please. I need your help."
+  },
+  "109": {
+    "text": "They answered his bow with silence. Wind swept across the plains."
+  },
+  "110": {
+    "text": "I understand your argument. But to take your word for it without any proof—"
+  },
+  "111": {
+    "text": "Yip?!"
+  },
+  "113": {
+    "text": "This guy helped us beat that great big fish! He worked super hard!"
+  },
+  "114": {
+    "text": "You weren't there to fight the fish, Tivey, so maybe it's hard for you to trust him."
+  },
+  "115": {
+    "text": "But he worked that hard for us! He wouldn't turn around and trick us. It'll be fine!"
+  },
+  "116": {
+    "text": "Aye, well said."
+  },
+  "117": {
+    "text": "There's plenty I'd like to ask. But it wouldn't be right to start doubting you now, pal."
+  },
+  "118": {
+    "text": "That ship sailed a long time ago."
+  },
+  "119": {
+    "text": "A man shouldn't bow his head lightly, Subaru."
+  },
+  "120": {
+    "text": "Nor should you make such a request without looking the other person in the eye."
+  },
+  "122": {
+    "text": "If you had looked, you would've seen why."
+  },
+  "123": {
+    "text": "Subaru looked at the people around him. Their feelings toward him hadn't changed in the least."
+  },
+  "124": {
+    "text": "Honestly, don't get so serious all by yourself. You're making this awkward."
+  },
+  "125": {
+    "text": "Nobody here thinks you're lying, Subaru, dear."
+  },
+  "126": {
+    "text": "Nobody spoke up to disagree. Subaru knew they all felt the same."
+  },
+  "127": {
+    "text": "God, I'm pathetic... Still can't read the room, can I?"
+  },
+  "128": {
+    "text": "Doesn't the room need to be aired before it can be read?"
+  },
+  "129": {
+    "text": "Shut up! I know! People who can't read the room always obsess about it the most!"
+  },
+  "130": {
+    "text": "He'd embarrassed himself again for no reason. What he got in return was worth it."
+  },
+  "131": {
+    "text": "That is the trust you earned by seeing this through, Subaru."
+  },
+  "132": {
+    "text": "After each Return by Death, Subaru carried memories of a world no one else knew. How could he share them?"
+  },
+  "133": {
+    "text": "Now at last, he felt he might know the answer."
+  },
+  "134": {
+    "text": "...Sorry. Wasted your time with something silly. Back to the plan."
+  },
+  "135": {
+    "text": "What I'm selling here is a scent that attracts mabeasts AND Witch Cultists. I'll lure them out with it."
+  },
+  "136": {
+    "text": "Then we capture the whole group at once. An excellent plan, if it works outside this discussion."
+  },
+  "137": {
+    "text": "Can you guarantee it? The plan hinges on your drawing out the Witch's Cult."
+  },
+  "138": {
+    "text": "I guarantee it. The Witch's Cult will come to me. Even the Sin Archbishop."
+  },
+  "139": {
+    "text": "Quite a confident claim."
+  },
+  "140": {
+    "text": "Of course it is. They are who they are, and I am what I am."
+  },
+  "141": {
+    "text": "What about the safety of the villagers?"
+  },
+  "142": {
+    "text": "I had Lady Anastasia and Russell talk to the merchants working near the highway."
+  },
+  "143": {
+    "text": "Margrave Mathers will pay whatever price they name for their cargo."
+  },
+  "144": {
+    "text": "In exchange, they help evacuate everyone at Roswaal Manor and in Arlam Village."
+  },
+  "145": {
+    "text": "Lady Crusch's messenger is already on the way to the manor with a letter."
+  },
+  "146": {
+    "text": "We've got to let Emilia and the others know about the alliance. Otherwise they'll be confused."
+  },
+  "147": {
+    "text": "Sounds like you're ready to go, then."
+  },
+  "148": {
+    "text": "I doubt we've ever faced the Witch's Cult with this much in our favor."
+  },
+  "149": {
+    "text": "Yeah. With Julius and his people here, we've got enough fighters."
+  },
+  "150": {
+    "text": "I would like to correct one thing."
+  },
+  "151": {
+    "text": "My name is Juli. I would appreciate it if you remembered that."
+  },
+  "152": {
+    "text": "That excuse only matters in public. You're just making it harder for everybody here!"
+  },
+  "153": {
+    "text": "Subaru yelled at Julius for the thin disguise. Still breathing hard, he looked around the circle."
+  },
+  "154": {
+    "text": "Then he cleared his throat and went on."
+  },
+  "156": {
+    "text": "The White Whale fight was awful. I thought we were going to die."
+  },
+  "157": {
+    "text": "Some people really did die. Others went missing and never came back."
+  },
+  "158": {
+    "text": "Let's do this with every single person here making it through."
+  },
+  "159": {
+    "text": "Let's all make it back alive."
+  },
+  "160": {
+    "text": "—Lifaus Highway, Morning"
+  },
+  "161": {
+    "text": "The group rode out from the plains toward the Roswaal Domain."
+  },
+  "162": {
+    "text": "Dozens of ground dragons and ligers thundered down the highway in the morning light."
+  },
+  "163": {
+    "text": "Say... For someone trying to sell me the Iron Fang at a premium, you sure gave in easily."
+  },
+  "165": {
+    "text": "Rest assured, the Iron Fang will continue to help. Lady Anastasia has already paid their fee."
+  },
+  "166": {
+    "text": "That's what I mean. Why are you being so reasonable...?"
+  },
+  "167": {
+    "text": "Wait, don't tell me you—"
+  },
+  "168": {
+    "text": "He almost asked it. Then he caught himself doing something he hated."
+  },
+  "169": {
+    "text": "Julius knew what was at stake. He was willing to go along with Subaru's clumsy argument to help."
+  },
+  "170": {
+    "text": "It was the last thing Subaru wanted to notice about him."
+  },
+  "171": {
+    "text": "But he knew it already. He'd known for a long time."
+  },
+  "172": {
+    "text": "I was wrong... Damn it, I was wrong."
+  },
+  "173": {
+    "text": "God damn it, I don't want to say this. Back then, I was the one who..."
+  },
+  "174": {
+    "text": "Julius surely understood what Subaru was trying to say."
+  },
+  "175": {
+    "text": "He could've spoken first and spared Subaru the struggle for words."
+  },
+  "176": {
+    "text": "He didn't. And Subaru hated him for not doing it."
+  },
+  "177": {
+    "text": "If only he could've gone on hating him, with nothing else getting in the way."
+  },
+  "178": {
+    "text": "...It was my fault. I'm sorry. I apolo—"
+  },
+  "179": {
+    "text": "I apologize."
+  },
+  "180": {
+    "text": "He hated even to remember that day. To get past it, he had to face what had happened."
+  },
+  "181": {
+    "text": "He had to face the man he'd been at odds with all this time."
+  },
+  "182": {
+    "text": "I, too, apologize for my discourtesy. I cannot take back everything I said and did that day."
+  },
+  "183": {
+    "text": "But for looking down on you, I am sorry from the bottom of my heart."
+  },
+  "184": {
+    "text": "His words were utterly sincere."
+  },
+  "185": {
+    "text": "And just like that, Subaru felt the bitterness he'd been carrying begin to melt."
+  },
+  "186": {
+    "text": "...I'm sorry. But—"
+  },
+  "187": {
+    "text": "Yes?"
+  },
+  "188": {
+    "text": "I can't stand you!"
+  },
+  "189": {
+    "text": "I'm sorry for what I did, and I'm grateful you came. I still can't stand you."
+  },
+  "190": {
+    "text": "I mean it. From the bottom of my heart. I absolutely hate you!"
+  },
+  "191": {
+    "text": "That's fine. I hardly see the two of us becoming friends either."
+  },
+  "192": {
+    "text": "Green trees came into view. The long plain ended at the forest around Roswaal Manor and Arlam Village."
+  },
+  "193": {
+    "text": "Ahead lay an all-out fight with the Witch's Cult and a reckoning with that hateful Sin Archbishop."
+  },
+  "194": {
+    "text": "Come on, fate. You and me again. Give me your best shot."
+  },
+  "195": {
+    "text": "Meanwhile, at Roswaal Manor..."
+  },
+  "196": {
+    "text": "Sigh..."
+  },
+  "197": {
+    "text": "You're tired, Lia. You should get some sleep."
+  },
+  "198": {
+    "text": "I don't think I can fall asleep. Aren't you tired, Puck?"
+  },
+  "199": {
+    "text": "I'm fine. I reset the wards all around the forest. You don't need to worry."
+  },
+  "200": {
+    "text": "I know. But..."
+  },
+  "201": {
+    "text": "Preparations complete, Subaru and his allies enter the forest of the Roswaal Domain. Waiting there is..."
+  },
+  "202": {
+    "text": "—Forest, Morning"
+  },
+  "203": {
+    "text": "Whoa, whoa..."
+  },
+  "204": {
+    "text": "Subaru trudged through mud and tree roots in the dark woods, all alone."
+  },
+  "205": {
+    "text": "He hopped over a sickly colored mushroom. Then, without warning..."
+  },
+  "206": {
+    "text": "The air changed. It felt wrong, clinging to him like sweat."
+  },
+  "207": {
+    "text": "The birds and insects fell quiet. Even the wind stopped. A light sweat broke out on Subaru's skin."
+  },
+  "208": {
+    "text": "...Like spotting a cockroach in the corner of a quiet room."
+  },
+  "209": {
+    "text": "They took the bait. Forget roach traps. Do I really smell that bad...?"
+  },
+  "210": {
+    "text": "...Thanks for coming out to meet me."
+  },
+  "211": {
+    "text": "Sorry to make you come all this way, but I'll take this up with your boss. Stay out of it."
+  },
+  "212": {
+    "text": "The figures in black bowed as if in deference and melted back into the shadows."
+  },
+  "213": {
+    "text": "It was just the reaction he'd expected. Strangely enough, they had no quarrel with him."
+  },
+  "214": {
+    "text": "They wouldn't touch him unless he threatened them first or Petelgeuse gave the order."
+  },
+  "215": {
+    "text": "If only I could tell them to pack up and go home, and they'd actually do it..."
+  },
+  "216": {
+    "text": "No such luck. Subaru kept walking until the trees fell away and the woods opened up."
+  },
+  "217": {
+    "text": "A sheer rock face rose ahead, the one with the cave where the Witch Cultists hid. At its mouth..."
+  },
+  "218": {
+    "text": "There stood that man."
+  },
+  "219": {
+    "text": "I've been expecting you, dear believer, favored of the Witch."
+  },
+  "220": {
+    "text": "I am Petelgeuse Romanee-Conti, Sin Archbishop of the Witch's Cult, charged with Sloth..."
+  },
+  "221": {
+    "text": "Indeed!"
+  },
+  "222": {
+    "text": "Welcome, beloved child of her favor! Wonderful! Ah, how wonderfuuul!"
+  },
+  "223": {
+    "text": "Facing his sworn enemy, Subaru realized how oddly calm he felt."
+  },
+  "224": {
+    "text": "Funny, isn't it...?"
+  },
+  "225": {
+    "text": "He'd hated this man. But now that he was looking at that devilish face, all he felt was relief."
+  },
+  "226": {
+    "text": "This was their third meeting."
+  },
+  "227": {
+    "text": "Terror the first time. Hatred the second. And now..."
+  },
+  "228": {
+    "text": "At last he could face the fanatic with simple, ordinary disgust."
+  },
+  "229": {
+    "text": "There was no way for people like Petelgeuse to live alongside ordinary people."
+  },
+  "230": {
+    "text": "Hey."
+  },
+  "231": {
+    "text": "I'm flattered by the warm welcome. I just don't feel all that favored, is all."
+  },
+  "232": {
+    "text": "It comes all at once! One day, you realize you are loved."
+  },
+  "233": {
+    "text": "Love! Love, love, love, love, loooove!"
+  },
+  "234": {
+    "text": "Then I can't afford Sloth. I have to be diligent if I'm going to honor that love."
+  },
+  "235": {
+    "text": "Pre... cisely! Indeed!"
+  },
+  "236": {
+    "text": "Petelgeuse grinned in delight as Subaru pretended to understand."
+  },
+  "237": {
+    "text": "Subaru wanted this over with right now. He swallowed his disgust and faced him anyway."
+  },
+  "238": {
+    "text": "He had to keep the man talking long enough to learn something useful."
+  },
+  "239": {
+    "text": "Any other forms to fill out? Papers to stamp? I don't have my seal. Will a thumbprint do?"
+  },
+  "240": {
+    "text": "Hmmm... Your will, your intent, your eagerness are most commendable. And yet..."
+  },
+  "241": {
+    "text": "Ah, the rich fragrance of the Witch's love..."
+  },
+  "242": {
+    "text": "Could you be Pride?! Of the six seats of the Sin Archbishops, only Pride's is still vacant!"
+  },
+  "243": {
+    "text": "You have been given a Gospel, have you not?"
+  },
+  "244": {
+    "text": "A Gospel?"
+  },
+  "245": {
+    "text": "My brain... trembles!"
+  },
+  "246": {
+    "text": "There is no mention of you in my Gospel!"
+  },
+  "247": {
+    "text": "So why have you come? Why appear here, and what blessing have you brought to me?!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Find the Gospel",
+        "quote": "Ah! That book is your Gospel!"
+      },
+      {
+        "i": 1,
+        "subject": "Ask About the Trial",
+        "quote": "Forget the Gospel for now. Tell me about Pride, the Sin Archbishops, and the trial."
+      }
+    ]
+  },
+  "248": {
+    "text": "The trial was probably what he'd planned to do during this attack."
+  },
+  "249": {
+    "text": "The trial, you say? Very well. I shall tell you!"
+  },
+  "250": {
+    "text": "All for love! We die for love! The silver half-devil must answer for her very existence and bear that sin!"
+  },
+  "251": {
+    "text": "She has to answer for her sin, and you test whether she can bear it. That's the trial?"
+  },
+  "252": {
+    "text": "She must be tested... Can she take the Witch Factor? Is she worthy to be its vessel?"
+  },
+  "253": {
+    "text": "If you are Pride, surely you understand the depths of my excitement!"
+  },
+  "254": {
+    "text": "Wait! You haven't explained Pride, or that Witch Factor thing..."
+  },
+  "255": {
+    "text": "...Show me your Gospel."
+  },
+  "256": {
+    "text": "Petelgeuse's eyes went cold. He tilted his head at a right angle."
+  },
+  "257": {
+    "text": "Show me your Gospel. Prove her favor—"
+  },
+  "258": {
+    "text": "Oh, shoot. My mistake. Sorry."
+  },
+  "259": {
+    "text": "What is it?"
+  },
+  "260": {
+    "text": "My Gospel, right. About that..."
+  },
+  "261": {
+    "text": "I used it as a trivet and got it dirty. It was gross. I threw it out."
+  },
+  "262": {
+    "text": "For a moment, Subaru's flippant reply left Petelgeuse speechless."
+  },
+  "263": {
+    "text": "Then he recognized the insult. His face twisted with rage."
+  },
+  "265": {
+    "text": "Proof of her favor! The Authority of Sloth! The Unseen Hand!"
+  },
+  "266": {
+    "text": "His shadow swelled as he screamed. Invisible arms lunged forth, strong enough to tear a person apart."
+  },
+  "267": {
+    "text": "Just before those black fingers reached him, Subaru spun aside."
+  },
+  "268": {
+    "text": "What—?!"
+  },
+  "269": {
+    "text": "Didn't I tell you before? If I can see it, I can dodge it!"
+  },
+  "270": {
+    "text": "He hadn't. That was another loop. But Petelgeuse was too stunned to dismiss it."
+  },
+  "271": {
+    "text": "You just... My Unseen Hand—"
+  },
+  "272": {
+    "text": "I'm done buying time."
+  },
+  "273": {
+    "text": "The signal to strike went up."
+  },
+  "274": {
+    "text": "Wah—!"
+  },
+  "275": {
+    "text": "Hah—!"
+  },
+  "276": {
+    "text": "—?!"
+  },
+  "277": {
+    "text": "How do you like being buried alive? You've got plenty to regret down there!"
+  },
+  "278": {
+    "text": "What... What have you DONE?! My Fingers... So cruelly, so carelessly, so needlessly, so thoughtlessly!"
+  },
+  "279": {
+    "text": "Ah! Ahhh! My brain... my brain tremble-e-e-es!"
+  },
+  "280": {
+    "text": "Yikes! That old guy is kind of scary!"
+  },
+  "281": {
+    "text": "I think that's what all Witch Cultists are like, Sis."
+  },
+  "282": {
+    "text": "...Ah. Yes. Very... well."
+  },
+  "283": {
+    "text": "Very well! I see! Let us fight! Let us see which of us is more worthy of her favor!"
+  },
+  "284": {
+    "text": "Indeed! For love! For loooove!"
+  },
+  "285": {
+    "text": "Sorry to interrupt your little speech, but..."
+  },
+  "286": {
+    "text": "Huh—?"
+  },
+  "287": {
+    "text": "I asked somebody else to deal with you."
+  },
+  "288": {
+    "text": "Hyaaaaaah!"
+  },
+  "289": {
+    "text": "A battle cry rang out above them. The Sword Devil's blade came down on Petelgeuse."
+  },
+  "291": {
+    "text": "Oh, I get it. You should've just said that sooner—"
+  },
+  "292": {
+    "text": "Subaru groped inside his coat. Of course, he didn't have so much as a scrap of paper, let alone a book."
+  },
+  "293": {
+    "text": "Petelgeuse's eyes narrowed at the pantomime. The act wouldn't hold much longer."
+  },
+  "294": {
+    "text": "Many lives and one girl's future hinged on stopping the Witch's Cult."
+  },
+  "295": {
+    "text": "Making a deal now, are we? That's Anastasia for you. Always doing business."
+  },
+  "296": {
+    "text": "Subaru fought the urge to yell. He couldn't throw away help with his biggest obstacle still ahead."
+  },
+  "297": {
+    "text": "Julius's question was humiliating. Subaru swallowed the insults and held his temper in check."
+  },
+  "298": {
+    "text": "It was only a scratch. Nothing a bit of spit couldn't fix."
+  },
+  "299": {
+    "text": "How about you? Busy writing reports for getting serious against an amateur?"
+  },
+  "300": {
+    "text": "Still, Subaru couldn't simply agree to whatever Julius meant by a high price."
+  },
+  "44848": {
+    "text": "—"
+  },
+  "73689": {
+    "text": "—"
+  },
+  "82773": {
+    "text": "—"
+  },
+  "12474": {
+    "text": "—"
+  },
+  "87977": {
+    "text": "—"
+  },
+  "80893": {
+    "text": "—"
+  },
+  "12732": {
+    "text": "—"
+  },
+  "33608": {
+    "text": "—"
+  },
+  "29201": {
+    "text": "—"
+  },
+  "26153": {
+    "text": "—"
+  },
+  "34868": {
+    "text": "—"
+  },
+  "72381": {
+    "text": "—"
+  },
+  "80426": {
+    "text": "...Oh."
+  },
+  "64997": {
+    "text": "—"
+  },
+  "31561": {
+    "text": "—?"
+  },
+  "56442": {
+    "text": "..."
+  },
+  "44723": {
+    "text": "—"
+  },
+  "26075": {
+    "text": "—?"
+  },
+  "25943": {
+    "text": "Ngh."
+  }
+}
