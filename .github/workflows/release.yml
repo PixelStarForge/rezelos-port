@@ -128,15 +128,79 @@ jobs:
           print('Built PC patch:', out)
           EOF
 
+      - name: Check whether APK rebuild is required
+        id: apk_mode
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.meta.outputs.tag }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'EOF'
+          import hashlib, json, os, subprocess, tempfile
+
+          vc = open('android/version_code.txt', encoding='utf-8').read().strip()
+          tag = os.environ['TAG']
+          repo = os.environ['REPO']
+          out = os.environ['GITHUB_OUTPUT']
+
+          def set_build(val):
+              with open(out, 'a', encoding='utf-8') as f:
+                  f.write(f'build_apk={val}\n')
+
+          try:
+              rels = json.loads(subprocess.check_output(
+                  ['gh', 'api', f'repos/{repo}/releases?per_page=20'], text=True))
+              prev = next((r['tag_name'] for r in rels
+                           if not r.get('draft') and not r.get('prerelease') and r.get('tag_name') != tag), None)
+              if not prev:
+                  print('No prior non-prerelease found; rebuilding APK.')
+                  set_build('true')
+                  raise SystemExit(0)
+              with tempfile.TemporaryDirectory() as tmp:
+                  subprocess.check_call(['gh', 'release', 'download', prev, '-R', repo, '-D', tmp, '-p', 'manifest.json'])
+                  prev_manifest = json.load(open(os.path.join(tmp, 'manifest.json'), encoding='utf-8'))
+                  apk = prev_manifest.get('apk') or {}
+                  if str(apk.get('versionCode', '')) != vc or not apk.get('file'):
+                      print(f'versionCode changed ({apk.get("versionCode")} -> {vc}); rebuilding APK.')
+                      set_build('true')
+                      raise SystemExit(0)
+                  apk_name = os.path.basename(apk['file'])
+                  apk_dest = os.path.join('release_out', apk_name)
+                  subprocess.check_call(['gh', 'release', 'download', prev, '-R', repo, '-D', 'release_out', '-p', apk_name])
+                  h = hashlib.sha256()
+                  with open(apk_dest, 'rb') as f:
+                      for chunk in iter(lambda: f.read(1 << 20), b''):
+                          h.update(chunk)
+                  if apk.get('sha256') and h.hexdigest().lower() != apk['sha256'].lower():
+                      os.remove(apk_dest)
+                      print('Prior APK SHA-256 mismatch; rebuilding APK.')
+                      set_build('true')
+                      raise SystemExit(0)
+                  m_path = os.path.join('release_out', 'manifest.json')
+                  manifest = json.load(open(m_path, encoding='utf-8'))
+                  manifest['apk'] = apk
+                  json.dump(manifest, open(m_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+                  print(f'Reused {apk_name} from {prev} (versionCode={vc}); skipping APK rebuild.')
+                  set_build('false')
+          except SystemExit:
+              raise
+          except Exception as exc:
+              print(f'Could not reuse prior APK ({exc}); rebuilding APK.')
+              set_build('true')
+          EOF
+
       - name: Setup Java 17, Gradle 8.7 & Android SDK 34
+        if: steps.apk_mode.outputs.build_apk == 'true'
         uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
-      - uses: gradle/actions/setup-gradle@v4
+      - if: steps.apk_mode.outputs.build_apk == 'true'
+        uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
       - name: Stage Prologue APK assets & build signed Release APK
+        if: steps.apk_mode.outputs.build_apk == 'true'
         env:
           ANDROID_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
