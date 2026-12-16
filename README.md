@@ -48,7 +48,7 @@ Then open `http://127.0.0.1:5180/` in Chrome or Chromium (`serve.mjs` uses only 
 ## Chapters & Archive Coverage
 
 | ID | English Title (Original Japanese) | Sections (Playable) | Lines | Full Voice | Voice Cues | SFX | VFX | Anime Clips | Source | Status |
-|---:|---|---:|---:|---:|---:|---:|---:|:---:|---|
+|---:|---|---:|---:|---:|---:|---:|---:|---:|:---:|---|
 | 0 | `???` — Prologue (プロローグ) | 1 / 42 | 88 | 0 | 10 | 7 | 1 | 0 | `kr` | Rebuilt (`s1`; 41 stub IDs) · EN |
 | 1 | Chapter 1 (第1章 王都の一日編) | 34 / 34 | 6,711 | 1,163 | 2,434 | 514 | 282 | 28 | `sb` + `kr` | Complete · Locked · EN |
 | 2 | Chapter 2 (第2章 屋敷の一週間編) | 46 / 46 | 7,845 | 1,439 | 2,205 | 586 | 81 | 20 | `sb` | Complete · Locked · EN |
