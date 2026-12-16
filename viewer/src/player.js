@@ -742,23 +742,26 @@ export class Player extends EventTarget {
     // While waiting, the slider's <<< / >>> arrows shimmer continuously (adv_slider_base_loop), and locked choices pulse.
     let bannerPlayed = false;
     let sliderLoop = { stop: false };
-    let lockLoops = [];
     const startSliderLoop = () => {
       sliderLoop.stop = true;
       const sl = sliderLoop = { stop: false };
-      (async () => { while (!sl.stop && token === this.token) await animate(slider, 'adv_slider_base_loop', sl, { realtime: true, noSkip: true }); })();
+      (async () => {
+        while (!sl.stop && token === this.token) {
+          const t0 = performance.now();
+          const ran = await animate(slider, 'adv_slider_base_loop', sl, { realtime: true, noSkip: true });
+          if (!ran || sl.stop || token !== this.token) break;
+          if (performance.now() - t0 < 8) await sleep(16);
+        }
+      })();
     };
     const startBanner = (delaySlider = false) => {
       if (!delaySlider) startSliderLoop();
-      for (const ll of lockLoops) ll.stop = true;
-      lockLoops = [];
       sides.forEach((side, i) => {
         if (!isLocked(i)) return;
         const rl = side?.find('root_locked');
         if (!rl) return;
-        const ll = { stop: false };
-        lockLoops.push(ll);
-        (async () => { while (!ll.stop && token === this.token) await animate(rl, 'adv_locked_locked', ll, { realtime: true, noSkip: true }); })();
+        // adv_locked_locked is a static 0-second state clip targeting adv_locked; apply once instead of spinning.
+        animate(rl.find('adv_locked') || rl, 'adv_locked_locked');
       });
       if (!banner) return;
       const p = pulse = { stop: false };
@@ -767,14 +770,18 @@ export class Player extends EventTarget {
       const root = banner.find('anim_root');
       (async () => {
         await animate(root, 'adv_appearance_branch_entry', p);
+        if (p.stop || token !== this.token) return;
         await animate(root, 'adv_appearance_branch_loop_entry', p);
-        while (!p.stop) await animate(root, 'adv_appearance_branch_loop', p);
+        while (!p.stop && token === this.token) {
+          const t0 = performance.now();
+          const ran = await animate(root, 'adv_appearance_branch_loop', p);
+          if (!ran || p.stop || token !== this.token) break;
+          if (performance.now() - t0 < 8) await sleep(16);
+        }
       })();
     };
     const stopBanner = () => {
       sliderLoop.stop = true;
-      for (const ll of lockLoops) ll.stop = true;
-      lockLoops = [];
       if (!banner) return;
       const p = pulse;
       p.stop = true;
@@ -784,7 +791,8 @@ export class Player extends EventTarget {
     const sliderEntry = animate(slider, 'adv_slider_base_entry');
     animate(handle.find('anim_root'), 'adv_choose_handle_entry');
     await Promise.all([anim(0, 'entry'), anim(1, 'entry'), sliderEntry]);
-    if (token === this.token) startSliderLoop();
+    if (token !== this.token) { pulse.stop = true; return 0; }
+    startSliderLoop();
     const st = this.stage;
     // press: the scene becomes a card, the slider switches to its pressed states
     const press = () => {
@@ -906,35 +914,53 @@ export class Player extends EventTarget {
       const off = () => {
         stage.off('pointerdown', down); stage.off('pointermove', move);
         stage.off('pointerup', up); stage.off('pointerupoutside', up);
+        stage.off('pointercancel', cancelHold);
         this.pendingChoice = null;
       };
       const done = (pick, glow) => { off(); resolve({ pick, stopGlow: glow }); };
+      const samePointer = e => hold && (hold.id == null || e?.data?.pointerId == null || e.data.pointerId === hold.id);
       // keys (main.js), and stop() (a new token: the scene, the pressed card with it, is being cleared)
       this.pendingChoice = side => {
-        if (token !== this.token) { stopGlow?.(); this.stage.cardUnpress(); done(side, null); return; }
+        if (token !== this.token) { stopGlow?.(); this.stage.cardUnpress().catch(() => {}); done(side, null); return; }
         if (hold || busy) return;
         if (isLocked(side)) { this.stage.playSe?.('key_try01'); return; }      // a key: a locked option is not picked
         done(side, null);
       };
       const down = e => {
+        if (token !== this.token) { off(); return; }
         if (hold || busy || e.data.button === 2 || this.backlog?.isOpen || this.blockInput?.()) return;
         const p = at(e);
         if (p.y > 1920 - 260) return;                 // the menu row (onTap)
-        hold = { x0: p.x, y0: p.y, released: false, cancel: false };
+        hold = { id: e.data.pointerId, x0: p.x, y0: p.y, released: false, cancel: false };
         busy = true;
         stopGlow = this.handleGlow(handle);
-        press().then(() => { busy = false; if (hold?.released) letGo(); });
+        press().catch(err => console.warn('choice press error', err)).finally(() => {
+          busy = false;
+          if (token !== this.token) {
+            hold = null;
+            stopGlow?.(); stopGlow = null;
+            this.stage.cardUnpress().catch(() => {});
+            return;
+          }
+          if (hold?.released) letGo();
+        });
       };
       const move = e => {
-        if (!hold) return;
+        if (!samePointer(e)) return;
         const p = at(e);
         hold.cancel = hold.y0 - p.y > CANCEL_UP;
         const x = hold.cancel ? 0 : Math.max(-HANDLE_END, Math.min(HANDLE_END, p.x - hold.x0));
         moveHandle(x);
         select(hold.cancel ? -1 : x >= HANDLE_SELECT ? 1 : x <= -HANDLE_SELECT ? 0 : -1);
       };
-      const up = () => {
-        if (!hold) return;
+      const up = e => {
+        if (!samePointer(e)) return;
+        hold.released = true;
+        if (!busy) letGo();
+      };
+      const cancelHold = e => {
+        if (!samePointer(e)) return;
+        hold.cancel = true;
         hold.released = true;
         if (!busy) letGo();
       };
@@ -942,6 +968,11 @@ export class Player extends EventTarget {
         const s = getSelected();
         const h = hold;
         hold = null;
+        if (token !== this.token) {
+          stopGlow?.(); stopGlow = null;
+          this.stage.cardUnpress().catch(() => {});
+          return;
+        }
         // released on a locked option: its lock sounds (key_try01) and the choice waits again
         if (s >= 0 && !h.cancel && isLocked(s)) this.stage.playSe?.('key_try01');
         if (s >= 0 && !h.cancel && !isLocked(s)) {
@@ -962,7 +993,7 @@ export class Player extends EventTarget {
           animate(handle.find('anim_root'), 'adv_choose_handle_back'),
           anim(0, 'back'), anim(1, 'back'),
           this.stage.tween(120, t => moveHandle(x0 * (1 - t))),
-        ]).then(() => {
+        ]).catch(err => console.warn('choice unpress error', err)).finally(() => {
           busy = false;
           if (token === this.token) startBanner();
         });
@@ -971,6 +1002,7 @@ export class Player extends EventTarget {
       stage.on('pointermove', move);
       stage.on('pointerup', up);
       stage.on('pointerupoutside', up);
+      stage.on('pointercancel', cancelHold);
     });
   }
 
@@ -1269,16 +1301,18 @@ export class Player extends EventTarget {
     subText.view.visible = true;
     this.menu.show(false);                       // the game hides LOG/AUTO/SPEED during clips
     await this.cmds.run(line, 1, token);         // Movie_Init: card in, command[1], then the clip
-    const video = st.playMovie(line.video, meta?.geometry);
-    if (this.holdSkip) st.stopMovie();           // Ctrl held: past the clip
-    this.dispatchEvent(new CustomEvent('textStart', { detail: { line, t: performance.now() } }));   // the clip starts
     let i = 0;
     await new Promise(resolve => {
       let over = false;
-      video.addEventListener('ended', () => { over = true; resolve(); }, { once: true });
+      const finish = () => { if (over) return; over = true; resolve(); };
+      const video = st.playMovie(line.video, meta?.geometry, finish);
+      if (this.holdSkip) st.stopMovie();           // Ctrl held: past the clip
+      this.dispatchEvent(new CustomEvent('textStart', { detail: { line, t: performance.now() } }));   // the clip starts
+      video.addEventListener('ended', finish, { once: true });
+      video.addEventListener('error', finish, { once: true });
       everyTick(() => {
         if (over) return false;
-        if (token !== this.token || !st.movie) { resolve(); return false; }
+        if (token !== this.token || !st.movie) { finish(); return false; }
         const ms = video.currentTime * 1000;
         while (i < subs.length && subs[i].timeline_ms <= ms) {
           const c = subs[i++];

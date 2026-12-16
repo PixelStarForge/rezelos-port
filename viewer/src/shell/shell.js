@@ -21,7 +21,7 @@ import { routeLabel } from '../lang.js';
 import {
   isNativePacks, getPackBaseUrl, getPackStatus, isExtraInstalled,
   needsPatchUpdate, needsAppUpdate, chapterHasUpdate, extraHasUpdate,
-  isChapterInstalled, fetchManifest, downloadPackNative, installApkNative, importZipNative,
+  isChapterInstalled, fetchManifest, downloadPackNative, downloadAllPacks, installApkNative, importZipNative,
 } from '../packs.js';
 import {
   FW, FH, K, VIS_X0, VIS_W, initUI, t, img, imgAt, fill, label, labelAt, button, commonButton, roundButton, tween, ease,
@@ -3072,7 +3072,20 @@ export class Shell {
   async openPacksManager() {
     const d = this.dialog('Chapter & Extra Packs', { height: 1700 });
     const status = labelAt(d.body, 'Checking packs…', 0, 55, { size: 30, color: '#51505a', w: 760, font: 'DB' });
-    let manifest, list;
+    let manifest, list, dlAllDisabled = true;
+    const pendingPacks = (st = getPackStatus() || {}) => {
+      if (!isNativePacks() || !manifest) return [];
+      const chs = (manifest.chapters || []).filter(e => e.file && (!st.installed?.includes(e.id) || chapterHasUpdate(e.id, st, manifest)))
+        .map(entry => {
+          const ch = this.chapters.find(it => it.id === entry.id);
+          return { id: `ch${String(entry.id).padStart(3, '0')}`, entry, title: ch ? this.chapterTitle(ch) : entry.name };
+        });
+      const exs = (manifest.extras || []).filter(e => e.file && (!isExtraInstalled(e.id, st) || extraHasUpdate(e.id, st, manifest)))
+        .map(entry => ({ id: entry.id, entry, title: entry.name }));
+      // Prioritize shared assets before individual chapters.
+      exs.sort((a, b) => (a.id === 'shared' ? -1 : b.id === 'shared' ? 1 : 0));
+      return [...exs, ...chs];
+    };
     const installed = () => {
       if (manifest) this.recordUpdates(manifest);
       if (this.dialogs.includes(d)) render();
@@ -3081,9 +3094,37 @@ export class Shell {
         else this.show(this.screen);
       }
     };
+    const mb = bytes => (bytes / 1048576).toFixed(1);
+    const dlAll = commonButton('Download All', () => {
+      if (this._activePackTask) { this._activePackTask.restore(); return; }
+      if (this._confirmDlBusy) return;
+      const queue = pendingPacks();
+      if (!queue.length) return;
+      this._confirmDlBusy = true;
+      const totalBytes = queue.reduce((sum, it) => sum + (Number(it.entry?.bytes) || 0), 0);
+      const body = `Download ${queue.length} pack${queue.length === 1 ? '' : 's'} (${mb(totalBytes)} MB) with up to 3 concurrent downloads?`;
+      const c = this.confirm('Download All Packs', body, [
+        ['Download All', async () => {
+          if (this._activePackTask) { this._activePackTask.restore(); return; }
+          try {
+            const { succeeded, failed } = await this.runWithProgress('Downloading All Packs', progress =>
+              downloadAllPacks(queue, { concurrency: 3, onProgress: progress }));
+            installed();
+            if (!failed.length) this.toast(`Installed ${succeeded.length} pack${succeeded.length === 1 ? '' : 's'}`);
+            else this.toast(`Installed ${succeeded.length}/${queue.length} (${failed.length} failed)`);
+          } catch (error) { this.toast(`Download failed: ${error.message}`); }
+        }],
+        ['Cancel', null],
+      ]);
+      c.onClose = () => { this._confirmDlBusy = false; };
+    }, { kind: 'purple', w: 710, disabled: () => dlAllDisabled });
     const render = () => {
       list?.destroy();
       const st = getPackStatus() || {};
+      const queue = pendingPacks(st);
+      dlAllDisabled = !queue.length;
+      dlAll.setDisabled(dlAllDisabled);
+      dlAll.label.set(!isNativePacks() ? 'Built-in on PC' : !manifest ? 'Unavailable Offline' : queue.length ? `Download All (${queue.length})` : 'All Packs Installed');
       const chapters = manifest?.chapters || this.chapters.filter(ch => ch.id !== 99 && this.playable(ch));
       const extras = manifest?.extras || [
         { id: 'shared', name: 'Shared Story & Character Assets' },
@@ -3092,7 +3133,7 @@ export class Shell {
       ];
       const items = [...chapters, ...extras];
       list = new ScrollList({
-        x: -415, y: 125, w: 820, h: 1120, rowH: 130, count: items.length,
+        x: -415, y: 125, w: 820, h: 1070, rowH: 130, count: items.length,
         build: i => {
           const entry = items[i], id = entry.id;
           const chapter = typeof id === 'number';
@@ -3124,11 +3165,13 @@ export class Shell {
         installed();
         this.confirm('Pack Imported', 'Reload to use all imported changes?', [['Reload Now', () => { flushStorage(true); location.reload(); }], ['Later', null]]);
       } catch (error) { this.toast(`Import failed: ${error.message}`); }
-    }, { w: 350 });
-    const close = commonButton('Close', () => this.closeDialog(d), { w: 350 });
-    imp.position.set(-205, 1360);
-    close.position.set(205, 1360);
-    d.body.addChild(imp, close);
+    }, { w: 340 });
+    const close = commonButton('Close', () => this.closeDialog(d), { w: 340 });
+    dlAll.position.set(0, 1275);
+    dlAll.setDisabled(true);
+    imp.position.set(-185, 1385);
+    close.position.set(185, 1385);
+    d.body.addChild(dlAll, imp, close);
     d.onClose = () => list?.destroy();
     try {
       manifest = await fetchManifest();

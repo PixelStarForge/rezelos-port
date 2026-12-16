@@ -569,8 +569,14 @@ export class Stage {
   // Geometry from the recordings (02 10:00.2): the card shows panel rows 188-1005 at 0.661,
   // framed at x 140, y 360 (814x1080 panel px).
   async cardPress() {
+    const seq = this.pressSeq = (this.pressSeq || 0) + 1;
     const shot = PIXI.RenderTexture.create({ width: W, height: H });
-    this.app.renderer.render(this.root, { renderTexture: shot });
+    try {
+      this.app.renderer.render(this.root, { renderTexture: shot });
+    } catch (e) {
+      shot.destroy(true);
+      throw e;
+    }
     const k = 0.661, top = 188 * REC, rows = 817 * REC;
     const card = new PIXI.Container();
     const frame = new PIXI.Graphics().beginFill(0xffffff, 0.9).drawRect(-6, -6, W * k + 12, rows * k + 12).endFill();
@@ -586,6 +592,7 @@ export class Stage {
     this.effectLayer.alpha = 0;
     this.root.addChild(card);
     await this.tween(100, t => {
+      if (this.pressSeq !== seq || card.destroyed) return;
       blur.blur = 24 * t;
       dim.brightness(1 - 0.4 * t, false);
       card.scale.set(1 / k + (1 - 1 / k) * t);
@@ -595,20 +602,22 @@ export class Stage {
   // the press undone (play mode: a choice let go of with no option selected, or cancelled by dragging up): the card grows
   // back into the scene as the blur clears, and the scene is as it was
   async cardUnpress() {
+    this.pressSeq = (this.pressSeq || 0) + 1;
     const p = this.pressCard;
     if (!p) return;
     this.pressCard = null;
     const [blur, dim] = this.bgLayer.filters || [];
     const k = 0.661;
     await this.tween(100, t => {
+      if (p.card.destroyed) return;
       if (blur) blur.blur = 24 * (1 - t);
       dim?.brightness?.(0.6 + 0.4 * t, false);
       p.card.scale.set(1 + (1 / k - 1) * t);
     });
     this.bgLayer.filters = p.prevFilters || [];
     this.cardLayer.alpha = this.effectLayer.alpha = 1;
-    p.card.destroy({ children: true });
-    p.shot.destroy(true);
+    if (!p.card.destroyed) p.card.destroy({ children: true });
+    if (p.shot.baseTexture) p.shot.destroy(true);
   }
 
   // the card falls toward the chosen side and fades (02 10:00.5-10:00.6)
@@ -723,7 +732,8 @@ export class Stage {
     this.movieSprite = frame[0];
     this.movieLayer.addChild(black, ...frame);
     video.onended = () => { this.stopMovie(); onEnd?.(); };
-    video.play().catch(() => onEnd?.());
+    video.onerror = () => { this.stopMovie(); onEnd?.(); };
+    video.play().catch(() => { this.stopMovie(); onEnd?.(); });
     this.movie = video;
     return video;
   }

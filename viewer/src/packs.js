@@ -146,12 +146,61 @@ export async function fetchManifest(baseUrl = getPackBaseUrl()) {
   return res.json();
 }
 
-export async function downloadPackNative(id, url, sha256 = '', onProgress = null, version = '') {
+export async function downloadPackNative(id, url, sha256 = '', onProgress = null, version = '', { clearCaches = true } = {}) {
   if (!isNativePacks()) return Promise.reject(new Error('Native pack bridge unavailable on PC'));
   const res = await callNativeCb('Download failed', cb =>
     window.RezelosNative.downloadPack(String(id), String(url), String(sha256 || ''), String(version || ''), cb), onProgress);
-  window.__clearPackCaches?.();
+  if (clearCaches) window.__clearPackCaches?.();
   return res;
+}
+
+export async function downloadAllPacks(items, { baseUrl = getPackBaseUrl(), concurrency = 3, onProgress = null } = {}) {
+  if (!isNativePacks()) return Promise.reject(new Error('Native pack bridge unavailable on PC'));
+  if (!items?.length) return { succeeded: [], failed: [] };
+  const base = baseUrl.replace(/\/+$/, '') + '/';
+  const weights = items.map(it => Math.max(1, Number(it.entry?.bytes) || 1048576));
+  const totalWeight = weights.reduce((a, b) => a + b, 0);
+  const totalBytes = items.reduce((a, it) => a + (Number(it.entry?.bytes) || 0), 0);
+  const pcts = new Array(items.length).fill(0);
+  const succeeded = [], failed = [];
+  let next = 0, done = 0, active = 0;
+
+  const report = () => {
+    const weighted = pcts.reduce((sum, p, i) => sum + p * weights[i], 0) / totalWeight;
+    const mb = b => (b / 1048576).toFixed(1);
+    const doneBytes = pcts.reduce((sum, p, i) => sum + ((Number(items[i].entry?.bytes) || 0) * Math.min(100, p) / 100), 0);
+    const sizeText = totalBytes > 0 ? ` · ${mb(doneBytes)} / ${mb(totalBytes)} MB` : '';
+    onProgress?.(weighted, `${active} active · ${done}/${items.length} done${sizeText}`);
+  };
+
+  const worker = async () => {
+    while (next < items.length) {
+      const i = next++;
+      const it = items[i];
+      active++;
+      report();
+      try {
+        await downloadPackNative(it.id, base + it.entry.file, it.entry.sha256, pct => {
+          pcts[i] = Math.max(pcts[i], Math.min(100, Number(pct) || 0));
+          report();
+        }, it.entry.version || '', { clearCaches: false });
+        pcts[i] = 100;
+        succeeded.push(it);
+      } catch (error) {
+        pcts[i] = 100;
+        failed.push({ ...it, error });
+      } finally {
+        active--;
+        done++;
+        report();
+      }
+    }
+  };
+
+  report();
+  await Promise.all(Array.from({ length: Math.min(concurrency, items.length) }, worker));
+  if (succeeded.length) window.__clearPackCaches?.();
+  return { succeeded, failed };
 }
 
 export function installApkNative(url, sha256 = '', onProgress = null) {

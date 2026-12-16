@@ -185,7 +185,11 @@ async function main() {
       for (const p of Object.values(player.panels)) p?.show(false);
       player.stage.clear();
     }
-    player.play(section, lines, videos, movies, startId, null, opts).catch(e => console.error(e));
+    player.play(section, lines, videos, movies, startId, null, opts).catch(e => {
+      console.error(e);
+      player.stop();
+      if (!dev && shell) shell.toast(`Playback error: ${e?.message || e}`);
+    });
   }
 
   // ---- story menu (play) ----

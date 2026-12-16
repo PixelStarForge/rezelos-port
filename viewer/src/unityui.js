@@ -419,7 +419,12 @@ export class TMPText {
 // ---- UI animation clips (tools/extract_ui_anims.py) --------------------------
 const clipCache = new Map();
 export function loadClip(name) {
-  if (!clipCache.has(name)) clipCache.set(name, fetch(`/ui/anims/${name}.json`).then(r => (r.ok ? r.json() : null)));
+  if (!clipCache.has(name)) {
+    clipCache.set(name, fetch(`/ui/anims/${name}.json`).then(r => (r.ok ? r.json() : null)).catch(() => {
+      clipCache.delete(name);
+      return null;
+    }));
+  }
   return clipCache.get(name);
 }
 
@@ -466,18 +471,30 @@ function applyCurve(node, attr, v) {
 // `opts.realtime` runs at 1x wall-clock speed regardless of speed mode; `opts.noSkip` ignores fast-forward.
 export async function animate(node, clipName, cancel = null, opts = null) {
   const clip = await loadClip(clipName);
-  if (!clip || !node) return;
+  if (!clip || !node || node.view?.destroyed) return false;
   const targets = clip.curves.map(c => ({ c, n: node.at(c.path) })).filter(x => x.n);
   const frames = Math.max(1, ...clip.curves.map(c => c.values.length));
   return new Promise(resolve => {
     let t = 0;
+    let yielded = false;
+    const finish = ok => { PIXI.Ticker.shared.remove(step); resolve(ok); };
     const step = (dt, first = false) => {
+      if (node.view?.destroyed) { finish(false); return; }
       const scale = opts?.realtime ? Math.max(1, PIXI.Ticker.shared.speed || 1) : 1;
       t += dt / (60 * scale);
+      if (!first) yielded = true;
       if (!first && !opts?.noSkip && skipping()) t = clip.duration;          // fast-forward: the clip's last frame, ending at this tick
       const f = Math.min(frames - 1, Math.floor(t * clip.fps));
-      for (const { c, n } of targets) applyCurve(n, c.attr, c.values[Math.min(f, c.values.length - 1)]);
-      if (t >= clip.duration || cancel?.stop) { PIXI.Ticker.shared.remove(step); resolve(); }
+      try {
+        for (const { c, n } of targets) {
+          if (!n.view?.destroyed) applyCurve(n, c.attr, c.values[Math.min(f, c.values.length - 1)]);
+        }
+      } catch (e) {
+        console.warn('animate curve error', clipName, e);
+        finish(false);
+        return;
+      }
+      if (t >= clip.duration || cancel?.stop) finish(yielded && clip.duration > 0);
     };
     PIXI.Ticker.shared.add(step);
     step(0, true);

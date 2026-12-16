@@ -84,7 +84,8 @@ public class MainActivity extends AppCompatActivity {
     private AtomicFile userDataFile;
     private final ExecutorService io = Executors.newFixedThreadPool(2);
     private final Handler main = new Handler(Looper.getMainLooper());
-    private final ExecutorService packIo = Executors.newSingleThreadExecutor();
+    private final ExecutorService packIo = Executors.newFixedThreadPool(3);
+    private final Object installLock = new Object();
     private final ExecutorService userDataIo = Executors.newSingleThreadExecutor();
     private final Object userDataLock = new Object();
     private final Object userDataQueueLock = new Object();
@@ -439,7 +440,7 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
             emitCb(cb, "progress", 99, "Finalizing pack...");
-            synchronized (this) {
+            synchronized (installLock) {
                 List<String> moved = new ArrayList<>();
                 try {
                     for (String path : entries.keySet()) {
@@ -638,7 +639,8 @@ public class MainActivity extends AppCompatActivity {
         });
     }
 
-    private synchronized JSONObject refreshInstalledState(String packId, String sha, String contentSha, String version) throws Exception {
+    private JSONObject refreshInstalledState(String packId, String sha, String contentSha, String version) throws Exception {
+        synchronized (installLock) {
         Set<Integer> chapters = new HashSet<>();
         // Scan bundled APK scenario files
         try {
@@ -701,6 +703,7 @@ public class MainActivity extends AppCompatActivity {
         st.put("appVersionName", getAppVersionName());
         if (packId != null) writeStatusFile(st);
         return st;
+        }
     }
 
     public class NativeBridge {
@@ -818,8 +821,11 @@ public class MainActivity extends AppCompatActivity {
                 try {
                     tmp = File.createTempFile("download-", ".zip", getCacheDir());
                     String actualSha = downloadWithSha(urlStr, tmp, expectedSha256, cb, 70.0);
-                    emitCb(cb, "progress", 72.0, "Unpacking files...");
-                    installPack(tmp, id, actualSha, metaVersion, cb);
+                    emitCb(cb, "progress", 71.0, "Queued to unpack...");
+                    synchronized (installLock) {
+                        emitCb(cb, "progress", 72.0, "Unpacking files...");
+                        installPack(tmp, id, actualSha, metaVersion, cb);
+                    }
                     emitCb(cb, "done", 100, "ok");
                 } catch (Exception e) {
                     emitCb(cb, "error", 0, e.getMessage());
