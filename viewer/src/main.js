@@ -690,7 +690,6 @@ async function main() {
     // the resume point follows the story line by line (its thumbnail is taken when leaving for home)
     player.addEventListener('line', e => {
       if (shell.screen !== 'game') return;
-      shell.autosave(false);
       shell.lineShown(current, e.detail.line);        // a line announcing a key earns it
     });
     // choice options that need a key (shell/progress.js): the player shows them locked and does not let them be picked

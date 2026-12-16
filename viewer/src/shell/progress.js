@@ -192,7 +192,9 @@ export class Progression {
 
   // reset: everything the progression keeps (cleared sections, routes, keys, first viewings); the settings and save slots stay
   reset() {
+    this.p._reset = (this.p._reset || 0) + 1;
+    delete this.p.last;
     for (const k of ['cleared', 'routes', 'keys', 'seen', 'scenes']) this.p[k] = {};
-    this.save();
+    return this.save(true);
   }
 }

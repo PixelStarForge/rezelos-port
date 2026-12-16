@@ -28,7 +28,7 @@ import {
   clip, ScrollList, settings, saveSettings, click,
 } from './ui.js';
 
-import { SAVE_KEY, PROGRESS_KEY, isValidSave, readStorage, writeStorage, flushStorage } from './storage.js';
+import { SAVE_KEY, PROGRESS_KEY, isValidSave, readStorage, writeStorage, batchStorage, flushStorage } from './storage.js';
 // the story select's and the section select's background (the client's memory door, as in its story screens)
 const STORY_BG = 'home_bg002a_memory_door';
 const HOME_PACK_BUTTON = 'Download Skins & Home Assets';
@@ -155,7 +155,8 @@ export class Shell {
     [this.bgmList, this.homeBgs, this.homeVoices, this.sectionBgs, progression] = await Promise.all([json('/data/bgm_list.json'),
       json('/data/home_bgs.json'), json('/data/home_voices.json'), json('/data/section_bgs.json'), json('/data/progression.json')]);
     // the progression locks (progress.js): sections, choice keys, chapters, kept in the progress store
-    this.prog = new Progression(progression, this.story, this.chapters, this.progress, () => store.set(PROGRESS_KEY, this.progress));
+    this.prog = new Progression(progression, this.story, this.chapters, this.progress,
+      (immediate = false) => store.set(PROGRESS_KEY, this.progress, immediate));
     this.sectionBgs ||= {};
     // the story select's pictures and the scene grid (extract_story_ui.py)
     json('/data/scene_chart.json').then(c => {
@@ -774,7 +775,12 @@ export class Shell {
     main.addChild(charaBtn, story, load);
 
     // root_mission (1039 x 244, 370 up from the bottom): the resume point, as the mission banner
-    const banner = this.resumeBanner();
+    const banner = new PIXI.Container();
+    screen.refreshResume = () => {
+      for (const old of banner.removeChildren()) old.destroy({ children: true });
+      banner.addChild(this.resumeBanner());
+    };
+    screen.refreshResume();
     banner.position.set(FW / 2, FH - 370 + 60);
     f.addChild(banner);
 
@@ -2541,12 +2547,9 @@ export class Shell {
     const reset = commonButton('Reset Play Progress', () => this.confirm('Reset Play Progress',
       'Clears section completions, obtained keys, and autosave.\nSave slots and settings will be kept.\nThis action cannot be undone.',
       [['Reset', () => {
-        P.reset();
-        delete this.saves.auto;
-        this.persist(true);
-        flushStorage(true);
+        const saved = this.resetPlayProgress();
         status.set(count());
-        this.toast('Play progress reset');
+        this.toast(saved ? 'Play progress reset' : 'Unable to save reset. Check free space.');
       }], ['Cancel', null]]), { w: 560 });
     reset.position.set(0, y + 130);
     story.addChild(reset);
@@ -2750,20 +2753,31 @@ export class Shell {
   }
 
   // the current point: section, line, the player's points, what the line says
-  point() {
+  point(slot) {
     const h = this.history?.at(-1);
-    if (!h?.section) return null;
+    if (h?.section?.id == null || h.id == null) return null;
     const l = h.line || {};
     return {
       section: h.section.id, line: h.id, points: [...(h.points || this.player.points || [0, 0, 0, 0])],
       speaker: l.msg_character || '', text: (l.msg_character ? `${l.msg_character}: ${l.msg_text}` : l.msg_text || '').replace(/\n/g, ' '),
-      time: Date.now(),
+      time: Date.now(), _rev: (this.saves[slot]?._rev || 0) + 1,
     };
   }
 
+  resetPlayProgress() {
+    // Pausing or leaving for home must not restore the pre-reset line.
+    this.waitForNextLine = true;
+    delete this.saves.auto;
+    const saved = this.prog.reset();
+    this.current?.refreshResume?.();
+    return saved;
+  }
+
   autosave(withThumb = false, immediate = withThumb) {
-    const p = this.point();
+    if (this.waitForNextLine) return;
+    const p = this.point('auto');
     if (!p) return;
+    if (this.progress._reset) p._reset = this.progress._reset;
     if (withThumb || !this.saves.auto?.thumb) p.thumb = withThumb ? this.capture() : null;
     else p.thumb = this.saves.auto.thumb;
     this.saves.auto = p;
@@ -2771,12 +2785,18 @@ export class Shell {
   }
 
   persist(immediate = false) {
-    store.set(SAVE_KEY, this.saves, immediate);
+    return store.set(SAVE_KEY, this.saves, immediate);
   }
 
   flushSave() {
-    if (this.screen === 'game') this.autosave(false, true);
-    else flushStorage(true);
+    if (this.screen === 'game') this.autosave(false, false);
+    // Drain progress/settings even during a transition with no current line.
+    return flushStorage(true);
+  }
+
+  reloadAfterSave() {
+    if (this.flushSave()) location.reload();
+    else this.toast('Could not save progress. Check free space before reloading.');
   }
 
   // a section reached its END (main.js sectionEnd): cleared on the route of the scene it ended in; the keys it earns are
@@ -2794,12 +2814,16 @@ export class Shell {
   // a line announcing a key (「…」の鍵を入手): the key is earned there
   // and the scene it is in is marked seen (the flowchart's Complete marks and NEXT)
   lineShown(section, line) {
-    const got = this.prog.onLine(section, line);
-    if (got?.length) this.stage.playSe('key_open01');
-    const num = line?._src?.scene;
-    if (num == null || !section) return;
-    const seen = (this.progress.scenes ||= {})[section.id] ||= [];
-    if (!seen.includes(num)) { seen.push(num); store.set(PROGRESS_KEY, this.progress); }
+    this.waitForNextLine = false;
+    batchStorage(() => {
+      this.autosave(false);
+      const got = this.prog.onLine(section, line);
+      if (got?.length) this.stage.playSe('key_open01');
+      const num = line?._src?.scene;
+      if (num == null || !section) return;
+      const seen = (this.progress.scenes ||= {})[section.id] ||= [];
+      if (!seen.includes(num)) { seen.push(num); store.set(PROGRESS_KEY, this.progress); }
+    });
   }
 
   openSaves(mode) {
@@ -2815,13 +2839,13 @@ export class Shell {
           this.confirm('Load', `Load ${this.slotName(k)}?`, [['Load', () => { this.closeDialogs(); this.loadSave(s); }], ['Cancel', null]]);
         } else {
           const doSave = () => {
-            const p = this.point();
+            const p = this.point(k);
             if (!p) return;
             p.thumb = this.snapshot || this.capture();
             this.saves[k] = p;
-            this.persist(true);
+            const saved = this.persist(true);
             list.refresh();
-            this.toast('Saved');
+            this.toast(saved ? 'Saved' : 'Save failed. Check free space.');
           };
           if (s) this.confirm('Save', `Overwrite ${this.slotName(k)}?`, [['Overwrite', doSave], ['Cancel', null]]);
           else doSave();
@@ -2998,15 +3022,16 @@ export class Shell {
       const url = getPackBaseUrl().replace(/\/+$/, '') + '/' + entry.file;
       try {
         if (kind === 'apk') {
-          this.flushSave();
+          // installApkNative snapshots the shell before starting the download.
           await this.runWithProgress('App Update', progress => installApkNative(url, entry.sha256, progress));
         } else {
+          if (!this.flushSave()) throw new Error('Could not save progress. Check free space and retry.');
           await this.runWithProgress('Updating Text Patch', progress =>
             downloadPackNative('patch', url, entry.sha256, progress, entry.version || manifest.version));
           this.recordUpdates(manifest);
           if (this.dialogs.includes(d)) render();
           this.confirm('Text Patch Installed', 'Reload to use the updated text and interface?',
-            [['Reload Now', () => { flushStorage(true); location.reload(); }], ['Later', null]]);
+            [['Reload Now', () => this.reloadAfterSave()], ['Later', null]]);
         }
       } catch (error) { this.toast(`Update failed: ${error.message}`); }
     };
@@ -3190,7 +3215,7 @@ export class Shell {
       try {
         await this.runWithProgress('Importing Pack', progress => importZipNative(progress));
         installed();
-        this.confirm('Pack Imported', 'Reload to use all imported changes?', [['Reload Now', () => { flushStorage(true); location.reload(); }], ['Later', null]]);
+        this.confirm('Pack Imported', 'Reload to use all imported changes?', [['Reload Now', () => this.reloadAfterSave()], ['Later', null]]);
       } catch (error) { this.toast(`Import failed: ${error.message}`); }
     }, { w: 340 });
     const close = commonButton('Close', () => this.closeDialog(d), { w: 340 });

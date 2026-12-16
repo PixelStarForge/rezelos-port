@@ -74,6 +74,10 @@ public class MainActivity extends AppCompatActivity {
     private static final Pattern RANGE_RE = Pattern.compile("bytes=(\\d*)-(\\d*)");
     private static final Pattern CH_FILE_RE = Pattern.compile("^ch(\\d+)_s\\d+\\.json$");
 
+    // Older patches return undefined on success. A missing shell is not a checkpoint.
+    private static final String FLUSH_SAVE_JS =
+        "!!window.viewer?.shell?.flushSave && window.viewer.shell.flushSave() !== false";
+
     private WebView webView;
     private View splashOverlay;
     private boolean splashMinElapsed = false;
@@ -271,7 +275,9 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onPause() {
         if (webView != null) {
-            webView.evaluateJavascript("window.viewer?.shell?.flushSave?.()", null);
+            // JS is asynchronous. Drain already submitted lines now, and any
+            // final snapshot again when the WebView has actually evaluated it.
+            webView.evaluateJavascript(FLUSH_SAVE_JS, ignored -> flushPendingUserData());
         }
         flushPendingUserData();
         super.onPause();
@@ -573,7 +579,7 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    private void flushPendingUserData() {
+    private boolean flushPendingUserData() {
         synchronized (userDataLock) {
             while (true) {
                 String toWrite;
@@ -582,28 +588,42 @@ public class MainActivity extends AppCompatActivity {
                     pendingUserDataJson = null;
                     if (toWrite == null) {
                         userDataFlushScheduled = false;
-                        return;
+                        return true;
                     }
                 }
-                if (userDataFile == null) continue;
                 try {
                     writeAtomicUtf8(userDataFile, toWrite);
                 } catch (IOException e) {
                     Log.w("RezelosUserData", "Failed saving userdata", e);
+                    synchronized (userDataQueueLock) {
+                        // Never discard the last snapshot on ENOSPC. If a newer
+                        // one arrived during I/O, drain that one instead.
+                        if (pendingUserDataJson != null) continue;
+                        pendingUserDataJson = toWrite;
+                        userDataFlushScheduled = false;
+                        return false;
+                    }
                 }
             }
         }
     }
 
     private String readUserDataFile() {
-        flushPendingUserData();
         synchronized (userDataLock) {
+            if (!flushPendingUserData()) {
+                synchronized (userDataQueueLock) {
+                    return pendingUserDataJson;
+                }
+            }
             try {
-                if (userDataFile == null || !userDataFile.getBaseFile().isFile()) return "{}";
+                // readFully restores an interrupted AtomicFile write from .bak
+                // even when the base file is absent.
                 return new String(userDataFile.readFully(), StandardCharsets.UTF_8);
-            } catch (Exception e) {
+            } catch (IOException e) {
+                File base = userDataFile.getBaseFile();
+                if (!base.exists() && !new File(base.getPath() + ".bak").exists()) return "{}";
                 Log.w("RezelosUserData", "Unable to read userdata", e);
-                return "{}";
+                return null;
             }
         }
     }
@@ -618,7 +638,13 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void launchApkInstaller(File apk, String cb) {
-        main.post(() -> {
+        // The download may have been minimized. Checkpoint again immediately
+        // before leaving the app, including after the permission round trip.
+        main.post(() -> webView.evaluateJavascript(FLUSH_SAVE_JS, result -> {
+            if (!"true".equals(result) || !flushPendingUserData()) {
+                if (cb != null) emitCb(cb, "error", 0, "Could not save progress. Check free space and retry.");
+                return;
+            }
             try {
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !getPackageManager().canRequestPackageInstalls()) {
                     pendingInstallApk = apk;
@@ -636,7 +662,7 @@ public class MainActivity extends AppCompatActivity {
             } catch (Exception e) {
                 if (cb != null) emitCb(cb, "error", 0, e.getMessage());
             }
-        });
+        }));
     }
 
     private JSONObject refreshInstalledState(String packId, String sha, String contentSha, String version) throws Exception {
@@ -718,8 +744,8 @@ public class MainActivity extends AppCompatActivity {
         }
 
         @JavascriptInterface
-        public void flushUserData() {
-            flushPendingUserData();
+        public boolean flushUserData() {
+            return flushPendingUserData();
         }
 
         @JavascriptInterface
@@ -842,7 +868,6 @@ public class MainActivity extends AppCompatActivity {
                 try {
                     downloadWithSha(urlStr, apk, expectedSha256, cb, 95.0);
                     emitCb(cb, "progress", 98.0, "Launching installer...");
-                    flushPendingUserData();
                     launchApkInstaller(apk, cb);
                 } catch (Exception e) {
                     apk.delete();

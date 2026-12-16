@@ -6,21 +6,24 @@ export const PROGRESS_KEY = 'rezelos.progress';
 export const SETTINGS_KEY = 'rezelos.settings';
 export const STORE_URL_KEY = 'rezelos.packBaseUrl';
 
-const DEBOUNCE_MS = 1500;
 const isPlainObject = v => !!v && typeof v === 'object' && !Array.isArray(v);
 const clone = v => (v === undefined ? undefined : JSON.parse(JSON.stringify(v)));
 
+const validId = id => Number.isFinite(id) || (typeof id === 'string' && id.trim() !== '');
+
 export function isValidSave(s) {
-  return isPlainObject(s)
-    && (typeof s.section === 'number' ? Number.isFinite(s.section) : typeof s.section === 'string' && s.section !== '')
-    && s.line != null;
+  return isPlainObject(s) && validId(s.section) && validId(s.line);
 }
 
 export function sanitizeSaves(raw) {
   if (!isPlainObject(raw)) return {};
   const out = {};
   for (const [k, v] of Object.entries(raw)) {
-    if (isValidSave(v)) out[k] = v;
+    if (!isValidSave(v)) continue;
+    const slot = { ...v };
+    if (Array.isArray(v.points)) slot.points = [...v.points];
+    if (slot._rev !== undefined) slot._rev = counter(slot._rev);
+    out[k] = slot;
   }
   return out;
 }
@@ -29,208 +32,232 @@ function saveTime(s) {
   return Number.isFinite(s?.time) && s.time > 0 ? s.time : 0;
 }
 
-export function reconcileSaves(localRaw, nativeRaw) {
-  const local = sanitizeSaves(localRaw);
-  const native = sanitizeSaves(nativeRaw);
-  const merged = {};
-  for (const k of new Set([...Object.keys(local), ...Object.keys(native)])) {
-    const a = local[k], b = native[k];
-    if (!a) { merged[k] = b; continue; }
-    if (!b) { merged[k] = a; continue; }
-    const ta = saveTime(a), tb = saveTime(b);
-    if (tb > ta) merged[k] = b;
-    else if (ta > tb) merged[k] = a;
-    else merged[k] = !a.thumb && b.thumb ? b : a;
+// Revisions order new saves even when the device clock moves backwards.
+// Legacy slots have revision zero and still compare by their display timestamp.
+const counter = n => Number.isSafeInteger(n) && n > 0 ? n : 0;
+const generation = p => counter(p?._reset);
+
+export function reconcileSaves(localRaw, nativeRaw, reset = 0) {
+  const merged = sanitizeSaves(nativeRaw);
+  for (const [key, a] of Object.entries(sanitizeSaves(localRaw))) {
+    const b = merged[key];
+    const order = (key === 'auto' && generation(a) - generation(b))
+      || counter(a._rev) - counter(b?._rev) || saveTime(a) - saveTime(b);
+    if (!b || order > 0 || (order === 0 && (a.thumb || !b.thumb))) merged[key] = a;
   }
+  if (generation(merged.auto) < reset) delete merged.auto;
   return merged;
 }
 
-function hasProgressData(p) {
-  if (!isPlainObject(p)) return false;
-  return Object.keys(p.cleared || {}).length > 0
-    || Object.keys(p.scenes || {}).length > 0
-    || Object.keys(p.seen || {}).length > 0
-    || p.last?.section != null;
-}
+const record = v => isPlainObject(v) ? v : {};
 
 export function reconcileProgress(localRaw, nativeRaw) {
-  const lOk = isPlainObject(localRaw), nOk = isPlainObject(nativeRaw);
-  if (!lOk && !nOk) return { cleared: {}, seen: {} };
-  if (!lOk) return nativeRaw;
-  if (!nOk) return localRaw;
-  const lt = Number.isFinite(localRaw._updatedAt) ? localRaw._updatedAt : 0;
-  const nt = Number.isFinite(nativeRaw._updatedAt) ? nativeRaw._updatedAt : 0;
-  if (nt > lt) return nativeRaw;
-  if (lt > nt) return localRaw;
-  if (!hasProgressData(localRaw) && hasProgressData(nativeRaw)) return nativeRaw;
-  if (!hasProgressData(nativeRaw)) return localRaw;
-  // Legacy merge when both lack _updatedAt: keep union of cleared/scenes so neither side loses progress
-  const out = clone(localRaw);
-  out.cleared ||= {};
-  for (const [k, v] of Object.entries(nativeRaw.cleared || {})) {
-    if (!out.cleared[k]) out.cleared[k] = v;
+  // Only an explicit Reset Play Progress starts a new generation. Within
+  // one generation, unlocks are cumulative regardless of the wall clock.
+  let a = record(localRaw), b = record(nativeRaw);
+  if (generation(a) < generation(b) ||
+      (generation(a) === generation(b) && counter(a._updatedAt) < counter(b._updatedAt))) {
+    [a, b] = [b, a];
   }
-  out.scenes ||= {};
-  for (const [sid, arr] of Object.entries(nativeRaw.scenes || {})) {
-    if (!Array.isArray(arr)) continue;
-    const set = new Set([...(Array.isArray(out.scenes[sid]) ? out.scenes[sid] : []), ...arr]);
-    out.scenes[sid] = [...set];
+  if (generation(a) !== generation(b)) b = {};
+  const out = { ...b, ...a };
+  for (const field of ['cleared', 'seen', 'keys']) {
+    const flags = { ...record(b[field]) };
+    for (const [id, flag] of Object.entries(record(a[field]))) {
+      if (flag || !flags[id]) flags[id] = flag;
+    }
+    out[field] = flags;
   }
-  if (!out.last && nativeRaw.last) out.last = nativeRaw.last;
+  for (const field of ['scenes', 'routes']) {
+    const lists = {};
+    for (const side of [a, b]) {
+      for (const [id, list] of Object.entries(record(side[field]))) {
+        if (Array.isArray(list)) lists[id] = [...new Set([...(lists[id] || []), ...list])];
+      }
+    }
+    out[field] = lists;
+  }
+  if (a.last || b.last) out.last = { ...record(b.last), ...record(a.last) };
+  if (out._reset !== undefined) out._reset = generation(a);
   return out;
 }
 
 export function reconcileUserData(localMap, nativeMap) {
-  const local = isPlainObject(localMap) ? localMap : {};
-  const native = isPlainObject(nativeMap) ? nativeMap : {};
-  const merged = {};
+  const local = record(localMap), native = record(nativeMap);
+  const progress = reconcileProgress(local[PROGRESS_KEY], native[PROGRESS_KEY]);
+  const merged = {
+    [SAVE_KEY]: reconcileSaves(local[SAVE_KEY], native[SAVE_KEY], generation(progress)),
+    [PROGRESS_KEY]: progress,
+    [SETTINGS_KEY]: { ...record(local[SETTINGS_KEY]), ...record(native[SETTINGS_KEY]) },
+  };
+  const url = v => typeof v === 'string' ? v.trim() : '';
+  const base = url(native[STORE_URL_KEY]) || url(local[STORE_URL_KEY]);
+  if (base) merged[STORE_URL_KEY] = base;
 
-  merged[SAVE_KEY] = reconcileSaves(local[SAVE_KEY], native[SAVE_KEY]);
-  merged[PROGRESS_KEY] = reconcileProgress(local[PROGRESS_KEY], native[PROGRESS_KEY]);
-  merged[SETTINGS_KEY] = isPlainObject(local[SETTINGS_KEY])
-    ? local[SETTINGS_KEY]
-    : (isPlainObject(native[SETTINGS_KEY]) ? native[SETTINGS_KEY] : {});
-
-  const localUrl = typeof local[STORE_URL_KEY] === 'string' && local[STORE_URL_KEY].trim() ? local[STORE_URL_KEY].trim() : '';
-  const nativeUrl = typeof native[STORE_URL_KEY] === 'string' && native[STORE_URL_KEY].trim() ? native[STORE_URL_KEY].trim() : '';
-  if (localUrl || nativeUrl) merged[STORE_URL_KEY] = localUrl || nativeUrl;
-
-  const changedLocal =
-    JSON.stringify(sanitizeSaves(local[SAVE_KEY])) !== JSON.stringify(merged[SAVE_KEY])
-    || JSON.stringify(local[PROGRESS_KEY] ?? null) !== JSON.stringify(merged[PROGRESS_KEY])
-    || (!isPlainObject(local[SETTINGS_KEY]) && Object.keys(merged[SETTINGS_KEY]).length > 0)
-    || (!localUrl && !!nativeUrl);
+  const changedLocal = Object.keys(merged).some(k => JSON.stringify(local[k]) !== JSON.stringify(merged[k]));
   const changedNative = JSON.stringify(native) !== JSON.stringify(merged);
-
   return { merged, changedLocal, changedNative };
 }
 
-function readJsonLocal(ls, key) {
-  try {
-    const raw = ls?.getItem?.(key);
-    return raw ? JSON.parse(raw) : null;
-  } catch {
-    return null;
-  }
+function localStore() {
+  try { return globalThis.localStorage; } catch { return null; }
 }
 
-function writeLocalSafe(ls, key, value) {
-  if (!ls?.setItem) return false;
-  if (key === STORE_URL_KEY) {
-    try { ls.setItem(key, String(value || '')); return true; } catch { return false; }
-  }
+function readLocal(ls, key) {
   try {
-    ls.setItem(key, JSON.stringify(value));
+    const raw = ls?.getItem(key);
+    return key === STORE_URL_KEY ? raw : raw && JSON.parse(raw);
+  } catch { return null; }
+}
+
+function withoutThumbs(saves) {
+  const slim = sanitizeSaves(saves);
+  for (const s of Object.values(slim)) {
+    if (s.thumb) s.thumb = null;
+  }
+  return slim;
+}
+
+// A browser can still return the previous value after rejecting setItem.
+const staleLocal = new Set();
+function writeLocalSafe(ls, key, value, android) {
+  const ok = tryLocalWrite(ls, key, value, android);
+  if (ok) staleLocal.delete(key);
+  else staleLocal.add(key);
+  return ok;
+}
+
+function tryLocalWrite(ls, key, value, android) {
+  if (!ls) return false;
+  const put = (k, v) => ls.setItem(k, k === STORE_URL_KEY ? v : JSON.stringify(v));
+  try {
+    put(key, android && key === SAVE_KEY ? withoutThumbs(value) : value);
     return true;
   } catch {
-    if (key !== SAVE_KEY || !isPlainObject(value)) return false;
-    // QuotaExceededError fallback: strip thumbnails from localStorage copy only while keeping full native backup.
-    const slim = clone(value);
-    const entries = Object.entries(slim).filter(([, s]) => s?.thumb).sort((a, b) => saveTime(a[1]) - saveTime(b[1]));
-    for (const [, s] of entries) {
+    // Free space for ANY key. On PC preserve as many thumbnails as fit.
+    const saves = sanitizeSaves(key === SAVE_KEY ? value : readLocal(ls, SAVE_KEY));
+    const slots = Object.values(saves).filter(s => s.thumb).sort((a, b) => saveTime(a) - saveTime(b));
+    for (const s of slots) {
       s.thumb = null;
-      try { ls.setItem(key, JSON.stringify(slim)); return true; } catch { /* keep dropping oldest */ }
+      try {
+        put(SAVE_KEY, saves);
+        if (key !== SAVE_KEY) put(key, value);
+        return true;
+      } catch { /* keep dropping oldest */ }
     }
     return false;
   }
 }
 
-let hydrated = false;
 let nativeSnapshot = null;
 let dirty = false;
-let flushTimer = null;
+let readFailed = false;
+let batchDepth = 0;
+const getNativeBridge = () => globalThis.window?.RezelosNative;
 
-function clearFlushTimer() {
-  if (flushTimer !== null) { clearTimeout(flushTimer); flushTimer = null; }
+function readNative(bridge) {
+  if (!bridge?.readUserData) return {};
+  try {
+    const raw = bridge.readUserData();
+    if (raw == null) return null; // transient I/O failure, retry before writing
+    try { return record(JSON.parse(raw)); }
+    catch { return {}; } // malformed JSON: repair from the WebView mirror
+  } catch { return null; }
 }
 
-function getNativeBridge() {
-  return typeof window !== 'undefined' ? window.RezelosNative : null;
-}
-
-export function hydrateStorage({ ls = typeof localStorage !== 'undefined' ? localStorage : null, bridge = getNativeBridge(), force = false } = {}) {
-  if (hydrated && !force) return nativeSnapshot;
-  hydrated = true;
-
-  const localMap = {
-    [SAVE_KEY]: readJsonLocal(ls, SAVE_KEY),
-    [PROGRESS_KEY]: readJsonLocal(ls, PROGRESS_KEY),
-    [SETTINGS_KEY]: readJsonLocal(ls, SETTINGS_KEY),
-    [STORE_URL_KEY]: (() => { try { return ls?.getItem?.(STORE_URL_KEY) || ''; } catch { return ''; } })(),
-  };
-
-  let nativeMap = {};
-  if (bridge?.readUserData) {
-    try {
-      const parsed = JSON.parse(bridge.readUserData() || '{}');
-      if (isPlainObject(parsed)) nativeMap = parsed;
-    } catch { /* ignore corrupt backup; backfill from valid local */ }
-  }
-
-  const { merged, changedLocal, changedNative } = reconcileUserData(localMap, nativeMap);
+export function hydrateStorage({ ls = localStore(), bridge = getNativeBridge(), force = false } = {}) {
+  if (nativeSnapshot && !force) return nativeSnapshot;
+  staleLocal.clear();
+  const local = {};
+  for (const key of [SAVE_KEY, PROGRESS_KEY, SETTINGS_KEY, STORE_URL_KEY]) local[key] = readLocal(ls, key);
+  const native = readNative(bridge);
+  readFailed = native === null;
+  const { merged, changedLocal, changedNative } = reconcileUserData(local, native);
   nativeSnapshot = merged;
-
-  if (changedLocal && ls) {
-    for (const key of [SAVE_KEY, PROGRESS_KEY, SETTINGS_KEY, STORE_URL_KEY]) {
-      if (merged[key] !== undefined) writeLocalSafe(ls, key, merged[key]);
-    }
-  }
-  if (changedNative && bridge?.writeUserData) {
-    try {
-      bridge.writeUserData(JSON.stringify(nativeSnapshot));
-      bridge.flushUserData?.();
-    } catch { /* ignore */ }
+  dirty = changedNative && !!bridge?.writeUserData;
+  // Back up legacy JPEGs before shrinking the Android mirror.
+  const android = !!bridge?.writeUserData && !readFailed && flushStorage(true, bridge);
+  if (changedLocal || android) {
+    for (const [key, value] of Object.entries(merged)) writeLocalSafe(ls, key, value, android);
   }
   return nativeSnapshot;
 }
 
 export function flushStorage(sync = true, bridge = getNativeBridge()) {
-  clearFlushTimer();
-  if (!hydrated) hydrateStorage({ bridge });
-  if (dirty && bridge?.writeUserData && nativeSnapshot) {
-    try {
-      bridge.writeUserData(JSON.stringify(nativeSnapshot));
-      dirty = false;
-    } catch { /* ignore */ }
-  }
-  if (sync && bridge?.flushUserData) {
-    try { bridge.flushUserData(); } catch { /* ignore */ }
-  }
-}
-
-export function readStorage(key, fallback, { ls = typeof localStorage !== 'undefined' ? localStorage : null, bridge = getNativeBridge() } = {}) {
-  hydrateStorage({ ls, bridge });
-  if (key === STORE_URL_KEY) {
-    try { return ls?.getItem?.(key) || nativeSnapshot?.[key] || fallback; } catch { return nativeSnapshot?.[key] || fallback; }
-  }
-  const val = readJsonLocal(ls, key);
-  if (val != null) return key === SAVE_KEY ? sanitizeSaves(val) : val;
-  const fromNative = nativeSnapshot?.[key];
-  if (fromNative != null) return clone(key === SAVE_KEY ? sanitizeSaves(fromNative) : fromNative);
-  return fallback;
-}
-
-export function writeStorage(key, value, { immediate = false, ls = typeof localStorage !== 'undefined' ? localStorage : null, bridge = getNativeBridge() } = {}) {
-  hydrateStorage({ ls, bridge });
-  const copy = key === SAVE_KEY ? sanitizeSaves(value)
-    : (key === PROGRESS_KEY && isPlainObject(value) ? { ...clone(value), _updatedAt: Date.now() }
-      : (isPlainObject(value) ? clone(value) : value));
-  nativeSnapshot[key] = copy;
-  dirty = true;
-
-  const ok = writeLocalSafe(ls, key, copy);
-  if (bridge?.writeUserData) {
-    if (immediate) flushStorage(true, bridge);
-    else if (flushTimer === null) {
-      flushTimer = setTimeout(() => { flushTimer = null; flushStorage(false, bridge); }, DEBOUNCE_MS);
+  if (!nativeSnapshot) hydrateStorage({ bridge });
+  if (!bridge?.writeUserData) return !bridge?.readUserData;
+  try {
+    if (readFailed) {
+      const native = readNative(bridge);
+      if (native === null) return false;
+      nativeSnapshot = reconcileUserData(nativeSnapshot, native).merged;
+      readFailed = false;
+      dirty = true;
     }
+    if (dirty) {
+      if (bridge.writeUserData(JSON.stringify(nativeSnapshot)) === false) return false;
+      dirty = false;
+    }
+    // Older APKs expose a void flushUserData(). New APKs report I/O errors.
+    return !sync || (!!bridge.flushUserData && bridge.flushUserData() !== false);
+  } catch { return false; }
+}
+
+export function readStorage(key, fallback, { ls = localStore(), bridge = getNativeBridge() } = {}) {
+  hydrateStorage({ ls, bridge });
+  if (readFailed) flushStorage(true, bridge);
+  if (!bridge?.readUserData && !bridge?.writeUserData && !staleLocal.has(key)) {
+    const val = readLocal(ls, key);
+    if (val != null) return key === SAVE_KEY ? sanitizeSaves(val) : val;
   }
-  return ok;
+  return clone(nativeSnapshot[key] ?? fallback);
+}
+
+// Group the line, its key and its scene in one native snapshot. This scope
+// must be synchronous: the bridge receives the snapshot before we return.
+export function batchStorage(update, bridge = getNativeBridge()) {
+  batchDepth++;
+  try { update(); }
+  finally {
+    batchDepth--;
+    if (!batchDepth && dirty) flushStorage(false, bridge);
+  }
+}
+
+export function writeStorage(key, value, { immediate = false, ls = localStore(), bridge = getNativeBridge() } = {}) {
+  hydrateStorage({ ls, bridge });
+  const previous = nativeSnapshot[key];
+  if (key === SAVE_KEY) {
+    nativeSnapshot[key] = reconcileSaves(value, previous, generation(nativeSnapshot[PROGRESS_KEY]));
+  } else if (key === PROGRESS_KEY) {
+    const progress = { ...value, _updatedAt: Math.max(Date.now(), counter(previous._updatedAt) + 1) };
+    nativeSnapshot[key] = reconcileProgress(progress, previous);
+    if (generation(progress) > generation(previous)) {
+      // The reset and removal of CONTINUE must reach AtomicFile together.
+      delete nativeSnapshot[SAVE_KEY].auto;
+      writeLocalSafe(ls, SAVE_KEY, nativeSnapshot[SAVE_KEY], !!bridge?.writeUserData);
+    }
+  } else if (key === SETTINGS_KEY) {
+    nativeSnapshot[key] = { ...previous, ...clone(record(value)) };
+  } else {
+    nativeSnapshot[key] = value;
+  }
+  // Hand off before returning to the event loop. Java coalesces disk I/O;
+  // lifecycle hooks can now drain the queue even if the renderer is frozen.
+  dirty = !!bridge?.writeUserData;
+  const submitted = (batchDepth > 0 && !immediate) || flushStorage(immediate, bridge);
+  const ok = writeLocalSafe(ls, key, nativeSnapshot[key], submitted && !!bridge?.writeUserData);
+  return bridge?.writeUserData ? submitted : ok;
+}
+
+export function flushActiveSave() {
+  const shell = globalThis.window?.viewer?.shell;
+  return shell?.flushSave ? shell.flushSave() : flushStorage(true);
 }
 
 if (typeof window !== 'undefined' && typeof document !== 'undefined') {
-  window.addEventListener('pagehide', () => flushStorage(true));
+  window.addEventListener('pagehide', flushActiveSave);
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'hidden') flushStorage(true);
+    if (document.visibilityState === 'hidden') flushActiveSave();
   });
 }
