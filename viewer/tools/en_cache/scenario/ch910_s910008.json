@@ -1,0 +1,383 @@
+{
+  "1": {
+    "text": "—To help Ram and Beatrice fight the giant Octagon, Subaru dashed off to find something to grab, but..."
+  },
+  "2": {
+    "text": "—Beach Near the Pier, Day"
+  },
+  "3": {
+    "text": "That's—that's...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Grab the wreckage",
+        "quote": "If I can just grab onto it somehow...!"
+      },
+      {
+        "i": 1,
+        "subject": "Dodge the wreckage",
+        "quote": "If that thing slams into me, I'm toast!"
+      }
+    ]
+  },
+  "4": {
+    "text": "Whoa-oa-oa—!"
+  },
+  "5": {
+    "text": "Nope, no way! That'll smash me flat before I can grab it!"
+  },
+  "6": {
+    "text": "Barusu! Grab on!"
+  },
+  "7": {
+    "text": "Ram?! ...My bad, thanks for the save!"
+  },
+  "8": {
+    "text": "What happened to everyone else?!"
+  },
+  "9": {
+    "text": "The waves hid them from sight. ...More importantly, Barusu, cling tightly to this."
+  },
+  "10": {
+    "text": "Huh? What do you—"
+  },
+  "11": {
+    "text": "The current's getting stronger! It'll pull us under—!"
+  },
+  "12": {
+    "text": "Wh-What—?!"
+  },
+  "13": {
+    "text": "The raging water twisted into a massive whirlpool, spinning furiously."
+  },
+  "14": {
+    "text": "The wreckage Subaru and Ram clung to was dragged straight toward its center—"
+  },
+  "15": {
+    "text": "Whoa-oa-oa-oaaah—!!"
+  },
+  "16": {
+    "text": "Swallowed by the vortex, Subaru's consciousness slipped away beneath the waves."
+  },
+  "17": {
+    "text": "—Swept away by the giant Octagon's whirlpool, Subaru and the others..."
+  },
+  "18": {
+    "text": "—Deserted Island, Evening"
+  },
+  "19": {
+    "text": "*cough*... Where am I?"
+  },
+  "20": {
+    "text": "Finally awake? Sleeping soundly by yourself in an emergency—you've got nerve, Barusu."
+  },
+  "21": {
+    "text": "Ram...? Wait—!"
+  },
+  "22": {
+    "text": "Where's everyone else?! *cough, cough*"
+  },
+  "23": {
+    "text": "Don't shout. Calm down and breathe slowly."
+  },
+  "24": {
+    "text": "Y-Yeah. ...So what happened to the others?"
+  },
+  "25": {
+    "text": "When I woke up, only you and I were here. I don't know where Rem and the others are."
+  },
+  "26": {
+    "text": "...Ngh. I see."
+  },
+  "27": {
+    "text": "Still, Rem is safe at the very least. She seems to be out of danger for now."
+  },
+  "28": {
+    "text": "Your synesthesia, huh... Glad to hear Rem's okay."
+  },
+  "29": {
+    "text": "Yes. ...Also, it seems we've washed ashore on some island."
+  },
+  "30": {
+    "text": "An island? Whoa, seriously?! Can't even see the mainland... How far did we drift?!"
+  },
+  "31": {
+    "text": "I scouted nearby while you napped without a care, and saw no sign of anyone living here."
+  },
+  "32": {
+    "text": "Swept out to sea and stranded on a deserted island... Talk about a wild turn."
+  },
+  "33": {
+    "text": "Stranded alone on a deserted island with Barusu—what a chilling thought."
+  },
+  "34": {
+    "text": "Right now even your snark feels weirdly comforting, and it ticks me off 'cause it feels like losing."
+  },
+  "35": {
+    "text": "Hah. Not a feeling—it's a fact. Ram will always stand above Barusu."
+  },
+  "36": {
+    "text": "Yeah, yeah, I get it. ...So what's the plan now?"
+  },
+  "37": {
+    "text": "Before anything else, we should check if anyone else washed up on this island."
+  },
+  "38": {
+    "text": "Agreed. Let's circle the coast and check around first."
+  },
+  "39": {
+    "text": "Yes. ...There's every chance mabeasts live here. Not that telling Barusu helps, but stay alert."
+  },
+  "40": {
+    "text": "Yes, ma'am. Copy that—"
+  },
+  "41": {
+    "text": "—Get back, Ram!"
+  },
+  "42": {
+    "text": "—Get back, Barusu!"
+  },
+  "43": {
+    "text": "No, seriously, YOU stay back first!"
+  },
+  "44": {
+    "text": "Don't talk nonsense. A non-combatant like Barusu stepping forward only gets in the way."
+  },
+  "45": {
+    "text": "—Those voices! Subaru and Sister?!"
+  },
+  "46": {
+    "text": "Thank goodness! You're both safe!"
+  },
+  "47": {
+    "text": "Whoa?! Rem?!"
+  },
+  "48": {
+    "text": "Are either of you hurt?!"
+  },
+  "49": {
+    "text": "Ram is fine. Barusu is fine too, aside from his head."
+  },
+  "50": {
+    "text": "Don't phrase it like that! My head's totally fine too!"
+  },
+  "51": {
+    "text": "Ah... Born that way, then. How pitiful."
+  },
+  "52": {
+    "text": "Hehe. Seeing you two act normal is such a relief."
+  },
+  "53": {
+    "text": "Not sure I love THAT proving I'm okay, though. Oh, Rem—what about the other two?"
+  },
+  "54": {
+    "text": "Rem! What's wrong, running off like that?"
+  },
+  "55": {
+    "text": "Subaru! And Ram too! You're both okay!"
+  },
+  "56": {
+    "text": "...All of us washing up on the very same island is taking a bad joke too far, in fact."
+  },
+  "57": {
+    "text": "Lady Emilia and Lady Beatrice look unharmed as well."
+  },
+  "58": {
+    "text": "Emilia! You hurt anywhere? You okay?"
+  },
+  "59": {
+    "text": "Mm, I'm fine! Neither Rem nor Beatrice got hurt either."
+  },
+  "60": {
+    "text": "...Thank goodness."
+  },
+  "61": {
+    "text": "By the way, Rem, how did you know we were over here?"
+  },
+  "62": {
+    "text": "I caught Subaru's scent coming from this direction."
+  },
+  "63": {
+    "text": "I see. Then for once we owe thanks to Barusu's body odor. Good job stinking so strongly, Barusu."
+  },
+  "64": {
+    "text": "Stop repeating 'body odor'! That doesn't make me happy at all!"
+  },
+  "65": {
+    "text": "Relieved that everyone had made it safely, a warm calm washed over the group."
+  },
+  "66": {
+    "text": "—Reunited at last, their summer tale shifted from the Great Waterfall cove to a deserted island."
+  },
+  "66360": {
+    "text": "—Ngh!"
+  },
+  "12219": {
+    "text": "—Ah!"
+  },
+  "39826": {
+    "text": "..."
+  },
+  "100004": {
+    "text": "Whoa-oa...! Close call...!"
+  },
+  "100005": {
+    "text": "Glug, ptoo! Dodged it, sure, but at this rate I'll drown!"
+  },
+  "100006": {
+    "text": "Swept along by the current, a flash of familiar blonde hair flickered in Subaru's vision."
+  },
+  "162785": {
+    "text": "..."
+  },
+  "100007": {
+    "text": "Bea...trice...!"
+  },
+  "100008": {
+    "text": "Grab on, Beatrice...!"
+  },
+  "100009": {
+    "text": "At the exact moment Subaru's hand caught Beatrice's small arm—"
+  },
+  "100010": {
+    "text": "The raging water twisted into a massive whirlpool, spinning furiously."
+  },
+  "100011": {
+    "text": "No... way—?!"
+  },
+  "100012": {
+    "text": "Swallowed by the vortex, Subaru's consciousness slipped away beneath the waves."
+  },
+  "100013": {
+    "text": "—Swept away by the giant Octagon's whirlpool, Subaru and the others..."
+  },
+  "100014": {
+    "text": "—Deserted Island, Evening"
+  },
+  "175727": {
+    "text": "..."
+  },
+  "100015": {
+    "text": "Don't sleep forever, I suppose."
+  },
+  "100016": {
+    "text": "Sea Paradise?!"
+  },
+  "100017": {
+    "text": "Ugh, *cough, cough*. Where am I—"
+  },
+  "100018": {
+    "text": "Betty wants to ask that too, in fact. We got sucked into the vortex and washed up on an island, I suppose."
+  },
+  "100019": {
+    "text": "An island...? Wait—what about everyone else?!"
+  },
+  "100020": {
+    "text": "...Betty doesn't know, in fact. When I came to, only you and Betty had washed up here, I suppose."
+  },
+  "100021": {
+    "text": "I see... Well, for starters, I'm glad you're okay, Beako."
+  },
+  "100022": {
+    "text": "Honestly, what a miserable ordeal, in fact."
+  },
+  "100023": {
+    "text": "...First off, let's search the island and see if Emilia and the others washed ashore too."
+  },
+  "100024": {
+    "text": "If you collapse from moving right after waking up, Betty won't take responsibility, I suppose."
+  },
+  "100025": {
+    "text": "What's this, Beako? Actually worried about me?"
+  },
+  "100026": {
+    "text": "As if, in fact! Whatever happens to you is none of Betty's concern, I suppose."
+  },
+  "100027": {
+    "text": "Says the girl who healed me, right? After nearly drowning like that, nothing hurts at all."
+  },
+  "100028": {
+    "text": "...Betty wouldn't know, in fact. You're simply pointlessly sturdy, I suppose."
+  },
+  "100029": {
+    "text": "Thanks."
+  },
+  "100030": {
+    "text": "...It wasn't for you, Betty just—"
+  },
+  "100031": {
+    "text": "All right... Chatting with a tsundere little girl calmed me down. Time to find Emilia and the others!"
+  },
+  "100032": {
+    "text": "Betty doesn't know that word, yet the insult is crystal clear, I suppose! And stop calling me a little girl!"
+  },
+  "100033": {
+    "text": "Okay, okay. Got all that tsundere out of your system? Let's move, Beako!"
+  },
+  "100034": {
+    "text": "He doesn't listen at all, I suppose! What an infuriating man, in fact!"
+  },
+  "100035": {
+    "text": "Nothing but water all around, no mainland in sight, and zero sign of people... A real deserted island, huh."
+  },
+  "100036": {
+    "text": "Being stranded alone with you on a deserted island is no laughing matter, I suppose."
+  },
+  "100037": {
+    "text": "Yeah... With Emilia-tan it'd be one thing, but with you..."
+  },
+  "100038": {
+    "text": "Betty isn't at fault here, so why must you look at her with such bitter eyes, in fact...?"
+  },
+  "100039": {
+    "text": "Seriously though, how far did we drift? That octopus left one heck of a mess. What a pain."
+  },
+  "100040": {
+    "text": "And now he's moving the conversation along by himself, I suppose!"
+  },
+  "100041": {
+    "text": "What's wrong, Beako, getting mad out of nowhere? You hurt somewhere?"
+  },
+  "100042": {
+    "text": "I feel sick just looking at you, in fact!"
+  },
+  "100043": {
+    "text": "—Huh? Was that just...?"
+  },
+  "100044": {
+    "text": "Subaru! And Beatrice too!"
+  },
+  "100045": {
+    "text": "Emilia-tan! You're safe! Are you okay? Hurt anywhere? Nothing aching?"
+  },
+  "100046": {
+    "text": "Mm, I'm fine! What about you, Beatrice?"
+  },
+  "100047": {
+    "text": "Aside from this man ruining Betty's mood, there are no issues whatsoever, I suppose."
+  },
+  "100048": {
+    "text": "I see. Seeing both of you so energetic is a huge relief."
+  },
+  "100049": {
+    "text": "—Lady Emilia, is something the matter?"
+  },
+  "100050": {
+    "text": "Rem! Ram! Thank goodness—looks like everyone made it safely!"
+  },
+  "100051": {
+    "text": "Subaru, Subaru, Subaru! Are you injured?! Does anything hurt?!"
+  },
+  "100052": {
+    "text": "Yeah, I'm good! Alive and kicking, just like this!"
+  },
+  "100053": {
+    "text": "...Thank goodness."
+  },
+  "100054": {
+    "text": "Hehe. Rem just now sounded super like you a second ago, Subaru."
+  },
+  "100055": {
+    "text": "...Honestly. Noisy pests no matter where we end up, I suppose."
+  }
+}

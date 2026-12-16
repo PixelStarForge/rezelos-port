@@ -1,0 +1,155 @@
+{
+  "1": {
+    "text": "—Hyah!"
+  },
+  "2": {
+    "text": "—Hah!"
+  },
+  "3": {
+    "text": "Emilia-tan and Rem are thinning their numbers, but there's no end to 'em!"
+  },
+  "4": {
+    "text": "Whoa, crap! One's coming right at me!"
+  },
+  "5": {
+    "text": "Isn't there anything I can do as a Gadabout—"
+  },
+  "6": {
+    "text": "...Wait, what is this feeling? Some weird power is welling up inside me!"
+  },
+  "7": {
+    "text": "Hold on—could a Gadabout like me actually have a special skill?!"
+  },
+  "8": {
+    "text": "If so, no time to waste! Give me the power to break out of this jam!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Evasive moves",
+        "quote": "Move fast and throw off their aim!"
+      },
+      {
+        "i": 1,
+        "subject": "Strong weapon",
+        "quote": "Come on, give me a weapon that can wipe these guys out!"
+      }
+    ]
+  },
+  "9": {
+    "text": "A dazzling flash envelops Subaru's body, and he starts moving on his own."
+  },
+  "10": {
+    "text": "Whoooaaa—!"
+  },
+  "11": {
+    "text": "Natsuki Subaru used 'Trip'!"
+  },
+  "12": {
+    "text": "Gyaaaah! My kneecaps feel like grated daikon! Wait—why is 'Trip' even a skill?!"
+  },
+  "13": {
+    "text": "Whoa, another one's lunging at me!"
+  },
+  "14": {
+    "text": "Keep your filthy paws off Subaru!"
+  },
+  "15": {
+    "text": "Whew, thanks, Rem!"
+  },
+  "18": {
+    "text": "Oh no, Subaru! You scraped your knee when you dodged! Let me perform my duties as a Cleric—"
+  },
+  "19": {
+    "text": "Out of my way!"
+  },
+  "20": {
+    "text": "Phew, my Cleric duties are all done!"
+  },
+  "21": {
+    "text": "Thanks for the heal... Wait, aren't you basically a frontline fighter, Rem?"
+  },
+  "22": {
+    "text": "What are you talking about, Subaru? As you can plainly see, I'm a Cleric."
+  },
+  "23": {
+    "text": "Which part of that was 'plainly'?!"
+  },
+  "24": {
+    "text": "A Cleric heals the wounded—but if nobody gets hurt in the first place, there's no need to heal them."
+  },
+  "25": {
+    "text": "Thus, a Cleric's highest duty is to defeat the enemy before harm is done. With fists."
+  },
+  "26": {
+    "text": "No, that's definitely just a Martial Artist!"
+  },
+  "27": {
+    "text": "Looks like we've cleared most of them out."
+  },
+  "28": {
+    "text": "My body felt so light while fighting. Did you cast something on me, Ram?"
+  },
+  "29": {
+    "text": "I was supporting your movements, Lady Emilia."
+  },
+  "30": {
+    "text": "Amazing! I didn't know a Dancer could do that too!"
+  },
+  "31": {
+    "text": "You saved my skin, everyone. That was close."
+  },
+  "32": {
+    "text": "It only happened because you carelessly wandered off the path."
+  },
+  "33": {
+    "text": "Yeah, my bad, my bad. I'll be way more careful where I step from now on. Gotta avoid the tall grass, at least."
+  },
+  "34": {
+    "text": "Wait, Subaru! If you step into that swamp—!"
+  },
+  "35": {
+    "text": "An Ulgarm appeared!"
+  },
+  "36": {
+    "text": "Eek, another mabeast!"
+  },
+  "37": {
+    "text": "How am I supposed to know where the encounter tiles are?!"
+  },
+  "38": {
+    "text": "Good grief, this is going to be a long journey."
+  },
+  "43620": {
+    "text": "—"
+  },
+  "36576": {
+    "text": "—!"
+  },
+  "29902": {
+    "text": "—"
+  },
+  "25045": {
+    "text": "—"
+  },
+  "45354": {
+    "text": "—"
+  },
+  "20989": {
+    "text": "—"
+  },
+  "100009": {
+    "text": "A dazzling flash envelops Subaru's body, and something materializes in his hands."
+  },
+  "100010": {
+    "text": "Hup, hup, hup—spinning extra fast today, folks!"
+  },
+  "100011": {
+    "text": "Natsuki Subaru used 'Street Performance'!"
+  },
+  "100012": {
+    "text": "Brace yourselves, you mutts! With these beanbags, I'll—"
+  },
+  "100014": {
+    "text": "Wait, idiot! These aren't even weapons!"
+  }
+}

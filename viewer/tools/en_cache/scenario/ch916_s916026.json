@@ -1,0 +1,265 @@
+{
+  "1": {
+    "text": "—Hearing thieves seized the town, Emilia's party sneaks in—only to find the thieves are..."
+  },
+  "2": {
+    "text": "—Desert — Morning"
+  },
+  "3": {
+    "text": "Out in the desert stands a massive city surrounded by fortified walls."
+  },
+  "4": {
+    "text": "—Lugunica City. The frontline stronghold tasked with halting the Demon King's Army."
+  },
+  "5": {
+    "text": "Right now, its main entrance gate is blockaded by a group of rough-looking men."
+  },
+  "6": {
+    "text": "Just like Otto said, they've got lookouts posted..."
+  },
+  "7": {
+    "text": "They should be short-handed during shift change, yet sneaking past still looks tough."
+  },
+  "8": {
+    "text": "Not knowing how many are inside, I'd rather avoid a frontal assault. What should we do?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ask Ram",
+        "quote": "Ram, got any clever ideas?"
+      },
+      {
+        "i": 1,
+        "subject": "Ask Rem",
+        "quote": "Rem, can you think of anything?"
+      }
+    ]
+  },
+  "9": {
+    "text": "If Barusu causes a scene in front of the gate, it'll draw their attention."
+  },
+  "10": {
+    "text": "Aha, I put on a little show and glue their eyes on me—while they beat me to a pulp!"
+  },
+  "11": {
+    "text": "A brilliant plan, wouldn't you say?"
+  },
+  "13": {
+    "text": "A terrible plan! Ptooey, ptooey! Yelling just gets sand in my mouth!"
+  },
+  "14": {
+    "text": "We are in the middle of a desert, after all. If a sandstorm kicked up, we could slip right in..."
+  },
+  "15": {
+    "text": "That's it, Emilia-tan!"
+  },
+  "16": {
+    "text": "Huh? Did you think of something?"
+  },
+  "17": {
+    "text": "Yeah! Hey, Ram, can you use magic right now?"
+  },
+  "18": {
+    "text": "Magic? ...Oh, I see what you're getting at."
+  },
+  "19": {
+    "text": "Who do you think you're talking to? That's child's play."
+  },
+  "20": {
+    "text": "Wait, do you mean—"
+  },
+  "21": {
+    "text": "Probably just what you're thinking, Rem."
+  },
+  "22": {
+    "text": "—Using the terrain is a classic RPG staple, after all!"
+  },
+  "23": {
+    "text": "Hey, ain't the wind picking up awfully strong?",
+    "speaker_en": "Thief"
+  },
+  "24": {
+    "text": "Always blows like this out here. More importantly, stop slacking, or the Boss'll chew us out.",
+    "speaker_en": "Another Thief"
+  },
+  "25": {
+    "text": "Yeah, yeah... No, seriously, this wind is crazy! Ptooey, ptooey!",
+    "speaker_en": "Thief"
+  },
+  "26": {
+    "text": "Gyaaaah, my eyes!",
+    "speaker_en": "Another Thief"
+  },
+  "27": {
+    "text": "What a gust... It's like it's swallowing the whole town..."
+  },
+  "28": {
+    "text": "Indeed it is, Lady Emilia. For Ram, something of this scale is effortless."
+  },
+  "29": {
+    "text": "To use magic like that even as a Dancer... just who are you, Ram?"
+  },
+  "30": {
+    "text": "Hate to interrupt Ram's smug face, but we gotta move before the wind dies down!"
+  },
+  "31": {
+    "text": "—Barusu!"
+  },
+  "32": {
+    "text": "Gyaaaaah! Sand in my eyes!!"
+  },
+  "33": {
+    "text": "Let us go, Lady Emilia."
+  },
+  "34": {
+    "text": "R-right!"
+  },
+  "35": {
+    "text": "—Lugunica City — Morning"
+  },
+  "36": {
+    "text": "Infiltration complete! Pulled that off nicely."
+  },
+  "37": {
+    "text": "Glad we got in, though something about this town..."
+  },
+  "38": {
+    "text": "Yeah, a lot of folks here are dressed pretty poorly."
+  },
+  "39": {
+    "text": "Could it be from the thieves looting the place?"
+  },
+  "40": {
+    "text": "If they're the reason everyone's suffering like this, that's messed up..."
+  },
+  "41": {
+    "text": "...! Everyone, look over there!"
+  },
+  "42": {
+    "text": "Gyahahaha! Hey, you brats, what's the matter?! Lookin' mighty hungry there!",
+    "speaker_en": "Thief"
+  },
+  "43": {
+    "text": "We don't have any food. Could you spare anything, even just for my little sister?",
+    "speaker_en": "Older Brother"
+  },
+  "44": {
+    "text": "I don't need any, so please give it to my big brother instead...",
+    "speaker_en": "Younger Sister"
+  },
+  "45": {
+    "text": "Gyahahaha! Ain't that sibling love enough to make a grown man cry!",
+    "speaker_en": "Thief"
+  },
+  "46": {
+    "text": "But tough luck—no can do! Just one of you, huh?!",
+    "speaker_en": "Thief"
+  },
+  "47": {
+    "text": "—Obviously I'm givin' you enough for two!",
+    "speaker_en": "Thief"
+  },
+  "48": {
+    "text": "Mister?!",
+    "speaker_en": "Older Brother"
+  },
+  "49": {
+    "text": "Wait, if you give us that, you won't have any left!",
+    "speaker_en": "Younger Sister"
+  },
+  "50": {
+    "text": "Worried about ME?! That's rich! Weak little kids oughta shut up and do what adults tell 'em!",
+    "speaker_en": "Thief"
+  },
+  "51": {
+    "text": "Mister...!",
+    "speaker_en": "Brother and Sister"
+  },
+  "52": {
+    "text": "Wait... isn't that thief actually a super nice guy?!"
+  },
+  "53": {
+    "text": "Over there too—people dressed like thieves are handing out food all around town."
+  },
+  "54": {
+    "text": "None of them seem to be causing trouble either. This is nothing like what we heard."
+  },
+  "55": {
+    "text": "Maybe if we talk to them, they'll turn out to be reasonable folks?"
+  },
+  "56": {
+    "text": "True. Let's ask them then. —Excuse me, I have a question."
+  },
+  "57": {
+    "text": "Hey, I suggested it, sure, but isn't that a bit TOO bold?!"
+  },
+  "58": {
+    "text": "Huh? What do you want, missy? Don't recognize your face.",
+    "speaker_en": "Thief"
+  },
+  "59": {
+    "text": "We heard this city was seized by thieves. What's going on here?"
+  },
+  "60": {
+    "text": "Asking a guy dressed like a thief about that takes some serious guts...",
+    "speaker_en": "Thief"
+  },
+  "61": {
+    "text": "Well, it's true enough. We're the ones who took over this city.",
+    "speaker_en": "Thief"
+  },
+  "62": {
+    "text": "Why would you do that? None of you seem like bad people."
+  },
+  "63": {
+    "text": "...Well, it's a long story. If you wanna hear the details, I can take you to our Boss.",
+    "speaker_en": "Thief"
+  },
+  "64": {
+    "text": "That's exactly what we want, but are you sure you can just bring strangers right to her?"
+  },
+  "65": {
+    "text": "You lot don't look like trouble. Besides, as long as 'that person' is here, nobody's pulling any stunts.",
+    "speaker_en": "Thief"
+  },
+  "66": {
+    "text": "...'That person'?"
+  },
+  "67": {
+    "text": "Eh, you'll see when you meet 'em. Follow me.",
+    "speaker_en": "Thief"
+  },
+  "68": {
+    "text": "He walked off... Let's follow him for now."
+  },
+  "69": {
+    "text": "Right. They don't seem hostile..."
+  },
+  "70": {
+    "text": "Totally different from what I expected—almost anticlimactic—but I'm glad we don't have to fight."
+  },
+  "71": {
+    "text": "Maybe we'll find the crystal rumored to be in this town pretty easily after all."
+  },
+  "72": {
+    "text": "...If only things went that smoothly."
+  },
+  "73": {
+    "text": "Sister...?"
+  },
+  "74": {
+    "text": "It's nothing. Let's get moving."
+  },
+  "43965": {
+    "text": "—"
+  },
+  "82249": {
+    "text": "—"
+  },
+  "100009": {
+    "text": "If we could keep ourselves out of sight, maybe we could slip in quietly."
+  },
+  "100010": {
+    "text": "True. Problem is, there's zero cover around here. Not like we can burrow under the sand—"
+  }
+}

@@ -1,0 +1,830 @@
+{
+  "1": {
+    "text": "—Subaru and the others enter the Eve Festival, key to the prelims. Yet their neighbor is an unexpected rival..."
+  },
+  "2": {
+    "text": "—Churro's Stall — Noon"
+  },
+  "3": {
+    "text": "Churro, is this enough ingredients?"
+  },
+  "4": {
+    "text": "Just a little bit more, please! If a huge crowd shows up, we might run out."
+  },
+  "5": {
+    "text": "Gotcha, makes sense. Since we're adding the new items today, we need plenty of fruit and milk."
+  },
+  "6": {
+    "text": "Sorry for making you carry all that, it must be heavy. Let me help carry some too!"
+  },
+  "7": {
+    "text": "Nah, this is nothing! Today's gonna be a marathon, so save every ounce of stamina you can."
+  },
+  "8": {
+    "text": "Th-Thank you!"
+  },
+  "9": {
+    "text": "In return, I'll pour everything I have into baking today! I'll become a creature that exists only to make sweets!"
+  },
+  "10": {
+    "text": "Why'd you make it sound like some tragic monster?! Just work at your normal pace!"
+  },
+  "11": {
+    "text": "Ram, handling the register and customers is going to be hectic today, so I'm counting on you!"
+  },
+  "12": {
+    "text": "Understood. Though I'd appreciate a break somewhere along the way."
+  },
+  "13": {
+    "text": "Of course! Just let me know the moment you feel tired!"
+  },
+  "14": {
+    "text": "Rem, could you keep shaping and baking Subaru's dough like before?"
+  },
+  "15": {
+    "text": "Yes, please leave it to Rem!"
+  },
+  "16": {
+    "text": "The sweets you bake turn out amazing, Rem. We'll be relying on you again today!"
+  },
+  "17": {
+    "text": "All right! Let's go all out at today's Eve Festival!"
+  },
+  "18": {
+    "text": "—Festival Grounds — Noon"
+  },
+  "19": {
+    "text": "Man, everyone's early. The gates aren't even open yet and folks already have whole stalls built."
+  },
+  "20": {
+    "text": "Guh, if only I had woken up even earlier—!"
+  },
+  "21": {
+    "text": "It's okay. We still have plenty of time before customers are allowed in."
+  },
+  "22": {
+    "text": "Anyway, where was our booth spot again?"
+  },
+  "23": {
+    "text": "I heard it's toward the back."
+  },
+  "24": {
+    "text": "Over that way, huh—wait, hold on a sec. What the heck is that?!"
+  },
+  "25": {
+    "text": "Towering directly in their line of sight stood a massive storefront."
+  },
+  "26": {
+    "text": "What an enormous shop! Even the decorations are gorgeous—it really stands out."
+  },
+  "27": {
+    "text": "No, no, no, that's way beyond a stall! It's got tables and chairs inside!"
+  },
+  "28": {
+    "text": "Stuck near that monster, we'll be completely buried! Who on earth opened a shop like that?!"
+  },
+  "29": {
+    "text": "—Well, mornin' there, Natsuki."
+  },
+  "30": {
+    "text": "Anastasia?!"
+  },
+  "31": {
+    "text": "What's up? Scoutin' out my place? We're still settin' up, so there ain't much to show just yet."
+  },
+  "32": {
+    "text": "No, our booth spot is just over this way too—"
+  },
+  "33": {
+    "text": "Wait... don't tell me this whole shop is yours, Anastasia?!"
+  },
+  "34": {
+    "text": "Yep, \"Hoshin Sweets Shop\"! We're servin' up heaps of tasty treats, so make sure y'all stop by!"
+  },
+  "35": {
+    "text": "Hey, we're competitors here! Don't tell me to patronize the rival shop!"
+  },
+  "36": {
+    "text": "I wouldn't mind one bit, personally—though..."
+  },
+  "37": {
+    "text": "Oh, and who's this young lady with ya?"
+  },
+  "38": {
+    "text": "That's Churro, the confectioner I'm helping out."
+  },
+  "39": {
+    "text": "Is that right? Nice to meet ya, Churro."
+  },
+  "40": {
+    "text": "Churro?"
+  },
+  "41": {
+    "text": "Staring awfully hard at my shop there... Don't tell me you fell in love at first sight?"
+  },
+  "42": {
+    "text": "—! Th-That's not it at all!"
+  },
+  "43": {
+    "text": "If this is Hoshin, then you're the organizer of the festival...!"
+  },
+  "44": {
+    "text": "There's something I've been wanting to tell you if we ever met!"
+  },
+  "45": {
+    "text": "Churro?!"
+  },
+  "46": {
+    "text": "W-Wait, is she about to declare war?!"
+  },
+  "47": {
+    "text": "Thank you so much for holding this festival right here in Letroi Village!"
+  },
+  "48": {
+    "text": "Uh, well... you're welcome?"
+  },
+  "49": {
+    "text": "Phew... Man, you scared me there for a second."
+  },
+  "50": {
+    "text": "—Still, I won't lose to you! I'm going to beat your shop and win the whole festival!"
+  },
+  "51": {
+    "text": "So it WAS a declaration of war?!"
+  },
+  "52": {
+    "text": "Heh... We're pretty confident in our own lineup, y'know. Got some secret weapon up your sleeve?"
+  },
+  "53": {
+    "text": "I heard this festival is \"Valentine,\" where you put your feelings into your sweets!"
+  },
+  "54": {
+    "text": "I have someone I want my feelings to reach. That's why I can't afford to lose!"
+  },
+  "55": {
+    "text": "—That's my secret weapon!"
+  },
+  "56": {
+    "text": "Haha, I like your spirit, Churro! Looks like you're gonna make this festival plenty lively."
+  },
+  "57": {
+    "text": "Well, no rush—we're next-door neighbors, after all, so let's have ourselves a fierce duel in the prelims!"
+  },
+  "58": {
+    "text": "Wait... What did you just say, Anastasia?"
+  },
+  "59": {
+    "text": "A fierce duel in the prelims?"
+  },
+  "60": {
+    "text": "No, the part right before that."
+  },
+  "61": {
+    "text": "About bein' next-door neighbors? Did I say somethin' strange?"
+  },
+  "62": {
+    "text": "Next-door neighbors...?"
+  },
+  "63": {
+    "text": "On the empty lot right beside \"Hoshin Sweets Shop\" stood a modest wooden signboard."
+  },
+  "64": {
+    "text": "Well then, I'm lookin' forward to working alongside ya—\"Churro's Sweets Shop.\""
+  },
+  "65": {
+    "text": "Of all the rotten luck, we're literally right next door to Anastasia's place..."
+  },
+  "66": {
+    "text": "Since the prelims are decided by sales, having that shop next door puts us at a serious disadvantage."
+  },
+  "67": {
+    "text": "What should we do? Should we try throwing some decorations together too?"
+  },
+  "68": {
+    "text": "It's okay. We don't have time for that anymore anyway, so we'll just have to compete on pure flavor!"
+  },
+  "69": {
+    "text": "The size of a shop isn't what decides who wins or loses!"
+  },
+  "70": {
+    "text": "First, why don't we start making our stock? Let's pile the counter high before the gates open!"
+  },
+  "71": {
+    "text": "Good call. All right, let's put our teamwork to work and win over these customers!"
+  },
+  "72": {
+    "text": "Yes!"
+  },
+  "73": {
+    "text": "As opening time arrived and the venue gates swung wide, crowds of visitors began pouring inside."
+  },
+  "74": {
+    "text": "All right, we're open! Let's sell, sell, sell!"
+  },
+  "75": {
+    "text": "Yes!"
+  },
+  "76": {
+    "text": "Welcome, everyone! Try our sweets—great to eat and great to gift!"
+  },
+  "77": {
+    "text": "—Ooh, these look tasty! Is that a chestnut pastry?",
+    "speaker_en": "Customer"
+  },
+  "78": {
+    "text": "That's a \"Mont Blanc.\" I can personally vouch for its taste."
+  },
+  "79": {
+    "text": "Then I'll take one!",
+    "speaker_en": "Customer"
+  },
+  "80": {
+    "text": "—Whoa! That chestnut flavor hits rich and hard!",
+    "speaker_en": "Customer"
+  },
+  "81": {
+    "text": "Oh, what's this treat over here? Never seen anything like it.",
+    "speaker_en": "Customer"
+  },
+  "82": {
+    "text": "It's called a \"fruit tart,\" apparently."
+  },
+  "83": {
+    "text": "Huh, how neat! Mm... yeah, this one's pretty darn good too!",
+    "speaker_en": "Customer"
+  },
+  "84": {
+    "text": "This \"mille-crepe\" is so wonderfully chewy and soft!",
+    "speaker_en": "Female Customer"
+  },
+  "85": {
+    "text": "Nah, this \"choco-cake\" is where it's at! That blend of sweet and bitter hits just right!",
+    "speaker_en": "Another Customer"
+  },
+  "86": {
+    "text": "—Hey, what's that stall over there? Folks are lining up!",
+    "speaker_en": "Yet Another Customer"
+  },
+  "87": {
+    "text": "Subaru, more dough please! Everything out front just sold out!"
+  },
+  "88": {
+    "text": "Awesome! Coming right up!"
+  },
+  "89": {
+    "text": "Heard their \"Mont Blanc\" is selling like crazy. Wanna go check it out?",
+    "speaker_en": "Fourth Customer"
+  },
+  "90": {
+    "text": "Nah, let's hit \"Hoshin Sweets Shop\" instead. There's a line, sure, but the place looks fancy so it's gotta be good.",
+    "speaker_en": "Fifth Customer"
+  },
+  "91": {
+    "text": "...Welcome! Step right up!"
+  },
+  "92": {
+    "text": "Huff, huff... Is it almost closing time?"
+  },
+  "93": {
+    "text": "Yes, the customer rush is finally starting to settle down."
+  },
+  "94": {
+    "text": "Looks like the place next door still has quite a line, though."
+  },
+  "95": {
+    "text": "You mean Anastasia's shop, huh... Guess a big fancy store really does sell tasty stuff too."
+  },
+  "96": {
+    "text": "We don't know yet! More customers could still drift over to us before—"
+  },
+  "97": {
+    "text": "Time's uuuup!",
+    "speaker_en": "Tournament Staff"
+  },
+  "98": {
+    "text": "...Aw, so that's the end of day one."
+  },
+  "99": {
+    "text": "Still, didn't we do pretty solid? Nearly all our new treats sold out too!"
+  },
+  "100": {
+    "text": "Yes! Aside from Hoshin Sweets Shop, I'd say we put up the strongest fight in this area."
+  },
+  "101": {
+    "text": "Now we just bet everything on tomorrow! I'm sure the folks who came today will spread the word for us."
+  },
+  "102": {
+    "text": "—Apologies for coming after closing. Might I buy just one?"
+  },
+  "103": {
+    "text": "Oh, a customer? ...Wait, that's one heck of a mask he's wearing."
+  },
+  "104": {
+    "text": "A mask is hardly unusual."
+  },
+  "105": {
+    "text": "Indeed, some wear them as casually as rings for fashion."
+  },
+  "106": {
+    "text": "Really? Seems pretty conspicuous to me... Well, I do know Al, so I guess I shouldn't talk."
+  },
+  "107": {
+    "text": "Here you go, one \"Mont Blanc\"... Wait. Those hands—you're no ordinary customer, are you?"
+  },
+  "108": {
+    "text": "Indeed. I'm a confectioner myself. Just grew a little curious."
+  },
+  "109": {
+    "text": "So this is... a \"Mont Blanc.\""
+  },
+  "110": {
+    "text": "Yes, it's my signature sweet!"
+  },
+  "111": {
+    "text": "...Hmm. I see. So that's the flavor."
+  },
+  "112": {
+    "text": "—No, is this really all you can manage?"
+  },
+  "113": {
+    "text": "Wh-What—?!"
+  },
+  "114": {
+    "text": "Amateurs had a hand in this, didn't they? Do you have one you made entirely on your own?"
+  },
+  "115": {
+    "text": "...Who do you think you are?! Isn't that awfully rude out of nowhere?!"
+  },
+  "116": {
+    "text": "I'm merely giving my honest impression."
+  },
+  "117": {
+    "text": "Fine, then! I do have ones I made all by myself—try one of those!"
+  },
+  "118": {
+    "text": "...Very well."
+  },
+  "119": {
+    "text": "No good. Barely any different from the first one."
+  },
+  "120": {
+    "text": "Underbaked. The piping is all show with no substance. And worst of all—it's far too sweet."
+  },
+  "121": {
+    "text": "Y-You have no right to talk like that...! We all worked hard on those! Our customers said they were delicious!"
+  },
+  "122": {
+    "text": "Only people with untrained palates would be fooled. You're nowhere near the pinnacle of the craft."
+  },
+  "123": {
+    "text": "Hey! You stroll in here and run your mouth like that—who the hell are you?!"
+  },
+  "124": {
+    "text": "Me? I'm the confectioner for Bitter Trading Company."
+  },
+  "125": {
+    "text": "The Bitter Trading Company...?!"
+  },
+  "126": {
+    "text": "Serve quality like this and you'll only embarrass yourselves. Pack your bags and go home."
+  },
+  "127": {
+    "text": "Hey, wait a second—!"
+  },
+  "128": {
+    "text": "It's okay, Subaru."
+  },
+  "129": {
+    "text": "Like hell it's okay! How can we just stay quiet after someone talks trash like that?!"
+  },
+  "130": {
+    "text": "Everything he said was true. Every single flaw he pointed out is something I'm still lacking."
+  },
+  "131": {
+    "text": "Besides... let me have the honor of being furious at him."
+  },
+  "132": {
+    "text": "Huh?"
+  },
+  "133": {
+    "text": "—*inhales deeply*"
+  },
+  "134": {
+    "text": "—Ugaaaah!! What is WITH that jerk?!"
+  },
+  "135": {
+    "text": "Did he have to go THAT far?! Coming all the way to a rival's stall just to trash-talk—what a jerk!"
+  },
+  "136": {
+    "text": "Huff... puff..."
+  },
+  "137": {
+    "text": "...Churro?"
+  },
+  "138": {
+    "text": "Nah, let it all out! I was worried you'd get depressed over it."
+  },
+  "139": {
+    "text": "I don't have time to mope around! All I can do is keep honing my skills!"
+  },
+  "140": {
+    "text": "Come on, let's clean up and get ready for tomorrow!"
+  },
+  "141": {
+    "text": "—Letroi Village — Night"
+  },
+  "142": {
+    "text": "Thank you all so much for your hard work today!"
+  },
+  "143": {
+    "text": "Sales themselves went really well today."
+  },
+  "144": {
+    "text": "Yes, and now that we're used to the rush, we can move even faster tomorrow."
+  },
+  "145": {
+    "text": "Indeed. Ram shall put forth her full effort as well."
+  },
+  "146": {
+    "text": "All right, that's a wrap for tonight! Let's give tomorrow's main event everything we've got!"
+  },
+  "147": {
+    "text": "—Rem, Ram. I've got a favor to ask you two tonight."
+  },
+  "148": {
+    "text": "No. It's impossible."
+  },
+  "149": {
+    "text": "I haven't even said what it is yet?!"
+  },
+  "150": {
+    "text": "Whatever it is, it's bound to be ridiculous."
+  },
+  "151": {
+    "text": "It's for Churro! About her stall, you see—"
+  },
+  "152": {
+    "text": "Let's do it, Subaru! It's sure to lead to something wonderful."
+  },
+  "153": {
+    "text": "Do you even grasp how huge a job that is? The festival starts tomorrow, you know."
+  },
+  "154": {
+    "text": "Even if I have to pull an all-nighter, I'm gonna get it done until I'm satisfied!"
+  },
+  "155": {
+    "text": "Understood. Rem will lend you her strength as well."
+  },
+  "156": {
+    "text": "Sigh... Barusu really is impossibly selfish."
+  },
+  "157": {
+    "text": "Will you help out too, Sister...?"
+  },
+  "158": {
+    "text": "I already told you no."
+  },
+  "159": {
+    "text": "However, I certainly can't let my adorable Rem work late into the night alone."
+  },
+  "160": {
+    "text": "If we're doing this, we finish it without letting it ruin tomorrow."
+  },
+  "161": {
+    "text": "Yeah, thanks a ton!"
+  },
+  "162": {
+    "text": "—Hehehe, heard the whole thing."
+  },
+  "163": {
+    "text": "Who's there?!"
+  },
+  "164": {
+    "text": "After overhearing a plan like that, no way I can just walk away without pitching in!"
+  },
+  "165": {
+    "text": "—Churro's House — Morning"
+  },
+  "166": {
+    "text": "—ro, Churro!"
+  },
+  "167": {
+    "text": "—Wh-Wha? Subaru...?"
+  },
+  "168": {
+    "text": "We're so sorry for waking you so early."
+  },
+  "169": {
+    "text": "Barusu simply refused to wait another second before showing you."
+  },
+  "170": {
+    "text": "No, it's fine! I needed to get up soon anyway!"
+  },
+  "171": {
+    "text": "M-More importantly, what's going on, everyone? What did you want to show me—?"
+  },
+  "172": {
+    "text": "You'll just have to see it with your own eyes!"
+  },
+  "173": {
+    "text": "—Festival Grounds — Morning"
+  },
+  "174": {
+    "text": "Isn't this... the festival venue?"
+  },
+  "175": {
+    "text": "Yep! Where we're fighting our battle. Except there's one big difference."
+  },
+  "176": {
+    "text": "Behold—Churro's stall for the Sweets Festival!"
+  },
+  "177": {
+    "text": "Wh-Wha... WHAAAAAAT?!"
+  },
+  "178": {
+    "text": "Wait, this is from the picture I drew— What is this?! How did you—?!"
+  },
+  "179": {
+    "text": "Everyone just pitched in and worked hard for your sake. That's all there is to it—"
+  },
+  "180": {
+    "text": "—Letroi Village — Previous Night"
+  },
+  "181": {
+    "text": "Churro's been dreaming about this forever—running the exact shop in that drawing."
+  },
+  "182": {
+    "text": "I want to make her dream come true."
+  },
+  "183": {
+    "text": "Running it together with her father, wasn't it? We can't exactly provide the most important part of that."
+  },
+  "184": {
+    "text": "For that, all we can do is help her win the festival and hope he comes to find her."
+  },
+  "185": {
+    "text": "So we're gonna build the stall Churro dreamed of! Tonight, in one night!"
+  },
+  "186": {
+    "text": "—Hehehe, heard the whole thing.",
+    "speaker_en": "Large Man"
+  },
+  "187": {
+    "text": "Gah, w-wait, who are you?! Don't tell me you're with Bitter Trading Company—"
+  },
+  "188": {
+    "text": "Whoa now, I'm just a plain old carpenter. Not a merchant, not a confectioner.",
+    "speaker_en": "Large Man"
+  },
+  "189": {
+    "text": "Thing is, my daughter and son owe a big favor to little Churro and you.",
+    "speaker_en": "Carpenter"
+  },
+  "190": {
+    "text": "Oh—! You're the dad of those kids Churro made chiffon cake for earlier...?"
+  },
+  "191": {
+    "text": "If a master carpenter forgets to thank someone who helped his family, his reputation's mud.",
+    "speaker_en": "Carpenter"
+  },
+  "192": {
+    "text": "Besides, every last one of us loves the sweets Churro's shop makes!",
+    "speaker_en": "Carpenter"
+  },
+  "193": {
+    "text": "I brought my apprentices along to say thanks, and we walked right into this.",
+    "speaker_en": "Carpenter"
+  },
+  "194": {
+    "text": "Wait... does that mean you're gonna help us?"
+  },
+  "195": {
+    "text": "Phew—",
+    "speaker_en": "Carpenter"
+  },
+  "196": {
+    "text": "Building a full-sized stall in a single night? Sure, that's one tall order.",
+    "speaker_en": "Carpenter"
+  },
+  "197": {
+    "text": "Listen up, boys! When someone we owe a debt is in a bind, is there a single coward here gonna call it impossible?!",
+    "speaker_en": "Carpenter"
+  },
+  "198": {
+    "text": "Well, IS there?!",
+    "speaker_en": "Carpenter"
+  },
+  "199": {
+    "text": "—UWOOOOOOH!!",
+    "speaker_en": "Carpenters"
+  },
+  "200": {
+    "text": "Mister Carpenter...!"
+  },
+  "201": {
+    "text": "—Festival Grounds — Morning"
+  },
+  "202": {
+    "text": "—And that's how it all went down."
+  },
+  "203": {
+    "text": "N-No way... I can't believe—"
+  },
+  "204": {
+    "text": "Hey there, little Churro. Stuck around just so I could thank you properly.",
+    "speaker_en": "Carpenter"
+  },
+  "205": {
+    "text": "That \"chiffon cake\" thing you made? Damn delicious.",
+    "speaker_en": "Carpenter"
+  },
+  "206": {
+    "text": "F-For something small like that...?! I'm the one who should be thanking you!"
+  },
+  "207": {
+    "text": "Don't sweat it. All I want in return is to hear some good news.",
+    "speaker_en": "Carpenter"
+  },
+  "208": {
+    "text": "News that you won the festival and went from Letroi's Churro to the whole world's Churro.",
+    "speaker_en": "Carpenter"
+  },
+  "209": {
+    "text": "—Give it your all.",
+    "speaker_en": "Carpenter"
+  },
+  "210": {
+    "text": "Wait, how did you all even know about my drawing? I never showed it to anyone..."
+  },
+  "211": {
+    "text": "Oh, come on, you were peeking at it nonstop!"
+  },
+  "212": {
+    "text": "I was peeking at it nonstop?!"
+  },
+  "213": {
+    "text": "Yes, Rem noticed it too."
+  },
+  "214": {
+    "text": "Staring at it that often, even Barusu could tell."
+  },
+  "215": {
+    "text": "W-W-W-Waaah, how embarrassing...!"
+  },
+  "216": {
+    "text": "Nothing to be embarrassed about!"
+  },
+  "217": {
+    "text": "This is the stall you always dreamed of. There's no finer stage anywhere to chase that championship!"
+  },
+  "218": {
+    "text": "The Sweets Festival finally begins now. First, let's crush these prelims—"
+  },
+  "219": {
+    "text": "Yes!"
+  },
+  "220": {
+    "text": "—Village Inn — Night"
+  },
+  "221": {
+    "text": "—Turning back the clock just a little."
+  },
+  "222": {
+    "text": "Lady Anastasia. Regarding that confectioner we discussed—"
+  },
+  "223": {
+    "text": "Ah, you dug up the details, then?"
+  },
+  "224": {
+    "text": "Yes. In sheer skill as a confectioner, he appears to stand head and shoulders above the entire field."
+  },
+  "225": {
+    "text": "Sure sounds like it. Still, flavor ain't the only thing that counts."
+  },
+  "226": {
+    "text": "—Guess we'll have to teach 'em that how you sell matters just as much."
+  },
+  "227": {
+    "text": "—There are two kinds of people in this world."
+  },
+  "228": {
+    "text": "Those who live sipping the bitter dregs. And those who live savoring the sweet nectar."
+  },
+  "229": {
+    "text": "Now then, which sort do you suppose we are?"
+  },
+  "230": {
+    "text": "The sweet sort, I would presume."
+  },
+  "231": {
+    "text": "Naturally! —Namon, are you ready?"
+  },
+  "232": {
+    "text": "Yeah, no problem."
+  },
+  "233": {
+    "text": "Good! Let those sweets you craft give every last one of us a taste of the sweet life!"
+  },
+  "234": {
+    "text": "Capable of crafting the ultimate confections—the Hands of God, Namon!"
+  },
+  "235": {
+    "text": "Able to discern any flavor and guide each treat toward perfection—the Tongue of God, Sours!"
+  },
+  "236": {
+    "text": "And the God of... the God of... —I'm just God!"
+  },
+  "237": {
+    "text": "Since when did you become a god?"
+  },
+  "238": {
+    "text": "Don't heckle! Dramatic speeches are all about atmosphere!"
+  },
+  "239": {
+    "text": "No, that you are a god, Lord Bitter, is beyond all shadow of a doubt."
+  },
+  "240": {
+    "text": "That reaction's kinda weird in a different way, you know?!"
+  },
+  "241": {
+    "text": "—Regardless, the hour is at hand."
+  },
+  "242": {
+    "text": "Armed with divine power, we shall devour every last ounce of sweetness at this festival!"
+  },
+  "243": {
+    "text": "Dad, are you really going through with this?!"
+  },
+  "244": {
+    "text": "You bet! Got my hands on a mountain of ultra-fresh stock, after all."
+  },
+  "245": {
+    "text": "—The Sweets Festival, huh. Heh, time to show those folks what I'm made of."
+  },
+  "246": {
+    "text": "With my brand-new creation—Sweet Octayaki!"
+  },
+  "247": {
+    "text": "—So, did you finish looking into them?",
+    "speaker_en": "Mysterious Man"
+  },
+  "248": {
+    "text": "Yes. Hoshin's \"Hoshin Sweets Shop\" and Bitter Trading Company's \"Sweet Sweets Shop ~Sweetness~.\"",
+    "speaker_en": "Mysterious Woman"
+  },
+  "249": {
+    "text": "Those two will be our biggest threats in this festival.",
+    "speaker_en": "Mysterious Woman"
+  },
+  "250": {
+    "text": "I see. —Though isn't there one other shop we ought to keep an eye on?",
+    "speaker_en": "Mysterious Man"
+  },
+  "251": {
+    "text": "And which one is that—",
+    "speaker_en": "Mysterious Woman"
+  },
+  "252": {
+    "text": "—\"Churro's Sweets Shop.\" I can't wait to see what kind of trick they pull off.",
+    "speaker_en": "Mysterious Man"
+  },
+  "253": {
+    "text": "Even so, in the end, the ones who win will be—",
+    "speaker_en": "Mysterious Woman"
+  },
+  "254": {
+    "text": "Of course—us.",
+    "speaker_en": "Mysterious Man"
+  },
+  "255": {
+    "text": "—Now then, let's get this Sweets Festival started.",
+    "speaker_en": "Mysterious Man"
+  },
+  "13049": {
+    "text": "—"
+  },
+  "20918": {
+    "text": "—"
+  },
+  "22635": {
+    "text": "—"
+  },
+  "26805": {
+    "text": "—"
+  },
+  "30139": {
+    "text": "—"
+  },
+  "72998": {
+    "text": "—!"
+  },
+  "50220": {
+    "text": "—!"
+  },
+  "45741": {
+    "text": "—"
+  },
+  "39877": {
+    "text": "—"
+  }
+}

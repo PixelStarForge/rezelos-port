@@ -319,7 +319,8 @@
     "speaker_en": "Subaru"
   },
   "63": {
-    "speaker_en": "Satella"
+    "speaker_en": "Satella",
+    "text": "—"
   },
   "64": {
     "text": "...What's wrong?",
@@ -373,7 +374,8 @@
     "speaker_en": "Subaru"
   },
   "78": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "!!"
   },
   "79": {
     "text": "(No, it's an arm. Just an arm... why? Is this not a prop?)",
@@ -423,7 +425,8 @@
     "speaker_en": "Satella"
   },
   "91": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—!"
   },
   "92": {
     "text": "(Too slow, I won't make it, I don't have the strength. I have to, I have to do this right—)",
@@ -473,10 +476,12 @@
     "speaker_en": "Subaru"
   },
   "105": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "106": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "108": {
     "text": "Ngh... ah, it's hot!",

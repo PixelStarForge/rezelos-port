@@ -1,0 +1,379 @@
+{
+  "1": {
+    "text": "—Out of supplies, Subaru and the others head to the next town to shop. An unexpected encounter awaits..."
+  },
+  "2": {
+    "text": "—Churro's Stall — Noon"
+  },
+  "3": {
+    "text": "This afternoon, we're going shopping for supplies!"
+  },
+  "4": {
+    "text": "Yeah, we're out of ingredients. Can't exactly sell anything if we've got nothing to make it with."
+  },
+  "5": {
+    "text": "Right! Plus, I want to stock up on ingredients for the sweets you taught me about, Subaru."
+  },
+  "6": {
+    "text": "A shopping trip! Rem will gladly help out!"
+  },
+  "7": {
+    "text": "How about you, Ram? Wanna come along—"
+  },
+  "8": {
+    "text": "If we're closed this afternoon, I'd like some time off. Ram has things to attend to."
+  },
+  "9": {
+    "text": "Of course! We're done with the register and customers for today, so please get plenty of rest."
+  },
+  "10": {
+    "text": "Is that so? Then I'll take you up on your kind offer."
+  },
+  "11": {
+    "text": "Where are we heading to shop? Was there even a store selling ingredients in this village?"
+  },
+  "12": {
+    "text": "We can get flour and basics here, but we need a lot more, so we're going to the next town over."
+  },
+  "13": {
+    "text": "We have to cross a checkpoint, but there's a shop there that sells wonderful honey and chestnuts."
+  },
+  "14": {
+    "text": "All right, then let's head out on our supply run!"
+  },
+  "15": {
+    "text": "—Neighboring Town — Noon"
+  },
+  "16": {
+    "text": "We made it! The ingredient shop is right over that way!"
+  },
+  "17": {
+    "text": "Looks like there are confectioners all over the place."
+  },
+  "18": {
+    "text": "Everyone must come here to buy their supplies."
+  },
+  "19": {
+    "text": "There it is—the shop that sells chestnuts!"
+  },
+  "20": {
+    "text": "Whoa, they've got so many varieties. Which ones should we buy?"
+  },
+  "21": {
+    "text": "Hehe, leave it to me. Picking out top-notch ingredients is half the art of being a confectioner!"
+  },
+  "22": {
+    "text": "These are on the smaller side, but they have a nice sheen to them."
+  },
+  "23": {
+    "text": "Good eye, Rem! Those really are quite a find."
+  },
+  "24": {
+    "text": "The very best ones are these chestnuts right here in front—"
+  },
+  "25": {
+    "text": "—Shopkeep! I'll buy every last chestnut you have!",
+    "speaker_en": "Portly Man"
+  },
+  "26": {
+    "text": "Whoa, loud...! Wait, hold on, what did you just say?!"
+  },
+  "27": {
+    "text": "Wh-Who do you think you are, barging right in front of us like that?!"
+  },
+  "28": {
+    "text": "Hmph, and who might you lot be? I'm buying every chestnut in this shop. Out of the way!",
+    "speaker_en": "Portly Man"
+  },
+  "29": {
+    "text": "...You're not seriously kidding around, are you? \"Every last one\" is a crazy huge amount!"
+  },
+  "30": {
+    "text": "Subaru, look at the dragon carriages outside the shop."
+  },
+  "31": {
+    "text": "Several massive dragon carriages stood parked out front, packed to the brim with sweets ingredients."
+  },
+  "32": {
+    "text": "Wait, are you buying out everything in every shop around here?!"
+  },
+  "33": {
+    "text": "Naturally! With the festival coming up, I have to secure every scrap of ingredients I can.",
+    "speaker_en": "Portly Man"
+  },
+  "34": {
+    "text": "Other people need to shop here too! If you buy out the whole stock, everyone else will be in trouble!"
+  },
+  "35": {
+    "text": "...Oh, you're a contestant too, little girl? Then hear this—the festival's already begun!",
+    "speaker_en": "Portly Man"
+  },
+  "36": {
+    "text": "This isn't a fair fight, it's just petty sabotage! Stop hoarding everything!"
+  },
+  "37": {
+    "text": "Hah! Blame your own shallow pockets! I have the funds to buy up the supply, and you don't—it's that simple!",
+    "speaker_en": "Portly Man"
+  },
+  "38": {
+    "text": "Do whatever you want, then! But I got here first, so I'm buying mine first!"
+  },
+  "39": {
+    "text": "—Hold it.",
+    "speaker_en": "Portly Man"
+  },
+  "40": {
+    "text": "You'll leave those chestnuts in your hands right where they are.",
+    "speaker_en": "Portly Man"
+  },
+  "41": {
+    "text": "—Huh?"
+  },
+  "42": {
+    "text": "Wait... can he actually tell those are the good ones?"
+  },
+  "43": {
+    "text": "What merchant wouldn't have an eye for quality? Those are fine chestnuts indeed.",
+    "speaker_en": "Portly Man"
+  },
+  "44": {
+    "text": "I can understand a second-rate confectioner wanting quality ingredients.",
+    "speaker_en": "Portly Man"
+  },
+  "45": {
+    "text": "But stick to what suits your station! Finest ingredients belong in the hands of superior confectioners!",
+    "speaker_en": "Portly Man"
+  },
+  "46": {
+    "text": "Are you saying my skills aren't good enough?!"
+  },
+  "47": {
+    "text": "Of course! My trading company employs only the finest artisans in the land! Gahahaha!",
+    "speaker_en": "Portly Man"
+  },
+  "48": {
+    "text": "—Sorry, pal, but we picked these out first. Back off."
+  },
+  "49": {
+    "text": "I refuse! Hand over those chestnuts—",
+    "speaker_en": "Portly Man"
+  },
+  "50": {
+    "text": "—Run for it!! It's gonna blow!!",
+    "speaker_en": "Panicked Confectioner"
+  },
+  "51": {
+    "text": "A split second later, a blinding flash and shockwave tore through the street."
+  },
+  "52": {
+    "text": "Nwoooogh!!",
+    "speaker_en": "Portly Man"
+  },
+  "53": {
+    "text": "—What the hell?!"
+  },
+  "54": {
+    "text": "Ugh, gah... What on earth just exploded?!",
+    "speaker_en": "Portly Man"
+  },
+  "55": {
+    "text": "—Oh, my apologies! I was whipping up a brand-new confection!",
+    "speaker_en": "Panicked Confectioner"
+  },
+  "56": {
+    "text": "I tried to make a sweet so delicious it explodes in your mouth, and it blew up on me again!",
+    "speaker_en": "Panicked Confectioner"
+  },
+  "57": {
+    "text": "Well, things like that do happen from time to time."
+  },
+  "58": {
+    "text": "THE HELL THEY DO?!",
+    "speaker_en": "Subaru & Portly Man"
+  },
+  "59": {
+    "text": "You'll understand once you walk the path of a confectioner a bit longer, Subaru."
+  },
+  "60": {
+    "text": "Do confectioners also take contracts for manufacturing explosives?!"
+  },
+  "61": {
+    "text": "Hey, it happens all the time in this town! Old lady next door blew up her stall just the other day.",
+    "speaker_en": "Panicked Confectioner"
+  },
+  "62": {
+    "text": "H-How am I supposed to stay in a madhouse like this?! Bring the carriage! I'm leaving!",
+    "speaker_en": "Portly Man"
+  },
+  "63": {
+    "text": "Hey! He bolted... Who the heck was that old guy anyway?"
+  },
+  "64": {
+    "text": "Well, at least we managed to buy the chestnuts safely."
+  },
+  "65": {
+    "text": "Guess that counts as a lucky break. Let's grab the rest of our stuff before anyone else picks a fight."
+  },
+  "66": {
+    "text": "Yes! Let's get the rest of our shopping wrapped up quick!"
+  },
+  "67": {
+    "text": "—Road Home — Noon"
+  },
+  "68": {
+    "text": "...Man, a simple supply run turned into a whole adventure."
+  },
+  "69": {
+    "text": "Still, glad we got our ingredients. Now we can practice the new sweets and really drill our flagship Mont Blanc!"
+  },
+  "70": {
+    "text": "Yes! Tomorrow's training will be strict, so keep up with me!"
+  },
+  "71": {
+    "text": "Go easy on me, please... Wait, what's all that commotion at the checkpoint?"
+  },
+  "72": {
+    "text": "You're right. There's a huge line backed up there."
+  },
+  "73": {
+    "text": "Cut the crap, Bitter Trading Company!",
+    "speaker_en": "Confectioners"
+  },
+  "74": {
+    "text": "You cut in line and now you're dragging your feet?! Clear the road already!",
+    "speaker_en": "Confectioners"
+  },
+  "75": {
+    "text": "Yeah, yeah! You butt ahead of everyone, how long do you plan on holding us up?!",
+    "speaker_en": "Confectioners"
+  },
+  "76": {
+    "text": "Sounds heated. Is this Bitter Trading Company causing that whole jam?"
+  },
+  "77": {
+    "text": "Bitter Trading Company...?"
+  },
+  "78": {
+    "text": "You know them, Churro?"
+  },
+  "79": {
+    "text": "...Yes. They're the hottest powerhouse in the sweets industry right now."
+  },
+  "80": {
+    "text": "Four-time reigning champions of the Sweets Festival. So they're entering this year too..."
+  },
+  "81": {
+    "text": "Whoa, four in a row...? What kind of outfit are they?"
+  },
+  "82": {
+    "text": "Silence your yapping! Wait quietly until every last wagon of my company's cargo gets through!",
+    "speaker_en": "Portly Man"
+  },
+  "83": {
+    "text": "Anyone who crosses me, Bitter, will get a taste of something truly bitter!"
+  },
+  "84": {
+    "text": "Wait, that's the guy from earlier?!"
+  },
+  "85": {
+    "text": "First hoarding, now cutting in line. They certainly don't seem like upstanding people."
+  },
+  "86": {
+    "text": "There are rumors they pull dirty tricks at every festival too!"
+  },
+  "87": {
+    "text": "I never imagined that man was Bitter himself..."
+  },
+  "88": {
+    "text": "—Look, buddy! I don't care if you're Bitter or Butter, hurry up and move it already!"
+  },
+  "89": {
+    "text": "Dad, you're blocking the road too! Just wait in line nicely."
+  },
+  "90": {
+    "text": "Those two—"
+  },
+  "91": {
+    "text": "Hey, Pops! You and your kid stuck in this jam too?"
+  },
+  "92": {
+    "text": "Oh, hey, kid! You won't believe what this guy's pulling!"
+  },
+  "93": {
+    "text": "He bought out every shop in the next town and now he's jamming up the whole checkpoint!"
+  },
+  "94": {
+    "text": "...Wait, all those dragon carriages belong to Bitter Trading Company?"
+  },
+  "95": {
+    "text": "He tried to buy our chestnuts out from under us too, though we somehow drove him off."
+  },
+  "96": {
+    "text": "Whoa, you too, huh?! Same thing happened to me! Almost bought everything right in front of my eyes!"
+  },
+  "97": {
+    "text": "Wasn't about to back down on that, though. I fought tooth and nail to protect my Octayaki ingredients!"
+  },
+  "98": {
+    "text": "...Did he really even try to buy those?"
+  },
+  "99": {
+    "text": "That mister didn't even glance at our stuff."
+  },
+  "100": {
+    "text": "...Damn it, I gotta hurry! Stuck here like this, all the fresh fillings I bought are gonna spoil!"
+  },
+  "101": {
+    "text": "At this rate, my dream of winning a festival prize is ruined—!"
+  },
+  "102": {
+    "text": "Wait... are the two of you entering the festival as well?"
+  },
+  "103": {
+    "text": "You bet! Once my Octayaki takes the sweets world by storm, even my wife will finally—"
+  },
+  "104": {
+    "text": "Dad, it's about time you faced reality."
+  },
+  "105": {
+    "text": "I see... So you're entering too, Pops. Guess that makes us rivals in the main event."
+  },
+  "106": {
+    "text": "Heh, so you kids are aiming for the top too. May the best stall win!"
+  },
+  "107": {
+    "text": "—Ah, terribly sorry for keeping you all waiting! Now then, if you'll excuse me!"
+  },
+  "108": {
+    "text": "Don't ever use this checkpoint again!",
+    "speaker_en": "Confectioners"
+  },
+  "109": {
+    "text": "Oh, looks like the line is moving again!"
+  },
+  "110": {
+    "text": "Gotta rush home and chill these fillings! Catch you later, kids!"
+  },
+  "111": {
+    "text": "Uwooooh! Hang in there, my Octayaki!"
+  },
+  "112": {
+    "text": "See ya later, big bro and big sis!"
+  },
+  "113": {
+    "text": "Are they seriously entering the festival with Octayaki...?"
+  },
+  "114": {
+    "text": "Beats me, though if anyone's crazy enough to pull it off, it's Pops."
+  },
+  "115": {
+    "text": "...Hmm, I see. Octayaki, huh? They might actually be a tough opponent."
+  },
+  "116": {
+    "text": "Are you serious right now?!"
+  },
+  "79709": {
+    "text": "—",
+    "speaker_en": "Portly Man"
+  }
+}

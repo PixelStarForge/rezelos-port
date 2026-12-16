@@ -1,0 +1,724 @@
+{
+  "1": {
+    "text": "—Subaru and the others finally arrive at Libark Manor's treasury. However, inside the treasury is nothing but junk..."
+  },
+  "2": {
+    "text": "—Libark Manor, Treasury — Night"
+  },
+  "3": {
+    "text": "Damn it..."
+  },
+  "4": {
+    "text": "After coming all this way,\nwas it all for nothing...?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Snap in anger",
+        "quote": "Son of a bitch—!"
+      },
+      {
+        "i": 1,
+        "subject": "Hang your head",
+        "quote": "Why, damn it...!"
+      }
+    ]
+  },
+  "5": {
+    "text": "Cut it out, Subaru.\nTaking your anger out on yourself won't change anything."
+  },
+  "6": {
+    "text": "Shut the hell up!! You're only worried because what you want is locked inside my head!"
+  },
+  "7": {
+    "text": "What, taking it out on me now?"
+  },
+  "8": {
+    "text": "Yes, obviously, nya.\nThink about it—there's no other reason I'd ever worry about you."
+  },
+  "9": {
+    "text": "Honestly, I wish you'd show a little more awareness of how cruel you're being to me."
+  },
+  "10": {
+    "text": "Mmph! Over here!\nSomethin' feels sketchy!"
+  },
+  "11": {
+    "text": "Cutting through the suffocating tension, Mimi's oddly carefree voice rang out."
+  },
+  "12": {
+    "text": "—Mimi?"
+  },
+  "13": {
+    "text": "Come to think of it, she has been awfully quiet."
+  },
+  "14": {
+    "text": "Mimi pried up one of the floor tiles she had been poking at in the treasury."
+  },
+  "15": {
+    "text": "Wait, is that—"
+  },
+  "16": {
+    "text": "Peering inside, the group spotted a treasure chest plastered with talismans."
+  },
+  "17": {
+    "text": "Found iiiit!!"
+  },
+  "18": {
+    "text": "Mimi hoisted the chest overhead. Subaru took it from her and set it gently on the floor."
+  },
+  "19": {
+    "text": "These talismans..."
+  },
+  "20": {
+    "text": "A spell circle designed to erect a barrier masking traces of mana, I suppose."
+  },
+  "21": {
+    "text": "To ensure no one could detect what was hidden inside. How wretchedly clever, in fact."
+  },
+  "22": {
+    "text": "Muttering an incantation under her breath, Beatrice nullified the talismans and tore them away."
+  },
+  "23": {
+    "text": "Even Beatrice didn't notice it. Good eye, nya."
+  },
+  "25": {
+    "text": "Heh heh! Mimi's sharp!\nMimi's instincts never miss!"
+  },
+  "26": {
+    "text": "Anyway, let's open it..."
+  },
+  "27": {
+    "text": "Tentatively, Subaru lifted the lid of the chest."
+  },
+  "28": {
+    "text": "Lying inside was a short sword wrapped from tip to pommel in talismans like bandages."
+  },
+  "29": {
+    "text": "This is—"
+  },
+  "30": {
+    "text": "Beatrice's voice rose slightly as she picked up the short sword from the chest."
+  },
+  "31": {
+    "text": "No mistaking it... It is the \"Life Sword,\" in fact."
+  },
+  "32": {
+    "text": "Life Sword?"
+  },
+  "33": {
+    "text": "Life Sword Zeam..."
+  },
+  "34": {
+    "text": "One of the ten legendary swords known across the world—the \"Life Sword\" Zeam, nya."
+  },
+  "35": {
+    "text": "The Dragon Sword Reid carried by the Sword Saint is counted among those ten as well."
+  },
+  "36": {
+    "text": "So that's his..."
+  },
+  "37": {
+    "text": "It looks heavily sealed, though—can we still use it?"
+  },
+  "38": {
+    "text": "No problem at all, I suppose. Once I tear off all these talismans, that will be the end of it."
+  },
+  "39": {
+    "text": "It's too much for you to handle, so wait just a moment, in fact."
+  },
+  "40": {
+    "text": "Just as Beatrice began breaking the Life Sword's seal—."
+  },
+  "41": {
+    "text": "—?!\nShorty, watch ouuut!"
+  },
+  "42": {
+    "text": "Suddenly, Mimi shoved Beatrice out of the way."
+  },
+  "43": {
+    "text": "—!\nWhat do you think you're—"
+  },
+  "44": {
+    "text": "Before Beatrice could finish speaking, a ghostly orb burst out of the chest that had held the Life Sword."
+  },
+  "45": {
+    "text": "The orb swept past where she had stood, cloaked itself in dark mist, and formed a human shape."
+  },
+  "46": {
+    "text": "Ooh... ooh, oooh...",
+    "speaker_en": "Dark Silhouette"
+  },
+  "47": {
+    "text": "What is that...?\nWhat the hell—"
+  },
+  "48": {
+    "text": "I won't... give them up...! Every treasure in here is miiiine...!",
+    "speaker_en": "Dark Silhouette"
+  },
+  "49": {
+    "text": "—My, it seems Count Libark himself has come out to greet us."
+  },
+  "50": {
+    "text": "What do you mean?\nA Hollow? I don't believe in ghosts, nya."
+  },
+  "51": {
+    "text": "Rather than a Hollow, that is an evil spirit, in fact."
+  },
+  "52": {
+    "text": "Likely a mass of obsession formed by a contract made in life to keep his grudge alive past death, I suppose."
+  },
+  "53": {
+    "text": "Call it Libark's Hollow if you like, though either way it is nothing short of foolishness, in fact."
+  },
+  "54": {
+    "text": "Oooooooooh!!",
+    "speaker_en": "Libark Hollow"
+  },
+  "55": {
+    "text": "At Libark Hollow's roar, the junk piled across the treasury floated into the air and hurtled toward Subaru's group."
+  },
+  "56": {
+    "text": "A poltergeist?!"
+  },
+  "57": {
+    "text": "It seems desperate not to let us take its treasures."
+  },
+  "59": {
+    "text": "Ugh! Weren't the mabeasts enough?! Seriously!"
+  },
+  "60": {
+    "text": "Son of a bitch!\nI'm not handing this over...!\nThis sword—this sword is mine!!"
+  },
+  "61": {
+    "text": "Hiyaaah!"
+  },
+  "62": {
+    "text": "Elsa and Mimi swiftly knocked the flying furniture and ornaments out of the air."
+  },
+  "63": {
+    "text": "Subaru drew his sword as well, raising his prosthetic left arm as a shield to protect Beatrice and Ferris."
+  },
+  "64": {
+    "text": "Hah!"
+  },
+  "65": {
+    "text": "He swatted aside a relentless barrage of flying plates, forks, and knives."
+  },
+  "66": {
+    "text": "They weren't overly fast—Subaru's reflexes could keep up—but there were too many."
+  },
+  "67": {
+    "text": "To back Subaru up, Beatrice summoned a volley of magic jet-black arrows above her head."
+  },
+  "68": {
+    "text": "The instant he caught sight of them, a sharp cry burst from Subaru's throat, startling even himself."
+  },
+  "69": {
+    "text": "Beatrice, stay out of this!"
+  },
+  "70": {
+    "text": "Again?!\nSubaru, what are you thinking in a spot like this?!"
+  },
+  "71": {
+    "text": "Subaru didn't answer. A split second later, a flying knife pierced his right flank."
+  },
+  "72": {
+    "text": "—Guh?!"
+  },
+  "73": {
+    "text": "Subaru!"
+  },
+  "74": {
+    "text": "Ferris yanked the knife free at once and closed the wound with healing magic."
+  },
+  "75": {
+    "text": "Honestly, it's way too late to try looking cool now! Are you an idiot?!"
+  },
+  "76": {
+    "text": "That wasn't... what I was trying to do..."
+  },
+  "77": {
+    "text": "—Then why did he keep yelling things like that?"
+  },
+  "78": {
+    "text": "Even Subaru himself couldn't see a clear answer—."
+  },
+  "79": {
+    "text": "Anyway, you aren't anywhere near as strong as those two, so quit acting reckless for no reason!"
+  },
+  "80": {
+    "text": "You've got a point there.\nSorry, thanks for the save..."
+  },
+  "81": {
+    "text": "—Elsa, Mimi, I'm counting on you!"
+  },
+  "82": {
+    "text": "Trusting those two could maneuver in this storm of debris, Subaru left the vanguard to them."
+  },
+  "83": {
+    "text": "Hollow or not, seeing whether I can cut its belly open sounds like fun—!"
+  },
+  "84": {
+    "text": "Weaving through Libark Hollow's barrage, Elsa's wicked blade hissed through the air!"
+  },
+  "85": {
+    "text": "Yet her horizontal slash across its midriff met zero resistance."
+  },
+  "86": {
+    "text": "—It passed straight through?!"
+  },
+  "87": {
+    "text": "Bad Hollow, Mimi's gonna exorcise ya!\nTake thiiis!"
+  },
+  "88": {
+    "text": "Mimi's fireball barely distorted the enemy's wavering outline, failing to leave a scratch."
+  },
+  "89": {
+    "text": "What do we do?!\nBig bro, our attacks aren't hittiiing!"
+  },
+  "90": {
+    "text": "Not just physical hits—even magic won't touch it?!"
+  },
+  "91": {
+    "text": "Incorporeal and resistant to magic... A troublesome foe indeed, I suppose."
+  },
+  "92": {
+    "text": "Damn it, of all the irritating enemies to run into..."
+  },
+  "93": {
+    "text": "We already got what we came for, so how about we just make a run for it?"
+  },
+  "94": {
+    "text": "A mass of pure obsession like that will likely chase us to the ends of the earth, in fact."
+  },
+  "95": {
+    "text": "In a battle of endurance, those of us with flesh and blood are at the disadvantage, I suppose."
+  },
+  "96": {
+    "text": "Then what are we supposed to—"
+  },
+  "97": {
+    "text": "There is a way, in fact."
+  },
+  "98": {
+    "text": "Will you let Betty lend a hand, I suppose?"
+  },
+  "101": {
+    "text": "—Lend me a hand."
+  },
+  "102": {
+    "text": "It wasn't to spite you or anything like that.\nI just—"
+  },
+  "103": {
+    "text": "I just—.\nNo words beyond that would come."
+  },
+  "104": {
+    "text": "You two! We don't have time for a leisurely chat right now!"
+  },
+  "105": {
+    "text": "As Ferris's shout echoed, Beatrice moved even before Subaru could."
+  },
+  "106": {
+    "text": "Use this, in fact."
+  },
+  "107": {
+    "text": "Beatrice entrusted the unsealed Life Sword to Subaru."
+  },
+  "108": {
+    "text": "True to its moniker \"Spirit Killer,\" that sword will finish it off for certain, I suppose."
+  },
+  "109": {
+    "text": "—How do I use it?"
+  },
+  "110": {
+    "text": "Grip the hilt and pour your mana into it. It will function as a blade that slays spirits, in fact. Do it right."
+  },
+  "111": {
+    "text": "Got it—actually, testing it out before we face him sounds like a pretty solid idea."
+  },
+  "112": {
+    "text": "Subaru glared at Libark Hollow. Elsa and Mimi were holding their own, drawing the enemy's attacks."
+  },
+  "113": {
+    "text": "Beatrice's eyes peered closely at Subaru, as if testing him."
+  },
+  "114": {
+    "text": "Elsa, Mimi!\nSorry, keep playing decoy a little longer!"
+  },
+  "115": {
+    "text": "Raising the unsealed Life Sword Zeam, Subaru shouted. Elsa and Mimi caught on and focused on drawing fire."
+  },
+  "117": {
+    "text": "Right theeeeere!!"
+  },
+  "118": {
+    "text": "Threading the gap in Libark Hollow's assault, Subaru lunged into striking range with the Life Sword."
+  },
+  "119": {
+    "text": "I won't... give them up...!\nMy... treasures...!",
+    "speaker_en": "Libark Hollow"
+  },
+  "120": {
+    "text": "Sorry, pal. I don't have the luxury of humoring a dead man's wishes."
+  },
+  "121": {
+    "text": "Gripping the Life Sword in his right hand, Subaru drove it straight into Libark Hollow's chest."
+  },
+  "122": {
+    "text": "Solid resistance met his strike despite its lack of form, and the faintly glowing tip cleaved the ghostly core in two."
+  },
+  "123": {
+    "text": "Ooh... aaaaaah!!",
+    "speaker_en": "Libark Hollow"
+  },
+  "124": {
+    "text": "Rest in peace.\nNot that I know any prayers for the dead."
+  },
+  "125": {
+    "text": "The treasures whirling through the treasury clattered back to the floor, racing one another down."
+  },
+  "126": {
+    "text": "Libark Hollow dissolved like smoke and vanished."
+  },
+  "127": {
+    "text": "—Having slain Libark Hollow and claimed Life Sword Zeam, Subaru is confronted by Ferris."
+  },
+  "128": {
+    "text": "—Libark Manor, Treasury — Night"
+  },
+  "129": {
+    "text": "—Guess it's over.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Thank the decoys",
+        "quote": "You two saved us. Sorry for making you play decoy."
+      },
+      {
+        "i": 1,
+        "subject": "Check for wounds",
+        "quote": "Elsa, Mimi, neither of you got hurt, right?"
+      }
+    ]
+  },
+  "130": {
+    "text": "Heehee... You stole the best part right out from under me."
+  },
+  "131": {
+    "text": "How did it feel when you stabbed that Hollow?"
+  },
+  "132": {
+    "text": "That's the first thing you ask about?!"
+  },
+  "133": {
+    "text": "All kinds of stuff was zooming around—that was super fun!"
+  },
+  "134": {
+    "text": "...You two really march to the beat of your own drum, huh."
+  },
+  "135": {
+    "text": "Beatrice, thank you too.\nIf it weren't for you, we'd have been in deep trouble."
+  },
+  "137": {
+    "text": "A man bent on revenge claiming he has no luxury to humor the dead is rich beyond words, I suppose."
+  },
+  "138": {
+    "text": "Anyway, now that you have the Life Sword, does that wrap up our business here?"
+  },
+  "139": {
+    "text": "Yeah... Though the woods outside are probably still crawling with mabeasts, so we can't let our guard down."
+  },
+  "140": {
+    "text": "Let's gather up those magic stones and anything else useful before we go."
+  },
+  "141": {
+    "text": "They got scattered all over the place during that fight, in fact."
+  },
+  "142": {
+    "text": "Seriously? Can we find 'em?"
+  },
+  "143": {
+    "text": "Wait, before that—"
+  },
+  "144": {
+    "text": "—Hm?"
+  },
+  "145": {
+    "text": "Mimi, on the way here you said you'd help us out, right?"
+  },
+  "146": {
+    "text": "So does that mean we're keeping the wandering mercenary on retainer?"
+  },
+  "147": {
+    "text": "On re-what-er...?"
+  },
+  "148": {
+    "text": "I'm asking if you're cool sticking with us till we beat the Witch Cultists into the dirt."
+  },
+  "149": {
+    "text": "Oh! Beating up bad guys!\nMimi's an ally of justice!"
+  },
+  "150": {
+    "text": "As long as you feed Mimi till her tummy's full, Mimi'll tag along for now!"
+  },
+  "151": {
+    "text": "All right, contract sealed... Though we probably won't get a proper sit-down meal till we're back in the capital."
+  },
+  "152": {
+    "text": "The capital! Good ol' memories!"
+  },
+  "153": {
+    "text": "Big bro, buy Mimi hamburgers when we get there!"
+  },
+  "154": {
+    "text": "Yeah, yeah—once we finish prepping everything, you can have your hamburgers."
+  },
+  "155": {
+    "text": "Yay!!"
+  },
+  "156": {
+    "text": "All right, time to hunt for magic stones! The more valuables we dig up, the fancier our feast gets!"
+  },
+  "157": {
+    "text": "Ooh! For a full tummy tomorrow!!"
+  },
+  "158": {
+    "text": "What's with that look?"
+  },
+  "159": {
+    "text": "You're awfully good at bribing kids, nya. Doesn't your conscience prick you at all?"
+  },
+  "160": {
+    "text": "I'm not doing anything that heartless. Besides, is she really as much of a kid as she looks?"
+  },
+  "161": {
+    "text": "She looks like a kid and acts like a kid, so she's a kid, obviously."
+  },
+  "162": {
+    "text": "Quit the pointless banter. If you've got time to run your mouth, get your hands moving."
+  },
+  "163": {
+    "text": "Worried Mimi might just pick up random junk, Elsa and Beatrice pitched in to help gather the magic stones."
+  },
+  "164": {
+    "text": "Never mind that, come over here for a second."
+  },
+  "165": {
+    "text": "Huh? W-Wait—"
+  },
+  "166": {
+    "text": "What's the big idea, dragging me off here all of a sudden?"
+  },
+  "167": {
+    "text": "It's about Beatrice."
+  },
+  "168": {
+    "text": "Just what are you thinking? Back in the forest, and just now too."
+  },
+  "170": {
+    "text": "I'd be in real trouble if you got yourself killed, Subaru. Quit trying to show off and rushing to an early grave."
+  },
+  "171": {
+    "text": "I'm not trying to look cool, and I'm not rushing to die."
+  },
+  "172": {
+    "text": "Then why?"
+  },
+  "174": {
+    "text": "I went out of my way to pull you aside where Beatrice can't hear, so give me an honest answer."
+  },
+  "175": {
+    "text": "Because—"
+  },
+  "176": {
+    "text": "Even I still don't..."
+  },
+  "177": {
+    "text": "Hah? We don't have time for you to stall like that, nya."
+  },
+  "178": {
+    "text": "Think about it.\nThey're your own feelings, aren't they?"
+  },
+  "179": {
+    "text": "I..."
+  },
+  "180": {
+    "text": "He was here for vengeance."
+  },
+  "181": {
+    "text": "To kill Petelgeuse.\nTo avenge Rem."
+  },
+  "182": {
+    "text": "Everything else, he had thrown away. Nothing remained left to lose—"
+  },
+  "183": {
+    "text": "You just don't want Beatrice to have to fight, do you?"
+  },
+  "184": {
+    "text": "Seeing Subaru hesitate, Ferris spoke the words aloud."
+  },
+  "185": {
+    "text": "Those words cleared Subaru's vision like morning sunlight parting a fog."
+  },
+  "186": {
+    "text": "That was it."
+  },
+  "187": {
+    "text": "To Subaru, who believed he had lost everything, Beatrice alone remained a tether to twenty years ago—"
+  },
+  "188": {
+    "text": "to the days when he had still been happy."
+  },
+  "189": {
+    "text": "He didn't want to put Beatrice in danger. He wanted Beatrice to stay safe."
+  },
+  "190": {
+    "text": "Once he became conscious of it, it was impossible to look away—"
+  },
+  "191": {
+    "text": "so fierce and deep-rooted was that impulse inside him."
+  },
+  "192": {
+    "text": "First I tell her to follow me, beg her to lend me her strength..."
+  },
+  "193": {
+    "text": "After hurting her over and over, now I don't want her to get hurt—"
+  },
+  "194": {
+    "text": "I really am one selfish bastard, aren't I."
+  },
+  "195": {
+    "text": "—You're just realizing that now?"
+  },
+  "196": {
+    "text": "Yeah, just now..."
+  },
+  "197": {
+    "text": "It was always like this."
+  },
+  "198": {
+    "text": "He always realized what mattered most only after it was already too late."
+  },
+  "199": {
+    "text": "Sort your head out properly. Figure out what actually matters to you right now."
+  },
+  "200": {
+    "text": "—It's too late."
+  },
+  "201": {
+    "text": "I can't turn back anymore..."
+  },
+  "202": {
+    "text": "Gripping the Life Sword Zeam at his hip, Subaru's lips trembled."
+  },
+  "203": {
+    "text": "—You really are hopeless, nya."
+  },
+  "204": {
+    "text": "He didn't need to be told."
+  },
+  "205": {
+    "text": "If a crueler hell existed beyond this one, Subaru already foresaw that he would plunge straight into it."
+  },
+  "206": {
+    "text": "Natsuki Subaru's day of reckoning was drawing nearer by the second."
+  },
+  "207": {
+    "text": "Whoooa! So that's the Life Sword?!\nAll shiny and glowing—so coool!"
+  },
+  "208": {
+    "text": "Big bro, just a second—let Mimi touch it just a teeny bit!"
+  },
+  "209": {
+    "text": "Looking at her like that, she seems fine..."
+  },
+  "210": {
+    "text": "You came all this way knowing full well that was a possibility, in fact."
+  },
+  "211": {
+    "text": "You have no choice but to accept it, I suppose."
+  },
+  "212": {
+    "text": "Like hell I can! Do you know how many days it took just to get here...?!"
+  },
+  "213": {
+    "text": "Even while we're standing around doing this, that bastard Petelgeuse is still walking around breathing free!"
+  },
+  "214": {
+    "text": "At this rate, how am I supposed to face Rem...!"
+  },
+  "215": {
+    "text": "Oooooooooh!!",
+    "speaker_en": "Libark Hollow"
+  },
+  "216": {
+    "text": "Oooooooooh!!",
+    "speaker_en": "Libark Hollow"
+  },
+  "217": {
+    "text": "Oooooooooh!!",
+    "speaker_en": "Libark Hollow"
+  },
+  "11184": {
+    "text": "—!!"
+  },
+  "34100": {
+    "text": "—"
+  },
+  "55611": {
+    "text": "—"
+  },
+  "64938": {
+    "text": "—"
+  },
+  "74649": {
+    "text": "—"
+  },
+  "33482": {
+    "text": "—"
+  },
+  "77509": {
+    "text": "—"
+  },
+  "38959": {
+    "text": "—"
+  },
+  "64801": {
+    "text": "—"
+  },
+  "70902": {
+    "text": "—"
+  },
+  "84435": {
+    "text": "—"
+  },
+  "40386": {
+    "text": "—"
+  },
+  "63766": {
+    "text": "—"
+  },
+  "14974": {
+    "text": "—"
+  },
+  "76432": {
+    "text": "—"
+  },
+  "23637": {
+    "text": "—"
+  },
+  "50023": {
+    "text": "—"
+  },
+  "49452": {
+    "text": "—"
+  },
+  "31016": {
+    "text": "—"
+  },
+  "86732": {
+    "text": "—"
+  },
+  "46054": {
+    "text": "—"
+  }
+}

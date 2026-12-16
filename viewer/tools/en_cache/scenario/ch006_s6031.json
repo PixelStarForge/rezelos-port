@@ -1,0 +1,729 @@
+{
+  "1": {
+    "text": "—Subaru suffers defeat at Petelgeuse's hands. The one who saves the battered man is..."
+  },
+  "2": {
+    "text": "—Forest, Dusk"
+  },
+  "3": {
+    "text": "Slowly opening his eyes, he drew in a breath. Again and again, he forced himself to breathe—"
+  },
+  "4": {
+    "text": "Ah..."
+  },
+  "5": {
+    "text": "With each breath, reality settled in. A crushing sense of defeat seeped into him alongside the oxygen."
+  },
+  "6": {
+    "text": "—He'd lost."
+  },
+  "7": {
+    "text": "You are still slothful, aren't you, indeed!"
+  },
+  "8": {
+    "text": "—Utterly defeated."
+  },
+  "9": {
+    "text": "All twenty years he'd spent swearing to avenge Rem, sacrificing everything along the way—"
+  },
+  "10": {
+    "text": "Ah, aah... aaaah."
+  },
+  "11": {
+    "text": "—Just like that, so easily,"
+  },
+  "12": {
+    "text": "Representing Sloth... Petelgeuse Romanee-Conti, indeed!"
+  },
+  "13": {
+    "text": "—All of it had come to nothing."
+  },
+  "14": {
+    "text": "Aaaah... gaaaaah!"
+  },
+  "15": {
+    "text": "—Quiet down, I suppose."
+  },
+  "16": {
+    "text": "—Huh?"
+  },
+  "17": {
+    "text": "You are loud the very instant you wake up, in fact."
+  },
+  "18": {
+    "text": "B-Beatri...?"
+  },
+  "19": {
+    "text": "His head spun wildly. Had he finally lost his mind?"
+  },
+  "20": {
+    "text": "No, he'd lost his mind long ago. After everything he'd just gone through, no hallucination could surprise him."
+  },
+  "21": {
+    "text": "Do not move, I suppose. Your wounds were so severe even Betty could barely manage them, in fact."
+  },
+  "22": {
+    "text": "Huh?"
+  },
+  "23": {
+    "text": "The moment he grew aware of himself, searing agony tore through his body. He couldn't even tilt his neck."
+  },
+  "24": {
+    "text": "G-Gah...!"
+  },
+  "25": {
+    "text": "That is why I told you not to move, I suppose."
+  },
+  "26": {
+    "text": "I stitched back together what needed connecting, at least, though it is merely first aid, in fact."
+  },
+  "27": {
+    "text": "Beatrice... why are you..."
+  },
+  "28": {
+    "text": "Hey...!"
+  },
+  "29": {
+    "text": "...With wounds like these, you are beyond saving, I suppose."
+  },
+  "30": {
+    "text": "Beatrice ignored his question and delivered a merciless death sentence, leaving Subaru gasping for air."
+  },
+  "31": {
+    "text": "—. Never expected to survive anyway."
+  },
+  "32": {
+    "text": "Still... I can't die yet..."
+  },
+  "33": {
+    "text": "I'm not allowed to die... not yet..."
+  },
+  "34": {
+    "text": "—He was alive. As long as he was alive, it wasn't over."
+  },
+  "35": {
+    "text": "That man. He had to kill Petelgeuse Romanee-Conti."
+  },
+  "36": {
+    "text": "Hah..."
+  },
+  "37": {
+    "text": "Do whatever you please, in fact. Betty gave you fair warning, I suppose."
+  },
+  "38": {
+    "text": "He sensed Beatrice turning to leave. Panicking, Subaru forced out a shout."
+  },
+  "39": {
+    "text": "Wait. ...There's something I need you to tell me."
+  },
+  "40": {
+    "text": "When a body dies, transferring just your mind into someone else to survive... Is there magic like that?"
+  },
+  "41": {
+    "text": "—And what do you plan to do once you know, I suppose?"
+  },
+  "42": {
+    "text": "Isn't it obvious?! That bastard—"
+  },
+  "43": {
+    "text": "Tch—!"
+  },
+  "44": {
+    "text": "Do not make me repeat myself, I suppose. Those are fatal wounds, in fact."
+  },
+  "45": {
+    "text": "I closed the outer gashes, yet your organs are shredded and your body is failing as we speak, in fact.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Who cares",
+        "quote": "Who cares about my body...! I have to kill him...!"
+      },
+      {
+        "i": 1,
+        "subject": "Not afraid",
+        "quote": "I'm not scared of dying. I just can't die before I kill that bastard...!"
+      }
+    ]
+  },
+  "46": {
+    "text": "You have no time left, I suppose. You would do better to spend what remains more wisely."
+  },
+  "47": {
+    "text": "I know a healer who could practically bring the dead back to life..."
+  },
+  "48": {
+    "text": "If I can just make it to him, I'll pull through... somehow..."
+  },
+  "49": {
+    "text": "Where is this healer, I suppose?"
+  },
+  "50": {
+    "text": "A clinic on the outskirts of the royal capital. Patrasche knows the way...!"
+  },
+  "51": {
+    "text": "Forget that for a second...!"
+  },
+  "52": {
+    "text": "Petelgeuse definitely died once. Yet he showed up again inside someone else's body."
+  },
+  "53": {
+    "text": "If you know anything about it, tell me..."
+  },
+  "54": {
+    "text": "Soul transcription magic."
+  },
+  "55": {
+    "text": "The true identity of your sworn enemy is an evil spirit, I suppose."
+  },
+  "56": {
+    "text": "The human bodies he possesses are nothing more than replaceable parts, in fact."
+  },
+  "57": {
+    "text": "Soul... transcription...!"
+  },
+  "58": {
+    "text": "I get it, so that's the trick. That's why he called her a 'Finger'..."
+  },
+  "59": {
+    "text": "Even as he spoke, Subaru felt his vision dimming."
+  },
+  "61": {
+    "text": "Please... Beatri... Lend me... your strength..."
+  },
+  "62": {
+    "text": "—Saved by Beatrice, Subaru clings to life by a thread. What awaits his fate now...?"
+  },
+  "63": {
+    "text": "—Clinic, Day"
+  },
+  "64": {
+    "text": "—You're all right now. Just don't overdo it, okay?"
+  },
+  "65": {
+    "text": "Thank you very much, Dr. Felix.",
+    "speaker_en": "Old Man"
+  },
+  "66": {
+    "text": "Don't mention it. That's my job right now, after all."
+  },
+  "67": {
+    "text": "Was it really?"
+  },
+  "68": {
+    "text": "Ferris felt a hollow ache, as though a gaping hole had been hollowed right out of the center of his chest."
+  },
+  "69": {
+    "text": "Something was missing. He'd forgotten something precious beyond measure—yet had no idea what."
+  },
+  "70": {
+    "text": "Twenty years ago, that emptiness had eaten away at Ferris's mind, leaving him little better than a broken shell."
+  },
+  "71": {
+    "text": "Over the past decade, he'd somehow learned to keep his distance from that void,"
+  },
+  "72": {
+    "text": "yet even now, there were sudden moments when he lost sight of who he was supposed to be."
+  },
+  "73": {
+    "text": "...No. I probably still don't know, even now."
+  },
+  "74": {
+    "text": "Just then, the cry of a ground dragon rang out abruptly from outside."
+  },
+  "75": {
+    "text": "—What?!"
+  },
+  "76": {
+    "text": "Ferris hurried outside the clinic."
+  },
+  "77": {
+    "text": "A little girl and a ground dragon...?"
+  },
+  "78": {
+    "text": "—Hey now, this is a clinic. There are patients resting inside, so keep it down—"
+  },
+  "79": {
+    "text": "As Ferris started to scold them, his eyes caught the face of the man slung across the ground dragon's back."
+  },
+  "80": {
+    "text": "—Subaru?!"
+  },
+  "81": {
+    "text": "Where... am I...?"
+  },
+  "82": {
+    "text": "You're awake?"
+  },
+  "83": {
+    "text": "You shouldn't move yet. I've closed your wounds, but you're still way too low on blood, okay?"
+  },
+  "84": {
+    "text": "—Ferris."
+  },
+  "85": {
+    "text": "How did I end up here...?"
+  },
+  "86": {
+    "text": "Thank little Beatrice and that dragon. A few minutes later and you'd have been dead for real, nya."
+  },
+  "87": {
+    "text": "Beatrice and... Patrasche?"
+  },
+  "88": {
+    "text": "I see. After I passed out, those two brought me..."
+  },
+  "89": {
+    "text": "Where are they...?"
+  },
+  "90": {
+    "text": "Beatrice is sleeping in the next room. Your ground dragon's resting out back."
+  },
+  "91": {
+    "text": "It's been exactly one full day since you were hauled in here, Subaru."
+  },
+  "92": {
+    "text": "What a handful she was. No matter what I asked Beatrice, she refused to answer a single question."
+  },
+  "93": {
+    "text": "Took forever just to get her name and hear she was an old acquaintance of yours."
+  },
+  "94": {
+    "text": "Come to think of it, this is the first time you and Beatrice ever met, isn't it..."
+  },
+  "95": {
+    "text": "She's the librarian of Roswaal Manor's Forbidden Library."
+  },
+  "96": {
+    "text": "For twenty years, she stayed there protecting that place all alone..."
+  },
+  "97": {
+    "text": "Twenty years..."
+  },
+  "98": {
+    "text": "She definitely gave off an unusual vibe, though knowing she's a spirit makes it all click, nya."
+  },
+  "99": {
+    "text": "Yeah... Anyway, sorry for all the trouble. You saved my skin."
+  },
+  "100": {
+    "text": "If this taught you a lesson, maybe stop rushing headfirst toward your own grave?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Talk back",
+        "quote": "I'm not rushing to die. I just don't have a choice but to walk a tightrope."
+      },
+      {
+        "i": 1,
+        "subject": "Stay silent",
+        "quote": "—"
+      }
+    ]
+  },
+  "101": {
+    "text": "That IS what rushing toward your grave means. This is a place for people who value their lives, you know?"
+  },
+  "102": {
+    "text": "I can't afford to die. That's why I'm still here right now."
+  },
+  "103": {
+    "text": "Yeah, yeah, I'm sick to death of hearing that line. Honestly, what a hopeless patient."
+  },
+  "104": {
+    "text": "Still, this time really was awful."
+  },
+  "105": {
+    "text": "I was shocked enough years ago when you showed up with your left arm chopped off,"
+  },
+  "106": {
+    "text": "but this was way worse. Without Beatrice's first aid, you never would've made it here, nya."
+  },
+  "107": {
+    "text": "I know that better than anyone. Still, I finally caught that bastard's trail."
+  },
+  "108": {
+    "text": "Hmm. Not that I care one bit about any of that."
+  },
+  "109": {
+    "text": "Ferris huffed, as if to show he couldn't care less about Subaru's crusade for vengeance."
+  },
+  "110": {
+    "text": "Clinic hours are starting soon, so keep quiet, okay?"
+  },
+  "111": {
+    "text": "I'm not a little kid. I know that much."
+  },
+  "112": {
+    "text": "Oh really? I think the kids who come in here have way more sense than you do, Subaru."
+  },
+  "113": {
+    "text": "Leaving that parting jab behind, Ferris walked out of the room."
+  },
+  "114": {
+    "text": "Staring up at the clinic ceiling, Subaru slowly sorted through his thoughts."
+  },
+  "115": {
+    "text": "You are still slothful, aren't you, indeed!"
+  },
+  "116": {
+    "text": "—He'd lost. It had been an utter, crushing defeat."
+  },
+  "117": {
+    "text": "Yet... I'm still alive..."
+  },
+  "118": {
+    "text": "L...live."
+  },
+  "119": {
+    "text": "As long as I'm still breathing, nothing's over yet...!"
+  },
+  "120": {
+    "text": "Soul transcription magic... That's what Beatrice called it..."
+  },
+  "121": {
+    "text": "I know his trick now. There's gotta be some way to counter it."
+  },
+  "122": {
+    "text": "If I can somehow get Beatrice to tell me how—"
+  },
+  "123": {
+    "text": "You always leave the most important things to someone else, just like you always have, in fact."
+  },
+  "124": {
+    "text": "Now that you understand your own helplessness, it is high time you learned to give up, I suppose."
+  },
+  "125": {
+    "text": "Beatrice..."
+  },
+  "126": {
+    "text": "That's the one thing I can't do..."
+  },
+  "127": {
+    "text": "I just can't give up on this...!"
+  },
+  "128": {
+    "text": "Clenching his weak, trembling fists, Subaru forced himself upright."
+  },
+  "129": {
+    "text": "His head swam dizzily, yet he managed to keep his consciousness."
+  },
+  "130": {
+    "text": "Beatrice... First, let me say thank you."
+  },
+  "131": {
+    "text": "For patching me up in that forest when I was dying, and for carrying me all the way here..."
+  },
+  "132": {
+    "text": "Without you, I'd be dead... You really saved me..."
+  },
+  "133": {
+    "text": "—Empty words of gratitude are not worth listening to, in fact."
+  },
+  "134": {
+    "text": "They're not empty—"
+  },
+  "135": {
+    "text": "Then you would not have put 'first' before your thanks, I suppose."
+  },
+  "136": {
+    "text": "In the end, you only ever think about yourself, in fact."
+  },
+  "137": {
+    "text": "Beatrice's words hit squarely on the mark."
+  },
+  "138": {
+    "text": "Because Beatrice—who had rejected his plea at the manor—had saved him, Subaru was daring to hope."
+  },
+  "139": {
+    "text": "Hoping the same kindness from twenty years ago still lingered inside her, he tried to lean on her and beg."
+  },
+  "140": {
+    "text": "Even so... I need your strength..."
+  },
+  "141": {
+    "text": "Please, I'm begging you. Lend me your power, Beatrice."
+  },
+  "142": {
+    "text": "I know how shameless it is to show up after all this time asking for favors."
+  },
+  "143": {
+    "text": "Even so, my one life isn't enough to kill that bastard...!"
+  },
+  "144": {
+    "text": "—Are you asking Betty to die alongside you, I suppose?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Deny it",
+        "quote": "No, that's not what I meant."
+      },
+      {
+        "i": 1,
+        "subject": "Confirm it",
+        "quote": "—. There's no way I can guarantee anyone comes out alive..."
+      }
+    ]
+  },
+  "145": {
+    "text": "If you help me, I swear I'll protect you, no matter what."
+  },
+  "146": {
+    "text": "A barrier—"
+  },
+  "147": {
+    "text": "You trap him inside a barrier, in fact."
+  },
+  "148": {
+    "text": "When a body dies, the soul flies off toward another vessel to possess, I suppose."
+  },
+  "149": {
+    "text": "To stop that, you seal the soul inside a barrier."
+  },
+  "150": {
+    "text": "A barrier... Can you cast one like that?"
+  },
+  "151": {
+    "text": "—Who knows, I suppose."
+  },
+  "152": {
+    "text": "Huh—?"
+  },
+  "153": {
+    "text": "Betty has no obligation to go that far for you, in fact."
+  },
+  "154": {
+    "text": "Beatrice turned her back on Subaru and started toward the door."
+  },
+  "155": {
+    "text": "W-Wait, Beatrice!"
+  },
+  "156": {
+    "text": "If you realize how shameless your request is, then put in some effort to find a way yourself, I suppose."
+  },
+  "157": {
+    "text": "Beatrice—!"
+  },
+  "158": {
+    "text": "Forcing his unresponsive body forward, he crawled out of bed."
+  },
+  "159": {
+    "text": "Yet his legs held no strength, and Subaru collapsed to his knees on the clinic floor."
+  },
+  "160": {
+    "text": "—Subaru, keep it down already!"
+  },
+  "161": {
+    "text": "Storming into the room, Ferris took one look at Subaru sprawled on the floor and let out a massive sigh."
+  },
+  "162": {
+    "text": "During the clinic's midday break, Ferris stepped into Subaru's room."
+  },
+  "163": {
+    "text": "Fight all you want, just do it somewhere you won't bother everyone else, okay?"
+  },
+  "164": {
+    "text": "Sorry for making extra work for you. That's on me."
+  },
+  "165": {
+    "text": "Still, that wasn't a fight."
+  },
+  "166": {
+    "text": "I really couldn't care less what happened between you and Beatrice, nya—"
+  },
+  "167": {
+    "text": "Either way, I'm pretty sure it's completely your fault."
+  },
+  "168": {
+    "text": "—Yeah, maybe so."
+  },
+  "169": {
+    "text": "Pretending to own up to it while shrugging it off like that is the worst part, you know."
+  },
+  "170": {
+    "text": "Hey, come on... Do you really have to lay into me that hard?"
+  },
+  "171": {
+    "text": "For someone throwing his life away like you are, that's barely scratching the surface."
+  },
+  "172": {
+    "text": "You have no idea how lucky you actually are, Subaru."
+  },
+  "173": {
+    "text": "—What's that supposed to mean?"
+  },
+  "174": {
+    "text": "Who knows? Put your hand on your heart and think about it."
+  },
+  "175": {
+    "text": "Cutting the conversation short, Ferris walked out of the room."
+  },
+  "176": {
+    "text": "I..."
+  },
+  "177": {
+    "text": "Maybe I really am just asking for the impossible..."
+  },
+  "178": {
+    "text": "I shouldn't drag Beatrice into this any further."
+  },
+  "179": {
+    "text": "I know he's an evil spirit now. I can see how to deal with him."
+  },
+  "180": {
+    "text": "With this much to go on, there's gotta be a way through."
+  },
+  "181": {
+    "text": "More importantly, there's still something missing if I want to kill him."
+  },
+  "182": {
+    "text": "Subaru looked down at his own limbs, still barely able to muster any strength."
+  },
+  "183": {
+    "text": "The strength gap was overwhelming. He'd banked on a surprise ambush to close it, and still failed."
+  },
+  "184": {
+    "text": "I need pure firepower—someone actually skilled who can back me up..."
+  },
+  "185": {
+    "text": "And for that—"
+  },
+  "186": {
+    "text": "A single option flickered across Subaru's mind."
+  },
+  "187": {
+    "text": "—Am I really okay with doing this?"
+  },
+  "188": {
+    "text": "Still—"
+  },
+  "189": {
+    "text": "Behind his eyelids burned Rem's brutal final moments. And that man's laughter."
+  },
+  "190": {
+    "text": "Heheheh, heheheh."
+  },
+  "191": {
+    "text": "—If it means killing that bastard, I'll sell my soul to the devil."
+  },
+  "192": {
+    "text": "Subaru murmured in a quiet voice, as if convincing himself."
+  },
+  "193": {
+    "text": "I can't stop now... Too late to hesitate over taking the next step."
+  },
+  "194": {
+    "text": "Whatever chains once bound Natsuki Subaru had snapped twenty years ago."
+  },
+  "195": {
+    "text": "I'll—"
+  },
+  "200": {
+    "text": "Always shutting right up the second someone hits a nerve..."
+  },
+  "201": {
+    "text": "You really don't take life seriously, do you? You were way cuter back when Julius was beating you to a pulp."
+  },
+  "202": {
+    "text": "That wish will never come true, in fact. Failing to grasp even that makes you scarcely worth saving, I suppose."
+  },
+  "204": {
+    "text": "Still, if you help me, I swear I'll protect you, no matter what."
+  },
+  "19191": {
+    "text": "—."
+  },
+  "44620": {
+    "text": "—Ah."
+  },
+  "10475": {
+    "text": "—"
+  },
+  "40060": {
+    "text": "—!!"
+  },
+  "77289": {
+    "text": "—!!"
+  },
+  "38185": {
+    "text": "—"
+  },
+  "13088": {
+    "text": "—"
+  },
+  "21292": {
+    "text": "—?!"
+  },
+  "73926": {
+    "text": "—"
+  },
+  "52970": {
+    "text": "—"
+  },
+  "37830": {
+    "text": "—"
+  },
+  "28497": {
+    "text": "—"
+  },
+  "13089": {
+    "text": "—"
+  },
+  "65152": {
+    "text": "—"
+  },
+  "50863": {
+    "text": "—?!"
+  },
+  "11683": {
+    "text": "—"
+  },
+  "49199": {
+    "text": "—"
+  },
+  "10035": {
+    "text": "—"
+  },
+  "71761": {
+    "text": "—!"
+  },
+  "16324": {
+    "text": "—"
+  },
+  "86977": {
+    "text": "—!"
+  },
+  "24801": {
+    "text": "—"
+  },
+  "55821": {
+    "text": "—"
+  },
+  "33208": {
+    "text": "—"
+  },
+  "66997": {
+    "text": "—"
+  },
+  "73658": {
+    "text": "—"
+  },
+  "83408": {
+    "text": "—"
+  },
+  "66389": {
+    "text": "—"
+  },
+  "76064": {
+    "text": "—"
+  },
+  "49020": {
+    "text": "—"
+  },
+  "22678": {
+    "text": "—"
+  },
+  "85914": {
+    "text": "—"
+  }
+}

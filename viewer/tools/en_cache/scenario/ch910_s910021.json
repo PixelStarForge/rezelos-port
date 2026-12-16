@@ -1,0 +1,122 @@
+{
+  "1": {
+    "text": "—To back up Emilia and Rem, Subaru hatched a plan and joined the fray with Ram and Beatrice, but..."
+  },
+  "2": {
+    "text": "—Pier by the Great Waterfall, Day"
+  },
+  "3": {
+    "text": "—Al Huma!"
+  },
+  "4": {
+    "text": "Now, Lady Emilia!"
+  },
+  "5": {
+    "text": "Right! Take this—!"
+  },
+  "6": {
+    "text": "—Emilia's magic pierced straight through the giant Octagon's torso."
+  },
+  "7": {
+    "text": "Yes! The boss is down and the rest are scattering! Now we—"
+  },
+  "8": {
+    "text": "—Wait, I suppose. It's too soon to celebrate, in fact!"
+  },
+  "9": {
+    "text": "What do you mean—"
+  },
+  "10": {
+    "text": "With a thunderous roar, the giant Octagon's body shuddered."
+  },
+  "11": {
+    "text": "An instant later, the water swelled around its massive frame, birthing a towering wave."
+  },
+  "12": {
+    "text": "Lady Emilia, a wave—!"
+  },
+  "13": {
+    "text": "—Kyah?!"
+  },
+  "14": {
+    "text": "Emilia! Rem?!"
+  },
+  "15": {
+    "text": "That bastard's still trying to pull a stunt?!"
+  },
+  "16": {
+    "text": "Barusu! Bring something for those two to grab onto!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Go save them",
+        "quote": "No, I gotta save them before that thing pulls another stunt!"
+      },
+      {
+        "i": 1,
+        "subject": "Find a tool",
+        "quote": "Got it! I'll ask Pops if he's got anything we can use!"
+      }
+    ]
+  },
+  "17": {
+    "text": "Idiot, wait, Barusu!"
+  },
+  "18": {
+    "text": "I'll grab 'em and be right back! You guys find something they can hold onto!"
+  },
+  "19": {
+    "text": "Whoa?! Crap, the current just got way stronger?!"
+  },
+  "20": {
+    "text": "Emilia! Rem! Where are you—?!"
+  },
+  "100017": {
+    "text": "Wait, I suppose! That thing is bad news, in fact!"
+  },
+  "100018": {
+    "text": "That's—"
+  },
+  "100019": {
+    "text": "Wh-What the—?!"
+  },
+  "100020": {
+    "text": "Just as Subaru started running, the water surged upward into a colossal tsunami bearing down on them."
+  },
+  "100021": {
+    "text": "Barusu! Run and go get help!"
+  },
+  "100022": {
+    "text": "Are you crazy?! You want me to ditch everyone and run by myself?!"
+  },
+  "100023": {
+    "text": "This isn't the time to argue, I suppose! At this size, we can't outrun it anyway, in fact!"
+  },
+  "100024": {
+    "text": "A massive wall of water came crashing down from overhead."
+  },
+  "100025": {
+    "text": "Guh—aaaah!!"
+  },
+  "100026": {
+    "text": "Swallowed by the churning water, he lost all sense of direction."
+  },
+  "100027": {
+    "text": "Water flooded his lungs, choking him as he fought desperately toward the faint light above."
+  },
+  "100028": {
+    "text": "—Pwah! *cough, cough*"
+  },
+  "100029": {
+    "text": "Ugh, ptoo... That octopus sure packed a nasty parting shot...!"
+  },
+  "100030": {
+    "text": "The current's so strong...! What happened to everyone else?!"
+  },
+  "100031": {
+    "text": "Swept along by the raging torrent, he scanned the waters frantically."
+  },
+  "100032": {
+    "text": "Through the spray, he spotted shattered wreckage from the pier hurtling straight toward him."
+  }
+}

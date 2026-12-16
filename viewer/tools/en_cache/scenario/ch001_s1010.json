@@ -66,7 +66,8 @@
     "speaker_en": "Subaru"
   },
   "12": {
-    "speaker_en": "Green-Haired Girl"
+    "speaker_en": "Green-Haired Girl",
+    "text": "—!"
   },
   "13": {
     "text": "Sorry, sweetie. I know I'm not who you were hoping to see.",
@@ -109,7 +110,8 @@
     "speaker_en": "Subaru"
   },
   "20": {
-    "speaker_en": "Green-Haired Girl"
+    "speaker_en": "Green-Haired Girl",
+    "text": "?! ..."
   },
   "21": {
     "text": "...Ta-da, the missing coin was right over here.",
@@ -597,7 +599,8 @@
     "speaker_en": "Satella"
   },
   "131": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—!"
   },
   "132": {
     "speaker_en": "Satella"
@@ -1161,12 +1164,15 @@
     "speaker_en": "Satella"
   },
   "26063": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "70042": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—?"
   },
   "34756": {
-    "speaker_en": "Satella"
+    "speaker_en": "Satella",
+    "text": "—?"
   }
 }

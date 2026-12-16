@@ -69,7 +69,8 @@
     "speaker_en": "Subaru"
   },
   "19": {
-    "speaker_en": "Elderly Gentleman"
+    "speaker_en": "Elderly Gentleman",
+    "text": "—!"
   },
   "20": {
     "text": "That swordplay is incredible... Talk about a master.",
@@ -144,10 +145,12 @@
     "speaker_en": "Subaru"
   },
   "38": {
-    "speaker_en": "Wilhelm"
+    "speaker_en": "Wilhelm",
+    "text": "—"
   },
   "39": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "40": {
     "text": "S-Speaking of which, I saw you practicing, Wilhelm. That was amazing! Swoosh! Swish-swoosh!",
@@ -332,7 +335,8 @@
     "speaker_en": "Subaru"
   },
   "83": {
-    "speaker_en": "Wilhelm"
+    "speaker_en": "Wilhelm",
+    "text": "—"
   },
   "84": {
     "text": "Um, Wilhelm? It's a little hard to work with you watching me like that.",
@@ -435,7 +439,8 @@
     "speaker_en": "Crusch"
   },
   "106": {
-    "speaker_en": "Wilhelm"
+    "speaker_en": "Wilhelm",
+    "text": "—"
   },
   "107": {
     "text": "If you recognize me as your liege, you will obey, even if the purpose escapes you for now.",
@@ -654,7 +659,8 @@
     "speaker_en": "Wilhelm"
   },
   "159": {
-    "speaker_en": "Wilhelm"
+    "speaker_en": "Wilhelm",
+    "text": "—"
   },
   "160": {
     "text": "Wilhelm? Is something wrong?",
@@ -736,7 +742,8 @@
     "speaker_en": "Subaru"
   },
   "177": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "178": {
     "text": "A gardener, huh... A way to keep food on the table in another world. It's a generous offer, but...",

@@ -150,7 +150,8 @@
     "speaker_en": "Shion"
   },
   "31": {
-    "speaker_en": "Appa Stand Owner"
+    "speaker_en": "Appa Stand Owner",
+    "text": "—"
   },
   "32": {
     "text": "Oh, the guy who sells apples... Appas, was it? I kinda remember him!",
@@ -161,7 +162,8 @@
     "speaker_en": "Subaru"
   },
   "34": {
-    "speaker_en": "Appa Stand Owner"
+    "speaker_en": "Appa Stand Owner",
+    "text": "—"
   },
   "35": {
     "text": "What's with the silent treatment? Bet that does wonders for business.",
@@ -295,7 +297,8 @@
     "speaker_en": "Subaru"
   },
   "69": {
-    "speaker_en": "Thugs"
+    "speaker_en": "Thugs",
+    "text": "—"
   },
   "70": {
     "text": "Wait, you guys are—!",
@@ -314,7 +317,8 @@
     "speaker_en": "Subaru"
   },
   "74": {
-    "speaker_en": "Thugs"
+    "speaker_en": "Thugs",
+    "text": "—"
   },
   "75": {
     "text": "These guys are just props like the other NPCs, huh...",
@@ -329,7 +333,8 @@
     "speaker_en": "Subaru"
   },
   "78": {
-    "speaker_en": "Thugs"
+    "speaker_en": "Thugs",
+    "text": "—!"
   },
   "79": {
     "text": "Whoa! That was close! What's with this guy...?!",
@@ -360,7 +365,8 @@
     "speaker_en": "Subaru"
   },
   "86": {
-    "speaker_en": "Thugs"
+    "speaker_en": "Thugs",
+    "text": "—!"
   },
   "87": {
     "text": "—Huh?! Anyway, we can take them out with the Re-enactor's power, like before, right?",
@@ -379,7 +385,8 @@
     "speaker_en": "Shion"
   },
   "92": {
-    "speaker_en": "Thugs"
+    "speaker_en": "Thugs",
+    "text": "...!"
   },
   "93": {
     "text": "Phew... We got 'em. Glad they didn't put up much of a fight...",
@@ -482,7 +489,8 @@
     "speaker_en": "Subaru"
   },
   "119": {
-    "speaker_en": "Pink-Haired Girl"
+    "speaker_en": "Pink-Haired Girl",
+    "text": "—"
   },
   "120": {
     "text": "No way... Maid outfits exist in this world too?",

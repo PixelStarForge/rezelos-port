@@ -272,7 +272,8 @@
     "speaker_en": "Subaru"
   },
   "59": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—"
   },
   "60": {
     "text": "Hehe.",
@@ -319,7 +320,8 @@
     "speaker_en": "Subaru"
   },
   "71": {
-    "speaker_en": "Elsa"
+    "speaker_en": "Elsa",
+    "text": "—"
   },
   "72": {
     "text": "Now! Go, Felt—!",
@@ -334,7 +336,8 @@
     "speaker_en": "Subaru"
   },
   "75": {
-    "speaker_en": "Elsa"
+    "speaker_en": "Elsa",
+    "text": "—"
   },
   "76": {
     "text": "Subaru managed to get Felt out of the fight. Now he had to keep Elsa looking his way while Felt ran..."
@@ -403,7 +406,8 @@
     "speaker_en": "Silver-Haired Girl"
   },
   "90": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—!"
   },
   "91": {
     "text": "...I didn't see anything just now.",
@@ -545,10 +549,12 @@
     "speaker_en": "Elsa"
   },
   "36436": {
-    "speaker_en": "Elsa"
+    "speaker_en": "Elsa",
+    "text": "—!"
   },
   "62734": {
-    "speaker_en": "Elsa"
+    "speaker_en": "Elsa",
+    "text": "—?!"
   },
   "17359": {
     "text": "!!",

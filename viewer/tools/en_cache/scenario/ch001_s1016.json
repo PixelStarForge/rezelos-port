@@ -124,7 +124,8 @@
     "speaker_en": "Subaru"
   },
   "30": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "31": {
     "text": "Mr. Subaru? Is something the matter?",
@@ -197,7 +198,8 @@
     "speaker_en": "Subaru"
   },
   "49": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "50": {
     "text": "Did it really happen? If it wasn't a dream, their bodies might still be...",
@@ -236,7 +238,8 @@
     "speaker_en": "Subaru"
   },
   "56": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "57": {
     "text": "Nothing here. No one here. That ought to make me feel better, right? So why am I still so worked up?",
@@ -388,7 +391,8 @@
     "speaker_en": "Elsa"
   },
   "92": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "93": {
     "text": "Oh, well. Will you answer my question, then? Do you know the people who live here?",
@@ -433,7 +437,8 @@
     "speaker_en": "Subaru"
   },
   "104": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "105": {
     "text": "...Please, someone... tell me...",
@@ -562,7 +567,8 @@
     "speaker_en": "Subaru"
   },
   "137": {
-    "speaker_en": "Crusch"
+    "speaker_en": "Crusch",
+    "text": "—"
   },
   "138": {
     "text": "I know it's a lot to ask. You saved me and gave me a place to stay, and here I am asking for more...",
@@ -617,7 +623,8 @@
     ]
   },
   "148": {
-    "speaker_en": "Crusch"
+    "speaker_en": "Crusch",
+    "text": "—"
   },
   "149": {
     "text": "You do know her! Please, tell me!",
@@ -845,7 +852,8 @@
     "speaker_en": "Subaru"
   },
   "206": {
-    "speaker_en": "Ferris"
+    "speaker_en": "Ferris",
+    "text": "—"
   },
   "207": {
     "text": "...Ferris? Hey! Stop messing around! It's not funny! Come on, be yourself...!",
@@ -856,7 +864,8 @@
     "speaker_en": "Subaru"
   },
   "209": {
-    "speaker_en": "Ferris"
+    "speaker_en": "Ferris",
+    "text": "—"
   },
   "210": {
     "text": "No... Ferris, you can't be...",

@@ -415,7 +415,8 @@
     "speaker_en": "Subaru"
   },
   "79": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "80": {
     "text": "Ugh... Guh, ah... Aah...!",
@@ -461,7 +462,8 @@
     "speaker_en": "Appa Stand Owner"
   },
   "92": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "93": {
     "text": "Hey, bro? Are you okay?",
@@ -496,7 +498,8 @@
     "speaker_en": "Subaru"
   },
   "102": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "—"
   },
   "103": {
     "text": "Don't... ignore me. Walking off and not listening to you, that was my fault.",
@@ -807,7 +810,8 @@
     "speaker_en": "Subaru"
   },
   "168": {
-    "speaker_en": "Satella"
+    "speaker_en": "Satella",
+    "text": "—?"
   },
   "169": {
     "text": "—Loot house, dusk."
@@ -908,7 +912,8 @@
     "speaker_en": "Subaru"
   },
   "194": {
-    "speaker_en": "Satella"
+    "speaker_en": "Satella",
+    "text": "...?!"
   },
   "195": {
     "text": "You were in a lot of trouble after losing this, weren't you?",
@@ -1064,14 +1069,16 @@
     "speaker_en": "Subaru"
   },
   "225": {
-    "speaker_en": "Old Man Rom"
+    "speaker_en": "Old Man Rom",
+    "text": "—"
   },
   "226": {
     "text": "How do I even begin to fix this...",
     "speaker_en": "Subaru"
   },
   "227": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—"
   },
   "228": {
     "text": "Haaah...",
@@ -1082,7 +1089,8 @@
     "speaker_en": "Old Man Rom"
   },
   "230": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "231": {
     "text": "Don't go making such a gloomy face. It's that other person's fault for being so unreasonable.",
@@ -1173,7 +1181,8 @@
     "speaker_en": "Subaru"
   },
   "250": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "251": {
     "text": "Y-Yeah, exactly that! My proposal took all of that into account, yup.",
@@ -1312,7 +1321,7 @@
     "speaker_en": "Old Man Rom"
   },
   "282": {
-    "text": "U--! W-What are you...",
+    "text": "U—! W-What are you...",
     "speaker_en": "Subaru"
   },
   "283": {
@@ -1340,9 +1349,11 @@
     "speaker_en": "Elsa"
   },
   "22617": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "18509": {
-    "speaker_en": "Satella"
+    "speaker_en": "Satella",
+    "text": "—"
   }
 }

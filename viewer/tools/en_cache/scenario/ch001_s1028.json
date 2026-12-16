@@ -34,7 +34,7 @@
     "speaker_en": "Huge Old Man"
   },
   "10": {
-    "text": "--Ah, did she come?",
+    "text": "—Ah, did she come?",
     "speaker_en": "Subaru"
   },
   "11": {
@@ -276,14 +276,15 @@
     "speaker_en": "Subaru"
   },
   "69": {
-    "speaker_en": "Woman in Black"
+    "speaker_en": "Woman in Black",
+    "text": "—"
   },
   "70": {
     "text": "She is a total beauty... but she certainly has a strange vibe about her.",
     "speaker_en": "Subaru"
   },
   "71": {
-    "text": "--? Being stared at like that makes me feel a bit uneasy.",
+    "text": "—? Being stared at like that makes me feel a bit uneasy.",
     "speaker_en": "Woman in Black"
   },
   "72": {
@@ -323,7 +324,8 @@
     "speaker_en": "Woman in Black"
   },
   "81": {
-    "speaker_en": "Ram"
+    "speaker_en": "Ram",
+    "text": "—"
   },
   "82": {
     "text": "Yeah, that's the plan. If there's no issue with you...",
@@ -342,7 +344,8 @@
     "speaker_en": "Woman in Black"
   },
   "86": {
-    "speaker_en": "Ram"
+    "speaker_en": "Ram",
+    "text": "—"
   },
   "87": {
     "text": "And you haven't managed to hide your hostility.",
@@ -567,7 +570,8 @@
     "speaker_en": "Subaru"
   },
   "144": {
-    "speaker_en": "Elsa"
+    "speaker_en": "Elsa",
+    "text": "—?"
   },
   "145": {
     "text": "Say cheese!",
@@ -817,7 +821,8 @@
     "speaker_en": "Subaru"
   },
   "208": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "—"
   },
   "209": {
     "text": "Don't... ignore me. Walking off and not listening to you, that was my fault.",
@@ -852,9 +857,11 @@
     "speaker_en": "Felt"
   },
   "217": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "48348": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   }
 }

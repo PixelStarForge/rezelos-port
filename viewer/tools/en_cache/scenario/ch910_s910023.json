@@ -1,0 +1,422 @@
+{
+  "1": {
+    "text": "—Subaru dove into the raging water to save Emilia and Rem from the giant Octagon, and..."
+  },
+  "2": {
+    "text": "—Past the Pier, Day"
+  },
+  "3": {
+    "text": "Through the churning torrent, a flash of silver and blue hair caught the corner of his eye—"
+  },
+  "4": {
+    "text": "At this rate, I'll drown too...! I have to—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Fight the current",
+        "quote": "I just gotta take the shortest route straight to 'em!"
+      },
+      {
+        "i": 1,
+        "subject": "Ride the current",
+        "quote": "Don't fight the waves! I gotta use the current!"
+      }
+    ]
+  },
+  "5": {
+    "text": "Hnnngh...! Don't fail me now, freestyle stroke!"
+  },
+  "6": {
+    "text": "Spotting familiar silver hair ahead, Subaru lunged forward with everything he had."
+  },
+  "7": {
+    "text": "Emi-liaaa!!"
+  },
+  "8": {
+    "text": "*cough, cough* Suba...ru...?"
+  },
+  "9": {
+    "text": "Ghh, rgh...! I've got you! Just hold onto me!"
+  },
+  "10": {
+    "text": "No, you'll drown too—!"
+  },
+  "11": {
+    "text": "I'm... fine...! You're light enough, Emilia-tan, so this much is...!"
+  },
+  "12": {
+    "text": "Just hold on, back toward shore—"
+  },
+  "13": {
+    "text": "—Huh? No way..."
+  },
+  "14": {
+    "text": "Behind them, the water reared up into a towering tsunami, bearing straight down on them."
+  },
+  "15": {
+    "text": "—Emilia...!"
+  },
+  "16": {
+    "text": "The instant Subaru wrapped both arms around Emilia, the wave swallowed him whole and everything went black."
+  },
+  "17": {
+    "text": "—Swept away by the giant Octagon's whirlpool, Subaru and the others..."
+  },
+  "18": {
+    "text": "—Deserted Island, Evening"
+  },
+  "19": {
+    "text": "—baru."
+  },
+  "20": {
+    "text": "—Subaru!"
+  },
+  "21": {
+    "text": "—Gah! *cough, cough* Where... what happened?"
+  },
+  "22": {
+    "text": "Thank goodness...! You're awake!"
+  },
+  "23": {
+    "text": "Are you okay? Do you recognize me?"
+  },
+  "24": {
+    "text": "...An angel?"
+  },
+  "25": {
+    "text": "Gasp! D-Did you hit your head somewhere?! What do I do when someone acts like this...?!"
+  },
+  "26": {
+    "text": "Just... kidding, Emilia-tan..."
+  },
+  "27": {
+    "text": "Honestly! Don't make dumb jokes at a time like this!"
+  },
+  "28": {
+    "text": "Wait... what happened to me...?"
+  },
+  "29": {
+    "text": "Ah... right. I got sucked into the whirlpool...!"
+  },
+  "30": {
+    "text": "Where's everyone else?! *cough*"
+  },
+  "31": {
+    "text": "Don't force yourself—just rest. It looked like you swallowed a lot of water."
+  },
+  "32": {
+    "text": "...As for everyone else, I'm sorry. I don't know."
+  },
+  "33": {
+    "text": "When I woke up, I was already right here."
+  },
+  "34": {
+    "text": "It looks like we washed up on some island. I searched nearby, but I couldn't find anyone except you..."
+  },
+  "35": {
+    "text": "...I see. Well, first off, I'm just glad you're safe, Emilia-tan."
+  },
+  "36": {
+    "text": "Mm, I'm relieved you're okay too, Subaru. You weren't breathing for a bit—I was so worried."
+  },
+  "37": {
+    "text": "Guess seeing you as an angel wasn't totally off the mark then... E.M.T. strikes again."
+  },
+  "38": {
+    "text": "...Honestly. Stop saying silly things."
+  },
+  "39": {
+    "text": "—Still, how far did we get swept out? You can't even see the mainland from here."
+  },
+  "40": {
+    "text": "It feels like we went bobbing along a really, really long way from shore."
+  },
+  "41": {
+    "text": "Nobody says 'bobbing along' like a fairy tale anymore... I just hope everyone else made it out okay too."
+  },
+  "42": {
+    "text": "Emilia-tan, you said you looked around earlier—any sign of people living here?"
+  },
+  "43": {
+    "text": "Nope. Didn't seem like anyone's here. The woods go deep inland, though, so I couldn't check everywhere..."
+  },
+  "44": {
+    "text": "Fingers crossed for locals, then. Usually, desert-island life with Emilia-tan would have my heart racing."
+  },
+  "45": {
+    "text": "Oh, right—where's Puck?"
+  },
+  "46": {
+    "text": "Since we don't know what might happen, I asked him to rest for now."
+  },
+  "47": {
+    "text": "Gotcha. Once he wakes up, we'll definitely want his input too. ...All right."
+  },
+  "48": {
+    "text": "Subaru? What are you going to do?"
+  },
+  "49": {
+    "text": "For starters, let's walk around the island's coast and see if anyone else washed ashore."
+  },
+  "50": {
+    "text": "...Good idea. It'll be dark pretty soon, so we should hurry."
+  },
+  "51": {
+    "text": "Yeah. We'll need to prep for making it through the night too."
+  },
+  "52": {
+    "text": "Plus, islands like this always have monsters or ghosts popping up, so we gotta stay sharp."
+  },
+  "53": {
+    "text": "By 'ghosts,' you mean Hollows, right? Hey, Subaru, why would you say something like that?!"
+  },
+  "54": {
+    "text": "Wait... did you already die and now you're trying to drag me down with you—?!"
+  },
+  "55": {
+    "text": "Whoa, sudden paranoia?! No, I'm alive! Totally breathing, got both feet right here, see?!"
+  },
+  "56": {
+    "text": "Then don't talk about creepy stuff! Don't blame me if a real Hollow shows up!"
+  },
+  "57": {
+    "text": "Sorry, sorry, my bad!"
+  },
+  "58": {
+    "text": "Eeeek?!"
+  },
+  "59": {
+    "text": "Whoaaa?!"
+  },
+  "60": {
+    "text": "Gyaaaah—I suppose?!"
+  },
+  "61": {
+    "text": "It's your fault for saying that, Subaru! A real—wait, 'I suppose'?"
+  },
+  "62": {
+    "text": "—Is something wrong?! ...Ah!"
+  },
+  "63": {
+    "text": "...Barusu? And Lady Emilia too!"
+  },
+  "64": {
+    "text": "Rem! Ram! And that 'I suppose' just now was—"
+  },
+  "65": {
+    "text": "Don't startle Betty by screaming out of nowhere, in fact!"
+  },
+  "66": {
+    "text": "Whoa, all three of you made it safely too!"
+  },
+  "67": {
+    "text": "So you two are safe as well, Lady Emilia."
+  },
+  "68": {
+    "text": "Subaru, Subaru, Subaru! Are you injured?! Does anything hurt?!"
+  },
+  "69": {
+    "text": "Yeah, I'm fine! What about you guys—any injuries?"
+  },
+  "70": {
+    "text": "...Thank goodness. Yes, we're all completely fine."
+  },
+  "71": {
+    "text": "Phew... Wait, did ALL of us wash up on the same island?"
+  },
+  "72": {
+    "text": "That Octagon certainly left us quite the parting gift."
+  },
+  "73": {
+    "text": "...Either way, I'm just glad everyone's safe."
+  },
+  "74": {
+    "text": "—Reunited at last, their summer tale shifted from the Great Waterfall cove to a deserted island."
+  },
+  "16262": {
+    "text": "—ru."
+  },
+  "71820": {
+    "text": "Where...?"
+  },
+  "88174": {
+    "text": "..."
+  },
+  "100005": {
+    "text": "—Lean into it! Ride the waves!"
+  },
+  "100006": {
+    "text": "Spotting familiar blue hair ahead, Subaru lunged forward with everything he had."
+  },
+  "100007": {
+    "text": "Rem! Grab onto me!"
+  },
+  "100008": {
+    "text": "*cough* Subaru...kun. No, you'll drown too—"
+  },
+  "100009": {
+    "text": "Don't... worry! Back home, I was famous for having the fastest freestyle around...!"
+  },
+  "100010": {
+    "text": "Wait, behind you—!"
+  },
+  "100011": {
+    "text": "—Huh? Are you kidding me?!"
+  },
+  "100012": {
+    "text": "Behind them, the water reared up into a towering tsunami, bearing straight down on them."
+  },
+  "100013": {
+    "text": "Don't let go, Rem...!"
+  },
+  "100014": {
+    "text": "The instant Subaru wrapped both arms around Rem, the wave swallowed him whole and everything went black."
+  },
+  "100015": {
+    "text": "—Swept away by the giant Octagon's whirlpool, Subaru and the others..."
+  },
+  "100016": {
+    "text": "—Deserted Island, Evening"
+  },
+  "100017": {
+    "text": "—ru."
+  },
+  "100018": {
+    "text": "—Subaru!"
+  },
+  "100019": {
+    "text": "—Gah! *cough, cough* Where... what happened?"
+  },
+  "100020": {
+    "text": "Oh, thank goodness! You finally woke up..."
+  },
+  "100021": {
+    "text": "What happened to me...? Right, the whirlpool swallowed us...!"
+  },
+  "100022": {
+    "text": "Where's everyone else?! Are Emilia and the others okay?!"
+  },
+  "100023": {
+    "text": "...I'm sorry. I don't know what happened to Lady Emilia or Lady Beatrice."
+  },
+  "159749": {
+    "text": "...Ngh."
+  },
+  "100024": {
+    "text": "However, Sister is safe. I don't know where she is, but our synesthesia lets me feel that much."
+  },
+  "100025": {
+    "text": "Gotcha. Just knowing you and Ram are safe is huge news."
+  },
+  "100026": {
+    "text": "I only hope Sister and the others washed up safely on this island too..."
+  },
+  "183973": {
+    "text": "...Island?"
+  },
+  "100027": {
+    "text": "Yes. It seems that wave carried us all the way onto some island."
+  },
+  "100028": {
+    "text": "...You can't even see the mainland from here. Just how far out did we drift?"
+  },
+  "100029": {
+    "text": "Subaru. First, let's walk along the coast and check if Sister and the others washed ashore."
+  },
+  "100030": {
+    "text": "Yeah, good call. Making sure everyone's safe comes first."
+  },
+  "100031": {
+    "text": "Also, night will fall soon. We need to prepare a camp so we aren't ambushed by mabeasts."
+  },
+  "100032": {
+    "text": "Think anyone lives on this island?"
+  },
+  "100033": {
+    "text": "From what Rem could see, there are no signs of inhabitants."
+  },
+  "100034": {
+    "text": "Stranded on a deserted island, huh? Things really went sideways..."
+  },
+  "100035": {
+    "text": "All right. First, let's go find everyone."
+  },
+  "100036": {
+    "text": "Yes! Please don't wander off from Rem. Maybe we should hold hands so you don't get lost."
+  },
+  "100037": {
+    "text": "I'm not a little kid—I'm not gonna run off somewhere."
+  },
+  "100038": {
+    "text": "...Subaru. When we were drowning, it made me so happy that you rushed straight in to save us."
+  },
+  "100039": {
+    "text": "Considering I just ended up drowning with you, it feels like I dove in just to sink. Pretty pathetic..."
+  },
+  "100040": {
+    "text": "That's not true at all. Subaru is always cool and heroic."
+  },
+  "100041": {
+    "text": "Hearing you say that makes drowning totally worth it."
+  },
+  "100042": {
+    "text": "Yes! Even drowning, Subaru looks wonderful. Enough to make me want to watch closely forever."
+  },
+  "100043": {
+    "text": "Whoa, scary! Save me there, please!"
+  },
+  "100044": {
+    "text": "Hehe, just joking."
+  },
+  "100045": {
+    "text": "—I heard an adorable voice and an earsplitting one, and sure enough, look who it is."
+  },
+  "100046": {
+    "text": "Sister! You're safe!"
+  },
+  "100047": {
+    "text": "Yes. Glad to see Rem—and Barusu, I suppose—made it through safely too."
+  },
+  "100048": {
+    "text": "Not thrilled about being an afterthought, but honestly, I'm just glad you're okay."
+  },
+  "100049": {
+    "text": "Hey, Ram. It's just the two of us here—what about..."
+  },
+  "100050": {
+    "text": "...Barusu. Stay calm and listen. Lady Emilia and Lady Beatrice are..."
+  },
+  "100051": {
+    "text": "Hey, wait... Don't tell me..."
+  },
+  "100052": {
+    "text": "Those two are—"
+  },
+  "100053": {
+    "text": "—Huh, Subaru?! And Rem too! You're both okay!"
+  },
+  "100054": {
+    "text": "...All of us washing up on the very same island is taking a bad joke too far, in fact."
+  },
+  "100055": {
+    "text": "—Both safe and sound."
+  },
+  "100056": {
+    "text": "Seriously, knock it off!! There are jokes you make and jokes you DON'T!"
+  },
+  "100057": {
+    "text": "What are you fuming about? Barusu simply jumped to conclusions on his own."
+  },
+  "100058": {
+    "text": "You...! Still, thank goodness everyone's okay."
+  },
+  "100059": {
+    "text": "Oh right—Emilia-tan, are you hurt? Not a scratch on your flawless skin, right?"
+  },
+  "100060": {
+    "text": "Mm, I'm fine! I'm super relieved you guys look okay too."
+  },
+  "100061": {
+    "text": "Relieved that everyone had made it safely, a warm calm washed over the group."
+  }
+}

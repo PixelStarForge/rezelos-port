@@ -1,0 +1,800 @@
+{
+  "1": {
+    "text": "—Accepting Madara's move, Meleo rises once more. The final battle at phantom Lobos Heights begins..."
+  },
+  "2": {
+    "text": "—Lobos Heights Summit Fort, Morning"
+  },
+  "3": {
+    "text": "Under ten minutes until the fake Sword Demon hits us. Move those magic stone shells!"
+  },
+  "4": {
+    "text": "Yes, sir!"
+  },
+  "5": {
+    "text": "Meleo, what should I do with this?"
+  },
+  "6": {
+    "text": "Those are the tools for breaking down the magic stone cannons, so keep 'em on you."
+  },
+  "7": {
+    "text": "Roger! Oh, and hey, Meleo!"
+  },
+  "8": {
+    "text": "What?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Make a promise",
+        "quote": "Once this fight's over and we make it back outside alive, teach me how to play Shatranj."
+      },
+      {
+        "i": 1,
+        "subject": "Share your relief",
+        "quote": "I don't really get the details, but I'm glad you finally lifted your head up."
+      }
+    ]
+  },
+  "9": {
+    "text": "—Hey, don't you know making promises like that before a big battle is bad luck?"
+  },
+  "10": {
+    "text": "Course I do. That's exactly why."
+  },
+  "11": {
+    "text": "We're all getting home alive and laughing that stupid jinx right out the door!"
+  },
+  "12": {
+    "text": "Yes! That's the Subaru I know!"
+  },
+  "13": {
+    "text": "—Sheesh. Don't get cocky and forget your job."
+  },
+  "14": {
+    "text": "—How's the sword feel? Will the ones from the depot do?"
+  },
+  "15": {
+    "text": "Yes. It should hold together for this battle at least."
+  },
+  "16": {
+    "text": "Feels strange."
+  },
+  "17": {
+    "text": "To think I'd team up with you to defeat the fake Sword Demon I conjured out of hatred for you missing that day."
+  },
+  "18": {
+    "text": "Is this fake version of me strong?"
+  },
+  "19": {
+    "text": "Don't worry, he won't disappoint you."
+  },
+  "20": {
+    "text": "—Oh dear."
+  },
+  "21": {
+    "text": "—Hm?"
+  },
+  "22": {
+    "text": "Even on the eve of battle, forgetting my age, I find my spirits rising."
+  },
+  "23": {
+    "text": "—Truth be told, I feel the same."
+  },
+  "24": {
+    "text": "I waited so long for you to come. For this moment—to cross blades side by side with the Sword Demon again."
+  },
+  "25": {
+    "text": "I am sorry to have kept you waiting."
+  },
+  "26": {
+    "text": "Wandering into a place like this was my own sin. Yet by some twist of fate, you came all this way for me—"
+  },
+  "27": {
+    "text": "For now, let us simply rejoice in our reunion."
+  },
+  "28": {
+    "text": "Each holding a sword in their one good hand, the two men clinked their blades together."
+  },
+  "29": {
+    "text": "Almost as if answering that signal, magic stone cannonfire thundered behind them."
+  },
+  "30": {
+    "text": "—The battle begins."
+  },
+  "31": {
+    "text": "Just keep firing the cannons! No need to aim! Can't see him anyway!"
+  },
+  "32": {
+    "text": "—Understood!!",
+    "speaker_en": "Demi-Human Soldiers"
+  },
+  "33": {
+    "text": "—It's started, hasn't it?"
+  },
+  "34": {
+    "text": "Looks like it... No clue how they even timed when to start shooting, though."
+  },
+  "35": {
+    "text": "That bastard always hits us twelve hours after wiping out the Royal Army's command post."
+  },
+  "36": {
+    "text": "Not much of a surprise attack for us anymore, yeah, though I'd rather he cut us some slack."
+  },
+  "37": {
+    "text": "Normally, getting bombarded like this during a surprise raid would make someone retreat..."
+  },
+  "38": {
+    "text": "Wouldn't bet on it with him."
+  },
+  "39": {
+    "text": "Even in real life, artillery like this probably wouldn't make that guy call off an assault."
+  },
+  "40": {
+    "text": "Out of the smoke blanketing the western cliffs, a single shadow leaped."
+  },
+  "41": {
+    "text": "There he is—archers! Fire!!"
+  },
+  "42": {
+    "text": "Volleys of arrows rained down toward the hooded man."
+  },
+  "43": {
+    "text": "With a single sweep of his sword, he cleared every arrow from the sky and touched down inside the fort."
+  },
+  "44": {
+    "text": "Hyah!"
+  },
+  "45": {
+    "text": "El Huma!"
+  },
+  "46": {
+    "text": "Emilia and Rem fired ice magic straight at his landing spot."
+  },
+  "47": {
+    "text": "Yet straight toward the man who dodged even that with terrifying reflexes—"
+  },
+  "48": {
+    "text": "Oooooooh!!"
+  },
+  "49": {
+    "text": "—Hah!"
+  },
+  "50": {
+    "text": "The Sword Demon and Dog Demon's twin barrage descended!"
+  },
+  "51": {
+    "text": "With both Wilhelm and Tarco wounded, ending this quickly was their best play. However—"
+  },
+  "52": {
+    "text": "Slipping Tarco's blade by a hair and parrying Wilhelm's with his sword, the foe stood unbroken."
+  },
+  "53": {
+    "text": "Tarco's slash severed the cord of his cloak, baring the young Sword Demon's face."
+  },
+  "55": {
+    "text": "Facing a tough opponent always puts a grin on his face."
+  },
+  "56": {
+    "text": "Opening salvo whiffed, just like I figured! Moving to Phase Two!"
+  },
+  "57": {
+    "text": "—Haaah!"
+  },
+  "58": {
+    "text": "In next to no time, Wilhelm and Tarco's teamwork clicked into perfection."
+  },
+  "59": {
+    "text": "Under their blinding combined assault, even the young Sword Demon was forced onto the defensive."
+  },
+  "60": {
+    "text": "If we can just herd him straight onto the minefield—"
+  },
+  "61": {
+    "text": "Phase Two meant driving the enemy onto the western section of the square,"
+  },
+  "62": {
+    "text": "where buried fire magic stones waited to deal him massive damage."
+  },
+  "63": {
+    "text": "Subaru, I'm leaving your end to you!"
+  },
+  "64": {
+    "text": "—Got it!"
+  },
+  "65": {
+    "text": "Subaru's team had to break down the cannons aimed west and rebuild them facing north—"
+  },
+  "66": {
+    "text": "to stall the Royal Army advancing in sync with young Wilhelm's raid."
+  },
+  "67": {
+    "text": "Honestly, our side feels a bit overkill... Well, me aside, with Emilia-tan and Rem—"
+  },
+  "68": {
+    "text": "—Read the room, man."
+  },
+  "69": {
+    "text": "Meleo nodded toward Wilhelm and Tarco trading rapid blows at the front."
+  },
+  "70": {
+    "text": "Let's believe in the Sword Demon and Dog Demon—our two demons."
+  },
+  "71": {
+    "text": "Raaaaaagh!!"
+  },
+  "72": {
+    "text": "—Haaaagh!!"
+  },
+  "73": {
+    "text": "—?!"
+  },
+  "74": {
+    "text": "—Yeah, it really does feel hard to butt in between those two right now."
+  },
+  "75": {
+    "text": "Alright, we'll leave the main stage to them and buy 'em time! Let's move, guys!"
+  },
+  "76": {
+    "text": "—Yes, sir!",
+    "speaker_en": "Demi-Human Soldiers"
+  },
+  "77": {
+    "text": "Amazing as ever, Subaru! You won over the Demi-Human Alliance troops in an instant!"
+  },
+  "78": {
+    "text": "No, Meleo literally just introduced me to them five minutes ago!!"
+  },
+  "79": {
+    "text": "—Summit Fort Square, Morning"
+  },
+  "80": {
+    "text": "Oooooh!!"
+  },
+  "81": {
+    "text": "Stepping inside Wilhelm and Tarco's combo, the Re-enactor unleashed a razor slash."
+  },
+  "82": {
+    "text": "Mid-lunge, Wilhelm barely checked his stride to avoid a fatal blow, though crimson seeped across his chest."
+  },
+  "83": {
+    "text": "He's already seen through our timing...?!"
+  },
+  "84": {
+    "text": "Impressive—or would praising him count as vanity?"
+  },
+  "85": {
+    "text": "Looks like the chest wound isn't deep. Thank goodness."
+  },
+  "86": {
+    "text": "There were still a few things I wished to test out, after all."
+  },
+  "87": {
+    "text": "Raising his sword, Wilhelm stepped forward—and right behind his back—"
+  },
+  "88": {
+    "text": "El Fura!!"
+  },
+  "89": {
+    "text": "—Hah!"
+  },
+  "90": {
+    "text": "Ridden by a roaring tailwind of wind magic, Wilhelm's super-accelerated slash ambushed the Re-enactor."
+  },
+  "91": {
+    "text": "—?!"
+  },
+  "92": {
+    "text": "He blocked even that...?!"
+  },
+  "93": {
+    "text": "Yet his back is wide open!"
+  },
+  "94": {
+    "text": "—No! Tarco, watch out?!"
+  },
+  "95": {
+    "text": "As Tarco flanked behind with wind magic too, the young Sword Demon snapped a brutal kick into him."
+  },
+  "96": {
+    "text": "Catching a blow to the solar plexus, Tarco staggered—and the Re-enactor spun his glare onto Wilhelm."
+  },
+  "97": {
+    "text": "(The wind boost rattled him for a second, yet he recovered his stance immediately...?!)"
+  },
+  "98": {
+    "text": "(Lure Tarco in, disable him for an instant, and isolate me to pick us off one by one—)"
+  },
+  "99": {
+    "text": "Terrifying battle sense. Still—"
+  },
+  "100": {
+    "text": "Against the Re-enactor's godspeed counter, Wilhelm yielded a step and focused purely on parrying."
+  },
+  "101": {
+    "text": "Even so, the Re-enactor's monstrous power overwhelmed the one-armed veteran, forcing him to one knee."
+  },
+  "102": {
+    "text": "—Hah!"
+  },
+  "103": {
+    "text": "—Kh?!"
+  },
+  "104": {
+    "text": "Fura!!"
+  },
+  "105": {
+    "text": "A gust of wind magic tore in before the killing stroke could fall, forcing the youth to leap back."
+  },
+  "106": {
+    "text": "—You alright?"
+  },
+  "107": {
+    "text": "Thank you. I am unharmed. And you—"
+  },
+  "108": {
+    "text": "If he'd been swinging twin blades, I'd be dead already."
+  },
+  "109": {
+    "text": "We aimed for a quick finish, yet clearly it won't come that easily."
+  },
+  "110": {
+    "text": "—Still, we're holding our own."
+  },
+  "111": {
+    "text": "Somewhere deep down, I always believed there was no way in hell anyone could beat him."
+  },
+  "112": {
+    "text": "Wilhelm the Sword Demon was an untouchable symbol of strength—"
+  },
+  "113": {
+    "text": "Having him wait as the final hurdle was just my excuse to look away from returning to reality..."
+  },
+  "114": {
+    "text": "Yet today, right here, I'll shatter that idol of the Sword Demon...!"
+  },
+  "115": {
+    "text": "This isn't a fight to run away or hunt for a place to die anymore!"
+  },
+  "116": {
+    "text": "It is a battle for my friend to step forward and live for tomorrow—!"
+  },
+  "117": {
+    "text": "The demons' final banquet began—"
+  },
+  "118": {
+    "text": "—Northern Summit Fort, Morning"
+  },
+  "119": {
+    "text": "Ooooooooh!!",
+    "speaker_en": "Royal Army Soldier"
+  },
+  "120": {
+    "text": "No need to aim! Just keep firing non-stop like Meleo showed us!"
+  },
+  "121": {
+    "text": "The fighting's started over there, hasn't it..."
+  },
+  "122": {
+    "text": "I wonder if Wilhelm and Tarco are having a hard time..."
+  },
+  "123": {
+    "text": "No way it's gonna be an easy fight... Still, all we can do is buy them time here."
+  },
+  "124": {
+    "text": "At least we can cover our end completely so they don't have to watch their backs..."
+  },
+  "125": {
+    "text": "If things get dicey, I'll go hold off the enemy directly!"
+  },
+  "126": {
+    "text": "No, that's way too dangerous! Then we wouldn't be able to fire the cannons!"
+  },
+  "127": {
+    "text": "Still, isn't there some more foolproof way to stop the enemy's advance—"
+  },
+  "128": {
+    "text": "Man, Emilia-tan really might be the goddess of victory!"
+  },
+  "129": {
+    "text": "Huh—?"
+  },
+  "130": {
+    "text": "Tarco and Wilhelm really are struggling out there."
+  },
+  "131": {
+    "text": "Just like Subaru said, should I ask Emilia or Rem to back them up...?"
+  },
+  "132": {
+    "text": "Yet Meleo still felt that courtyard was sacred ground belonging to Tarco."
+  },
+  "133": {
+    "text": "Knowing it was selfish against that desperate struggle, he still wanted Tarco to land the final blow."
+  },
+  "134": {
+    "text": "If he's gonna move forward, he needs this—"
+  },
+  "135": {
+    "text": "Wait, rich words coming from the guy who begged him to kill me, huh—hm?"
+  },
+  "136": {
+    "text": "Suddenly, Meleo noticed a pale mist blanketing his view."
+  },
+  "137": {
+    "text": "—Fog?"
+  },
+  "138": {
+    "text": "We've never had weather like this before—"
+  },
+  "139": {
+    "text": "Subaru's doing? Using those girls' magic to try and halt the fight..."
+  },
+  "140": {
+    "text": "Not a bad angle, though that Sword Demon Re-enactor—"
+  },
+  "141": {
+    "text": "Yeah, he's not gonna stop."
+  },
+  "142": {
+    "text": "What is this—"
+  },
+  "143": {
+    "text": "—Fog?"
+  },
+  "144": {
+    "text": "Likely Lady Emilia's magic—perhaps Subaru's stratagem?"
+  },
+  "145": {
+    "text": "Just as combat ceases automatically at night, perhaps he hoped dense fog would pause the Re-enactors—"
+  },
+  "146": {
+    "text": "Whatever it does to the rank and file, this guy clearly doesn't play by those rules."
+  },
+  "147": {
+    "text": "Inwardly, Tarco smiled. It wouldn't do any other way."
+  },
+  "148": {
+    "text": "Unless he defeated this man in true strength, he knew he could never move forward."
+  },
+  "149": {
+    "text": "Wilhelm, I'm using it."
+  },
+  "150": {
+    "text": "Understood—"
+  },
+  "151": {
+    "text": "Stepping forward, Wilhelm locked blades with the Re-enactor."
+  },
+  "152": {
+    "text": "Shielding his right arm, he fought purely defensively to draw the foe's focus and buy time."
+  },
+  "153": {
+    "text": "In that opening, Tarco—"
+  },
+  "154": {
+    "text": "Agh... aaaah, AAAAAOOOOH!!"
+  },
+  "155": {
+    "text": "Shaking the mist-filled air, Tarco underwent beastification."
+  },
+  "156": {
+    "text": "His frame swelled, his face turned lupine, and claws pierced straight through his gauntlets, dripping blood."
+  },
+  "157": {
+    "text": "I could never keep up with your speed in this form, so I never used it against you—"
+  },
+  "158": {
+    "text": "Still, I always wanted to try it out once!!"
+  },
+  "159": {
+    "text": "Timing himself to Tarco's sweeping swing, Wilhelm dropped low."
+  },
+  "160": {
+    "text": "Against the sudden monstrous blow, the young Sword Demon barely got his blade up and was blasted back."
+  },
+  "161": {
+    "text": "—Hmph!!"
+  },
+  "162": {
+    "text": "Gouging furrows with his boots, he drove his sword into the dirt to kill the leftover recoil."
+  },
+  "163": {
+    "text": "—Hah!"
+  },
+  "164": {
+    "text": "Ooooooh!!"
+  },
+  "165": {
+    "text": "Both the Sword Demon and Dog Demon were already closing in before him for the follow-up."
+  },
+  "166": {
+    "text": "He raised his steel to weather both slashes—"
+  },
+  "167": {
+    "text": "Haaaaaagh!!"
+  },
+  "168": {
+    "text": "At last, Tarco's strike knocked the young Sword Demon's guard sky-high."
+  },
+  "169": {
+    "text": "—Gah!!"
+  },
+  "170": {
+    "text": "Wilhelm's blade drove straight across the Re-enactor's gut—"
+  },
+  "171": {
+    "text": "Yet even splashed with crimson across his cheek, Wilhelm groaned—his lunge had been too shallow for speed."
+  },
+  "172": {
+    "text": "—Too sloppy!"
+  },
+  "173": {
+    "text": "Gaaaaagh!!"
+  },
+  "174": {
+    "text": "The Re-enactor's lethal blade lashed back toward the off-balance veteran."
+  },
+  "175": {
+    "text": "Not on my watch!!"
+  },
+  "176": {
+    "text": "—Tarco?!"
+  },
+  "177": {
+    "text": "Throwing himself between them, Tarco took the sweeping cut straight across his chest."
+  },
+  "178": {
+    "text": "The slash tore diagonally, dyeing his gray fur crimson—yet the Dog Demon did not fall."
+  },
+  "179": {
+    "text": "Wilhelm saw Tarco's chest swell huge as roaring winds began spiraling around him."
+  },
+  "180": {
+    "text": "Aaaah—GAAAAAAAAARGH!!"
+  },
+  "181": {
+    "text": "From Tarco's jaws burst a sonic shockwave like a raging tornado."
+  },
+  "182": {
+    "text": "The howling gale blew the young Sword Demon backward, scattering the surrounding mist with him."
+  },
+  "183": {
+    "text": "Gah, guh...!"
+  },
+  "184": {
+    "text": "—?! Meleo, NOW!!"
+  },
+  "185": {
+    "text": "I'm on it!!"
+  },
+  "186": {
+    "text": "As Meleo yanked the lever, the ground beneath the kneeling Re-enactor flared red and erupted skyward."
+  },
+  "187": {
+    "text": "—Aggh..."
+  },
+  "188": {
+    "text": "Bleeding heavily, Tarco dropped to one knee as well. Beastification faded, returning his body to normal."
+  },
+  "189": {
+    "text": "Guess I still couldn't beat him with swordsmanship alone, huh—"
+  },
+  "190": {
+    "text": "No. You yourself are a blade—the one and only blade called the Dog Demon."
+  },
+  "191": {
+    "text": "Those mighty limbs, claws, fangs—and the blood coursing inside you—"
+  },
+  "192": {
+    "text": "I see... So it's okay for me to just be me. This is who I am."
+  },
+  "193": {
+    "text": "—Guh..."
+  },
+  "194": {
+    "text": "Out of the fiery blast, battered from head to toe, Wilhelm Trias dragged himself slowly forward."
+  },
+  "195": {
+    "text": "—Let me deal the final blow."
+  },
+  "196": {
+    "text": "Sword in hand, Tarco rose to his feet. Stepping up to the ghostly Re-enactor, he spoke softly."
+  },
+  "197": {
+    "text": "You were one hell of a man."
+  },
+  "198": {
+    "text": "All alone, reckless, desperate, shining like a blinding light—to me, you really were a single blade."
+  },
+  "199": {
+    "text": "More than you not showing up that day, thinking you'd changed... hurt me so much worse."
+  },
+  "200": {
+    "text": "No more forcing my selfish delusions onto you. I'm moving on toward tomorrow."
+  },
+  "201": {
+    "text": "—Thanks for putting up with me all this time."
+  },
+  "202": {
+    "text": "Tarco's sword cut down Wilhelm Trias."
+  },
+  "203": {
+    "text": "As the young Sword Demon dissolved into light, white radiance slowly washed away the edges of the world."
+  },
+  "204": {
+    "text": "Is it over...?"
+  },
+  "205": {
+    "text": "Murmuring softly, Tarco collapsed gently onto the ground."
+  },
+  "206": {
+    "text": "—Tarco!!",
+    "speaker_en": "Meleo & Wilhelm"
+  },
+  "207": {
+    "text": "Wilhelm and Meleo rushed to the bleeding Tarco's side."
+  },
+  "208": {
+    "text": "Wha—that wound is huge! What the hell were you thinking?!"
+  },
+  "209": {
+    "text": "We're walking out of here together, remember?! Die in a place like this and I'll never forgive you!!"
+  },
+  "210": {
+    "text": "—Mele... o..."
+  },
+  "211": {
+    "text": "Idiot, don't talk!"
+  },
+  "212": {
+    "text": "—Wilhelm!"
+  },
+  "213": {
+    "text": "Is it ov—Tarco?!"
+  },
+  "214": {
+    "text": "—Please! I'm begging you! Save Tarco!!"
+  },
+  "215": {
+    "text": "Sensing the battle's end, Emilia and Rem hurried in with Subaru and cast healing magic on Tarco."
+  },
+  "216": {
+    "text": "He's lost so much blood... At this rate..."
+  },
+  "217": {
+    "text": "We'll save him... we have to save him...!"
+  },
+  "218": {
+    "text": "Beside them as they tended Tarco's wounds, the phantom Lobos Heights dissolved into pure white."
+  },
+  "219": {
+    "text": "Soon there was neither sky nor earth, nor any solid ground beneath their feet."
+  },
+  "220": {
+    "text": "—I did everything I could. I have... no regrets left..."
+  },
+  "221": {
+    "text": "I have still not heard you sing."
+  },
+  "222": {
+    "text": "Let me hear it—your song."
+  },
+  "223": {
+    "text": "There must be a way for you to live beyond being merely a single blade—"
+  },
+  "224": {
+    "text": "And I believe that way will be something truly wonderful."
+  },
+  "225": {
+    "text": "I—"
+  },
+  "226": {
+    "text": "I..."
+  },
+  "227": {
+    "text": "Closing his eyes slowly, Tarco sank into deep darkness—"
+  },
+  "232": {
+    "text": "He smiled—"
+  },
+  "233": {
+    "text": "Didn't leave me much choice, did he?"
+  },
+  "234": {
+    "text": "Wish I'd caught on sooner, though he hit me back with a move so huge none of that matters now..."
+  },
+  "235": {
+    "text": "So don't worry anymore. All that's left is letting Tarco see his final wish through."
+  },
+  "15350": {
+    "text": "—"
+  },
+  "41857": {
+    "text": "—"
+  },
+  "87102": {
+    "text": "—"
+  },
+  "23466": {
+    "text": "—?!"
+  },
+  "69864": {
+    "text": "—"
+  },
+  "18270": {
+    "text": "Ah—"
+  },
+  "66586": {
+    "text": "—"
+  },
+  "48251": {
+    "text": "—"
+  },
+  "11390": {
+    "text": "—"
+  },
+  "83249": {
+    "text": "—?!",
+    "speaker_en": "Hooded Man"
+  },
+  "65542": {
+    "text": "—",
+    "speaker_en": "Hooded Man"
+  },
+  "44382": {
+    "text": "—!"
+  },
+  "18239": {
+    "text": "—!!"
+  },
+  "48381": {
+    "text": "—!!"
+  },
+  "42228": {
+    "text": "—!"
+  },
+  "17445": {
+    "text": "—?!"
+  },
+  "70285": {
+    "text": "—!!"
+  },
+  "60073": {
+    "text": "—!"
+  },
+  "33715": {
+    "text": "—!"
+  },
+  "17507": {
+    "text": "—?!"
+  },
+  "22414": {
+    "text": "—!"
+  },
+  "73399": {
+    "text": "—?!"
+  },
+  "77506": {
+    "text": "—!"
+  },
+  "11807": {
+    "text": "—?!"
+  },
+  "23492": {
+    "text": "—"
+  },
+  "57269": {
+    "text": "—"
+  },
+  "23827": {
+    "text": "—"
+  },
+  "20584": {
+    "text": "—Hmph."
+  },
+  "88797": {
+    "text": "—"
+  },
+  "80097": {
+    "text": "—"
+  }
+}

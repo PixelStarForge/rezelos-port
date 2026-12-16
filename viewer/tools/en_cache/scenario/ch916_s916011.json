@@ -1,0 +1,540 @@
+{
+  "1": {
+    "text": "—Subaru enters a poker showdown against the casino's owner, Priscilla. Who will Lady Luck smile upon...?"
+  },
+  "2": {
+    "text": "—Barielle Town Casino — Noon"
+  },
+  "3": {
+    "text": "Will Subaru be okay...?"
+  },
+  "4": {
+    "text": "Even against the owner of the casino, I believe Subaru will win!"
+  },
+  "5": {
+    "text": "But um... how do you actually win or lose at 'poh-ker'?"
+  },
+  "6": {
+    "text": "If I recall, whoever makes the stronger hand wins, right?"
+  },
+  "7": {
+    "text": "Yep. Poker's a clash of hands. You draw cards, and whoever builds the better hand wins."
+  },
+  "8": {
+    "text": "How do you tell which hand is stronger?"
+  },
+  "9": {
+    "text": "I heard you pull on each other's cards, and whoever's rips first has the weaker hand."
+  },
+  "10": {
+    "text": "Aha! So you have to spot the sturdier cards... What a deep game!"
+  },
+  "11": {
+    "text": "There's no 'aha' about it! What kinda poker are you two playing?!"
+  },
+  "12": {
+    "text": "Listen up, okay? A hand means matching colors or lining up numbers in a row, stuff like that!"
+  },
+  "13": {
+    "text": "Oh... so you don't pull on them?"
+  },
+  "14": {
+    "text": "You judge them by the pictures...? How disappointing."
+  },
+  "15": {
+    "text": "You're THAT bummed about it?! Sorry, okay?! Sorry for ruining your poker dreams!"
+  },
+  "16": {
+    "text": "—Anyway, you build a hand, or fold if yours stinks. The strong players stick to those two rules."
+  },
+  "17": {
+    "text": "So luck and a cool head are key. Which means Subaru has a fighting chance!"
+  },
+  "18": {
+    "text": "Well, you can't control luck, sure, but poker's also all about mind games."
+  },
+  "19": {
+    "text": "Let's see how far my bro can push Princess."
+  },
+  "20": {
+    "text": "—Here I go, Priscilla! I'll wipe that smug look right off your face!"
+  },
+  "21": {
+    "text": "...No... way..."
+  },
+  "22": {
+    "text": "Is that all, jester? After all that brave talk?"
+  },
+  "23": {
+    "text": "Are you kidding me?! Straight Flushes back-to-back?!"
+  },
+  "24": {
+    "text": "...Don't tell me she's cheating like Petelgeuse?!"
+  },
+  "25": {
+    "text": "No, she didn't make a single shady move the whole game."
+  },
+  "26": {
+    "text": "Then are the cards marked or something—"
+  },
+  "27": {
+    "text": "Whatever foolish suspicions you're harboring, I have not cheated."
+  },
+  "28": {
+    "text": "I merely drew cards and formed a hand, did I not?"
+  },
+  "29": {
+    "text": "...Making it sound so easy, damn it."
+  },
+  "30": {
+    "text": "Even if she is pulling something, I can't catch it. What do I do, what do I do—"
+  },
+  "31": {
+    "text": "Shall we call it quits? If you wish to flee, I won't stop you."
+  },
+  "32": {
+    "text": "You may cling to your dwindling chips and slink away with the half-devil."
+  },
+  "33": {
+    "text": "—No, don't let her taunt rattle you!"
+  },
+  "34": {
+    "text": "Sure, if I cared about the chips, now would be the time to fold."
+  },
+  "35": {
+    "text": "But I—"
+  },
+  "36": {
+    "text": "What is it, jester? Answer swiftly."
+  },
+  "37": {
+    "text": "—I'm playing. Keep going!"
+  },
+  "38": {
+    "text": "Oh? Are you sure? You stand to lose every last chip you have left."
+  },
+  "39": {
+    "text": "It's not losing chips that scares me."
+  },
+  "40": {
+    "text": "What scares me is sitting here doing nothing after the way you talked about Emilia-tan!"
+  },
+  "41": {
+    "text": "I'll fight! Whatever it takes, I'll make you take those words back—!"
+  },
+  "43": {
+    "text": "—Very well. Then this is the final hand. Deal the cards."
+  },
+  "44": {
+    "text": "Yes, my lady!",
+    "speaker_en": "Dealer"
+  },
+  "45": {
+    "text": "...What is this hand? Huge potential, or total bust if I whiff."
+  },
+  "46": {
+    "text": "How's Priscilla looking—"
+  },
+  "47": {
+    "text": "Curious about my hand?"
+  },
+  "48": {
+    "text": "Nah, not a bit! Just figured your luck had to run dry sooner or later."
+  },
+  "49": {
+    "text": "What a pity for you, then. I was dealt a hand that needs no swaps."
+  },
+  "50": {
+    "text": "Is that right? Don't regret it later."
+  },
+  "51": {
+    "text": "...Up till now, Priscilla's always swapped cards to hit her Straight Flushes."
+  },
+  "52": {
+    "text": "Can't tell if standing pat is a bluff or a lock, but—"
+  },
+  "53": {
+    "text": "If I just pull a monster hand, I can win! To do that—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Trust my luck",
+        "quote": "My luck can't be dead yet. I'll trust my skills as a Gadabout!"
+      },
+      {
+        "i": 1,
+        "subject": "Cheat to win",
+        "quote": "...It's not pretty, but I'll stack the deck the dirty way."
+      }
+    ]
+  },
+  "54": {
+    "text": "...Please! Come to me, the card that leads me to victory—!"
+  },
+  "55": {
+    "text": "Think this'll do it...?"
+  },
+  "56": {
+    "text": "Not the absolute best, but if Priscilla's playing safe, I've got a shot to beat her!"
+  },
+  "57": {
+    "text": "Are you ready, jester?"
+  },
+  "58": {
+    "text": "Yeah, watch this! My miraculous comeback play!"
+  },
+  "59": {
+    "text": "My hand is—a Flush!"
+  },
+  "60": {
+    "text": "Now, Priscilla, what've you got?!"
+  },
+  "61": {
+    "text": "—Truly, this world bends to my convenience."
+  },
+  "62": {
+    "text": "Wh-what—?"
+  },
+  "63": {
+    "text": "—A Royal Flush. Mine is the victory."
+  },
+  "64": {
+    "text": "Whaaaat?! How is that even possible...?!"
+  },
+  "65": {
+    "text": "What surprises you so?"
+  },
+  "66": {
+    "text": "Because you... didn't swap a single card..."
+  },
+  "67": {
+    "text": "Did you think I settled for a bare minimum hand? You underestimate me terribly."
+  },
+  "68": {
+    "text": "When I already hold the supreme hand from the start, why would I need to swap?"
+  },
+  "69": {
+    "text": "Fr-from the start...? A Royal Flush...? You're chea—"
+  },
+  "70": {
+    "text": "I merely waited. For the cards befitting me to arrive."
+  },
+  "71": {
+    "text": "Waited?! What if—what if the cards hadn't come together?!"
+  },
+  "72": {
+    "text": "No such possibility existed from the beginning. Because the one standing here is none other than myself."
+  },
+  "73": {
+    "text": "...Tch! That's not even an excuse—"
+  },
+  "74": {
+    "text": "Utter the word 'cheat' again, and I'll have your head, simpleton."
+  },
+  "75": {
+    "text": "Al. Collect the chips. I've lost interest. I am returning to my chambers."
+  },
+  "76": {
+    "text": "That certain project should be nearly complete."
+  },
+  "77": {
+    "text": "Aye, aye, got it, Princess."
+  },
+  "78": {
+    "text": "Well, bro. Sorry, but I'll be taking these chips."
+  },
+  "79": {
+    "text": "Ah... aaaaah! My—my chiiiiips!!"
+  },
+  "80": {
+    "text": "If you'd known when to fold, things might've turned out a bit different, though..."
+  },
+  "81": {
+    "text": "Well, tough break, bro."
+  },
+  "82": {
+    "text": "Noooooooo!!"
+  },
+  "83": {
+    "text": "...The back room?"
+  },
+  "84": {
+    "text": "Hah, don't worry. Princess didn't give any order like that. Nobody's tossing you in the back room."
+  },
+  "85": {
+    "text": "Uwaaaaaaaaah!!"
+  },
+  "86": {
+    "text": "There he goes. Guess the stars just weren't aligned for him."
+  },
+  "87": {
+    "text": "...Subaru."
+  },
+  "88": {
+    "text": "...Sorry, I'm sorry, Emilia-tan."
+  },
+  "89": {
+    "text": "She said all those awful things, and I couldn't even make her take them back..."
+  },
+  "90": {
+    "text": "Don't worry about it. You fought for my sake, Subaru."
+  },
+  "91": {
+    "text": "Thank you for getting angry for me."
+  },
+  "92": {
+    "text": "Emilia-tan... And besides—besides—"
+  },
+  "93": {
+    "text": "I blew—every single chip!!"
+  },
+  "94": {
+    "text": "...Right. You did."
+  },
+  "95": {
+    "text": "I was winning so much, it feels like a bad dream! But it's real! No lie!"
+  },
+  "96": {
+    "text": "I can't buy a thing!!"
+  },
+  "97": {
+    "text": "What a racket, Barusu."
+  },
+  "98": {
+    "text": "Listen to this, Ram! I'm totally cleaned out!"
+  },
+  "99": {
+    "text": "If I'd won, I wanted to buy you those prize rings, Emilia-tan!"
+  },
+  "100": {
+    "text": "Strong gear keeps a hero safe on her journey. Only now—I can't!!"
+  },
+  "101": {
+    "text": "Don't feel so down, Subaru. Really, you don't have to beat yourself up over it."
+  },
+  "102": {
+    "text": "That's right, gambling is all luck. Something like this doesn't lower your worth at all!"
+  },
+  "103": {
+    "text": "No, forget about me, I'm just—"
+  },
+  "104": {
+    "text": "Besides, Ram already bought out all those rings."
+  },
+  "105": {
+    "text": "Huh?!"
+  },
+  "106": {
+    "text": "That should make the rest of our journey a bit easier. Barusu, why are you gaping like an idiot?"
+  },
+  "107": {
+    "text": "Ram, did you... actually win?"
+  },
+  "108": {
+    "text": "Look around you. There's barely room to stand for all these mountains of chips."
+  },
+  "109": {
+    "text": "B-but it was your first time in a casino! How'd you hit the jackpot like that...?"
+  },
+  "110": {
+    "text": "You claimed Ram had no luck, Barusu. How unfortunate—luck is on my side."
+  },
+  "111": {
+    "text": "For none other than Ram is the 'Goddess of Fortune' shining brilliantly over this casino."
+  },
+  "112": {
+    "text": "Whoa, amazing! The moment I put this ring on, my whole body feels lighter!"
+  },
+  "113": {
+    "text": "This ring makes strength surge right through me! Now I can protect everyone!"
+  },
+  "114": {
+    "text": "...Well, at least we got what we came for in the end."
+  },
+  "116": {
+    "text": "Hey, looks like you bounced back, bro."
+  },
+  "117": {
+    "text": "...Only because Ram won it all for us."
+  },
+  "118": {
+    "text": "Don't sweat the details. Your party won, so take everything you earned."
+  },
+  "119": {
+    "text": "...No, I lost. If I can't even step up at a time like this, I'm dead weight in this party."
+  },
+  "120": {
+    "text": "Talk about being overly dramatic?!"
+  },
+  "121": {
+    "text": "I mean, a Gadabout can't fight, only fools around, and isn't good for anything..."
+  },
+  "122": {
+    "text": "Uh, well, you know, bro. Every party needs a mood maker, right?"
+  },
+  "123": {
+    "text": "So why don't you just keep livening things up so the trip goes smoothly?"
+  },
+  "124": {
+    "text": "I'd love to! Easy for YOU to say! Al, what's your job class anyway?!"
+  },
+  "125": {
+    "text": "Hey, don't pick a fight with me! All right, fine. Dunno if it'll make you feel better, but—"
+  },
+  "126": {
+    "text": "I'll show you. My secret job class!"
+  },
+  "127": {
+    "text": "Whoa, what's in that room—"
+  },
+  "128": {
+    "text": "Princess, I wanna go out with cute girls, so gimme some ca—Multiheaaal?!"
+  },
+  "129": {
+    "text": "Impudent cur. Do not enter my chambers without leave."
+  },
+  "130": {
+    "text": "S-see, bro?"
+  },
+  "131": {
+    "text": "Don't 'see, bro' me! All that buildup and you're a Gadabout too?!"
+  },
+  "82379": {
+    "text": "—"
+  },
+  "40773": {
+    "text": "—!"
+  },
+  "49494": {
+    "text": "—!"
+  },
+  "52828": {
+    "text": "—"
+  },
+  "29473": {
+    "text": "—!"
+  },
+  "21898": {
+    "text": "—"
+  },
+  "82797": {
+    "text": "—!"
+  },
+  "100054": {
+    "text": "That deck of cards Ram made me buy when we got to town..."
+  },
+  "100055": {
+    "text": "If I slip one in and swap out my hand, I can build the best combo right now—!"
+  },
+  "100056": {
+    "text": "With a Straight Flush, I'm practically guaranteed to win!"
+  },
+  "100057": {
+    "text": "What is the matter, jester? You've been lost in thought quite a while."
+  },
+  "100058": {
+    "text": "Oh, just figuring out how I'll spend all the chips after I win big!"
+  },
+  "100059": {
+    "text": "Pointless. As Al would say, you're counting your chickens before they hatch."
+  },
+  "100060": {
+    "text": "Hey, I might just bag the biggest prize of all. Let me get my hopes up a little!"
+  },
+  "100061": {
+    "text": "Hmph. Hope all you please, but do you not intend to exchange your cards?"
+  },
+  "100062": {
+    "text": "Course I am! Three cards, please."
+  },
+  "136276": {
+    "text": "—!"
+  },
+  "100063": {
+    "text": "...All right, smooth as silk! Even I'm impressed with my sleight of hand."
+  },
+  "100064": {
+    "text": "No matter how sharp her eyes are, there's no way she saw that—"
+  },
+  "111015": {
+    "text": "—"
+  },
+  "174418": {
+    "text": "—!"
+  },
+  "100065": {
+    "text": "...Wh-what?"
+  },
+  "100066": {
+    "text": "I was merely watching a jester wear such a vulgar grin."
+  },
+  "100067": {
+    "text": "Is there something making you flustered?"
+  },
+  "100068": {
+    "text": "N-not a chance! Enjoy acting smug while you still can!"
+  },
+  "100069": {
+    "text": "I've got the ultimate hand right here! Fold now and I'll let you off easy, Priscilla!"
+  },
+  "100070": {
+    "text": "I never fold. Save your ramblings until after you win."
+  },
+  "100071": {
+    "text": "...Tch, don't say I didn't warn you!"
+  },
+  "100072": {
+    "text": "—This seals the deal! Straight Flush!"
+  },
+  "125234": {
+    "text": "—"
+  },
+  "100073": {
+    "text": "Hey, what's the holdup? Show your cards already!"
+  },
+  "100074": {
+    "text": "Hmph."
+  },
+  "100075": {
+    "text": "—Truly, this world bends to my convenience."
+  },
+  "100076": {
+    "text": "Wh-what—?"
+  },
+  "100077": {
+    "text": "—A Royal Flush. Mine is the victory."
+  },
+  "100078": {
+    "text": "Whaaaat?! How is that even possible...?!"
+  },
+  "100079": {
+    "text": "...D-don't tell me you chea—"
+  },
+  "100080": {
+    "text": "What nonsense do you spout? I merely waited for the cards befitting me to arrive."
+  },
+  "100081": {
+    "text": "Besides—was it not the jester who cheated?"
+  },
+  "100082": {
+    "text": "...What?!"
+  },
+  "100083": {
+    "text": "I will grant you credit for having the nerve to cheat before my eyes. However—"
+  },
+  "100084": {
+    "text": "Why settle for a half-baked hand like a Straight Flush?"
+  },
+  "100085": {
+    "text": "W-well, that's..."
+  },
+  "100086": {
+    "text": "If you are going to cheat, there is no reason not to pull the supreme hand."
+  },
+  "100087": {
+    "text": "...If I pulled a Royal Flush out of nowhere, anyone would know I cheated!"
+  },
+  "100088": {
+    "text": "—What a boring man."
+  }
+}

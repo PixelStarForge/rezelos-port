@@ -1,0 +1,77 @@
+{
+  "1": {
+    "text": "—Dividing up the chores, Subaru and the others worked hard to survive on the island, until..."
+  },
+  "2": {
+    "text": "—Deserted Island, Morning"
+  },
+  "3": {
+    "text": "Five days have passed since then."
+  },
+  "4": {
+    "text": "Still no rescue, and not a single ship in sight."
+  },
+  "5": {
+    "text": "At first I wondered how we'd survive, but humans adapt fast—now we tackle our daily chores like pros."
+  },
+  "6": {
+    "text": "Anticipating no rescue, we're even building a boat. Will we finish it and escape this island?"
+  },
+  "7": {
+    "text": "The next chapter is coming soon...!"
+  },
+  "8": {
+    "text": "—Quit muttering from up in that 'hammock,' I suppose! Betty refuses to wake up to your voice!"
+  },
+  "9": {
+    "text": "Morning, Beako. Another fine morning, huh?"
+  },
+  "10": {
+    "text": "It's the worst possible morning thanks to you, I suppose!"
+  },
+  "11": {
+    "text": "Morning, you two. Bright and noisy as ever today, huh?"
+  },
+  "12": {
+    "text": "Mornin', Subaru, Betty!"
+  },
+  "13": {
+    "text": "Bubby! At this point, Bubby is Betty's only source of comfort, in fact!"
+  },
+  "14": {
+    "text": "There, there, you poor thing."
+  },
+  "15": {
+    "text": "Island life wears down your sanity, after all. Hang tough, Beako."
+  },
+  "16": {
+    "text": "Look who's talking, I suppose?!"
+  },
+  "17": {
+    "text": "Oh right, Subaru—which chore are you on today?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Gather food",
+        "quote": "Today I'm off to the river to do laundry... wait, no, to gather food."
+      },
+      {
+        "i": 1,
+        "subject": "Gather lumber",
+        "quote": "Today I'm off to the mountains to cut firewood... wait, no, to gather lumber."
+      }
+    ]
+  },
+  "18": {
+    "text": "Right, right! Ram and Rem look ready to head out, so hurry over to them."
+  },
+  "19": {
+    "text": "Gotcha. Good luck today too, Emilia-tan!"
+  },
+  "100018": {
+    "text": "Right, right! I'm all set to go, so let me know when you're ready."
+  },
+  "100019": {
+    "text": "Copy that! Hang on a sec, I'll get geared up right away."
+  }
+}

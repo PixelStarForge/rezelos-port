@@ -74,7 +74,7 @@
     "speaker_en": "Subaru"
   },
   "20": {
-    "text": "--What?!",
+    "text": "—What?!",
     "speaker_en": "Subaru"
   },
   "21": {
@@ -98,7 +98,8 @@
     "speaker_en": "Ricardo"
   },
   "26": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "27": {
     "text": "Ah, why not? We're already this deep. Wouldn't feel right to back out now.",
@@ -171,7 +172,8 @@
     "speaker_en": "Elsa"
   },
   "45": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "46": {
     "text": "Why do you hate me so much?",
@@ -377,7 +379,8 @@
     "speaker_en": "Ricardo"
   },
   "98": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "99": {
     "text": "Hey, don't go too far forward! You'll get in the boss's way!",
@@ -421,7 +424,7 @@
     "text": "White light swallowed Elsa. She couldn't dodge it in time. It should have blown her to pieces..."
   },
   "110": {
-    "text": "Phew, what a tough opponent. But with this--",
+    "text": "Phew, what a tough opponent. But with this—",
     "speaker_en": "Ricardo"
   },
   "111": {
@@ -633,7 +636,8 @@
     "speaker_en": "Silver-Haired Girl"
   },
   "164": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "165": {
     "text": "Um, there's one thing I want to ask you.",

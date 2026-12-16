@@ -1,0 +1,22 @@
+{
+  "17:b0:subject": "Ask about Od",
+  "17:b0:quote": "Ooh, a vessel that stores mana. Go on!",
+  "17:b1:subject": "Ask about Gates",
+  "17:b1:quote": "Wait, what was a Gate again?",
+  "82:b0:subject": "Scold her",
+  "82:b0:quote": "Are you an idiot?!",
+  "82:b1:subject": "Praise her",
+  "82:b1:quote": "Oh yeah, nice job, Rem!",
+  "133:b0:subject": "Drop it!",
+  "133:b0:quote": "Nah, never mind. This idea's way too reckless.",
+  "133:b1:subject": "Go for it!",
+  "133:b1:quote": "Maybe we really should try Operation 'Worthy Rival'?",
+  "141:b0:subject": "Suggest Reinhard",
+  "141:b0:quote": "How about someone like Reinhard?",
+  "141:b1:subject": "Leave it to Roswaal",
+  "141:b1:quote": "Can't you find someone fitting on your end, Ros-chi?",
+  "317:b0:subject": "Accept it",
+  "317:b0:quote": "I see. Well, guess that's fine then.",
+  "317:b1:subject": "Question it",
+  "317:b1:quote": "Felt, really?"
+}

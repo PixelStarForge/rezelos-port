@@ -446,7 +446,8 @@
     "speaker_en": "Subaru"
   },
   "84": {
-    "speaker_en": "Ram"
+    "speaker_en": "Ram",
+    "text": "—"
   },
   "85": {
     "text": "—Capital Back Alley, Day"
@@ -663,7 +664,8 @@
     "speaker_en": "Subaru"
   },
   "136": {
-    "speaker_en": "Ram"
+    "speaker_en": "Ram",
+    "text": "—"
   },
   "137": {
     "text": "I hate to say it, but even if I were a bad guy, I wouldn't stand a chance against you or her.",
@@ -1213,7 +1215,8 @@
     "speaker_en": "Subaru"
   },
   "273": {
-    "speaker_en": "Wilhelm"
+    "speaker_en": "Wilhelm",
+    "text": "—!"
   },
   "274": {
     "text": "A special insignia... Wait a minute, you just said a silver-haired girl, right?",
@@ -1298,10 +1301,12 @@
     "text": "—Outside the Loot House, Evening"
   },
   "289": {
-    "speaker_en": "Wilhelm"
+    "speaker_en": "Wilhelm",
+    "text": "—"
   },
   "290": {
-    "speaker_en": "Old Man Rom"
+    "speaker_en": "Old Man Rom",
+    "text": "—"
   },
   "291": {
     "text": "...No, wait. There's definitely some kind of history here, right? There has to be!",
@@ -1557,7 +1562,8 @@
     "speaker_en": "Ricardo"
   },
   "340": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "341": {
     "text": "Well, you helped Mimi. The young miss hasn't given us anything to do today, so we'll take this one as a favor.",
@@ -2686,7 +2692,8 @@
     "speaker_en": "Subaru"
   },
   "19880": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "25266": {
     "text": "...! The insignia?",

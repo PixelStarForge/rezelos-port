@@ -53,10 +53,12 @@
     "speaker_en": "Ram"
   },
   "15": {
-    "speaker_en": "Elsa"
+    "speaker_en": "Elsa",
+    "text": "—"
   },
   "16": {
-    "speaker_en": "Ram"
+    "speaker_en": "Ram",
+    "text": "—"
   },
   "17": {
     "text": "H-Hey, lady—",
@@ -542,7 +544,8 @@
     "speaker_en": "Subaru"
   },
   "139": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—"
   },
   "140": {
     "text": "Whatever you do, stay put. It's pathetic, but there isn't much us amateurs can do in a fight like this.",
@@ -778,7 +781,8 @@
     "speaker_en": "Subaru"
   },
   "200": {
-    "speaker_en": "Elsa"
+    "speaker_en": "Elsa",
+    "text": "—?"
   },
   "202": {
     "text": "Barusu!",
@@ -797,7 +801,8 @@
     "speaker_en": "Subaru"
   },
   "206": {
-    "speaker_en": "Elsa"
+    "speaker_en": "Elsa",
+    "text": "—"
   },
   "207": {
     "text": "A flash of white light blinded Elsa as she turned."
@@ -868,10 +873,12 @@
     "text": "However, even in the final moment, Elsa's smile never faded."
   },
   "225": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "226": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "228": {
     "text": "I-Is it over?",
@@ -906,7 +913,8 @@
     "speaker_en": "Subaru"
   },
   "233": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "—?"
   },
   "234": {
     "text": "You strange Barusu. You look like you're about to cry.",
@@ -1093,7 +1101,8 @@
     "speaker_en": "Silver-Haired Girl"
   },
   "281": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "282": {
     "text": "Wait, wait, wait! You're about to roll the credits, but it's still my turn, isn't it?!",
@@ -1218,7 +1227,8 @@
     "speaker_en": "Subaru"
   },
   "313": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "—"
   },
   "314": {
     "text": "Hehe.",
@@ -1253,7 +1263,8 @@
     "speaker_en": "Subaru"
   },
   "322": {
-    "speaker_en": "Ram"
+    "speaker_en": "Ram",
+    "text": "—"
   },
   "323": {
     "text": "...Honestly, what an idiot.",
@@ -1264,12 +1275,15 @@
     "speaker_en": "Ram"
   },
   "39520": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "55793": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—"
   },
   "42520": {
-    "speaker_en": "Elsa"
+    "speaker_en": "Elsa",
+    "text": "—"
   }
 }

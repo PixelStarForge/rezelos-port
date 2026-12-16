@@ -1,0 +1,297 @@
+{
+  "1": {
+    "text": "—Following Julius's advice, Subaru and Emilia set out to recruit companions. Their destination is..."
+  },
+  "2": {
+    "text": "—Royal Capital, Merchant Street — Day"
+  },
+  "3": {
+    "text": "Sheesh, what was that guy's deal... Still, wasn't that way over the top, even as a joke?"
+  },
+  "4": {
+    "text": "The Julius I know wouldn't joke about drinking himself blind even if you paid him."
+  },
+  "5": {
+    "text": "Wait... don't tell me our classes actually pull our personalities toward how they're supposed to act?!"
+  },
+  "6": {
+    "text": "Am I gonna start begging for cash and cracking dumb gags?! That’s a curse, not a class!"
+  },
+  "7": {
+    "text": "...I wonder if becoming the Hero is affecting Emilia-tan too."
+  },
+  "8": {
+    "text": "—? What's wrong, Subaru?"
+  },
+  "9": {
+    "text": "Oh, nothing! Just thinking you look extra cool and cute today, Emilia-tan."
+  },
+  "10": {
+    "text": "Geez, Subaru! Don't say weird things like that."
+  },
+  "11": {
+    "text": "—Anyway, we left the King's castle. What's the game plan now?"
+  },
+  "12": {
+    "text": "I was thinking we should head for the next town first. Are you ready, Subaru?"
+  },
+  "13": {
+    "text": "Yeah, though two's a pretty thin party. Why don't we look for allies before leaving the capital?"
+  },
+  "14": {
+    "text": "Having people join us would definitely help... but how do we even go about finding companions?"
+  },
+  "15": {
+    "text": "Leave that to me. At times like this, there's one place you always go—the tavern!"
+  },
+  "16": {
+    "text": "Huh, a tavern? You want to drink in the middle of the day? We don't have much money to spare..."
+  },
+  "17": {
+    "text": "Whoa, whoa! The guilt trip hurts! I'm not some deadbeat Gadabout like Julius!"
+  },
+  "18": {
+    "text": "We're not going for booze—we're going for recruits! In an RPG, you always find party members at the tavern!"
+  },
+  "19": {
+    "text": "Ar-pee-gee? I don't quite get it, but there are people at the tavern who'll join us?"
+  },
+  "20": {
+    "text": "Yep. Dependable warriors are waiting there right now—"
+  },
+  "21": {
+    "text": "Waiting for an invitation from the world's savior, Emilia-tan!"
+  },
+  "22": {
+    "text": "—Royal Capital Tavern — Day"
+  },
+  "23": {
+    "text": "Hey there, welcome!"
+  },
+  "24": {
+    "text": "M-Mister?! Since when did you class-change into a bartender?!"
+  },
+  "25": {
+    "text": "Dunno what you're jabberin' about, kid. I've been slingin' drinks here forever."
+  },
+  "26": {
+    "text": "...Yep, people I know are definitely plugged in as NPCs here..."
+  },
+  "27": {
+    "text": "If this world really runs on RPG rules, maybe I can get away with classic RPG stuff?"
+  },
+  "28": {
+    "text": "Hey, Mister—mind if I crack open those pots and check those shelves over there?"
+  },
+  "29": {
+    "text": "Like hell I'd let you! What kind of lunatic goes rummaging through another man's belongings?!"
+  },
+  "30": {
+    "text": "Subaru! Stealing is wrong, no matter what!"
+  },
+  "31": {
+    "text": "So THAT part doesn't follow RPG rules?!"
+  },
+  "32": {
+    "text": "—Sure makin' a racket over here. This ain't a place for little kids like you.",
+    "speaker_en": "Ruffian"
+  },
+  "33": {
+    "text": "Bet you're too young to even hold your liquor. Want me to buy you a glass of milk?",
+    "speaker_en": "Another Ruffian"
+  },
+  "34": {
+    "text": "Your folks'll worry if they catch you hanging around here. Lemme walk you home.",
+    "speaker_en": "Yet Another Ruffian"
+  },
+  "35": {
+    "text": "Appreciate the concern! But we actually came here on business."
+  },
+  "36": {
+    "text": "Say, Mister—we're looking for companions to travel with us on a journey..."
+  },
+  "37": {
+    "text": "Aha, looking for 'that' kind of company, eh? If anyone catches your eye, go right ahead and talk to 'em."
+  },
+  "38": {
+    "text": "Oh, right! If it's companions you're after, there's just the folks right over there."
+  },
+  "39": {
+    "text": "Just the folks?"
+  },
+  "40": {
+    "text": "Yeah, a pair of sisters right around your age. Think they took a table in the back."
+  },
+  "41": {
+    "text": "Sisters? Don't tell me—"
+  },
+  "42": {
+    "text": "Come on, Emilia-tan, let's check it out!"
+  },
+  "43": {
+    "text": "What's got you so excited, Subaru? Think we actually found someone?"
+  },
+  "44": {
+    "text": "Yeah, if my hunch is right!"
+  },
+  "45": {
+    "text": "Lady Emilia! And Subaru too!"
+  },
+  "46": {
+    "text": "We have been waiting for you, Lady Emilia."
+  },
+  "47": {
+    "text": "Ram! Rem! So it really was you two Subaru meant!"
+  },
+  "48": {
+    "text": "Well, sisters our age in a tavern doesn't leave many other suspects."
+  },
+  "49": {
+    "text": "Are you two looking for companions here too?"
+  },
+  "50": {
+    "text": "Yes. Lord Roswaal ordered us to lend our strength once a Hero worthy of defeating the Demon King appeared."
+  },
+  "51": {
+    "text": "I see... Then you were waiting for me because..."
+  },
+  "52": {
+    "text": "Yes, I believe Lady Emilia possesses the strength to defeat the Demon King."
+  },
+  "53": {
+    "text": "Though she does seem to come with an unnecessary Barusu attached."
+  },
+  "54": {
+    "text": "Adding 'unnecessary Barusu' was completely unnecessary!"
+  },
+  "55": {
+    "text": "Lady Emilia, if you would have us, may Sister and I accompany you on your journey?"
+  },
+  "56": {
+    "text": "Of course! We were just looking for allies. Having you two with us is a huge relief."
+  },
+  "57": {
+    "text": "Yeah. Glad to have you both aboard!"
+  },
+  "58": {
+    "text": "Yes! I'll make sure to prove useful to you, Subaru!"
+  },
+  "59": {
+    "text": "Lady Emilia looks the part of a Hero, and Barusu looks every bit the Gadabout."
+  },
+  "60": {
+    "text": "Y-yeah, true enough... So what classes did you two pick?"
+  },
+  "61": {
+    "text": "Ram is a Dancer."
+  },
+  "62": {
+    "text": "And Rem is a Cleric."
+  },
+  "63": {
+    "text": "Oh, I've heard of you! 'Danceless Ram' and 'Heal-less Rem,' right?"
+  },
+  "64": {
+    "text": "Wait—even though they're a Dancer and a Cleric?!"
+  },
+  "65": {
+    "text": "Please don't misunderstand, Subaru. Some people may call me that, but I can heal perfectly well too!"
+  },
+  "66": {
+    "text": "'Too'?"
+  },
+  "67": {
+    "text": "Rem is a Cleric who can both pummel and heal."
+  },
+  "68": {
+    "text": "Yes! Naturally I can perform my duties as a Cleric—"
+  },
+  "69": {
+    "text": "Rem begins wrapping the bandages she was holding tightly around her fists."
+  },
+  "70": {
+    "text": "—and I can also crush our enemies like this!"
+  },
+  "71": {
+    "text": "That is NOT what bandages are for!"
+  },
+  "72": {
+    "text": "Whenever you're hurt, Subaru, just say the word. I'll put you out of your misery right away!"
+  },
+  "73": {
+    "text": "Phrasing! That sounds totally sinister!!"
+  },
+  "74": {
+    "text": "—And what about you, Ram?"
+  },
+  "75": {
+    "text": "Just as I said. I'm a Dancer."
+  },
+  "76": {
+    "text": "Sister doesn't dance, you know."
+  },
+  "77": {
+    "text": "Even though she's a Dancer?!"
+  },
+  "78": {
+    "text": "Don't measure me by the standard of ordinary dancers. I can do my job without dancing a step."
+  },
+  "79": {
+    "text": "More importantly, Barusu—can you actually pull your weight as a mere Gadabout?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Bluff",
+        "quote": "Of course. There are plenty of things only a Gadabout can pull off!"
+      },
+      {
+        "i": 1,
+        "subject": "Dodge",
+        "quote": "Well... just watch me shine from here on out."
+      }
+    ]
+  },
+  "80": {
+    "text": "For example?"
+  },
+  "81": {
+    "text": "Like, maybe I'm super lucky with lotteries or something!"
+  },
+  "82": {
+    "text": "Or, uh, drawing enemy attention with bizarre antics!"
+  },
+  "83": {
+    "text": "Doesn't sound remotely useful. Go home, Barusu."
+  },
+  "84": {
+    "text": "The adventure hasn't even started yet!"
+  },
+  "85": {
+    "text": "Mm! With everyone together, I know we'll do great."
+  },
+  "86": {
+    "text": "Let's all join forces and do our best!"
+  },
+  "87": {
+    "text": "Yes!",
+    "speaker_en": "Ram and Rem"
+  },
+  "88": {
+    "text": "Are we really gonna be okay?! Mostly because of me, I'm starting to get worried!"
+  },
+  "89": {
+    "text": "And so, Hero Emilia's party of companions was assembled."
+  },
+  "90": {
+    "text": "Departing the royal capital, their journey to defeat the Demon King had officially begun."
+  },
+  "100080": {
+    "text": "And how exactly do you plan to shine?"
+  },
+  "100081": {
+    "text": "Y'know, supporting the party with a Gadabout's uncanny luck... Stuff like that!"
+  },
+  "100082": {
+    "text": "Man, even I can hear how flimsy that sounds! Seriously, how is a Gadabout supposed to contribute?!"
+  }
+}

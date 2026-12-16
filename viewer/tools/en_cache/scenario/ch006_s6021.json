@@ -1,0 +1,528 @@
+{
+  "1": {
+    "text": "—Vowing revenge on Petelgeuse, Subaru leaves Reinhard. Twenty years pass, and the story moves again."
+  },
+  "2": {
+    "text": "—Loot House, Dusk"
+  },
+  "3": {
+    "text": "Wait right here."
+  },
+  "4": {
+    "text": "To a giant rat.",
+    "speaker_en": "Old Man's Voice"
+  },
+  "5": {
+    "text": "To the White Whale.",
+    "speaker_en": "Old Man's Voice"
+  },
+  "6": {
+    "text": "A fishhook."
+  },
+  "8": {
+    "text": "To our noble dragon.",
+    "speaker_en": "Old Man's Voice"
+  },
+  "9": {
+    "text": "Screw you."
+  },
+  "10": {
+    "text": "—Long time no see."
+  },
+  "11": {
+    "text": "Here."
+  },
+  "12": {
+    "text": "—What kind of joke is this?"
+  },
+  "13": {
+    "text": "Fits you just fine, doesn't it?"
+  },
+  "14": {
+    "text": "I told you I don't need that kind of crap."
+  },
+  "15": {
+    "text": "—Forget that. Any word on him? Doesn't have to be him—another Witch Cultist works too. Find any leads?"
+  },
+  "16": {
+    "text": "Still no word on any Witch Cultists, I'm afraid."
+  },
+  "17": {
+    "text": "—You sure about that?"
+  },
+  "18": {
+    "text": "I don't lie. More importantly, when are you gonna pay off the tab you've racked up?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Answer honestly",
+        "quote": "I don't have any money."
+      },
+      {
+        "i": 1,
+        "subject": "Brush it off",
+        "quote": "I'll pay you eventually."
+      }
+    ]
+  },
+  "19": {
+    "text": "Waste of breath asking. Never once seen you with coin to your name."
+  },
+  "20": {
+    "text": "Even the very first time you came here—"
+  },
+  "22": {
+    "text": "I didn't come to reminisce."
+  },
+  "23": {
+    "text": "If you've got no info, I'm out."
+  },
+  "24": {
+    "text": "Always in such a rush. Even if word comes in, I can't sell it to someone who's flat broke."
+  },
+  "25": {
+    "text": "Next time, bring at least enough to cover the interest."
+  },
+  "26": {
+    "text": "—Yeah, I got it."
+  },
+  "27": {
+    "text": "Well, I won't hold my breath waiting."
+  },
+  "28": {
+    "text": "Tch! Hold still, dammit!",
+    "speaker_en": "Portly Thug"
+  },
+  "30": {
+    "text": "Hey, keep a tight grip on that end!",
+    "speaker_en": "Burly Thug"
+  },
+  "31": {
+    "text": "Hehehe... Gear's shabby, sure, but this beast's top-grade.",
+    "speaker_en": "Burly Thug"
+  },
+  "32": {
+    "text": "Outside the loot house, two shady men were trying to steal the ground dragon Subaru had ridden in on."
+  },
+  "33": {
+    "text": "—Hey."
+  },
+  "34": {
+    "text": "Huh? Who the hell're you?",
+    "speaker_en": "Burly Thug"
+  },
+  "35": {
+    "text": "That's my line. Got some business with my partner?"
+  },
+  "36": {
+    "text": "Hehe, is that so... Well, tough luck for you!",
+    "speaker_en": "Portly Thug"
+  },
+  "37": {
+    "text": "One of the thugs drew a knife from his belt and slashed at Subaru without hesitation."
+  },
+  "39": {
+    "text": "Subaru caught the thug's blade with his left hand."
+  },
+  "40": {
+    "text": "The sharp clang of metal striking metal rang out through the alley."
+  },
+  "41": {
+    "text": "—Wha?!",
+    "speaker_en": "Portly Thug"
+  },
+  "42": {
+    "text": "B-Bare-handed...?!",
+    "speaker_en": "Burly Thug"
+  },
+  "43": {
+    "text": "Both thugs gasped. They'd just noticed the man's left arm was a prosthetic forged of iron."
+  },
+  "44": {
+    "text": "Some greeting right out of the gate."
+  },
+  "45": {
+    "text": "As Subaru clenched his iron fist, the knife blade crumpled inside his grip."
+  },
+  "46": {
+    "text": "Hey—",
+    "speaker_en": "Burly Thug"
+  },
+  "47": {
+    "text": "Y-Yeah...",
+    "speaker_en": "Portly Thug"
+  },
+  "48": {
+    "text": "The portly thug let go of the knife hilt and backed away from Subaru."
+  },
+  "49": {
+    "text": "M-My bad... Saw such a fine ground dragon, couldn't help ourselves...",
+    "speaker_en": "Portly Thug"
+  },
+  "52": {
+    "text": "Hehe... Y-Yeah, man. We're all just scraping by out here, so cut us some slack, alright?",
+    "speaker_en": "Burly Thug"
+  },
+  "53": {
+    "text": "I might let you off the hook, sure—for the right price."
+  },
+  "54": {
+    "text": "P-Price...?",
+    "speaker_en": "Portly Thug",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Money",
+        "quote": "How about you pay me for the trouble first?"
+      },
+      {
+        "i": 1,
+        "subject": "Information",
+        "quote": "Tell me whatever you know about the Witch Cultists."
+      }
+    ]
+  },
+  "56": {
+    "text": "I-If we had any coin, we wouldn't be out stealing ground dragons!",
+    "speaker_en": "Burly Thug"
+  },
+  "57": {
+    "text": "Well, fair enough. Forget it then."
+  },
+  "58": {
+    "text": "W-We're good to go? Then we'll just be on our way...",
+    "speaker_en": "Portly Thug"
+  },
+  "59": {
+    "text": "Do whatever you want with 'em—Patrasche."
+  },
+  "60": {
+    "text": "Huh?",
+    "speaker_en": "Burly Thug"
+  },
+  "61": {
+    "text": "As the two backed slowly away, Subaru's ground dragon delivered a sharp kick to send them flying."
+  },
+  "62": {
+    "text": "Guoh!",
+    "speaker_en": "Portly Thug"
+  },
+  "63": {
+    "text": "Bastard...! You'll pay for this!",
+    "speaker_en": "Burly Thug"
+  },
+  "64": {
+    "text": "Cursing under their breath, the men scrambled away."
+  },
+  "65": {
+    "text": "—Jeez. Has this city gotten even rougher than before?"
+  },
+  "66": {
+    "text": "Sorry about that, Patrasche. You hurt anywhere?"
+  },
+  "67": {
+    "text": "As if telling him not to worry, Patrasche licked her master's cheek."
+  },
+  "68": {
+    "text": "Quit it, that tickles."
+  },
+  "69": {
+    "text": "Subaru patted Patrasche and climbed onto her back."
+  },
+  "70": {
+    "text": "Let's move, Patrasche."
+  },
+  "71": {
+    "text": "Those bastards have been lying low lately. They're bound to make a move soon."
+  },
+  "72": {
+    "text": "We're gonna catch their trail, no matter what."
+  },
+  "73": {
+    "text": "Echoing Subaru's resolve, Patrasche let out a spirited cry."
+  },
+  "74": {
+    "text": "Even after twenty long years, the flames of vengeance burning inside him hadn't dimmed a bit."
+  },
+  "75": {
+    "text": "Taming that flesh-tearing rage into cold madness, Natsuki Subaru still walked Lugunica."
+  },
+  "76": {
+    "text": "—With Patrasche, Subaru hunts leads on the Witch's Cult. Finding none, he camps in the forest for the night..."
+  },
+  "77": {
+    "text": "—Forest, Night"
+  },
+  "78": {
+    "text": "No leads on the Witch's Cult turned up; the day ended in vain."
+  },
+  "79": {
+    "text": "Sorry, Patrasche. Had you running all day, and this is all we've got for dinner."
+  },
+  "80": {
+    "text": "Patrasche, however, made no move to eat the Appa Subaru held out."
+  },
+  "81": {
+    "text": "Instead, she nudged toward him with her snout, urging him to eat."
+  },
+  "82": {
+    "text": "Come on, I'm fine. I sneak bites when you aren't looking, okay?"
+  },
+  "83": {
+    "text": "—Fine, half and half, then. Eat up and get some sleep."
+  },
+  "84": {
+    "text": "...At this rate, both me and Patrasche are gonna hit our limit soon."
+  },
+  "85": {
+    "text": "Not that I wanna take Old Man Rom's advice, but I gotta figure out a way to earn some coin..."
+  },
+  "86": {
+    "text": "Chasing the Witch's Cult while grinding mind and body to dust wouldn't win him his revenge."
+  },
+  "87": {
+    "text": "Frustrating as it was, Subaru had learned over these twenty years that detours were sometimes necessary."
+  },
+  "88": {
+    "text": "Still, the real question is how to get my hands on some money.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Earn it steadily",
+        "quote": "Maybe I should pick up an odd job or two?"
+      },
+      {
+        "i": 1,
+        "subject": "Hunt a bounty",
+        "quote": "Maybe I should go after a bounty?"
+      }
+    ]
+  },
+  "89": {
+    "text": "—Who the hell's gonna hire a shady-looking guy like me?"
+  },
+  "90": {
+    "text": "Damn it... What am I even doing?"
+  },
+  "91": {
+    "text": "Time just kept slipping uselessly away. Twenty whole years had passed like this."
+  },
+  "92": {
+    "text": "Irritated by his own helplessness, a boiling impatience churned in his gut until his head felt ready to snap."
+  },
+  "93": {
+    "text": "Heeh..."
+  },
+  "94": {
+    "text": "Heheheh, heheheh."
+  },
+  "95": {
+    "text": "Right on cue at times like these came the auditory hallucination mocking him."
+  },
+  "96": {
+    "text": "Heheheh, heheheh.\nHeheheh, heheheh."
+  },
+  "97": {
+    "text": "—Shut up."
+  },
+  "98": {
+    "text": "Subaru barked out quietly, snuffing out the phantom laughter."
+  },
+  "99": {
+    "text": "As if in response, the scar on his lost left arm throbbed."
+  },
+  "100": {
+    "text": "Clamping his right hand around his prosthetic, he waited silently for the pain to subside."
+  },
+  "101": {
+    "text": "Shown up again tonight, huh..."
+  },
+  "102": {
+    "text": "Please don't push yourself too hard, Subaru."
+  },
+  "103": {
+    "text": "Jeez... Guess I really must love myself, huh..."
+  },
+  "104": {
+    "text": "The girl before him was a hallucination—a phantom conjured by his own mind, and Subaru knew it."
+  },
+  "105": {
+    "text": "Even so, night after night, Rem refused to stop appearing before him."
+  },
+  "106": {
+    "text": "I wish I could take your pain onto myself, Subaru."
+  },
+  "107": {
+    "text": "Knock it off. This pain is mine. Not something I'd hand off to anyone."
+  },
+  "108": {
+    "text": "Lord Roswaal's manor isn't far from here."
+  },
+  "110": {
+    "text": "I'm sure Lord Roswaal would forgive you."
+  },
+  "111": {
+    "text": "Let's go take whatever we can sell from the manor."
+  },
+  "112": {
+    "text": "Am I really such a scumbag that I have to make a Rem inside my head say that just to push myself into it...?"
+  },
+  "113": {
+    "text": "Hmph... You are not a scumbag, Subaru."
+  },
+  "114": {
+    "text": "—Just keep quiet."
+  },
+  "115": {
+    "text": "Though I hear there are rumors of ghosts, which is the one thing that worries me."
+  },
+  "116": {
+    "text": "I can shut out that bastard's laugh now, yet you're the one thing I can never make disappear."
+  },
+  "117": {
+    "text": "It was something he'd overheard earlier that day while hunting for leads on the Witch's Cult."
+  },
+  "118": {
+    "text": "Untouched treasure in heaps still supposedly lay inside the old Margrave Mathers estate."
+  },
+  "119": {
+    "text": "And the ghosts of those who once lived there were said to guard it."
+  },
+  "120": {
+    "text": "Well, the one right in front of me isn't much different."
+  },
+  "121": {
+    "text": "Besides, if it's the ghosts haunting that place—"
+  },
+  "122": {
+    "text": "Subaru found himself wanting to see them."
+  },
+  "123": {
+    "text": "His mind was made up. To raise funds, he'd go to Roswaal Manor."
+  },
+  "124": {
+    "text": "To that place he'd avoided setting foot near for twenty long years."
+  },
+  "125": {
+    "text": "Don't expect me to thank you for giving me a push—got it?"
+  },
+  "126": {
+    "text": "What a shame. I was hoping you'd praise me, Subaru."
+  },
+  "127": {
+    "text": "Do your best, Subaru."
+  },
+  "128": {
+    "text": "I know you can do it. I'll always be right beside you, cheering you on."
+  },
+  "129": {
+    "text": "—Rem."
+  },
+  "130": {
+    "text": "When he raised his head, the phantom of Rem had vanished from his sight."
+  },
+  "131": {
+    "text": "—Don't come back out again."
+  },
+  "132": {
+    "text": "Not that you'd listen even if I told you to..."
+  },
+  "133": {
+    "text": "No one should be left there anymore."
+  },
+  "135": {
+    "text": "It'd be quick money, sure, but bounties aren't exactly growing on trees."
+  },
+  "136": {
+    "text": "I can barely even track down the Witch Cultists as it is. I don't want any more detours."
+  },
+  "137": {
+    "text": "W-Witch—?! D-Don't go tossing that name around!",
+    "speaker_en": "Burly Thug"
+  },
+  "138": {
+    "text": "I see. Then never mind."
+  },
+  "140": {
+    "text": "Just when is that going to be, huh? You don't even have a way to make money, do you?"
+  },
+  "141": {
+    "text": "Why don't you think about settling down around here and making an honest living for yourself?"
+  },
+  "143": {
+    "text": "I didn't come here for a lecture. And who are you to talk, Mr. Loot House Owner?"
+  },
+  "39627": {
+    "text": "—"
+  },
+  "76646": {
+    "text": "—"
+  },
+  "33073": {
+    "text": "—"
+  },
+  "64518": {
+    "text": "—"
+  },
+  "19600": {
+    "text": "Poison."
+  },
+  "54225": {
+    "text": "—"
+  },
+  "48757": {
+    "text": "—"
+  },
+  "76382": {
+    "text": "—"
+  },
+  "55888": {
+    "text": "—"
+  },
+  "80846": {
+    "text": "Guh...",
+    "speaker_en": "Portly Thug"
+  },
+  "61634": {
+    "text": "—"
+  },
+  "49741": {
+    "text": "—"
+  },
+  "12001": {
+    "text": "—!"
+  },
+  "78860": {
+    "text": "—"
+  },
+  "61267": {
+    "text": "—"
+  },
+  "18672": {
+    "text": "—"
+  },
+  "19103": {
+    "text": "—"
+  },
+  "28697": {
+    "text": "—"
+  },
+  "38314": {
+    "text": "—!"
+  },
+  "24933": {
+    "text": "—"
+  },
+  "45120": {
+    "text": "—"
+  },
+  "75437": {
+    "text": "—"
+  },
+  "55044": {
+    "text": "—"
+  },
+  "73055": {
+    "text": "—"
+  }
+}

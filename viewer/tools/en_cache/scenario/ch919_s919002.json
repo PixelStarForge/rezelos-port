@@ -1,0 +1,536 @@
+{
+  "1": {
+    "text": "Subaru woke in a dense forest. Where in the world was he?"
+  },
+  "2": {
+    "text": "—In the Forest"
+  },
+  "3": {
+    "text": "...Ngh? Huh? Ah, ah, ah..."
+  },
+  "4": {
+    "text": "Ah... Huh? Where am I? What am I doing out here—?"
+  },
+  "5": {
+    "text": "...I can't remember."
+  },
+  "6": {
+    "text": "Wait, why can't I remember? What was I doing before I got here? Heck, who even am I...?"
+  },
+  "7": {
+    "text": "...My name is Natsuki Subaru. Flat broke under heaven and earth."
+  },
+  "8": {
+    "text": "What kind of introduction is that?! Am I making fun of myself?"
+  },
+  "9": {
+    "text": "Okay, calm down... I've got my name. If I trace things back from my past, I can figure this out."
+  },
+  "10": {
+    "text": "That could take forever, though. I'd gladly take a shortcut—"
+  },
+  "11": {
+    "text": "—! That sound! Could it be a beautiful girl come to rescue me from my plight...?"
+  },
+  "12": {
+    "text": "...Guess not. Wait, it's coming right at me?!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Run away",
+        "quote": "W-Wait, wait, wait! No way in hell! Stay back!"
+      },
+      {
+        "i": 1,
+        "subject": "Call for help",
+        "quote": "Whoa, whoa, what the heck?! S-Somebody! Anybody there? Help me!"
+      }
+    ]
+  },
+  "13": {
+    "text": "—Get down, Subaru!"
+  },
+  "14": {
+    "text": "Eh, ah, whoa—!?"
+  },
+  "15": {
+    "text": "Are you all right, Subaru? Oh no! Your face is a mess!"
+  },
+  "16": {
+    "text": "Nothing happened to it! This is just how I look! Wait, who are you...?"
+  },
+  "17": {
+    "text": "We can talk later! Let's take that thing down with a bang!"
+  },
+  "18": {
+    "text": "Take it down?! How are the two of us supposed to do that?! With love and courage?!"
+  },
+  "19": {
+    "text": "I've got a more practical idea! Please lend me your strength, Subaru!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Got it",
+        "quote": "Damn it, I'm already on this ride! Might as well see it through! What do you need me to do?"
+      },
+      {
+        "i": 1,
+        "subject": "No way",
+        "quote": "How am I supposed to pull that off?! No way, no way, we should run!"
+      }
+    ]
+  },
+  "20": {
+    "text": "That's Subaru for you! Even without your memories, you adapt so fast!"
+  },
+  "21": {
+    "text": "Now let's hit it with a wham!"
+  },
+  "22": {
+    "text": "Hah, hah, wheeze... D-Did we beat it...?"
+  },
+  "23": {
+    "text": "Yep, see for yourself! Poof! I turned it to dust!"
+  },
+  "24": {
+    "text": "It's dangerous to stick around here, though. Let's hurry somewhere safe!"
+  },
+  "25": {
+    "text": "H-Hey, wait...! You can quit pulling! I'm coming!"
+  },
+  "26": {
+    "text": "What's with this girl...? Heck, what is this place...?!"
+  },
+  "27": {
+    "text": "—Remembrance Village"
+  },
+  "28": {
+    "text": "...The mood around here changed? Hey, where is this...?"
+  },
+  "29": {
+    "text": "We're completely safe here! I finally get to meet the real Subaru!"
+  },
+  "30": {
+    "text": "The real me? You got to meet me...? Hold on. Don't pile confusion on top of confusion."
+  },
+  "31": {
+    "text": "One thing at a time. The first thing I want to know—"
+  },
+  "32": {
+    "text": "Oh! My name is Shion. I still have a lot to learn, but it's nice to meet you!"
+  },
+  "33": {
+    "text": "That wasn't what I meant! Though I did want to know that too!"
+  },
+  "34": {
+    "text": "Gasp...! You didn't care about that at all...?"
+  },
+  "35": {
+    "text": "No, no, no! Sorry! Shion's a great name! I'll remember it!"
+  },
+  "36": {
+    "text": "—Thank you. I'm glad you like my name."
+  },
+  "37": {
+    "text": "—? Well, glad we cleared that up. Sorry I cut you off. Keep going."
+  },
+  "38": {
+    "text": "Yes, leave it to me! First things first—do you remember your name, Subaru?"
+  },
+  "39": {
+    "text": "Weird question... Then again, given how foggy my head's been, maybe not."
+  },
+  "40": {
+    "text": "Right. So, your answer? Don't tell me your name went poof too...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "I remember",
+        "quote": "—I'm Natsuki Subaru."
+      },
+      {
+        "i": 1,
+        "subject": "Do I?",
+        "quote": "—I'm Francis Xavier."
+      }
+    ]
+  },
+  "41": {
+    "text": "Phew, thank goodness! If you'd forgotten that too, I wouldn't know where to start!"
+  },
+  "42": {
+    "text": "...That's all I remember, though. Nothing else comes to mind..."
+  },
+  "43": {
+    "text": "—I think that's only natural."
+  },
+  "44": {
+    "text": "Natural? How does that make sense? Shion, what do you know? Where are we?"
+  },
+  "45": {
+    "text": "I'll explain one thing at a time. Just try not to be too surprised."
+  },
+  "46": {
+    "text": "Gulp...\nGulp."
+  },
+  "47": {
+    "text": "First, about this place... This is a world inside your memories, Subaru."
+  },
+  "48": {
+    "text": "...Huh? No reaction. Do you have nerves of steel or something?"
+  },
+  "49": {
+    "text": "I was too shocked to speak! And I'm way more freaked out than I look!"
+  },
+  "50": {
+    "text": "Sorry, sorry! Um, shall I keep explaining, then?"
+  },
+  "51": {
+    "text": "You've probably noticed already, but look around. There are mirror shards floating everywhere."
+  },
+  "52": {
+    "text": "Those are your memories, Subaru, made visible so you can see them."
+  },
+  "53": {
+    "text": "I get the idea, but why are they all smashed to bits?"
+  },
+  "54": {
+    "text": "Oh, they aren't usually smashed to bits. Normally this place is full of memories in one piece."
+  },
+  "55": {
+    "text": "Right now, though, only a tiny sliver of your memories is floating here, all smashed to bits..."
+  },
+  "56": {
+    "text": "Could you stop saying \"smashed to bits\"? It's killing the tension..."
+  },
+  "57": {
+    "text": "Anyway! The mirrors, your memories, your recollections—they're shattered!"
+  },
+  "58": {
+    "text": "That means you, the master of this world, have lost your memories."
+  },
+  "59": {
+    "text": "All this empty space is my memory..."
+  },
+  "60": {
+    "text": "Yes. Someone used their power to erase your memories, Subaru."
+  },
+  "61": {
+    "text": "In fact, you're still losing them right this second, faster and faster!"
+  },
+  "62": {
+    "text": "Faster and faster, even now?!"
+  },
+  "63": {
+    "text": "Yes!\nYes! ...Did that surprise you?"
+  },
+  "64": {
+    "text": "Of course I'm surprised! I'm completely shocked! Is that going to be okay?!"
+  },
+  "65": {
+    "text": "No, not at all! At this rate, your life is in danger!"
+  },
+  "66": {
+    "text": "Right?!"
+  },
+  "67": {
+    "text": "That's why we need to recover your lost memories as fast as possible!"
+  },
+  "68": {
+    "text": "Got it! Let's get them back! ...How do we do that?"
+  },
+  "69": {
+    "text": "That's where \"Memory Re-enactment\" comes in. Using my power to access them should restore them!"
+  },
+  "70": {
+    "text": "Don't worry. I may not look it, but I'm actually a pretty capable phantasmist."
+  },
+  "71": {
+    "text": "O-Oh, is that right..."
+  },
+  "72": {
+    "text": "A pretty capable one, you know?"
+  },
+  "73": {
+    "text": "Quit pushing so hard! My bad! I've never heard of that job, so I didn't know how to react!"
+  },
+  "74": {
+    "text": "Ah, right. Phantasmists are pretty obscure..."
+  },
+  "75": {
+    "text": "A-Anyway, we use your power to restore my smashed memories before they vanish faster and faster, right?"
+  },
+  "76": {
+    "text": "Yes! That's right!"
+  },
+  "77": {
+    "text": "Honestly, plenty of this still doesn't make sense... Please, Shion. You're the only one I can rely on."
+  },
+  "78": {
+    "text": "Give this \"Memory Re-enactment\" a shot!"
+  },
+  "79": {
+    "text": "—Suddenly summoned to another world, Subaru looks around town, comparing it to his isekai knowledge..."
+  },
+  "80": {
+    "text": "—Capital Main Street, Day"
+  },
+  "81": {
+    "text": "Medieval setting, check. Swords, magic, adventure... probably all in the cards. So, what now?"
+  },
+  "82": {
+    "text": "From the looks of it, there are demi-humans too, and probably wars and adventures aplenty."
+  },
+  "83": {
+    "text": "And in this world, I'm—"
+  },
+  "84": {
+    "text": "Waaaah!!",
+    "speaker_en": "Tripping Child"
+  },
+  "85": {
+    "text": "—Here it is! This has gotta be my first magic awakening event!! Save the kid and become a local hero!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Move the child",
+        "quote": "Haaaaaah—!"
+      },
+      {
+        "i": 1,
+        "subject": "Stop the carriage",
+        "quote": "Stoooop—!"
+      }
+    ]
+  },
+  "86": {
+    "text": "Watch out!",
+    "speaker_en": "Armored Passerby"
+  },
+  "87": {
+    "text": "Whoa—! Nice going!",
+    "speaker_en": "Passersby"
+  },
+  "88": {
+    "text": "Ah, uh... Yeah. Maybe magic was aiming a little too high for now?"
+  },
+  "89": {
+    "text": "—Outside the Appa Stand, Day"
+  },
+  "90": {
+    "text": "Hey, kid. Sure got some strange clothes on. You traveling? How about a look at what I've got?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Check the fruit",
+        "quote": "That color and shape—it's totally an apple! Does it taste sweet and tart like first love here too?"
+      },
+      {
+        "i": 1,
+        "subject": "Check the sign",
+        "quote": "I can understand the language, so why can't I read a single word on this sign?!"
+      }
+    ]
+  },
+  "92": {
+    "text": "First love? You say funny things, kid. That there's an Appa, an Appa."
+  },
+  "93": {
+    "text": "So, how about an Appa?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Buy one",
+        "quote": "Oh, I'll take it! All I've got is 230 yen in loose change, though—that'll cover it, right?"
+      },
+      {
+        "i": 1,
+        "subject": "Yen won't work",
+        "quote": "Sorry, pops. As you can see, I'm a foreigner here. Right now I'm peerlessly, utterly broke."
+      }
+    ]
+  },
+  "94": {
+    "text": "What country's coin is this? You can't spend junk like this in the Kingdom of Lugunica!"
+  },
+  "95": {
+    "text": "This strange world's cold wind bites right to the bone... Come on, couldn't folks be a little nicer?!"
+  },
+  "96": {
+    "text": "—A glimpse of a possibility that might have been. A single fragment."
+  },
+  "97": {
+    "text": "...Why is she here?"
+  },
+  "98": {
+    "text": "What's that look for, Natsuki? Why so surprised? Got somethin' on my face?"
+  },
+  "99": {
+    "text": "—Miss Anastasia, do you know what I'm about to do..."
+  },
+  "100": {
+    "text": "Sure do. You're huntin' down the Witch's Cult, aren't ya?"
+  },
+  "101": {
+    "text": "Ngh...! Never lets her guard down, does she..."
+  },
+  "102": {
+    "text": "Oh my, scary, scary. No need to glare at me like that."
+  },
+  "103": {
+    "text": "I came to lend ya a hand, ya know. Even brought a plan all ready to go."
+  },
+  "104": {
+    "text": "Ah, ah, aah! At last, at last it begins! A wondrous, inviolable trial!"
+  },
+  "105": {
+    "text": "YES! This is our sublime ritual, devoted to the Witch's favor and lived in supreme, eternal love!"
+  },
+  "106": {
+    "text": "Is this half-devil fit to vessel the Witch?! With our diligent love! With YOUR earnest love! We shall test it!!"
+  },
+  "107": {
+    "text": "Subaru—are you really going through with this?"
+  },
+  "108": {
+    "text": "Yeah. Miss Anastasia just set up the perfect second act for us."
+  },
+  "109": {
+    "text": "Now it's time for Natsuki Subaru's style of Witch's Cult hunting—straight to a happy ending!!"
+  },
+  "110": {
+    "text": "How does it look, Rem? Am I wearing it properly?"
+  },
+  "111": {
+    "text": "Yes! It suits you wonderfully, Lady Emilia."
+  },
+  "112": {
+    "text": "Thank you. You look really cute in yours too, Rem."
+  },
+  "113": {
+    "text": "Thank you very much. I'm so happy to hear that."
+  },
+  "114": {
+    "text": "Still, should someone like me really be allowed to wear such a lovely outfit?"
+  },
+  "115": {
+    "text": "Of course! Subaru told me it's for \"Hinamatsuri,\" a festival from his home that prays for girls to grow up healthy."
+  },
+  "116": {
+    "text": "And since you're a cute girl too, Rem, I think it's wonderful!"
+  },
+  "117": {
+    "text": "Hearing you say that, Lady Emilia, puts my heart at ease for today."
+  },
+  "118": {
+    "text": "Even so, if that's what it's for, I really wish Sister could have worn one too."
+  },
+  "119": {
+    "text": "True."
+  },
+  "120": {
+    "text": "Someone had to accompany Roswaal on his errands, and Subaru had to stay behind for \"Hinamatsuri.\""
+  },
+  "121": {
+    "text": "When those two get back, let's ask if we can all dress up together next time."
+  },
+  "122": {
+    "text": "Yes, let's!"
+  },
+  "123": {
+    "text": "In the meantime, Rem will get used to wearing this outfit so I can help dress Sister!"
+  },
+  "124": {
+    "text": "Yes, that sounds like a great idea."
+  },
+  "125": {
+    "text": "Still, the sun is so bright today—it's warm enough to feel a little hot..."
+  },
+  "126": {
+    "text": "In that case, please take this parasol. It will cool you down a little."
+  },
+  "127": {
+    "text": "Huh? No, I couldn't! Then you'll be stuck in the heat, Rem."
+  },
+  "128": {
+    "text": "No, please don't worry. Rem will be just fine!"
+  },
+  "129": {
+    "text": "Then let's do this."
+  },
+  "130": {
+    "text": "—Hup!"
+  },
+  "131": {
+    "text": "If we stand close like this, we can both fit under the shade of the parasol."
+  },
+  "132": {
+    "text": "What do you think? Pretty clever, right?"
+  },
+  "133": {
+    "text": "It's so cool and refreshing! Thank you very much, Lady Emilia."
+  },
+  "134": {
+    "text": "Heehee. You're very welcome."
+  },
+  "135": {
+    "text": "Hmm. My stance slipped slightly as I loosed that arrow. Even knowing I was watched, I hadn't meant to tense up—"
+  },
+  "136": {
+    "text": "How d'ya like my outfit today? A celebration?"
+  },
+  "138": {
+    "text": "Guh, such terribly strong evil—",
+    "speaker_en": "Silver Lily"
+  },
+  "139": {
+    "text": "Blue Lemon Wand!"
+  },
+  "140": {
+    "text": "If we're playing the villains, let's do it properly, Master—",
+    "speaker_en": "Red Lime"
+  },
+  "141": {
+    "text": "Now everyone, it's almost—",
+    "speaker_en": "White Gloxinia"
+  },
+  "62761": {
+    "text": "—."
+  },
+  "57600": {
+    "text": "—!"
+  },
+  "32674": {
+    "text": "—!"
+  },
+  "65733": {
+    "text": "—!"
+  },
+  "70160": {
+    "text": "—."
+  },
+  "86299": {
+    "text": "—Yes!"
+  },
+  "45778": {
+    "text": "..."
+  },
+  "100021": {
+    "text": "This is no time to say that! You don't get a veto!"
+  },
+  "200042": {
+    "text": "Understood, Mr. Xavier! Let's go with that from now on!"
+  },
+  "200043": {
+    "text": "No, I was joking! My bad! Wait, you've been calling me Subaru this whole time! I'm Natsuki Subaru!"
+  },
+  "300088": {
+    "text": "You idiot!!"
+  },
+  "400093": {
+    "text": "Two copper coins per Appa. Sure you're okay not being able to read even that?"
+  },
+  "500095": {
+    "text": "Huh? Flat broke? Sorry, pal, I'm running a business here. If you're just window-shopping, beat it. Shoo, shoo!"
+  }
+}

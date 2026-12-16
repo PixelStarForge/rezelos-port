@@ -1,0 +1,825 @@
+{
+  "1": {
+    "text": "—Having added Elsa to their group, Subaru and the others return to the Royal Capital once more..."
+  },
+  "2": {
+    "text": "—Loot House, Day"
+  },
+  "3": {
+    "text": "...Are you out of your mind, boy?"
+  },
+  "4": {
+    "text": "I threw that away a long time ago."
+  },
+  "5": {
+    "text": "That's nothing to brag about."
+  },
+  "6": {
+    "text": "Heehee. Thank you again for your hospitality back then.\nI'm flattered you remembered me."
+  },
+  "7": {
+    "text": "—If I could forget it, I gladly would have."
+  },
+  "8": {
+    "text": "Sweat beaded on Old Man Rom's brow as Elsa flashed him a bewitching smile."
+  },
+  "9": {
+    "text": "Memories of having his throat slashed and nearly losing his life flashed through his mind."
+  },
+  "10": {
+    "text": "Old Man Rom, do me a solid here and let bygones be bygones."
+  },
+  "11": {
+    "text": "Hmm, since when did you and I have that kind of debt between us...?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Explain in detail",
+        "quote": "We've been through a lot, haven't we? Who was it who saved your bacon with Elsa?"
+      },
+      {
+        "i": 1,
+        "subject": "Brush it off",
+        "quote": "Come on, we're old pals, Old Man Rom!"
+      }
+    ]
+  },
+  "12": {
+    "text": "One thing's for sure—it certainly wasn't thanks to you."
+  },
+  "13": {
+    "text": "That doesn't match my recollection either."
+  },
+  "14": {
+    "text": "—Good grief, you can't even pay off your tab, yet you've always got a smooth answer ready."
+  },
+  "15": {
+    "text": "Nobody said anything about skipping out on it.\nOnce I get the coin, I'll pay you back."
+  },
+  "16": {
+    "text": "I'd appreciate seeing some sign of that coin sometime soon."
+  },
+  "17": {
+    "text": "I did think the sum you offered me was rather ambitious for you, so this is where the bill was coming due."
+  },
+  "18": {
+    "text": "Being in debt to you is a terrifying prospect..."
+  },
+  "19": {
+    "text": "Flip that around, and it just means you pick and choose who you think you can push around, nya."
+  },
+  "20": {
+    "text": "Don't go saying stuff just to stir the pot..."
+  },
+  "21": {
+    "text": "I'm genuinely grateful to Old Man Rom for always indulging my crazy requests—"
+  },
+  "22": {
+    "text": "Wait, that's not what we came here to talk about!"
+  },
+  "23": {
+    "text": "You walked yourself right into that one, I suppose. You brought it on yourself, in fact."
+  },
+  "24": {
+    "text": "—Aye, gratitude alone won't fill an empty belly."
+  },
+  "25": {
+    "text": "All right, I get it!\nI'll pay you back sooner or later, I swear!"
+  },
+  "26": {
+    "text": "More importantly, any progress on the intel I asked for?"
+  },
+  "27": {
+    "text": "As a matter of fact, a rumor just landed in my lap about a magic sword called the \"Spirit Killer.\""
+  },
+  "28": {
+    "text": "...\"Spirit Killer\"?"
+  },
+  "29": {
+    "text": "I don't know the specifics, but word is it sleeps alongside mounds of treasure in the manor of a noble named Libark."
+  },
+  "30": {
+    "text": "Just a rumor, huh... Sounds like the kind of tall tale you'd hear anywhere."
+  },
+  "31": {
+    "text": "—Hold on. Libark... as in Count Libark?"
+  },
+  "32": {
+    "text": "You know him?"
+  },
+  "33": {
+    "text": "Yeah... That name rings a bell, actually."
+  },
+  "34": {
+    "text": "Wasn't he an eccentric who collected all sorts of treasures, starting with Metia, as a hobby?"
+  },
+  "35": {
+    "text": "Aye. Word is he got obsessed, snapping up curios and selling off his estate and heirlooms for it."
+  },
+  "36": {
+    "text": "A collector noble, huh... If Ferris backs it up, it might actually be worth checking out."
+  },
+  "37": {
+    "text": "Hold on, I'm not done yet."
+  },
+  "38": {
+    "text": "When Libark died of illness ten years ago, to keep his collection out of anyone else's hands,"
+  },
+  "39": {
+    "text": "he activated a mabeast-luring Metia and turned his own manor into a den of mabeasts."
+  },
+  "40": {
+    "text": "Ever since, his domain's been a cursed wasteland not even grave robbers dare go near."
+  },
+  "41": {
+    "text": "—Why do I feel like I heard a story just like that recently?"
+  },
+  "42": {
+    "text": "If you don't believe me, I won't force you to."
+  },
+  "43": {
+    "text": "No, I'm not doubting you."
+  },
+  "44": {
+    "text": "I think we ought to go check it out.\nWhat does everyone else think?"
+  },
+  "45": {
+    "text": "Subaru looked around, but the other three wore indifferent expressions and offered no immediate reply."
+  },
+  "46": {
+    "text": "Do whatever you want, Subaru. Doesn't matter to me."
+  },
+  "47": {
+    "text": "—Yeah, well, with this lineup, I figured you'd say that."
+  },
+  "48": {
+    "text": "I know I'm the one who brought it up, but I wouldn't recommend it."
+  },
+  "49": {
+    "text": "If the rumors are true, that manor's crawling with mabeasts, you know?"
+  },
+  "51": {
+    "text": "If we really find the \"Spirit Killer\" there, poking a mabeast nest is no big deal."
+  },
+  "52": {
+    "text": "True. I have no interest in treasure either, though dangerous places do intrigue me."
+  },
+  "53": {
+    "text": "—Then it's settled.\nWe're heading to the Libark Domain."
+  },
+  "54": {
+    "text": "Facing Subaru's clenched fist and Elsa's unfathomable smile, Old Man Rom held his head."
+  },
+  "55": {
+    "text": "—Honest to goodness, if you're so grateful, couldn't you listen to my advice once in a while?"
+  },
+  "56": {
+    "text": "Sorry, that's a separate matter from this."
+  },
+  "57": {
+    "text": "Don't worry.\nI'm not gonna die in a place like that."
+  },
+  "58": {
+    "text": "With their course decided, Subaru's group left the loot house at once to make preparations."
+  },
+  "59": {
+    "text": "Not that I'm worried about you or anything..."
+  },
+  "60": {
+    "text": "Well, if you make it back in one piece, I suppose I can pour you another glass of milk."
+  },
+  "62": {
+    "text": "—With a lead on the \"Spirit Killer,\" they set off for Count Libark's manor. Waiting ahead is..."
+  },
+  "63": {
+    "text": "—Libark Domain Forest, Night"
+  },
+  "64": {
+    "text": "Bound for Count Libark's manor, Subaru's party made camp for the night in the Libark Domain forest."
+  },
+  "65": {
+    "text": "You worked hard today.\nGet some good rest."
+  },
+  "66": {
+    "text": "I've thought so for a while now, but she really is a splendid ground dragon."
+  },
+  "67": {
+    "text": "She's run almost nonstop all the way here today without a single complaint."
+  },
+  "68": {
+    "text": "I'm sure she has the most wonderful bowels."
+  },
+  "69": {
+    "text": "Don't even joke about that."
+  },
+  "70": {
+    "text": "Oh, how scary. Though I wasn't joking about wanting to cut open her belly."
+  },
+  "71": {
+    "text": "If you two are going to fight, take it somewhere else, nya."
+  },
+  "72": {
+    "text": "—We're not fighting."
+  },
+  "73": {
+    "text": "Though I wouldn't mind if we did."
+  },
+  "75": {
+    "text": "She's not just my ride.\nShe's a partner who's stuck with me for years."
+  },
+  "76": {
+    "text": "I did think you had terrible luck when it came to traveling companions this time around..."
+  },
+  "77": {
+    "text": "It seems you used up all your good fortune on your very first mount."
+  },
+  "78": {
+    "text": "—Refusing to warm up to anyone but Subaru sure makes her stubborn, though, nya."
+  },
+  "79": {
+    "text": "I even tried feeding her lunch myself and she wouldn't touch a bite. Talk about a shock."
+  },
+  "80": {
+    "text": "It is hardly surprising, in fact."
+  },
+  "81": {
+    "text": "Taking food straight from your hands right now would require considerable courage, I suppose."
+  },
+  "82": {
+    "text": "Haha, Beatrice is as harsh as ever, nya."
+  },
+  "83": {
+    "text": "—Wait, though, why is it?"
+  },
+  "84": {
+    "text": "I feel like I've seen that ground dragon somewhere before, nya."
+  },
+  "85": {
+    "text": "Where did you tame her, Subaru?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Didn't tame her",
+        "quote": "I don't remember ever taming her."
+      },
+      {
+        "i": 1,
+        "subject": "Mention the place",
+        "quote": "Where was it again...\nSomewhere around Flugel's Tree, I think."
+      }
+    ]
+  },
+  "86": {
+    "text": "I collapsed by the roadside, we happened to cross paths, and we just hit it off."
+  },
+  "87": {
+    "text": "I suppose you simply had good chemistry."
+  },
+  "88": {
+    "text": "Hmm..."
+  },
+  "89": {
+    "text": "Hey, something's nagging at me. Mind if I examine her a little?"
+  },
+  "90": {
+    "text": "Relax, I won't do anything painful."
+  },
+  "91": {
+    "text": "Under Ferris's scrutinizing gaze, Patrasche shrank back."
+  },
+  "92": {
+    "text": "Knock it off already, you guys."
+  },
+  "93": {
+    "text": "You brought it on yourself, in fact."
+  },
+  "94": {
+    "text": "Just then, Elsa drew the blade at her hip."
+  },
+  "95": {
+    "text": "Hey, you—"
+  },
+  "96": {
+    "text": "For a moment Subaru feared she had something sinister in mind, only to realize at once he was mistaken."
+  },
+  "97": {
+    "text": "Straining his ears, Subaru heard it too. Multiple sets of footsteps were rushing toward them."
+  },
+  "98": {
+    "text": "Quite a pack of them.\nAnd fast, too."
+  },
+  "99": {
+    "text": "We're already inside the domain.\nMust be the mabeasts Old Man Rom warned us about."
+  },
+  "100": {
+    "text": "Patrasche, stay by the fire!\nBeatrice, watch Ferris!"
+  },
+  "101": {
+    "text": "—Shaaa!"
+  },
+  "102": {
+    "text": "The instant Subaru barked his orders, a crimson shadow lunged out from the surrounding branches."
+  },
+  "103": {
+    "text": "From above?!"
+  },
+  "104": {
+    "text": "Elsa's slash cleaved the leaping mabeast in two—an ape-like creature half Subaru's height."
+  },
+  "105": {
+    "text": "A Mazira—a mabeast that excels at pack hunting and is fairly cunning, I suppose."
+  },
+  "106": {
+    "text": "Ambushed in a forest, there's no telling where they'll strike from, in fact."
+  },
+  "107": {
+    "text": "—Shaaa!",
+    "speaker_en": "Mazira"
+  },
+  "108": {
+    "text": "Thanks for the commentary!"
+  },
+  "109": {
+    "text": "Subaru drew the sword at his waist too, slashing down a mabeast diving from overhead."
+  },
+  "110": {
+    "text": "Between the pitch-dark forest visibility, the sheer numbers, and their speed, the odds were rough."
+  },
+  "111": {
+    "text": "Turn toward a snapping branch, and another lunged from behind; fend that off, and a new one pounced."
+  },
+  "112": {
+    "text": "That first branch snap was a decoy?!\nSo that's what she meant by cunni—"
+  },
+  "113": {
+    "text": "Elsa's wicked blade swept away two Maziras clinging to Subaru."
+  },
+  "114": {
+    "text": "Saved my skin—"
+  },
+  "115": {
+    "text": "—Heehee."
+  },
+  "116": {
+    "text": "—Shaaa!",
+    "speaker_en": "Maziras"
+  },
+  "117": {
+    "text": "Elsa intercepted three mabeasts descending from the branches in a single sweep."
+  },
+  "118": {
+    "text": "—Gugyaaa!",
+    "speaker_en": "Mazira"
+  },
+  "119": {
+    "text": "Elsa herself dashed up a tree trunk, seizing the initiative to strike the Maziras first."
+  },
+  "120": {
+    "text": "Leaping from branch to branch to carve up her prey, she looked to Subaru like a ferocious black panther."
+  },
+  "121": {
+    "text": "A mound of ape mabeast corpses began piling up before the group."
+  },
+  "122": {
+    "text": "It looks like it'll be faster just to cut down the trees with them."
+  },
+  "123": {
+    "text": "After an unbelievable aerial fight, Elsa dropped down and drove her blades through the trees."
+  },
+  "124": {
+    "text": "Tree after tree toppled, taking Maziras down with them as the mabeasts' shrieks echoed through the woods."
+  },
+  "125": {
+    "text": "—Gugyaaa!",
+    "speaker_en": "Maziras"
+  },
+  "126": {
+    "text": "—She's monstrously strong, nya.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Praise Elsa",
+        "quote": "Yeah...\nGuess that's the \"Bowel Hunter\" for you."
+      },
+      {
+        "i": 1,
+        "subject": "Pity the enemy",
+        "quote": "Fighting alongside her, I almost start feeling sorry for our enemies sometimes."
+      }
+    ]
+  },
+  "127": {
+    "text": "And every corpse lying around here has its belly—"
+  },
+  "128": {
+    "text": "Seriously, what sick taste."
+  },
+  "129": {
+    "text": "—Still, we're way outnumbered.\nAre there just too many of them...?"
+  },
+  "130": {
+    "text": "—Shaaa!",
+    "speaker_en": "Maziras"
+  },
+  "131": {
+    "text": "Elsa! Fall back for a second!"
+  },
+  "132": {
+    "text": "I can't very well do that.\nI'm just getting to the good part."
+  },
+  "133": {
+    "text": "—What?!"
+  },
+  "134": {
+    "text": "Gaaaaah!",
+    "speaker_en": "Giant Mabeast"
+  },
+  "135": {
+    "text": "Whoa, it's huge?!\nThe pack leader?!"
+  },
+  "136": {
+    "text": "Gaaaaah!",
+    "speaker_en": "Boss Mazira"
+  },
+  "137": {
+    "text": "The Boss Mazira hurled a thick tree limb, and Elsa dodged straight inside its guard."
+  },
+  "138": {
+    "text": "Her blade clashed with the giant mabeast's claws, ringing through the woods like grinding iron."
+  },
+  "139": {
+    "text": "—Wonderful. You can keep up with this speed.\nI can go even faster!"
+  },
+  "140": {
+    "text": "Gaaaaah!",
+    "speaker_en": "Boss Mazira"
+  },
+  "142": {
+    "text": "Damn it!\nHer bad habit's acting up again!"
+  },
+  "143": {
+    "text": "—Shaaa!",
+    "speaker_en": "Mazira"
+  },
+  "144": {
+    "text": "—Raaah!"
+  },
+  "145": {
+    "text": "—Gugyaaa!",
+    "speaker_en": "Mazira"
+  },
+  "146": {
+    "text": "Cursing under his breath, Subaru cut down the Maziras circling past Elsa toward him."
+  },
+  "147": {
+    "text": "—Shaaa!",
+    "speaker_en": "Maziras"
+  },
+  "148": {
+    "text": "They just keep coming one after another...!"
+  },
+  "149": {
+    "text": "You really are high-maintenance, I suppose."
+  },
+  "150": {
+    "text": "Countless jet-black arrows materialized above Beatrice's head."
+  },
+  "151": {
+    "text": "—Beatrice!"
+  },
+  "152": {
+    "text": "Stay out of this!"
+  },
+  "153": {
+    "text": "Subaru lunged in between them, cleaving the mabeast Beatrice had been about to blast with magic."
+  },
+  "154": {
+    "text": "—Gugyaaa!",
+    "speaker_en": "Mazira"
+  },
+  "155": {
+    "text": "—Subaru, what do you think you're doing?!"
+  },
+  "156": {
+    "text": "At the sheer venom in Ferris's voice, Subaru found himself at a loss for words."
+  },
+  "157": {
+    "text": "I—"
+  },
+  "158": {
+    "text": "The instant Beatrice stepped in front of an enemy, his body had moved entirely on reflex."
+  },
+  "159": {
+    "text": "Instinct was screaming at him that he must never let Beatrice fight."
+  },
+  "161": {
+    "text": "You're just trying to spite Betty, in fact."
+  },
+  "162": {
+    "text": "Wrong. Subaru started to say so, only to swallow it as another mabeast lunged in."
+  },
+  "163": {
+    "text": "Subaru!"
+  },
+  "164": {
+    "text": "Gaaaaah!",
+    "speaker_en": "Boss Mazira"
+  },
+  "165": {
+    "text": "There was a second alpha ape?!"
+  },
+  "166": {
+    "text": "The Boss Mazira raised its arm and locked its sights on Ferris."
+  },
+  "167": {
+    "text": "Crap—I won't make it in time!"
+  },
+  "168": {
+    "text": "Take thiiis!!"
+  },
+  "169": {
+    "text": "Just then, a fireball shot in from the side, slamming the giant mabeast's flank and blasting it back."
+  },
+  "170": {
+    "text": "Gugaaaah!",
+    "speaker_en": "Boss Mazira"
+  },
+  "171": {
+    "text": "Ta-daaa!\nThe ally of justice has arrived!"
+  },
+  "172": {
+    "text": "Huh—"
+  },
+  "173": {
+    "text": "W-What?!"
+  },
+  "174": {
+    "text": "—Shaaa!",
+    "speaker_en": "Maziras"
+  },
+  "175": {
+    "text": "Hiyaaah!"
+  },
+  "176": {
+    "text": "—Gugyaaa!",
+    "speaker_en": "Maziras"
+  },
+  "177": {
+    "text": "The mysterious girl scattered the swarming Maziras with blasts of fire magic."
+  },
+  "178": {
+    "text": "S-She's strong..."
+  },
+  "179": {
+    "text": "Just who on earth is she?"
+  },
+  "180": {
+    "text": "Mimi's a wandering mercenary!\nSuper-duper strong!"
+  },
+  "181": {
+    "text": "Mimi?\nHer name's Mimi...?"
+  },
+  "182": {
+    "text": "Big bro, around here's super-duper dangerous!\nBetter count on Mimi!"
+  },
+  "183": {
+    "text": "Aha, a wandering mercenary, huh...\nFinally starting to wrap my head around this."
+  },
+  "184": {
+    "text": "Wanna hire a wandering mercenary? Huh? Huh?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Hire immediately",
+        "quote": "You're hired!"
+      },
+      {
+        "i": 1,
+        "subject": "State conditions",
+        "quote": "Pay's not gonna be great, you know."
+      }
+    ]
+  },
+  "185": {
+    "text": "Quick decisions are great!\nMimi likes you! You get a special discount!"
+  },
+  "186": {
+    "text": "—All right, deal.\nWe're counting on you, Mimi!"
+  },
+  "187": {
+    "text": "W-Wait, Subaru! Are you serious?!"
+  },
+  "188": {
+    "text": "Like we have time to be picky!\nBrace yourselves too!"
+  },
+  "189": {
+    "text": "Gaaaaah!",
+    "speaker_en": "Boss Mazira"
+  },
+  "190": {
+    "text": "—Shaaa!",
+    "speaker_en": "Maziras"
+  },
+  "191": {
+    "text": "Yahooo! Wipe 'em all out!"
+  },
+  "192": {
+    "text": "Mimi charged straight to the front lines, intercepting the oncoming mabeasts."
+  },
+  "193": {
+    "text": "Any mabeast she failed to finish off, Subaru quickly dispatched."
+  },
+  "194": {
+    "text": "Damn you, Subaru...!\nRecruiting someone like her on a whim..."
+  },
+  "195": {
+    "text": "Sure, thanks to her we seem to be turning things around, and she doesn't look like a bad kid, but..."
+  },
+  "196": {
+    "text": "At this point, I don't even know who has the craziest luck—"
+  },
+  "197": {
+    "text": "Hey, if you don't at least give me one word back, I'm gonna feel lonely, you know."
+  },
+  "198": {
+    "text": "Ugh, fiiine, I get it! Hmph."
+  },
+  "199": {
+    "text": "With Beatrice and Ferris watching on, Subaru's group fought tooth and nail, steadily thinning the Maziras' ranks."
+  },
+  "200": {
+    "text": "And then—."
+  },
+  "201": {
+    "text": "—Heehee!"
+  },
+  "202": {
+    "text": "Gugaaaah!",
+    "speaker_en": "Boss Mazira"
+  },
+  "203": {
+    "text": "One flash of Elsa's blade split open the Boss Mazira's belly."
+  },
+  "204": {
+    "text": "Gazing at the entrails spilling out alongside fountains of blood, her face lit with ecstasy."
+  },
+  "205": {
+    "text": "What a lovely color—.\nYou weren't half bad."
+  },
+  "206": {
+    "text": "As for that side—"
+  },
+  "207": {
+    "text": "Looks like you're about wrapped up too."
+  },
+  "208": {
+    "text": "Kaboooom!"
+  },
+  "209": {
+    "text": "Gugaaaah!",
+    "speaker_en": "Boss Mazira"
+  },
+  "211": {
+    "text": "Big bro, now, now!\nFinish it off!"
+  },
+  "212": {
+    "text": "—Hyaah!"
+  },
+  "213": {
+    "text": "Gugaaaah!",
+    "speaker_en": "Boss Mazira"
+  },
+  "214": {
+    "text": "Subaru's finishing blow cleanly severed the second Boss Mazira's head."
+  },
+  "215": {
+    "text": "—Shaaa!",
+    "speaker_en": "Maziras"
+  },
+  "216": {
+    "text": "—! Looks like they're running away!"
+  },
+  "217": {
+    "text": "Well yeah, with their bosses dead...\nGuess we can breathe easy for now."
+  },
+  "218": {
+    "text": "There were way more of them—and it was way rougher—than I expected..."
+  },
+  "219": {
+    "text": "Sheathing his sword, Subaru sank onto the ground where he stood."
+  },
+  "220": {
+    "text": "Feed Mimi till her tummy's full, and Mimi'll forgive you for now!"
+  },
+  "221": {
+    "text": "I know—"
+  },
+  "223": {
+    "text": "My, aren't you going to check if I'm okay?"
+  },
+  "224": {
+    "text": "Like you're someone I'd ever need to worry about!"
+  },
+  "226": {
+    "text": "Flugel's..."
+  },
+  "228": {
+    "text": "You really are a total scumbag who'll mooch off anyone you can get your hands on, Subaru, nya."
+  },
+  "229": {
+    "text": "...I won't deny it."
+  },
+  "40522": {
+    "text": "—"
+  },
+  "26512": {
+    "text": "—"
+  },
+  "36862": {
+    "text": "—"
+  },
+  "41105": {
+    "text": "—"
+  },
+  "34295": {
+    "text": "—"
+  },
+  "38533": {
+    "text": "—"
+  },
+  "46386": {
+    "text": "—"
+  },
+  "34135": {
+    "text": "—"
+  },
+  "47612": {
+    "text": "—Hmm."
+  },
+  "30285": {
+    "text": "—"
+  },
+  "28275": {
+    "text": "—"
+  },
+  "24484": {
+    "text": "—"
+  },
+  "78281": {
+    "text": "—"
+  },
+  "69144": {
+    "text": "—"
+  },
+  "72168": {
+    "text": "—"
+  },
+  "42940": {
+    "text": "—"
+  },
+  "83447": {
+    "text": "—"
+  },
+  "20142": {
+    "text": "—!!"
+  },
+  "59277": {
+    "text": "—Lovely."
+  },
+  "59861": {
+    "text": "—"
+  },
+  "63688": {
+    "text": "—!"
+  },
+  "74256": {
+    "text": "—"
+  },
+  "49571": {
+    "text": "—"
+  },
+  "76511": {
+    "text": "—"
+  },
+  "29239": {
+    "text": "—?!"
+  },
+  "33825": {
+    "text": "—"
+  },
+  "49589": {
+    "text": "—?!"
+  },
+  "23336": {
+    "text": "—"
+  },
+  "26234": {
+    "text": "—"
+  },
+  "46977": {
+    "text": "—"
+  },
+  "11927": {
+    "text": "—"
+  }
+}

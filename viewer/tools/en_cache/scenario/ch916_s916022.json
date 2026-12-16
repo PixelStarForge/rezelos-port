@@ -1,0 +1,391 @@
+{
+  "1": {
+    "text": "—To find the crystal needed for the Demon King's Castle, Emilia's party asks around town, yet..."
+  },
+  "2": {
+    "text": "—Thieves' Hideout — Noon"
+  },
+  "3": {
+    "text": "Sorry 'bout that. Thought I could squeeze a little more outta him."
+  },
+  "4": {
+    "text": "No, just learning the crystal is somewhere nearby is plenty. Thanks!"
+  },
+  "5": {
+    "text": "So you guys are gonna go look for it?"
+  },
+  "6": {
+    "text": "Yeah, might be closer than we think. Mind if we poke around town?"
+  },
+  "7": {
+    "text": "Knock yourselves out. Just cut me in if you find it."
+  },
+  "8": {
+    "text": "If it's something we can split, sure."
+  },
+  "9": {
+    "text": "Reinhard, keep an eye on the town. Help these guys out if anything goes down."
+  },
+  "10": {
+    "text": "Understood."
+  },
+  "11": {
+    "text": "Preciate it! All right, we're heading out!"
+  },
+  "12": {
+    "text": "For the crystal search, should we start from the north side of town?"
+  },
+  "13": {
+    "text": "May I make a suggestion?"
+  },
+  "14": {
+    "text": "What is it?"
+  },
+  "15": {
+    "text": "The city is large. It would be faster to split up and search."
+  },
+  "16": {
+    "text": "True, covering more ground separately is way more efficient."
+  },
+  "17": {
+    "text": "Then let's form two teams. I'll take the north side with Rem. Subaru, can you search the south with Ram?"
+  },
+  "18": {
+    "text": "Got it! Let's find this thing quick and easy, Sister!"
+  },
+  "19": {
+    "text": "Teaming up with Barusu fills me with nothing but dread."
+  },
+  "20": {
+    "text": "Sister, if you'd like, shall I switch with you?!"
+  },
+  "21": {
+    "text": "No, leave Barusu's leash to Ram. Rem, search thoroughly with Lady Emilia."
+  },
+  "22": {
+    "text": "Very well... With Sister watching him I feel safer, just please make sure Subaru doesn't get lost."
+  },
+  "23": {
+    "text": "Leave it to me. Ram will keep a close eye on him—"
+  },
+  "24": {
+    "text": "Just how bad do you think my sense of direction is?!"
+  },
+  "25": {
+    "text": "Let's get searching right away. Meet back at Felt's hideout if anything comes up!"
+  },
+  "26": {
+    "text": "Roger that!"
+  },
+  "27": {
+    "text": "—Lugunica City — Noon"
+  },
+  "28": {
+    "text": "Normally a treasure hunt gets my blood pumping, but..."
+  },
+  "29": {
+    "text": "With practically zero clues, this is rough. ...First step is asking around."
+  },
+  "30": {
+    "text": "Ram, let's go talk to some townsfolk."
+  },
+  "31": {
+    "text": "Hey, what's wrong, Ram?"
+  },
+  "32": {
+    "text": "It's nothing."
+  },
+  "33": {
+    "text": "You've been acting weird ever since we got to this town. Spaced out, muttering to yourself..."
+  },
+  "34": {
+    "text": "Being told that by Barusu is humiliating. I merely had something on my mind."
+  },
+  "35": {
+    "text": "Really? Well, if you were cooking up a strategy for us, I'd be grateful."
+  },
+  "36": {
+    "text": "—Barusu."
+  },
+  "37": {
+    "text": "Hmm?"
+  },
+  "38": {
+    "text": "Barusu, do you truly believe we can defeat the Demon King?"
+  },
+  "39": {
+    "text": "What's this all of a sudden? Course I do—that's the whole point of our journey."
+  },
+  "40": {
+    "text": "I see. You looked quite intimidated back in the Lost Woods, though. Aren't you afraid?"
+  },
+  "41": {
+    "text": "...Honestly? If you ask scared or not, I'm scared stiff."
+  },
+  "42": {
+    "text": "We've already got the Four Heavenly Kings and the White Whale—and the Demon King sits above all of them."
+  },
+  "43": {
+    "text": "So you're chickening out. Go home."
+  },
+  "44": {
+    "text": "I'm NOT going home! We're practically at the Demon King's front door!"
+  },
+  "45": {
+    "text": "Besides, the Demon King being strong or scary isn't a reason to give up."
+  },
+  "46": {
+    "text": "You haven't even considered losing."
+  },
+  "47": {
+    "text": "No point thinking about it. You never know till you actually try!"
+  },
+  "48": {
+    "text": "Look, somehow or other, we made it all the way here together, didn't we?"
+  },
+  "49": {
+    "text": "Emilia-tan's strong, and you and Rem give flawless support."
+  },
+  "50": {
+    "text": "If we all pool our strength, we'll beat the Demon King for sure!"
+  },
+  "51": {
+    "text": "...Hey, what's with that lukewarm reaction?"
+  },
+  "52": {
+    "text": "I asked you this when our journey began—"
+  },
+  "53": {
+    "text": "What use are you in the end, Barusu?"
+  },
+  "54": {
+    "text": "...Well, I thought a lot about it. In the end, I'm gonna support Emilia-tan as a Gadabout."
+  },
+  "55": {
+    "text": "As a Gadabout?"
+  },
+  "56": {
+    "text": "Yeah. When Emilia-tan's traveling, she always feels kinda wound up tight."
+  },
+  "57": {
+    "text": "That means she has a sense of responsibility."
+  },
+  "58": {
+    "text": "Exactly. But stay wound up too long and anyone'll snap."
+  },
+  "59": {
+    "text": "So THAT'S why I'm here—to bring smiles to Emilia-tan's face as a Gadabout!"
+  },
+  "60": {
+    "text": "...I see. At least you understand what you ought to do."
+  },
+  "61": {
+    "text": "Yep! Expect great things from me going forward!"
+  },
+  "62": {
+    "text": "And—is any of that useful in battle?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Stay silent",
+        "quote": "—"
+      },
+      {
+        "i": 1,
+        "subject": "Dodge the question",
+        "quote": "Y'know, bringing smiles to boost everyone's morale!"
+      }
+    ]
+  },
+  "63": {
+    "text": "Then we can't count you as a combatant."
+  },
+  "64": {
+    "text": "Hey, I'll pull my weight outside of combat! Besides, maybe some gag item will save us in a fight someday!"
+  },
+  "65": {
+    "text": "Doubtful. Just go home after all, Barusu."
+  },
+  "66": {
+    "text": "Way too harsh!!"
+  },
+  "67": {
+    "text": "Asked all over, and still no solid leads."
+  },
+  "68": {
+    "text": "All I learned is the city warehouses were already cleaned out when Felt's crew took over."
+  },
+  "69": {
+    "text": "Could they have hauled the crystal and everything else outside the city?"
+  },
+  "70": {
+    "text": "...Well, doubt we'll get more here. Ram, let's head back and regroup with Emilia-tan—"
+  },
+  "71": {
+    "text": "Wait, she's gone?! She was walking right behind me a second ago!"
+  },
+  "72": {
+    "text": "Heeey, Raaam! Where'd you gooo?!"
+  },
+  "73": {
+    "text": "Not a trace... Did she head back ahead of me?"
+  },
+  "74": {
+    "text": "Waaaaah!",
+    "speaker_en": "Young Girl"
+  },
+  "75": {
+    "text": "Huh?"
+  },
+  "76": {
+    "text": "*Hic*... *sniffling*...",
+    "speaker_en": "Young Girl"
+  },
+  "77": {
+    "text": "What's wrong? Did you get separated from your mom?"
+  },
+  "78": {
+    "text": "*Sniff*... No... I tripped and fell...",
+    "speaker_en": "Young Girl"
+  },
+  "79": {
+    "text": "Doesn't look scraped up, though... Must've taken a pretty hard tumble. Bet that hurt."
+  },
+  "80": {
+    "text": "Waaaaaaaaah!",
+    "speaker_en": "Young Girl"
+  },
+  "81": {
+    "text": "Whoa, wait, wait—please don't cry!"
+  },
+  "82": {
+    "text": "...Time to use my power—give me something good!"
+  },
+  "83": {
+    "text": "A bright light flares in Subaru's hand, and something materializes in his grip."
+  },
+  "84": {
+    "text": "Now, behold! What I have conjured right here is none other than—!"
+  },
+  "85": {
+    "text": "Sitting in his hand was a deflated balloon."
+  },
+  "86": {
+    "text": "What's with this shriveled-up balloon?! Why do I only summon weird junk...?!"
+  },
+  "87": {
+    "text": "If it's gonna give me trash like this, I'd rather get mayonnaise!"
+  },
+  "88": {
+    "text": "*Sniff*... Wh-what is that...? Its face... it's scary... I'm scared...",
+    "speaker_en": "Young Girl"
+  },
+  "89": {
+    "text": "—Ack, hold on a sec! Once I blow it up, it'll look super cute, I swear!"
+  },
+  "91": {
+    "text": "*Puff*—*puff*—*huff*! *Gasp*—?! *Cough, hack*!"
+  },
+  "92": {
+    "text": "M-mister?!",
+    "speaker_en": "Young Girl"
+  },
+  "93": {
+    "text": "Oh man, I'm gonna pass out from lack of oxygen!"
+  },
+  "95": {
+    "text": "...*Pfft*. Mister, you're funny!",
+    "speaker_en": "Young Girl"
+  },
+  "96": {
+    "text": "Wasn't trying to be, though... Wait, what is this doll supposed to be—"
+  },
+  "97": {
+    "text": "...Is it a doll of you, mister?",
+    "speaker_en": "Young Girl"
+  },
+  "98": {
+    "text": "Whoa, surprised myself, it really IS a doll of me!"
+  },
+  "99": {
+    "text": "...Amazing, it looks just like you! And it's all squishy!",
+    "speaker_en": "Young Girl"
+  },
+  "100": {
+    "text": "Pretty rare, right? Here, you can have it if you want."
+  },
+  "101": {
+    "text": "Ew, no thanks!",
+    "speaker_en": "Young Girl"
+  },
+  "102": {
+    "text": "After praising it like that?!"
+  },
+  "103": {
+    "text": "—Still...",
+    "speaker_en": "Young Girl"
+  },
+  "104": {
+    "text": "You worked really hard to make it so I'd smile, so...",
+    "speaker_en": "Young Girl"
+  },
+  "105": {
+    "text": "Maybe I WILL take it after all?",
+    "speaker_en": "Young Girl"
+  },
+  "106": {
+    "text": "Yeah, of course!"
+  },
+  "107": {
+    "text": "Thanks! Here, I'll give you my treasure in return!",
+    "speaker_en": "Young Girl"
+  },
+  "108": {
+    "text": "Oh, what's this? A rock?"
+  },
+  "109": {
+    "text": "Uh-huh! I found it at the big boulder outside town. Took it from the 'off-lim-its?' area, so keep it a secret!",
+    "speaker_en": "Young Girl"
+  },
+  "110": {
+    "text": "...Am I even allowed to accept this?"
+  },
+  "111": {
+    "text": "Well, it IS a gift from her. Thanks, I'll treasure it!"
+  },
+  "112": {
+    "text": "Mm-hmm!",
+    "speaker_en": "Young Girl"
+  },
+  "113": {
+    "text": "All right, since you gave me your treasure, here's another Subaru doll as a thank-you!"
+  },
+  "114": {
+    "text": "No thanks on that one!",
+    "speaker_en": "Young Girl"
+  },
+  "115": {
+    "text": "We were having such a heartwarming moment here?!"
+  },
+  "116": {
+    "text": "You were taking so long we came looking to see what you were up to, and—"
+  },
+  "117": {
+    "text": "Subaru really never changes, does he?"
+  },
+  "118": {
+    "text": "Yes, Subaru is always so kind. Not just to us, but to children too...?"
+  },
+  "53944": {
+    "text": "—"
+  },
+  "14317": {
+    "text": "—"
+  },
+  "100063": {
+    "text": "Making people smile raises morale?"
+  },
+  "100064": {
+    "text": "Yep! Everyone smiles, I smile—total win-win!"
+  }
+}

@@ -1,0 +1,560 @@
+{
+  "1": {
+    "text": "—After healing at the clinic and securing Ferris's help, the two set out to prepare for Petelgeuse's defeat..."
+  },
+  "2": {
+    "text": "—Slums, Day"
+  },
+  "3": {
+    "text": "—Hey, Subaru, dear."
+  },
+  "4": {
+    "text": "I get that you're out to avenge Rem and all, but what are you planning by dragging me to a shady dump like this?"
+  },
+  "5": {
+    "text": "You're not plotting anything weird, are you?"
+  },
+  "6": {
+    "text": "No matter what I'm thinking, to you it's gonna look weird, isn't it?"
+  },
+  "7": {
+    "text": "—Fair point, nya."
+  },
+  "8": {
+    "text": "Your plans are always shallow, plain, and way dumber than the worst-case scenario I pictured."
+  },
+  "9": {
+    "text": "Knowing someone like you has dirt on me makes me lose faith in the world and want to hurry up and die."
+  },
+  "10": {
+    "text": "—Shut up.\nKeep that mouth of yours zipped for a second."
+  },
+  "11": {
+    "text": "—More importantly..."
+  },
+  "12": {
+    "text": "Subaru turned around and glared at the young girl trailing right at his heels."
+  },
+  "13": {
+    "text": "Why are you following us?"
+  },
+  "14": {
+    "text": "I'm not following the likes of you, in fact."
+  },
+  "15": {
+    "text": "Check your ego before it gets out of hand, I suppose."
+  },
+  "16": {
+    "text": "You don't have any intention of helping me, do you?"
+  },
+  "17": {
+    "text": "Beatrice didn't answer, though one look at her expression told him she hadn't changed her mind."
+  },
+  "18": {
+    "text": "—Go back to the manor."
+  },
+  "19": {
+    "text": "Having you hovering nearby... is an eyesore."
+  },
+  "20": {
+    "text": "Look who's talking—the very man who came crying to Betty begging for her help first, in fact."
+  },
+  "21": {
+    "text": "I have no reason to take orders from you, I suppose."
+  },
+  "22": {
+    "text": "Betty just happens to be headed the same way you are.\nNothing more to it, in fact."
+  },
+  "23": {
+    "text": "—Yeah, whatever.\nDo what you want."
+  },
+  "24": {
+    "text": "I warned you.\nWhatever happens, don't blame me."
+  },
+  "25": {
+    "text": "Hearing that from someone who only kept his life thanks to Betty is rich indeed, I suppose."
+  },
+  "26": {
+    "text": "Subaru clamped his mouth shut and started walking again. Beatrice trailed behind him, keeping a fixed distance."
+  },
+  "27": {
+    "text": "Come on, Subaru, isn't a part of you actually happy to have Beatrice tagging along?"
+  },
+  "28": {
+    "text": "Don't talk nonsense."
+  },
+  "29": {
+    "text": "If it looks like that to you, maybe you should cast that prized healing magic on your own eyes."
+  },
+  "30": {
+    "text": "If you aren't just hiding your embarrassment, poor dead Rem won't ever rest in peace, nya."
+  },
+  "32": {
+    "text": "At Ferris's flippant jab, Subaru clenched his fists and squared up to him."
+  },
+  "33": {
+    "text": "—What's that supposed to mean?"
+  },
+  "34": {
+    "text": "Just thinking how ridiculous it is that you don't even realize how lucky you are."
+  },
+  "35": {
+    "text": "Lucky...?\nWhat the hell are you talking about?"
+  },
+  "36": {
+    "text": "Guess you wouldn't get it, nya."
+  },
+  "37": {
+    "text": "Honestly, that exact blind spot of yours is why I hate your guts so much."
+  },
+  "38": {
+    "text": "—Quit jumping to conclusions. If you've got something to say, spit it out."
+  },
+  "39": {
+    "text": "I don't owe you the trouble of spelling things out for you, Subaru."
+  },
+  "40": {
+    "text": "Stay bitter. Watching you act like you're having fun would just piss me off, anyway."
+  },
+  "41": {
+    "text": "If that's the attitude you're gonna take, it spares me any guilty conscience, so works for me."
+  },
+  "42": {
+    "text": "Hearing \"conscience\" from your mouth goes straight past infuriating into hilarious, nya."
+  },
+  "43": {
+    "text": "Still, I guess it beats putting on some phony apologetic act."
+  },
+  "44": {
+    "text": "Both Subaru and Ferris decided further banter was pointless and exchanged no more words."
+  },
+  "45": {
+    "text": "The trio—Subaru, Beatrice, and Ferris—cut through the slums and arrived at the loot house tucked deep within."
+  },
+  "46": {
+    "text": "—Loot House, Day"
+  },
+  "47": {
+    "text": "Whoa?!\nYou're alive, boy?!"
+  },
+  "48": {
+    "text": "Yeah, well, somehow."
+  },
+  "49": {
+    "text": "Long as you've got your life, that's all that matters. Anyway, I'm gla—"
+  },
+  "50": {
+    "text": "...Wait, what in the blazes is going on here?"
+  },
+  "51": {
+    "text": "This sneaky cat-ears here is my partner. And the little girl over there..."
+  },
+  "52": {
+    "text": "Beats me. Honestly, I've got no clue."
+  },
+  "53": {
+    "text": "R-Right... Your partner, eh..."
+  },
+  "54": {
+    "text": "Can't say this crowd looks all that friendly, though.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Ignore her",
+        "quote": "Just pretend she isn't even here."
+      },
+      {
+        "i": 1,
+        "subject": "Agree",
+        "quote": "Tell me about it. I'm half-terrified he's gonna stab me in the back any second."
+      }
+    ]
+  },
+  "55": {
+    "text": "—Ahahaha. What a funny joke, nya."
+  },
+  "56": {
+    "text": "Don't worry, even if I slip up and stab you, I'll heal you before you die, okay?"
+  },
+  "57": {
+    "text": "W-Well, how about some milk for starters?"
+  },
+  "58": {
+    "text": "Beatrice drank the milk Old Man Rom set out, while Ferris didn't so much as touch his."
+  },
+  "59": {
+    "text": "...You holding up all right, boy?"
+  },
+  "60": {
+    "text": "Don't ask stupid questions. Has there ever been a time when I was \"all right\"?"
+  },
+  "61": {
+    "text": "—More importantly, I've got a favor to ask."
+  },
+  "62": {
+    "text": "Subaru cut the small talk short by placing a pouch stuffed with gold coins in front of Old Man Rom."
+  },
+  "63": {
+    "text": "I went up against Petelgeuse."
+  },
+  "65": {
+    "text": "I got completely wrecked, and he got away. From what I hear, he's actually an evil spirit..."
+  },
+  "66": {
+    "text": "Right now he's possessing a red-haired, freckled woman, so if we track her down—"
+  },
+  "67": {
+    "text": "No, wait..."
+  },
+  "68": {
+    "text": "Subaru recalled Petelgeuse's parting words."
+  },
+  "69": {
+    "text": "He said that body was reaching its limit too, didn't he..."
+  },
+  "70": {
+    "text": "He had lost an eye to his own self-harm, and a broken blade had pierced his neck."
+  },
+  "71": {
+    "text": "Subaru had been on death's door himself, yet that red-haired woman's body had also taken no small wounds."
+  },
+  "72": {
+    "text": "There's a good chance he's jumped into a new body again. Which means..."
+  },
+  "73": {
+    "text": "Damn it!\nSo we don't even have a clue how to track him down?!"
+  },
+  "74": {
+    "text": "W-What's got into you all of a sudden? First you're muttering to yourself, then you're shouting..."
+  },
+  "75": {
+    "text": "If he can just hop bodies whenever he wants, we won't even know what face he's wearing anymore!"
+  },
+  "76": {
+    "text": "That worry is most likely unfounded, in fact."
+  },
+  "77": {
+    "text": "Compare Petelgeuse twenty years ago to the one you met recently—did he look different, I suppose?"
+  },
+  "78": {
+    "text": "Now that you mention it, he barely looked like he'd changed at all."
+  },
+  "79": {
+    "text": "Even when possessed by an evil spirit, a human body still ages, in fact."
+  },
+  "80": {
+    "text": "Only certain demi-humans, or an anomalous healer like him, stay unchanged for twenty years, I suppose."
+  },
+  "81": {
+    "text": "So the Petelgeuse I ran into wasn't in the same body as twenty years ago...?"
+  },
+  "82": {
+    "text": "For a man with such violent self-harm habits, one body lasting twenty years did seem unnatural."
+  },
+  "83": {
+    "text": "Then are you saying he keeps spares of the exact same body lying around?!"
+  },
+  "84": {
+    "text": "—The Romanee-Conti clan."
+  },
+  "85": {
+    "text": "That spirit needs a human host to exist, so a clan exists solely to offer their flesh to it, in fact."
+  },
+  "86": {
+    "text": "They alter their bodies to become worthy vessels and repeat selective breeding suited to that purpose..."
+  },
+  "87": {
+    "text": "Naturally, their builds and faces end up looking alike, I suppose."
+  },
+  "88": {
+    "text": "Body modification and selective breeding—"
+  },
+  "89": {
+    "text": "Subaru was briefly left speechless by the sheer horror of what the girl was describing."
+  },
+  "90": {
+    "text": "So the Romanee-Conti clan are basically thoroughbreds bred to be Petelgeuse's vessels..."
+  },
+  "92": {
+    "text": "If his current \"Finger\" body hit its limit, he will pick his next vessel from that clan, in fact."
+  },
+  "93": {
+    "text": "The flesh is pulled toward the possessing soul, so his features inevitably converge, I suppose."
+  },
+  "94": {
+    "text": "It makes me sick to my stomach, yet ironically that's a lucky break for us...?"
+  },
+  "95": {
+    "text": "—In short, we keep gathering intel on the Witch Cultists same as before, eh?"
+  },
+  "96": {
+    "text": "Yeah... A gaunt man with dark green hair and bulging eyes. Plus, there's one more thing I want you to dig up intel on."
+  },
+  "97": {
+    "text": "—Spit it out. I'll at least hear you out."
+  },
+  "98": {
+    "text": "A weapon that even I can use to kill an evil spirit.\nI want you to track one down."
+  },
+  "99": {
+    "text": "A weapon for killing evil spirits, huh... Always throwing impossible requests my way."
+  },
+  "100": {
+    "text": "Even the smallest lead will do.\nRight now, even if I find him, I can't kill him."
+  },
+  "101": {
+    "text": "Got it... I know a contact who's versed in that sort of thing. I'll ask around."
+  },
+  "102": {
+    "text": "Also, use this coin to get me a dragon carriage light enough for Patrasche to pull."
+  },
+  "103": {
+    "text": "Looks like we're about to have a pretty big crew."
+  },
+  "104": {
+    "text": "Treating me like an errand boy... Even a one-dragon carriage costs more than this measly pouch."
+  },
+  "105": {
+    "text": "Put it on my tab."
+  },
+  "106": {
+    "text": "You haven't forgotten you barely paid off the interest last time, have you?"
+  },
+  "107": {
+    "text": "Healing up ate up way too much time.\nI want to move out ASAP."
+  },
+  "108": {
+    "text": "Can you have it ready by tomorrow?"
+  },
+  "109": {
+    "text": "A rush job costs extra, you know."
+  },
+  "110": {
+    "text": "Put it on my tab."
+  },
+  "111": {
+    "text": "Good grief, that tab of yours just keeps piling up."
+  },
+  "112": {
+    "text": "And I need funds to repair and tune this thing too."
+  },
+  "113": {
+    "text": "Subaru held up his prosthetic left arm, battered from his battle with Petelgeuse."
+  },
+  "114": {
+    "text": "Couldn't you get that fixed right here in the capital?"
+  },
+  "115": {
+    "text": "Where in the world are you rushing off to, and what for?"
+  },
+  "116": {
+    "text": "Didn't I say we're getting a bigger crew?\nI'm recruiting muscle."
+  },
+  "117": {
+    "text": "We're headed for Bishito. Last time we met, she mentioned setting up shop around there."
+  },
+  "118": {
+    "text": "That's a fairly thriving city, though I've heard some nasty rumors out of there lately."
+  },
+  "119": {
+    "text": "You've actually got an acquaintance in a place like that?"
+  },
+  "120": {
+    "text": "—Trust me, Old Man Rom, you're better off not asking."
+  },
+  "121": {
+    "text": "—Forest, Night"
+  },
+  "122": {
+    "text": "The dragon carriage was procured the very next day, and Subaru's group set out at once."
+  },
+  "123": {
+    "text": "That night—."
+  },
+  "124": {
+    "text": "Since setting out, scarcely anything resembling conversation had passed between the three."
+  },
+  "125": {
+    "text": "Nor did any of them seem inclined to treat that as a problem. The air remained stiflingly heavy."
+  },
+  "126": {
+    "text": "Before long, Beatrice turned in for the night, and Ferris drifted off to sleep as well."
+  },
+  "127": {
+    "text": "As Subaru quietly tended the fire, a voice spoke to him."
+  },
+  "128": {
+    "text": "Subaru..."
+  },
+  "129": {
+    "text": "—I figured it was about time you showed up."
+  },
+  "131": {
+    "text": "Rem...\nAt long last..."
+  },
+  "132": {
+    "text": "At long last, I've got that bastard's trail."
+  },
+  "133": {
+    "text": "He's got his lackeys gathered and he's plotting something. Nothing's happened in the area yet, though."
+  },
+  "134": {
+    "text": "Which means he's about to make his move."
+  },
+  "135": {
+    "text": "Petelgeuse would surface again soon. It was only intuition, yet Subaru was certain."
+  },
+  "136": {
+    "text": "Please, don't push yourself too recklessly.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Speak firmly",
+        "quote": "If I don't get reckless here, when the hell else am I supposed to?!"
+      },
+      {
+        "i": 1,
+        "subject": "Speak quietly",
+        "quote": "Don't make that face...\nWe've finally made it this far."
+      }
+    ]
+  },
+  "137": {
+    "text": "I even brought Ferris along precisely so I can afford to be reckless."
+  },
+  "138": {
+    "text": "This has to be my last shot.\nNo way in hell I'm letting it slip away."
+  },
+  "139": {
+    "text": "Subaru..."
+  },
+  "140": {
+    "text": "I know what he really is now.\nI'm sure I'll find a way to kill him, too."
+  },
+  "141": {
+    "text": "So just watch me, Rem...!"
+  },
+  "142": {
+    "text": "The phantom Rem conjured by Subaru's mind fixed him with an anxious gaze."
+  },
+  "143": {
+    "text": "Subaru himself knew well enough that by now this vengeance was nothing more than self-indulgence."
+  },
+  "144": {
+    "text": "Yet even so—."
+  },
+  "145": {
+    "text": "I am going to kill that man...!"
+  },
+  "147": {
+    "text": "—You've really lost it, haven't you, nya."
+  },
+  "148": {
+    "text": "Well, I'm hardly in any position to talk, though."
+  },
+  "149": {
+    "text": "At least you have someone to talk to, even if she's only in your head. That makes you luckier than me..."
+  },
+  "150": {
+    "text": "I'm almost there!\nWith you here, I can afford to take a few risks!"
+  },
+  "151": {
+    "text": "One more step—just one more step and my hands will be around his throat!"
+  },
+  "152": {
+    "text": "What—"
+  },
+  "153": {
+    "text": "N-Now hold on, I can't just let that slide."
+  },
+  "11876": {
+    "text": "—"
+  },
+  "32498": {
+    "text": "—"
+  },
+  "58904": {
+    "text": "—"
+  },
+  "15757": {
+    "text": "—"
+  },
+  "67262": {
+    "text": "—"
+  },
+  "64952": {
+    "text": "—"
+  },
+  "56986": {
+    "text": "—!"
+  },
+  "65623": {
+    "text": "—"
+  },
+  "13174": {
+    "text": "—"
+  },
+  "84427": {
+    "text": "—"
+  },
+  "42745": {
+    "text": "—"
+  },
+  "51918": {
+    "text": "—"
+  },
+  "20046": {
+    "text": "—"
+  },
+  "59003": {
+    "text": "—"
+  },
+  "61450": {
+    "text": "—"
+  },
+  "76882": {
+    "text": "—"
+  },
+  "65702": {
+    "text": "—"
+  },
+  "63820": {
+    "text": "—"
+  },
+  "85217": {
+    "text": "—"
+  },
+  "26653": {
+    "text": "—"
+  },
+  "87813": {
+    "text": "—"
+  },
+  "11426": {
+    "text": "—!!"
+  },
+  "54442": {
+    "text": "—"
+  },
+  "48328": {
+    "text": "—Yo."
+  },
+  "78392": {
+    "text": "—"
+  },
+  "15044": {
+    "text": "—"
+  },
+  "32629": {
+    "text": "Mph..."
+  },
+  "74594": {
+    "text": "—"
+  },
+  "60631": {
+    "text": "—"
+  },
+  "14671": {
+    "text": "—"
+  }
+}

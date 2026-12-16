@@ -339,7 +339,8 @@
     "speaker_en": "Elsa"
   },
   "72": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "!!"
   },
   "73": {
     "text": "Let's call it a day for now. Eventually, I'll carve open your bellies, too.",
@@ -420,7 +421,8 @@
     "speaker_en": "Subaru"
   },
   "93": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—!!"
   },
   "94": {
     "text": "Kill you? I wouldn't do anything that awful out of the blue.",
@@ -705,7 +707,8 @@
     "speaker_en": "Subaru"
   },
   "157": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "—"
   },
   "158": {
     "text": "Hehe.",

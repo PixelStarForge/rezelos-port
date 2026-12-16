@@ -1,0 +1,237 @@
+{
+  "1": {
+    "text": "—Hero Emilia's party attempts to cross the forest toward the next town, only to notice something strange..."
+  },
+  "2": {
+    "text": "—Highway — Morning"
+  },
+  "3": {
+    "text": "All right, a brand-new morning! Today's the day we clear these woods, everyone!"
+  },
+  "4": {
+    "text": "Heehee. You're reeeally energetic this morning, Subaru."
+  },
+  "5": {
+    "text": "That's one of Subaru's best qualities, after all."
+  },
+  "6": {
+    "text": "Even though Barusu was the very last one to wake up."
+  },
+  "7": {
+    "text": "Wait, I kept everyone waiting?! Sorry about that!"
+  },
+  "8": {
+    "text": "Still, sleeping like a log left me bursting with energy! A forest or two will be a piece of cake!"
+  },
+  "9": {
+    "text": "That's the spirit! Let's head out bright and cheerful today too!"
+  },
+  "10": {
+    "text": "—Forest — Morning"
+  },
+  "11": {
+    "text": "Started out cheerful and all, sure, but this forest is crazy dense..."
+  },
+  "12": {
+    "text": "The grass grows reeeally tall here. We might lose sight of the trail."
+  },
+  "13": {
+    "text": "There are plenty of sharp leaves too. Please watch your step."
+  },
+  "14": {
+    "text": "The dirt's super slick here! Careful, Emilia-tan!"
+  },
+  "15": {
+    "text": "Thanks, I'll manage. I'll just slice away any brush blocking our path."
+  },
+  "16": {
+    "text": "That's my Emilia-tan—so fearless!"
+  },
+  "17": {
+    "text": "Still, hacking through brush like this really gives off that true adventure vibe!"
+  },
+  "18": {
+    "text": "You're awfully carefree. Why don't you slip off a ledge and go home, Barusu?"
+  },
+  "19": {
+    "text": "If I fell down a ravine out here, it'd be game over for good!"
+  },
+  "20": {
+    "text": "...Oh, look, the path splits in two."
+  },
+  "21": {
+    "text": "A fork in the road out in a place like this?"
+  },
+  "22": {
+    "text": "Which way ought we go?"
+  },
+  "23": {
+    "text": "Hold on, don't rush. Usually there's a signpost planted right around here."
+  },
+  "24": {
+    "text": "Is it... this? All that's left is a hole where a post used to be."
+  },
+  "25": {
+    "text": "Someone dug it up. Judging by the soil, it wasn't very long ago..."
+  },
+  "26": {
+    "text": "Hey, hey—did somebody actually steal the signpost?!"
+  },
+  "27": {
+    "text": "That's a problem. Now we won't know which path is the right one."
+  },
+  "28": {
+    "text": "Let's take the left path."
+  },
+  "29": {
+    "text": "You know the way, Ram?"
+  },
+  "30": {
+    "text": "I asked around in Karsten City. There's only one fork along the way, and we're supposed to go left."
+  },
+  "31": {
+    "text": "Nice one, Ram! You saved us!"
+  },
+  "32": {
+    "text": "All right, let's head down the left path."
+  },
+  "33": {
+    "text": "What's wrong, Emilia-tan?"
+  },
+  "34": {
+    "text": "Nothing, just... doesn't this forest feel strange?"
+  },
+  "35": {
+    "text": "Strange?"
+  },
+  "36": {
+    "text": "I haven't heard a single bird or insect since earlier."
+  },
+  "37": {
+    "text": "Come to think of it... it IS way too quiet."
+  },
+  "38": {
+    "text": "Now that you mention it, I feel like we passed that tall tree earlier too."
+  },
+  "39": {
+    "text": "We're walking in circles."
+  },
+  "40": {
+    "text": "...Could that really happen? We've been following one straight path the whole time."
+  },
+  "41": {
+    "text": "Even I'd notice if we were going in circles—"
+  },
+  "42": {
+    "text": "Wait, no way! The road's gone!!"
+  },
+  "43": {
+    "text": "The path behind us has turned into a cliff."
+  },
+  "44": {
+    "text": "You're right! That's reeeally shocking..."
+  },
+  "45": {
+    "text": "Ram, are you sure left was the right way?!"
+  },
+  "46": {
+    "text": "Are you doubting me? Quite bold of you, Barusu."
+  },
+  "47": {
+    "text": "If it's wrong, then the townsfolk who gave me directions were mistaken."
+  },
+  "48": {
+    "text": "Okay, my bad! Obviously this isn't just a matter of taking a wrong turn."
+  },
+  "49": {
+    "text": "It's like the forest itself is trying to trap us... Is this the classic RPG Lost Woods?!"
+  },
+  "50": {
+    "text": "Nobody in the last town ever mentioned the forest being like this."
+  },
+  "51": {
+    "text": "Indeed. They only said the trail was slightly steep."
+  },
+  "52": {
+    "text": "Travelers pass through here too, right? Rumors would've spread for sure."
+  },
+  "53": {
+    "text": "Which means someone is obstructing us."
+  },
+  "54": {
+    "text": "What do you mean, Ram?"
+  },
+  "55": {
+    "text": "Just as Lady Crusch told us. One of the Four Heavenly Kings excels at obstructing Heroes on their path."
+  },
+  "56": {
+    "text": "A Heavenly King... So someone bad is pulling tricks like Puck did?"
+  },
+  "57": {
+    "text": "Yes, in all likelihood."
+  },
+  "58": {
+    "text": "Pulling petty stunts to get in our way, huh..."
+  },
+  "59": {
+    "text": "—Seriously, man. We don't have time to stay stuck in a forest like this.",
+    "speaker_en": "Fake Subaru"
+  },
+  "60": {
+    "text": "Wait—who the heck are you?!"
+  },
+  "61": {
+    "text": "What're you talking about? It's me—Natsuki Subaru!",
+    "speaker_en": "Fake Subaru"
+  },
+  "62": {
+    "text": "Nah, I'm right over here too!",
+    "speaker_en": "Second Fake Subaru"
+  },
+  "63": {
+    "text": "A pack of Subarus appeared!"
+  },
+  "64": {
+    "text": "Three Subarus?!"
+  },
+  "66": {
+    "text": "Hey, Emilia-tan, you don't have to count so earnestly!"
+  },
+  "69": {
+    "text": "Listen up, fake mes! Sorry, but there's only ONE Natsuki Subaru, and it's me!"
+  },
+  "71": {
+    "text": "What nonsense! I'm the real Subaru!",
+    "speaker_en": "Fake Subaru"
+  },
+  "72": {
+    "text": "Nope, I'm the Subaruest Subaru of all!",
+    "speaker_en": "Second Fake Subaru"
+  },
+  "73": {
+    "text": "Hold it right there, impostors!"
+  },
+  "74": {
+    "text": "The Subaru standing right in front of me is the real one—he was talking with us until just now!"
+  },
+  "76": {
+    "text": "That's my Emilia-tan! I knew you'd see right through 'em!"
+  },
+  "78": {
+    "text": "Crap—then we fight, me!",
+    "speaker_en": "Fake Subaru"
+  },
+  "79": {
+    "text": "Yeah! Let's take 'em down, me!",
+    "speaker_en": "Second Fake Subaru"
+  },
+  "81042": {
+    "text": "—"
+  },
+  "27444": {
+    "text": "Oh, now you're talking sense!"
+  },
+  "45494": {
+    "text": "No way—two Subarus?!"
+  }
+}

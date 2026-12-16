@@ -1,0 +1,501 @@
+{
+  "1": {
+    "text": "—Emilia's party heads for the next town to gather information. What awaits them is..."
+  },
+  "2": {
+    "text": "—Highway — Day"
+  },
+  "3": {
+    "text": "*Pant*... *pant*... That was brutal. Now I'm terrified to touch anything at all."
+  },
+  "4": {
+    "text": "Indeed, you were a colossal nuisance. Perhaps you should try holding your breath too, Barusu."
+  },
+  "5": {
+    "text": "Oh, great idea—wait, like heck I will!"
+  },
+  "6": {
+    "text": "Listen carefully, Subaru. Straying off the paved road is terribly dangerous. Please stay alert."
+  },
+  "7": {
+    "text": "If you're uneasy, would you like to hold my hand while we walk?"
+  },
+  "8": {
+    "text": "Nah, I'll manage. I'll just watch my step from here on out."
+  },
+  "9": {
+    "text": "I see..."
+  },
+  "10": {
+    "text": "...Come to think of it, Subaru, do you know anything about the town up ahead?"
+  },
+  "11": {
+    "text": "Nope, no clue. I was told to head east, and I didn't even know the capital's layout to begin with."
+  },
+  "12": {
+    "text": "The next town is called Karsten City."
+  },
+  "13": {
+    "text": "Karsten City? Wait—does Lady Crusch happen to govern it?"
+  },
+  "14": {
+    "text": "Say, you claim you don't know anything, yet you've been studying up! How admirable."
+  },
+  "15": {
+    "text": "Wouldn't exactly call it studying, more like... Anyway, what kind of place is it?"
+  },
+  "16": {
+    "text": "It's peaceful and well-defended, having repelled raids from the Demon King's Army many times."
+  },
+  "17": {
+    "text": "We might even pick up useful intel on the Demon King's forces ahead."
+  },
+  "18": {
+    "text": "Makes sense. Next stop, info-gathering in town!"
+  },
+  "19": {
+    "text": "Usually, clues to beat the Demon King are scattered around before the final dungeon."
+  },
+  "20": {
+    "text": "Once we arrive, let's talk to every single person in town!"
+  },
+  "21": {
+    "text": "I don't think we have time to chat with literally everyone..."
+  },
+  "22": {
+    "text": "How much farther to Karsten City?"
+  },
+  "23": {
+    "text": "Almost there. We should see the town as soon as we crest this hill."
+  },
+  "24": {
+    "text": "All right, I'll run ahead real quick and take a look!"
+  },
+  "25": {
+    "text": "Stay out of the tall grass! It'll hurt if you trip again!"
+  },
+  "26": {
+    "text": "I'll be fine! I'm not a little kid!"
+  },
+  "27": {
+    "text": "Let's see, that must be Karsten City—"
+  },
+  "28": {
+    "text": "—Huh?"
+  },
+  "29": {
+    "text": "—What met his eyes was a town engulfed in flames."
+  },
+  "30": {
+    "text": "Plumes of fire rose everywhere, and citizens' screams echoed all the way up the hill."
+  },
+  "31": {
+    "text": "Subaru, this is—"
+  },
+  "32": {
+    "text": "The town's under attack...?"
+  },
+  "33": {
+    "text": "How awful..."
+  },
+  "34": {
+    "text": "—The Demon King's Army. It seems their wicked grasp has finally reached this city."
+  },
+  "35": {
+    "text": "...We have to help the people being attacked!"
+  },
+  "36": {
+    "text": "Right! Let's go!"
+  },
+  "37": {
+    "text": "Stepping over the shattered remnants of the gate, they charge into Karsten City."
+  },
+  "38": {
+    "text": "No sooner do they enter than they see people collapsed in the streets, groaning."
+  },
+  "39": {
+    "text": "—Karsten City — Day"
+  },
+  "40": {
+    "text": "—Hey! Mister, are you okay?!"
+  },
+  "41": {
+    "text": "Ugh... ughh...",
+    "speaker_en": "Collapsed Man"
+  },
+  "42": {
+    "text": "Let me examine him! Wounds—he has no wounds?"
+  },
+  "43": {
+    "text": "No way! Even though he's in so much pain...?"
+  },
+  "44": {
+    "text": "A-are you... travelers...?",
+    "speaker_en": "Collapsed Man"
+  },
+  "45": {
+    "text": "We're Hero Emilia's party! We're on a journey to defeat the Demon King's Army."
+  },
+  "46": {
+    "text": "Is that... so... Then take this letter... to Lady Crusch...",
+    "speaker_en": "Collapsed Man"
+  },
+  "47": {
+    "text": "—What's this?"
+  },
+  "48": {
+    "text": "O Hero... Please... please save this city...",
+    "speaker_en": "Collapsed Man"
+  },
+  "49": {
+    "text": "The Demon King's Army—so fluf... fy...",
+    "speaker_en": "Collapsed Man"
+  },
+  "50": {
+    "text": "M-Mister!"
+  },
+  "51": {
+    "text": "...Don't worry. He only lost consciousness."
+  },
+  "52": {
+    "text": "Everyone else lying around seems to have fainted as well."
+  },
+  "53": {
+    "text": "...Let's hurry. If we don't act fast, even more people are going to suffer."
+  },
+  "54": {
+    "text": "...Yeah."
+  },
+  "55": {
+    "text": "—Karsten City was being overrun by the Demon King's Army."
+  },
+  "56": {
+    "text": "Ferocious mabeasts gleefully chased down the fleeing townsfolk."
+  },
+  "57": {
+    "text": "Eek! No, stop! Stay away from me!",
+    "speaker_en": "Woman"
+  },
+  "58": {
+    "text": "Nooooo!",
+    "speaker_en": "Woman"
+  },
+  "59": {
+    "text": "Wicked claws descend upon an innocent woman—"
+  },
+  "60": {
+    "text": "Fluff-fluff!",
+    "speaker_en": "Cat Mabeast"
+  },
+  "61": {
+    "text": "N-no, I can't... Not this, not this...!",
+    "speaker_en": "Woman"
+  },
+  "62": {
+    "text": "Fur this soft and plush... I can't resist! So fluffyyyy—!",
+    "speaker_en": "Woman"
+  },
+  "63": {
+    "text": "Okay, NOT the twist I was expecting!"
+  },
+  "64": {
+    "text": "Whoa, what the heck is going on here?! Is this hell, or is it heaven...?"
+  },
+  "65": {
+    "text": "This is hardly the time for nonsense, Barusu."
+  },
+  "66": {
+    "text": "Look closely. Everyone touched by those mabeasts buries their face in the fur in a trance."
+  },
+  "67": {
+    "text": "What on earth is happening to them...?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Brainwashing",
+        "quote": "They've probably been brainwashed!"
+      },
+      {
+        "i": 1,
+        "subject": "Fluff addicts",
+        "quote": "You gotta be a hardcore fluff addict to pet a mabeast like that..."
+      }
+    ]
+  },
+  "68": {
+    "text": "Brainwashing?"
+  },
+  "69": {
+    "text": "Yeah, watch out. One touch of that fluff and you're completely hooked!"
+  },
+  "70": {
+    "text": "Brainwashing... How could they do something so cruel...?!"
+  },
+  "71": {
+    "text": "Let's hurry! We have to save everyone right away!"
+  },
+  "72": {
+    "text": "The scene looks way too peaceful for me to stay serious, though!"
+  },
+  "73": {
+    "text": "Fluff-fluff!",
+    "speaker_en": "Cat Mabeast"
+  },
+  "74": {
+    "text": "Oh no! I think they spotted us!"
+  },
+  "75": {
+    "text": "Emilia-tan?"
+  },
+  "76": {
+    "text": "Oh dear, Subaru... Those little guys are reeeally cute."
+  },
+  "77": {
+    "text": "What're you saying, Emilia-tan?! Sure, they're adorable as heck, but—"
+  },
+  "78": {
+    "text": "...Wait, crap, what is this?! They ARE ridiculously cute?!"
+  },
+  "79": {
+    "text": "Subaru?!"
+  },
+  "80": {
+    "text": "Fluff-fluff~",
+    "speaker_en": "Cat Mabeast"
+  },
+  "81": {
+    "text": "Yeah, I get it now. I was born into this world to pet you right alongside Emilia-tan."
+  },
+  "82": {
+    "text": "Heehee. Honestly, Subaru."
+  },
+  "83": {
+    "text": "Hehehe. All right, from today on, your name is Saburo!"
+  },
+  "84": {
+    "text": "—Get away from Subaru!!"
+  },
+  "85": {
+    "text": "Saburo?!",
+    "speaker_en": "Emilia and Subaru"
+  },
+  "86": {
+    "text": "Being petted by Subaru is MY exclusive privilege!"
+  },
+  "87": {
+    "text": "Gah?! Thanks, Rem! Man, I was seriously tripping out there! Also, I never signed off on that privilege!"
+  },
+  "88": {
+    "text": "The brainwashing probably hasn't worn off completely, so you've just forgotten."
+  },
+  "89": {
+    "text": "Pretty sure that's not it!"
+  },
+  "90": {
+    "text": "Are you alright, Lady Emilia?"
+  },
+  "91": {
+    "text": "Y-yeah. I felt all floaty too. Brainwashing sure is scary..."
+  },
+  "92": {
+    "text": "Fluff-fluff!",
+    "speaker_en": "Cat Mabeast"
+  },
+  "93": {
+    "text": "Whoa, crap! A whole tidal wave of fluff is charging us! At this rate, I'll be back in heaven—"
+  },
+  "94": {
+    "text": "Hyaaaah!!"
+  },
+  "95": {
+    "text": "Meow?!",
+    "speaker_en": "Cat Mabeast"
+  },
+  "96": {
+    "text": "Over here, everyone!"
+  },
+  "97": {
+    "text": "Whoa! Wilhelm!"
+  },
+  "98": {
+    "text": "They broke the encirclement! Let's go, everyone!"
+  },
+  "99": {
+    "text": "Forgive us for dragging you into this mid-journey."
+  },
+  "100": {
+    "text": "Not at all, you saved us too! Thank you both, Crusch, Wilhelm."
+  },
+  "101": {
+    "text": "From your appearance, you appear to be a Hero like myself."
+  },
+  "102": {
+    "text": "Yes, though I'm still just starting out."
+  },
+  "103": {
+    "text": "Experience matters little. I am glad to meet a fellow Hero in the heat of battle."
+  },
+  "104": {
+    "text": "Now, as for the situation outside—"
+  },
+  "105": {
+    "text": "Over half the city has already been overrun by those beasts."
+  },
+  "106": {
+    "text": "Their victims lose all will to fight, wandering like husks in search of furballs."
+  },
+  "107": {
+    "text": "In that state, none of them can fight."
+  },
+  "108": {
+    "text": "Defeating the beasts should break the spell, yet with such numbers, it will be no simple task."
+  },
+  "109": {
+    "text": "Still, this city is the capital's last line of defense. We cannot surrender it to the Demon King's Army."
+  },
+  "110": {
+    "text": "Staying on defense will only worsen things. We must strike back at once."
+  },
+  "111": {
+    "text": "Wait! Is there anything we can do to help?"
+  },
+  "112": {
+    "text": "We appreciate the offer, but we cannot involve travelers in our battle."
+  },
+  "113": {
+    "text": "Defeating the Demon King is my mission... I can’t ignore a city in danger because of him."
+  },
+  "114": {
+    "text": "As a fellow Hero, I want to protect this city too!"
+  },
+  "115": {
+    "text": "You have my gratitude."
+  },
+  "116": {
+    "text": "Then Hero Emilia and company—please lend us your aid in defending this city!"
+  },
+  "117": {
+    "text": "Yes, ma'am!"
+  },
+  "118": {
+    "text": "Count me in! Like hell we're letting the world get conquered by weaponized fluff!"
+  },
+  "119": {
+    "text": "Though it certainly looked like you volunteered to be conquered, Barusu."
+  },
+  "120": {
+    "text": "Hey, that was an act of God!"
+  },
+  "121": {
+    "text": "As Lady Emilia's companions, we will lend our full strength as well!"
+  },
+  "122": {
+    "text": "Your resolve does you all credit."
+  },
+  "123": {
+    "text": "Still, with the city swarming with beasts, how are we supposed to fight 'em?"
+  },
+  "124": {
+    "text": "Come to think of it, Subaru, didn't that man outside the city entrust you with a letter?"
+  },
+  "125": {
+    "text": "Oh, right! He told me to give this to Lady Crusch."
+  },
+  "126": {
+    "text": "For me?"
+  },
+  "127": {
+    "text": "—Hm. What's this..."
+  },
+  "128": {
+    "text": "What's it say?"
+  },
+  "129": {
+    "text": "Just before the attack, a giant spirit was seen heading toward the caves."
+  },
+  "130": {
+    "text": "Shortly after, hordes of beasts began pouring out from within."
+  },
+  "131": {
+    "text": "So that spirit's the ringleader commanding the mabeasts?"
+  },
+  "132": {
+    "text": "Highly likely. Furthermore, I've heard rumors—"
+  },
+  "133": {
+    "text": "One of the Four Heavenly Kings uses mabeasts to sap people’s will and conquer cities."
+  },
+  "134": {
+    "text": "The Four Heavenly Kings? Like the Demon King's top generals?"
+  },
+  "135": {
+    "text": "Yes, I've heard of the Four Heavenly Kings myself."
+  },
+  "136": {
+    "text": "They operate in the shadows worldwide as his vanguard, bringing misery everywhere."
+  },
+  "137": {
+    "text": "...I see. Then whoever's behind this attack is—"
+  },
+  "138": {
+    "text": "Yes. One of the Demon King's Four Heavenly Kings—the Great Spirit who commands mabeasts."
+  },
+  "139": {
+    "text": "...A Great Spirit?"
+  },
+  "140": {
+    "text": "Hm? What's up, Emilia-tan? Something on your mind?"
+  },
+  "141": {
+    "text": "...No, it's nothing, I think."
+  },
+  "142": {
+    "text": "Still, one of the Demon King's top brass showing up this early? Seems way ahead of schedule."
+  },
+  "143": {
+    "text": "If those beasts are spawned by the spirit, defeating their master should stop the swarm."
+  },
+  "144": {
+    "text": "Wilhelm, can I leave the city in your hands?"
+  },
+  "145": {
+    "text": "As you command."
+  },
+  "146": {
+    "text": "Hero Emilia and allies—come with me to the caves and help strike down their leader."
+  },
+  "147": {
+    "text": "Yes!"
+  },
+  "148": {
+    "text": "Let us show the Demon King's Army our strength!"
+  },
+  "58758": {
+    "text": "—"
+  },
+  "52997": {
+    "text": "—.",
+    "speaker_en": "Collapsed Man"
+  },
+  "11755": {
+    "text": "—."
+  },
+  "25016": {
+    "text": "—Ah."
+  },
+  "85322": {
+    "text": "—"
+  },
+  "100068": {
+    "text": "Fluff... addicts?"
+  },
+  "100069": {
+    "text": "Yeah. Once a fluff addict spots fluff like that, they physically cannot stop themselves from petting it."
+  },
+  "100070": {
+    "text": "Is that so?! As expected of Subaru—what sharp deduction!"
+  },
+  "100071": {
+    "text": "Anyone with eyes can see it's brainwashing. Don't believe Barusu's nonsense."
+  }
+}

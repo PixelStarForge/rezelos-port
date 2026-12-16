@@ -131,7 +131,8 @@
     "speaker_en": "Ram"
   },
   "32": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "33": {
     "text": "Hah? What's your problem?",
@@ -342,7 +343,8 @@
     "speaker_en": "Ram"
   },
   "80": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "81": {
     "text": "Barusu, are you listening?",
@@ -413,7 +415,8 @@
     "speaker_en": "Ram"
   },
   "98": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "99": {
     "text": "...You're useless, Barusu.",
@@ -439,7 +442,8 @@
     "speaker_en": "Huge Old Man"
   },
   "105": {
-    "speaker_en": "Ram"
+    "speaker_en": "Ram",
+    "text": "—"
   },
   "106": {
     "text": "And you, girl? Is there something on my face?",
@@ -570,7 +574,8 @@
     "speaker_en": "Subaru"
   },
   "136": {
-    "speaker_en": "Ram"
+    "speaker_en": "Ram",
+    "text": "—"
   },
   "137": {
     "text": "Ram, please.",
@@ -2006,10 +2011,12 @@
     "speaker_en": "Huge Old Man"
   },
   "434": {
-    "speaker_en": "Wilhelm"
+    "speaker_en": "Wilhelm",
+    "text": "—"
   },
   "435": {
-    "speaker_en": "Huge Old Man"
+    "speaker_en": "Huge Old Man",
+    "text": "—"
   },
   "436": {
     "text": "You don't know each other... Then what's with this hostile vibe?",

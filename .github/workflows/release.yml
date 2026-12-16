@@ -42,7 +42,7 @@ jobs:
           valid = []
           for c in chs:
               cnt = len(glob.glob(f'viewer/tools/en_cache/scenario/ch{c:03d}_s*.json'))
-              if c == 0 or cnt >= 5:
+              if cnt >= 1:
                   valid.append(str(c))
           print(','.join(valid) if valid else '0,1')
           EOF

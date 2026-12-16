@@ -253,7 +253,8 @@
     "speaker_en": "Wilhelm"
   },
   "64": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "65": {
     "text": "What is it, Natsuki Subaru? We've dealt with the immediate threat.",
@@ -378,7 +379,8 @@
     "speaker_en": "Subaru"
   },
   "96": {
-    "speaker_en": "Crusch"
+    "speaker_en": "Crusch",
+    "text": "—"
   },
   "97": {
     "text": "Why won't either of you say anything?! Look at what's happened to Ferris!",

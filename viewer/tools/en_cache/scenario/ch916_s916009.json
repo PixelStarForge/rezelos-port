@@ -1,0 +1,204 @@
+{
+  "1": {
+    "text": "—Reaching the Demon King's Castle with the Pafupa Crystal, Emilia's party moves to strike, yet..."
+  },
+  "2": {
+    "text": "—Wasteland — Night"
+  },
+  "3": {
+    "text": "So that's the Demon King's Castle. And that dome wrapped all around it must be the barrier."
+  },
+  "4": {
+    "text": "From the looks of it, there aren't any mabeasts hanging around outside."
+  },
+  "5": {
+    "text": "Could the ones Reinhard defeated have been all of them?"
+  },
+  "6": {
+    "text": "No, the castle should have an endless supply of mabeasts. There's no reason for guards to be this scarce...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Is it a trap?",
+        "quote": "Wouldn't surprise me if he set a trap for us."
+      },
+      {
+        "i": 1,
+        "subject": "Is he careless?",
+        "quote": "Maybe he thinks the barrier keeps us out, so he's getting cocky."
+      }
+    ]
+  },
+  "7": {
+    "text": "Indeed, mabeasts could be lying in ambush somewhere nearby."
+  },
+  "8": {
+    "text": "Either way, we can't be too careful."
+  },
+  "9": {
+    "text": "Yes, keep that in mind. Also—"
+  },
+  "10": {
+    "text": "Barusu, you haven't forgotten what lurks at the Demon King's Castle, have you?"
+  },
+  "11": {
+    "text": "The White Whale, right?"
+  },
+  "12": {
+    "text": "Correct. Every hero who challenged the Demon King in the past fell before ever getting past the White Whale."
+  },
+  "13": {
+    "text": "Crusch told us it's a mabeast of the mist, didn't she?"
+  },
+  "14": {
+    "text": "Yeah. If mist rolls in, stay sharp—never get separated from the group!"
+  },
+  "15": {
+    "text": "Also, once we break the barrier, where do we get in? The main gate's shut tight."
+  },
+  "16": {
+    "text": "There's a small side door right next to it. The Four Heavenly Kings come and go freely."
+  },
+  "17": {
+    "text": "They prioritized convenience way more than I expected?!"
+  },
+  "18": {
+    "text": "So as long as we clear the barrier, we can get straight inside the castle!"
+  },
+  "19": {
+    "text": "Yes."
+  },
+  "20": {
+    "text": "Then let's sneak up quietly, just like we did at Lugunica City!"
+  },
+  "21": {
+    "text": "Good idea. No telling what they'll pull if they spot us approaching."
+  },
+  "22": {
+    "text": "—Oh, no need for that. I've noticed you already, so feel free to march right up.",
+    "speaker_en": "Demon King"
+  },
+  "23": {
+    "text": "Wha—?!"
+  },
+  "24": {
+    "text": "That voice is—"
+  },
+  "25": {
+    "text": "Well done making it this far, Hero Emilia.",
+    "speaker_en": "Demon King"
+  },
+  "26": {
+    "text": "The Demon King!"
+  },
+  "27": {
+    "text": "To halt the Four Heavenly Kings rampaging across the land and reach my very castle...",
+    "speaker_en": "Demon King"
+  },
+  "28": {
+    "text": "Worthy of praise indeed. You've grown remarkably strong.",
+    "speaker_en": "Demon King"
+  },
+  "29": {
+    "text": "—Yes, we all worked so hard to get here just so we could defeat you!"
+  },
+  "30": {
+    "text": "I see. How tragic, though—that all that effort is about to be crushed right here.",
+    "speaker_en": "Demon King"
+  },
+  "31": {
+    "text": "Enjoy acting calm while you still can!"
+  },
+  "32": {
+    "text": "If you think we can't get inside your castle, you've got another thing coming!"
+  },
+  "33": {
+    "text": "I received the reports, Natsuki Subaru. Never did I expect you to set foot upon this land again.",
+    "speaker_en": "Demon King"
+  },
+  "34": {
+    "text": "It seems you defeated the Four Heavenly Kings and claimed the Pafupa Crystal as well.",
+    "speaker_en": "Demon King"
+  },
+  "35": {
+    "text": "You knew about all that? Pretty composed for a guy whose plans are unraveling."
+  },
+  "36": {
+    "text": "Naturally! Because my army boasts a very special guardian, you see.",
+    "speaker_en": "Demon King"
+  },
+  "37": {
+    "text": "Oh, it seems the time has come. My gluttonous friend can't wait a moment longer.",
+    "speaker_en": "Demon King"
+  },
+  "38": {
+    "text": "—What the hell is this?!"
+  },
+  "39": {
+    "text": "A magic circle?!"
+  },
+  "40": {
+    "text": "Teleportation magic! Get back from—"
+  },
+  "41": {
+    "text": "Now then, Hero Emilia and company. Let's see if you can survive this.",
+    "speaker_en": "Demon King"
+  },
+  "42": {
+    "text": "Ow-ow-ow... Where are we?"
+  },
+  "43": {
+    "text": "Still near the Demon King's Castle, it looks like."
+  },
+  "44": {
+    "text": "Why warp us all the way out here—"
+  },
+  "45": {
+    "text": "Mofaaah!",
+    "speaker_en": "Cat Mabeast"
+  },
+  "46": {
+    "text": "A horde of mabeasts\nappears!!"
+  },
+  "47": {
+    "text": "Ulgarms, Cat Mabeasts, Tree Mabeasts—there are so many!"
+  },
+  "48": {
+    "text": "It's a full-blown monster house! Throwing sheer numbers at us, huh?!"
+  },
+  "49": {
+    "text": "In other words, we were teleported straight into a trap."
+  },
+  "50": {
+    "text": "Still, these are all mabeasts we've beaten before! Let's smash through 'em and shatter that barrier ahead!"
+  },
+  "51": {
+    "text": "Right! We can't let ourselves get bogged down in a place like this!"
+  },
+  "52": {
+    "text": "Yes!",
+    "speaker_en": "Ram and Rem"
+  },
+  "58298": {
+    "text": "—!"
+  },
+  "78525": {
+    "text": "—"
+  },
+  "44638": {
+    "text": "—"
+  },
+  "62120": {
+    "text": "—!",
+    "speaker_en": "Tree Mabeast"
+  },
+  "100007": {
+    "text": "The Demon King would never be so careless. Watch your tongue, Barusu."
+  },
+  "100008": {
+    "text": "Wait, whose side is your heart even on?!"
+  },
+  "100009": {
+    "text": "I am telling you to stay on your guard."
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "1": {
+    "text": "—As usual, Felt flees through town to dodge Reinhard's watch. There, a small sideshow is underway..."
+  },
+  "2": {
+    "text": "—Town Near the Astrea Villa — Daytime"
+  },
+  "3": {
+    "text": "Whew, looks like I finally shook him."
+  },
+  "4": {
+    "text": "That bastard Reinhard, tailing me so relentlessly. Who does he think he is, my mother?"
+  },
+  "5": {
+    "text": "—No, I am your knight, Lady Felt."
+  },
+  "6": {
+    "text": "Gah?!"
+  },
+  "7": {
+    "text": "I dislike having to repeat myself, but a lady really ought to refrain from using such coarse language."
+  },
+  "8": {
+    "text": "Hah! Stop bossing me around every five seconds!"
+  },
+  "9": {
+    "text": "Just so you know, I ain't going back to the mansion. If I stay cooped up in there all day, I'll lose my mind."
+  },
+  "10": {
+    "text": "Understood. If you insist that strongly, Lady Felt, I shall look the other way just for today."
+  },
+  "11": {
+    "text": "Shut up! No matter how much you nag— Wait, really? What's gotten into you? What're you plotting...?"
+  },
+  "12": {
+    "text": "Plotting? Nothing of the sort. Seeing your demeanor, I merely judged that you needed some moderate rest."
+  },
+  "13": {
+    "text": "Here I am busting my butt to get away from you, and you're acting all high and mighty... Pisses me off."
+  },
+  "14": {
+    "text": "Still, I'm not turning down a free pass. I'll do whatever I damn well please."
+  },
+  "15": {
+    "text": "Provided that I accompany you, of course."
+  },
+  "16": {
+    "text": "What the heck?! You're still tagging along?!"
+  },
+  "17": {
+    "text": "—Hmm? What's all that racket over there?"
+  },
+  "18": {
+    "text": "Get him! Right there!",
+    "speaker_en": "Spectator"
+  },
+  "19": {
+    "text": "Sorry pal, that prize money's mine! I'm taking my wife out for a nice dinner tonight!",
+    "speaker_en": "Contestant"
+  },
+  "20": {
+    "text": "Not a chance! I promised my kid we'd go out and have some fun—I'm not backing down either!",
+    "speaker_en": "Another Contestant"
+  },
+  "21": {
+    "text": "—Tch, nice hit. Right back atcha!",
+    "speaker_en": "Contestant"
+  },
+  "22": {
+    "text": "Ooh! Is that a fight? A straight-up brawl?!"
+  },
+  "23": {
+    "text": "No, judging by the setup, it appears to be some kind of public bout."
+  },
+  "24": {
+    "text": "They're fighting inside a prepared ring. Whoever wins takes home prize money."
+  },
+  "25": {
+    "text": "Man, the crowd's going wild. Let's get a closer look."
+  },
+  "26": {
+    "text": "Go, get him! To the right, to the right—knock his lights out!"
+  },
+  "27": {
+    "text": "Lady Felt, please refrain from such unladylike conduct."
+  },
+  "28": {
+    "text": "Huh? This is how spectators are supposed to have fun!"
+  },
+  "29": {
+    "text": "Don't tell me watching this doesn't make you wanna cheer too!"
+  },
+  "30": {
+    "text": "Indeed, it is a heated match. Even watching it gets my blood pumping."
+  },
+  "31": {
+    "text": "Hmph. Funny thing to say when you're wearing a gloomy mug like that."
+  },
+  "32": {
+    "text": "—Wait a second. Don't tell me you don't just wanna watch—you wanna jump in yourself?"
+  },
+  "33": {
+    "text": "If you wanna join, just raise your hand! Looks like walk-ins are welcome, right?"
+  },
+  "34": {
+    "text": "My apologies, Lady Felt, but I cannot do that."
+  },
+  "35": {
+    "text": "Huh? Why the hell not?"
+  },
+  "36": {
+    "text": "—Hey, young man over there! We're looking for our next challenger—what do you say?",
+    "speaker_en": "Event Organizer"
+  },
+  "37": {
+    "text": "No, I..."
+  },
+  "38": {
+    "text": "Don't hold back! The guy's inviting you, so go ahead and join in!"
+  },
+  "39": {
+    "text": "Well, your young lady friend seems eager too, so why not show us what you've— Hmm?",
+    "speaker_en": "Event Organizer"
+  },
+  "40": {
+    "text": "That hair color, those eyes, and a sword bearing claw marks... Wait, could you be Sir Reinhard?!",
+    "speaker_en": "Event Organizer"
+  },
+  "41": {
+    "text": "Yes, that's right. Reinhard van Astrea."
+  },
+  "42": {
+    "text": "I-I thought so! To think Sir Reinhard himself would grace us with his presence...",
+    "speaker_en": "Event Organizer"
+  },
+  "43": {
+    "text": "...Um, I'm terribly sorry, but could we pretend I never made that offer?",
+    "speaker_en": "Event Organizer"
+  },
+  "44": {
+    "text": "Huh? Hey, what's the big idea?! You're the one who invited him over!"
+  },
+  "45": {
+    "text": "...Well, if Sir Reinhard enters the ring, there wouldn't be much of a match. So, truly, I'm very sorry...",
+    "speaker_en": "Event Organizer"
+  },
+  "46": {
+    "text": "—Ah, don't worry about it. It can't be helped."
+  },
+  "47": {
+    "text": "Like hell it can't! When the guy asked you to join, you looked kinda happy for a second there!"
+  },
+  "48": {
+    "text": "I'd be lying if I said I wasn't interested. However, the organizers have their own concerns, and above all..."
+  },
+  "49": {
+    "text": "...if I join in, the match stops being fun for everyone."
+  },
+  "50": {
+    "text": "What kind of crap is that? Hey, mister, couldn't you slap some handicap on him and let him fight anyway?"
+  },
+  "51": {
+    "text": "I'm sorry, we can't do that either. Even with restrictions, Sir Reinhard would completely overwhelm his opponent.",
+    "speaker_en": "Event Organizer"
+  },
+  "52": {
+    "text": "But—"
+  },
+  "53": {
+    "text": "I appreciate the thought, Lady Felt. However, there are even tournaments that explicitly ban me from entering."
+  },
+  "54": {
+    "text": "Being turned down is simply par for the course."
+  },
+  "55": {
+    "text": "They actually ban you from entering just for being you?!"
+  },
+  "56": {
+    "text": "Yes. In any competition, if I participate, the match loses all excitement."
+  },
+  "57": {
+    "text": "Tch. That rubs me the wrong way."
+  },
+  "58": {
+    "text": "...Lady Felt?"
+  },
+  "59": {
+    "text": "I said it rubs me the wrong way!"
+  },
+  "60": {
+    "text": "I hate that organizers ban you over a stupid excuse like that—"
+  },
+  "61": {
+    "text": "—and more than anything, I hate seeing you just shrug and give up like it can't be helped!"
+  },
+  "62": {
+    "text": "If that's how you're gonna be, I've got an idea of my own."
+  },
+  "63": {
+    "text": "Just you watch, Reinhard. I'm never gonna let you give up like that!"
+  },
+  "64": {
+    "text": "—Lady Felt!"
+  },
+  "65": {
+    "text": "—Roswaal Manor, Dining Hall — Daytime"
+  },
+  "66": {
+    "text": "—So yeah, that's the gist of it. Got any bright ideas?"
+  },
+  "67": {
+    "text": "You came all the way out here just to dump that on me?!"
+  },
+  "68": {
+    "text": "Wait, you talked that big of a game and didn't actually have a plan?!"
+  },
+  "69": {
+    "text": "Can't help it! I racked my brains, okay? Nothing good came to mind!"
+  },
+  "70": {
+    "text": "You're good at this kinda stuff, right, Big Bro? Think of something where we can go toe-to-toe with him seriously!"
+  },
+  "71": {
+    "text": "Talk about asking the impossible!"
+  },
+  "72": {
+    "text": "Still, it really is lonely that Reinhard never gets to join in on festivities like that."
+  },
+  "73": {
+    "text": "Even so, the organizer's totally right that Reinhard entering kills the whole match."
+  },
+  "74": {
+    "text": "I know that! It just ticks me off anyway!"
+  },
+  "75": {
+    "text": "And he acted so damn reasonable about it too! Anyone could tell he was thrilled when he got asked!"
+  },
+  "76": {
+    "text": "Hehe. You just want Reinhard to have fun too, don't you, Felt?"
+  },
+  "77": {
+    "text": "Huh?! As if! I just wanna knock that smug nose of his down a peg, that's all!"
+  },
+  "78": {
+    "text": "...Still, my head ain't cut out for this, so I need your brains. Come on, help me out."
+  },
+  "79": {
+    "text": "Hey, Subaru. Can't we think of something to help Reinhard out too?"
+  },
+  "80": {
+    "text": "If Reinhard could join some kind of festival game without holding back, I bet he'd have a really great time."
+  },
+  "81": {
+    "text": "...That's a crazy tall order, you know."
+  },
+  "82": {
+    "text": "Um, like that snow festival you came up with before, maybe?"
+  },
+  "83": {
+    "text": "Knowing him, he'd sculpt some absurdly majestic snow statue too. Honestly, would that even be a contest...?"
+  },
+  "84": {
+    "text": "Crafting, martial arts... I can't picture anyone beating him in anything."
+  },
+  "85": {
+    "text": "Yeah, that guy can do everything all by himself..."
+  },
+  "86": {
+    "text": "Right, everything by himself... Wait. By himself? One for all, all for one..."
+  },
+  "87": {
+    "text": "Subaru, did you just think of something?"
+  },
+  "88": {
+    "text": "Yeah, a lightbulb just went off! Wait—this might actually work!"
+  },
+  "89": {
+    "text": "Really, Big Bro?!"
+  },
+  "90": {
+    "text": "Sure, nobody can beat him one-on-one. Like Felt said, there's just way too much he can handle solo."
+  },
+  "91": {
+    "text": "So if we can't match him solo, we beat him with sheer numbers!"
+  },
+  "92": {
+    "text": "Sheer numbers...? Sounds kinda underhanded..."
+  },
+  "93": {
+    "text": "I mean we challenge him to a game built around teamwork—something meant for multiple players!"
+  },
+  "94": {
+    "text": "A game you literally can't play alone—"
+  },
+  "95": {
+    "text": "—We're gonna challenge Reinhard to 'baseball'!"
+  },
+  "83132": {
+    "text": "——"
+  },
+  "77223": {
+    "text": "——"
+  },
+  "53354": {
+    "text": "—"
+  },
+  "50981": {
+    "text": "——"
+  },
+  "43920": {
+    "text": "——"
+  },
+  "15358": {
+    "text": "——"
+  }
+}

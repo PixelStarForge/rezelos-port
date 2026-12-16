@@ -1,0 +1,398 @@
+{
+  "1": {
+    "text": "—Tied up, the Giant Killings rally to defeat Reinhard. Will they grab the go-ahead run they crave...?"
+  },
+  "2": {
+    "text": "—Baseball Field — Daytime"
+  },
+  "3": {
+    "text": "We're tied! He scored sooo many runs early, yet we actually caught right back up!"
+  },
+  "4": {
+    "text": "Yes! Victory is finally within reach!"
+  },
+  "5": {
+    "text": "Honestly, the deficit looked hopeless, I suppose. Now we can actually overtake him, in fact!"
+  },
+  "6": {
+    "text": "All thanks to Lord Roswaal's magnificent home run."
+  },
+  "7": {
+    "text": "Thanks to everyone keeping the line moving! Besides, you drove in two runs yourself, Ram!"
+  },
+  "8": {
+    "text": "And of course, Lady Felt's inside-the-park home run was truly impressive."
+  },
+  "9": {
+    "text": "Mine was just one point. Still, scraping those runs together one by one let us catch up to him!"
+  },
+  "10": {
+    "text": "Considering how badly we trailed early, this rally's a miracle. Still—"
+  },
+  "11": {
+    "text": "—'Baseball isn't over until the bottom of the ninth,' right?"
+  },
+  "12": {
+    "text": "Yeah. On Reinhard's next turn, he could flip the score right back. We need at least one run here!"
+  },
+  "13": {
+    "text": "Wait, who's due up next...?"
+  },
+  "14": {
+    "text": "...That'd be me. Let me get ready—urgh..."
+  },
+  "15": {
+    "text": "Hey, Old Man Rom, are you seriously okay?! That injury ain't a joke anymore!"
+  },
+  "16": {
+    "text": "Old Man Rom, you look like you're in sooo much pain! You shouldn't push yourself—"
+  },
+  "17": {
+    "text": "Like I told you, this much is no prob—ngh, grrk!"
+  },
+  "18": {
+    "text": "Old Man Rom! You really are pushing too hard!"
+  },
+  "19": {
+    "text": "Between his early crash and absorbing hits behind Felt, his body's hit its limit..."
+  },
+  "20": {
+    "text": "Just as the healer diagnosed, that injury was never fit for continuing the match."
+  },
+  "21": {
+    "text": "Ngh... A little rest and I'd be fine as rain..."
+  },
+  "22": {
+    "text": "Hey, Old Man Rom—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Pinch-hit myself",
+        "quote": "—I'll pinch-hit for you. Old Man Rom, rest up and save your strength for the top of the ninth."
+      },
+      {
+        "i": 1,
+        "subject": "Trust Old Man Rom",
+        "quote": "I know I'm asking the impossible, yet... can I count on you?"
+      }
+    ]
+  },
+  "23": {
+    "text": "...Having a kid worry over me means I really have gone soft."
+  },
+  "24": {
+    "text": "Fine, I'll leave it to you. Just make sure you deliver if you step in!"
+  },
+  "25": {
+    "text": "Yeah, leave it to me!"
+  },
+  "26": {
+    "text": "That boy's pitches pack a wallop. At least stand tall and stare 'em down."
+  },
+  "27": {
+    "text": "Roger. Even if I stand tall, feels like I'll get blown away like paper though!"
+  },
+  "28": {
+    "text": "Subaru, are you gonna be okay?"
+  },
+  "29": {
+    "text": "I'd love to say yes, though honestly it's rough."
+  },
+  "30": {
+    "text": "Thought so..."
+  },
+  "31": {
+    "text": "Still, I'm not giving up! I refuse to let the rally everyone fought so hard to build die with me!"
+  },
+  "32": {
+    "text": "Hate to admit it, yet I'm out of schemes. Anyone got a bright idea for hitting Reinhard's fastball?"
+  },
+  "33": {
+    "text": "Not sure if it's a 'bright idea,' though..."
+  },
+  "34": {
+    "text": "Ooh! Lay it on me, Emilia-tan!"
+  },
+  "35": {
+    "text": "Subaru, whenever you swing at the ball, you shut your eyes a little bit, don't you?"
+  },
+  "36": {
+    "text": "Huh?! I do?! 'Keep your eye on the ball' is literally rule number one!"
+  },
+  "37": {
+    "text": "Mm-hmm. So if you watch the ball properly, I bet you can hit it!"
+  },
+  "38": {
+    "text": "Seriously... I didn't even notice! I'll watch out for that. Anyone else...?"
+  },
+  "39": {
+    "text": "Now that you mention it, Subaru tends to hunch his back slightly when readying his bat."
+  },
+  "40": {
+    "text": "Hunched Subaru is wonderful too, yet straightening your posture might make swinging easier!"
+  },
+  "41": {
+    "text": "I'm getting roasted on fundamentals?! Not like I practiced my own advice much, sure!"
+  },
+  "42": {
+    "text": "Thanks, Rem—I'll give it a shot!"
+  },
+  "43": {
+    "text": "Barusu."
+  },
+  "44": {
+    "text": "...Ram, do you have notes on my batting form too?"
+  },
+  "45": {
+    "text": "No. You clearly won't get a hit anyway, so start planning our next defensive inning instead."
+  },
+  "46": {
+    "text": "At least pretend to believe in me! Even if the odds ARE slim!"
+  },
+  "47": {
+    "text": "...Jokes aside, yeah, it's bleak. My arms don't have the power to drive his pitch deep anyway."
+  },
+  "48": {
+    "text": "Then what about that bunt you tried earlier, Subaru?"
+  },
+  "49": {
+    "text": "A bunt, huh?"
+  },
+  "50": {
+    "text": "If you only need to touch the ball with your bat, surely even you have a shot!"
+  },
+  "51": {
+    "text": "True, yet if it barely dribbles out there, Reinhard'll just field it and throw me out—"
+  },
+  "52": {
+    "text": "Betty will handle that part somehow, I suppose."
+  },
+  "53": {
+    "text": "Beatrice, you will...?"
+  },
+  "54": {
+    "text": "Just focus on landing the bunt, in fact. Betty will take care of everything after!"
+  },
+  "55": {
+    "text": "...Can I really trust you on that?"
+  },
+  "56": {
+    "text": "Who do you think you're talking to, I suppose?"
+  },
+  "57": {
+    "text": "Got it. I'm trusting you, Beatrice!"
+  },
+  "58": {
+    "text": "...Hmph."
+  },
+  "59": {
+    "text": "—Subaru."
+  },
+  "60": {
+    "text": "Oh! Got a bright idea too, Puck?"
+  },
+  "61": {
+    "text": "Heheheh, actually..."
+  },
+  "62": {
+    "text": "Yeah, what is it? I'll take even a cat's paw right about now!"
+  },
+  "63": {
+    "text": "I'd love to lend you a paw, yet I honestly didn't think of anything—sorry!"
+  },
+  "64": {
+    "text": "You pull THAT gag right in the clutch?!"
+  },
+  "65": {
+    "text": "Teehee, my bad!"
+  },
+  "66": {
+    "text": "...Well, at least my shoulders relaxed."
+  },
+  "67": {
+    "text": "—Big Bro."
+  },
+  "68": {
+    "text": "Sorry, nothing's coming to me. I started this whole thing, yet here I am leaning on you guys..."
+  },
+  "69": {
+    "text": "...Hey, Felt. Tell me how you honestly feel."
+  },
+  "70": {
+    "text": "—Do you wanna win?"
+  },
+  "71": {
+    "text": "Hell yeah, I wanna win! Everyone busted their tails to get us here. I wanna beat Reinhard at 'baseball'!"
+  },
+  "72": {
+    "text": "That's all I needed to hear! Let's win this, Felt! Together, we beat Reinhard!"
+  },
+  "73": {
+    "text": "—You're up, Subaru."
+  },
+  "74": {
+    "text": "Yep, here I am!"
+  },
+  "75": {
+    "text": "Hey, Reinhard. Remember how I said baseball isn't over until the bottom of the ninth?"
+  },
+  "76": {
+    "text": "Yes. Fight on and never give up till the end—it's a fine saying."
+  },
+  "77": {
+    "text": "Thing is, in rare cases, baseball can end right after the TOP of the ninth!"
+  },
+  "78": {
+    "text": "Raising his bat high, Subaru points straight out beyond the outfield wall."
+  },
+  "79": {
+    "text": "Score here, shut you down next inning, and that's game set!"
+  },
+  "80": {
+    "text": "Bring it on, Reinhard! We're beating your full power!"
+  },
+  "81": {
+    "text": "Gladly! I'll pitch harder than ever—with everything I've got!"
+  },
+  "82": {
+    "text": "Still crazy fast...!"
+  },
+  "83": {
+    "text": "A rising fastball paints the nastiest corner of the strike zone."
+  },
+  "84": {
+    "text": "Calm down, me. I've been watching Reinhard's pitches all day."
+  },
+  "85": {
+    "text": "And I practiced right alongside everyone else...!"
+  },
+  "86": {
+    "text": "An even faster heater rockets past—his bat slices clean through empty air."
+  },
+  "87": {
+    "text": "Man, you really are incredible. Even in this pinch, your pitches just keep getting sharper."
+  },
+  "88": {
+    "text": "Still, I refuse to lose either!"
+  },
+  "89": {
+    "text": "—Hah!"
+  },
+  "90": {
+    "text": "On the third pitch, Subaru abandons his normal stance and squares his bat horizontally."
+  },
+  "91": {
+    "text": "Plant my feet, eyes wide open, straighten my back, relax my shoulders!"
+  },
+  "92": {
+    "text": "Full-power BUUUUNT—!"
+  },
+  "93": {
+    "text": "Stepping forward, his outstretched bat collides squarely with the blazing fastball."
+  },
+  "94": {
+    "text": "Sent flying upward off the wood, the ball pops high in a wobbly arc above Reinhard's head."
+  },
+  "95": {
+    "text": "He hit it...! Yet at that height, it's just a pop-up to the pitcher..."
+  },
+  "96": {
+    "text": "Yes, indeed. —If nothing changes."
+  },
+  "97": {
+    "text": "The rest is up to you, Beatrice—!"
+  },
+  "98": {
+    "text": "—You don't need to tell me, in fact!"
+  },
+  "99": {
+    "text": "Lightened by Beatrice's magic, the ball flutters onward, stretching its carry bit by bit."
+  },
+  "100": {
+    "text": "Drifting higher and farther toward the outfield wall—"
+  },
+  "101": {
+    "text": "—! Oh no!"
+  },
+  "102": {
+    "text": "Reinhard explodes into a dead sprint, reaching the fence and bounding straight up its face."
+  },
+  "103": {
+    "text": "...Ngh, he's too fast, in fact! He'll catch it!"
+  },
+  "104": {
+    "text": "The ball's way up there too, though! Come on, keep sailing away from him!"
+  },
+  "105": {
+    "text": "Hard to tell who reaches it first. All we can do now is believe and watch!"
+  },
+  "106": {
+    "text": "Kicking off the top of the outfield fence, Reinhard rockets skyward and stretches his glove out."
+  },
+  "107": {
+    "text": "—Right there!"
+  },
+  "108": {
+    "text": "Just ahead of his fingertips, the white ball hovers over the wall—"
+  },
+  "109": {
+    "text": "Go! Get over that fence!!"
+  },
+  "110": {
+    "text": "Go, go! You can do it, Mr. Ball!"
+  },
+  "111": {
+    "text": "Hooray! Hooray! Subaru's ball!"
+  },
+  "112": {
+    "text": "Uwooooooh! Go, go, baaaaall!"
+  },
+  "113": {
+    "text": "The ball grazes the tip of Reinhard's glove. Players and crowd alike hold their breath, tracking its arc."
+  },
+  "114": {
+    "text": "Not bad at all, for Barusu."
+  },
+  "115": {
+    "text": "As if carried forward by every voice cheering it on, the ball slips past his glove—"
+  },
+  "116": {
+    "text": "and sails cleanly beyond the outfield fence."
+  },
+  "117": {
+    "text": "—Did you see that, Reinhard?!"
+  },
+  "118": {
+    "text": "Combined from every ounce of our team's strength—that's our BUNT HOME RUN!"
+  },
+  "119": {
+    "text": "Thunderous cheers erupt across the stadium, showering the all-out play in endless applause."
+  },
+  "120": {
+    "text": "—You got me good, Subaru."
+  },
+  "11094": {
+    "text": "——"
+  },
+  "85166": {
+    "text": "—"
+  },
+  "61689": {
+    "text": "——"
+  },
+  "79996": {
+    "text": "——"
+  },
+  "61065": {
+    "text": "—!"
+  },
+  "79044": {
+    "text": "—!"
+  },
+  "46518": {
+    "text": "—!"
+  },
+  "100023": {
+    "text": "That was my plan from the start. I'm not so senile that a little scratch keeps me from swinging!"
+  }
+}

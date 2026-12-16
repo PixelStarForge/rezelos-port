@@ -1,0 +1,550 @@
+{
+  "1": {
+    "text": "—After repelling Mazira's attack in the Libark Domain, they question Mimi, who came to help."
+  },
+  "2": {
+    "text": "—Libark Domain Forest, Night"
+  },
+  "3": {
+    "text": "The supplies are intact, so we'd better rest here tonight as planned."
+  },
+  "4": {
+    "text": "Subaru, you've got a cut on your right hand."
+  },
+  "5": {
+    "text": "Huh?"
+  },
+  "6": {
+    "text": "He only noticed once it was pointed out—there was a scrape across the back of his right hand."
+  },
+  "7": {
+    "text": "Hold it out. I'll heal it."
+  },
+  "8": {
+    "text": "—Nah, I'm good.\nA scratch like this'll heal on its own in no time."
+  },
+  "9": {
+    "text": "Don't be stubborn. Even a tiny cut can turn nasty if dirt gets into it."
+  },
+  "10": {
+    "text": "You wouldn't want your right hand matching your left one, would you?"
+  },
+  "11": {
+    "text": "—Got it. Go ahead."
+  },
+  "12": {
+    "text": "Thanks.\nAnyway—"
+  },
+  "14": {
+    "text": "Yummy!\nThis Appa is suuuper yummy!"
+  },
+  "15": {
+    "text": "Uh, mind telling us a bit more about yourself?"
+  },
+  "16": {
+    "text": "Soaks straight into every nook and grumble of my guts!"
+  },
+  "17": {
+    "text": "You mean \"your very core.\""
+  },
+  "18": {
+    "text": "Yeah, that!"
+  },
+  "19": {
+    "text": "Hm? By the way, big bro, were you saying something?"
+  },
+  "20": {
+    "text": "She seems to be quite the big shot."
+  },
+  "21": {
+    "text": "The name Mimi..."
+  },
+  "22": {
+    "text": "I think I remember it from somewhere, nya.\nWeren't you with the \"Iron Fang\"?"
+  },
+  "23": {
+    "text": "The \"Iron Fang\"! Mimi used to be in it!\nSecond-highest rank right after the Captain!"
+  },
+  "24": {
+    "text": "Right after the Captain...?\nSo you were vice-captain?"
+  },
+  "25": {
+    "text": "Heehee, no wonder.\nThat certainly explains the skill she showed earlier."
+  },
+  "26": {
+    "text": "Big bro, more Appas!\nGot more, more, more?",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Hesitate",
+        "quote": "No, any more than this is—"
+      },
+      {
+        "i": 1,
+        "subject": "Share yours",
+        "quote": "If you're fine with mine, sure."
+      }
+    ]
+  },
+  "27": {
+    "text": "I split mine with Patrasche, so I've only got half left."
+  },
+  "28": {
+    "text": "Mimi's super modest, so half is totally fine!"
+  },
+  "29": {
+    "text": "Pretty sure \"modest\" doesn't mean what you think it does?"
+  },
+  "30": {
+    "text": "Nom nom nom nom... Hm?"
+  },
+  "31": {
+    "text": "Eh, never mind...\nSo what are you even doing out here?"
+  },
+  "32": {
+    "text": "Mimi's a wandering mercenary! An ally of justice!\nCall her and she shows up anywhere!"
+  },
+  "33": {
+    "text": "So it really was just coincidence. She doesn't seem two-faced, so I think we can trust her."
+  },
+  "34": {
+    "text": "Yeah."
+  },
+  "35": {
+    "text": "Mimi, let me fill you in.\nRight now, we're heading for Count Libark's manor."
+  },
+  "36": {
+    "text": "Running into you here must be fate.\nFirst off, I'd like to hire you to escort us there."
+  },
+  "37": {
+    "text": "Libark... Manor...?"
+  },
+  "38": {
+    "text": "Oh! Ohhh, that place!"
+  },
+  "39": {
+    "text": "Full of mabeasts and giving off total bad-news vibes!"
+  },
+  "40": {
+    "text": "Which is worse news—that place or me?"
+  },
+  "41": {
+    "text": "Hands down, big sis!"
+  },
+  "42": {
+    "text": "Oh, how unfortunate."
+  },
+  "43": {
+    "text": "Why are you guys going there anyway?"
+  },
+  "44": {
+    "text": "For vengeance—Subaru's vengeance, nya."
+  },
+  "45": {
+    "text": "Hey—"
+  },
+  "46": {
+    "text": "It's nothing to hide, is it?"
+  },
+  "47": {
+    "text": "He says a Sin Archbishop of the Witch's Cult killed someone precious to him."
+  },
+  "48": {
+    "text": "Oh! The Witch's Cult!\nThose guys are super-duper bad news!"
+  },
+  "49": {
+    "text": "Mimi's brothers and stuff got hurt by the Witch's Cult too."
+  },
+  "50": {
+    "text": "But Mimi already finished getting payback!"
+  },
+  "51": {
+    "text": "Revenge is awesome, ya know!\nMakes ya feel squeaky-clean inside!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Doubt her",
+        "quote": "You're not... making that up, are you?"
+      },
+      {
+        "i": 1,
+        "subject": "Be impressed",
+        "quote": "So you're my senior in revenge, huh. Guess you really can't judge a book by its cover."
+      }
+    ]
+  },
+  "52": {
+    "text": "Squeaky-clean, huh... Must be nice, having all your worries vanish like that."
+  },
+  "53": {
+    "text": "Yep, yep!\nWorrying never gets ya anywhere!"
+  },
+  "54": {
+    "text": "—Hey, Mimi.\nSo you were hunting Witch Cultists too, huh?"
+  },
+  "55": {
+    "text": "Do you know anything about a guy named Petelgeuse?"
+  },
+  "56": {
+    "text": "Hmm? Lemme think... Oh!"
+  },
+  "57": {
+    "text": "Mimi knows the name!\nWasn't the guy Mimi had a score to settle with, though."
+  },
+  "58": {
+    "text": "I see..."
+  },
+  "59": {
+    "text": "Big bro, Mimi'll help out with your revenge too!"
+  },
+  "60": {
+    "text": "Let's beat 'em black and blue!\nEvil never prospers in this world!"
+  },
+  "61": {
+    "text": "Subaru grasped the tiny hand Mimi held out to him."
+  },
+  "62": {
+    "text": "Yeah... You're right.\nI'm counting on you, Mimi."
+  },
+  "63": {
+    "text": "From a short distance away, Beatrice watched the two of them with hollow eyes."
+  },
+  "64": {
+    "text": "Night deepened, and the party went to sleep to prepare for tomorrow."
+  },
+  "65": {
+    "text": "—With a strong ally in Mimi, Subaru's group reaches Count Libark's manor seeking the \"Spirit Killer.\""
+  },
+  "66": {
+    "text": "—Libark Manor, Night"
+  },
+  "67": {
+    "text": "Finally made it..."
+  },
+  "68": {
+    "text": "They had set out at dawn hoping to arrive by noon, only to face relentless mabeast ambushes along the road."
+  },
+  "69": {
+    "text": "Ended up being night after all, nya."
+  },
+  "70": {
+    "text": "After coming this far, day or night makes no difference. Let's go."
+  },
+  "71": {
+    "text": "Yeah!!"
+  },
+  "72": {
+    "text": "—Shaaa!",
+    "speaker_en": "Maziras"
+  },
+  "73": {
+    "text": "Welcome committee right off the bat?!"
+  },
+  "74": {
+    "text": "Elsa darted past Subaru like an arrow and slit open the ape mabeast's belly."
+  },
+  "75": {
+    "text": "—Gugyaaa!",
+    "speaker_en": "Maziras"
+  },
+  "76": {
+    "text": "—I really have grown tired of opening up these little ones' bellies."
+  },
+  "77": {
+    "text": "Gaaaaah!",
+    "speaker_en": "Boss Mazira"
+  },
+  "78": {
+    "text": "Well then, how about that one over there?"
+  },
+  "79": {
+    "text": "That one doesn't excite me anymore either."
+  },
+  "80": {
+    "text": "Big sis! Race Mimi!\nLet's see who takes one down first!"
+  },
+  "81": {
+    "text": "My, now that sounds mildly entertaining."
+  },
+  "82": {
+    "text": "Gaaaaah!",
+    "speaker_en": "Boss Mazira"
+  },
+  "83": {
+    "text": "Elsa and Mimi charged the Boss Mazira, unleashing a ferocious assault."
+  },
+  "84": {
+    "text": "Kaboooom!"
+  },
+  "85": {
+    "text": "Gugaaaah!",
+    "speaker_en": "Boss Mazira"
+  },
+  "86": {
+    "text": "Before Elsa's wicked blades and Mimi's magic, the giant mabeast couldn't hold out for even a few seconds."
+  },
+  "87": {
+    "text": "Mimi wins! That one was totally Mimi's win!"
+  },
+  "88": {
+    "text": "Oh? I'm fairly certain I was faster."
+  },
+  "89": {
+    "text": "Ref!\nBig bro, who won just now?!"
+  },
+  "90": {
+    "text": "—Quit messing around."
+  },
+  "91": {
+    "text": "Truth be told, the two of them moved too fast for Subaru's eyes to even follow."
+  },
+  "92": {
+    "text": "Confronted by strength on a completely different plane, Subaru felt a pang of intimidation."
+  },
+  "93": {
+    "text": "Heehee."
+  },
+  "94": {
+    "text": "Heeheehee, heeheehee.\nHeeheehee, heeheehee."
+  },
+  "95": {
+    "text": "There it was again—that laughter echoing in his ears."
+  },
+  "96": {
+    "text": "You are still so \"Slothful,\" aren't you?!"
+  },
+  "97": {
+    "text": "If he had possessed strength like Elsa's or Mimi's, would he have lost that day?"
+  },
+  "98": {
+    "text": "Even if the Finger slipped away, maybe he wouldn't have needed a detour like this."
+  },
+  "99": {
+    "text": "He had to hurry. Waste time here, and that man would vanish from sight once again."
+  },
+  "100": {
+    "text": "Heeheeheeheeheeheeheeheeheehee\nHeeheeheeheeheeheeheeheeheehee\nHeeheeheeheeheeheeheeheeheehee"
+  },
+  "101": {
+    "text": "With a quiet bark, Subaru silenced the cackling echoing inside his skull."
+  },
+  "102": {
+    "text": "Bemoaning his own powerlessness now wouldn't get him anywhere."
+  },
+  "103": {
+    "text": "Right... I don't have power like theirs. That's why I'm here."
+  },
+  "104": {
+    "text": "What Subaru sought lay in a place he could only reach by accepting that truth."
+  },
+  "105": {
+    "text": "He tamed his impatience, kneading hatred and hope together into fuel solely to keep pushing forward."
+  },
+  "106": {
+    "text": "With this many vicious mabeasts swarming around, whatever's inside has gotta be worth the trouble..."
+  },
+  "107": {
+    "text": "The \"Spirit Killer\" is in here."
+  },
+  "108": {
+    "text": "This is where I get my hands on the means to kill Petelgeuse...!"
+  },
+  "109": {
+    "text": "You're creeping me out muttering to yourself like that, Subaru."
+  },
+  "110": {
+    "text": "Big bro, your face is super-duper pale!\nAre ya okay?!"
+  },
+  "111": {
+    "text": "If you're feeling sick, you should rest.\nIt'd be a problem if you pushed yourself and died."
+  },
+  "112": {
+    "text": "I'm fine. Just thinking about getting a weapon that can kill that bastard has me shivering with excitement, that's all."
+  },
+  "113": {
+    "text": "Let's keep moving.\nNo reason to drag our feet in a place like this."
+  },
+  "114": {
+    "text": "With Elsa and Mimi around, the mabeasts infesting the manor posed no threat whatsoever."
+  },
+  "116": {
+    "text": "Subaru's party carefully searched Libark Manor and discovered a hidden staircase behind a study bookshelf."
+  },
+  "117": {
+    "text": "By the glow of Lagmaite ore, they descended step by step into the pitch-dark depths."
+  },
+  "118": {
+    "text": "—Libark Manor, Treasury — Night"
+  },
+  "119": {
+    "text": "This is..."
+  },
+  "120": {
+    "text": "It looks like we've arrived at our destination."
+  },
+  "121": {
+    "text": "Whoooa, treasure, treasure!!"
+  },
+  "122": {
+    "text": "So the \"Spirit Killer\" is here...\nThe sword that can kill him."
+  },
+  "123": {
+    "text": "Flushed with excitement, Subaru stepped into the treasure and searched for anything like that sword."
+  },
+  "124": {
+    "text": "Where is it?\nWhere's the \"Spirit Killer\"...?!"
+  },
+  "125": {
+    "text": "Hey, Subaru, isn't that a bit careless?\nThere could be traps rigged in here."
+  },
+  "126": {
+    "text": "I doubt we need to worry about that."
+  },
+  "127": {
+    "text": "Huh?"
+  },
+  "128": {
+    "text": "At least this suit of armor is pure sham.\nBarely worth a cheap ornament."
+  },
+  "129": {
+    "text": "Elsa brought her blade down on a suit of full plate armor displayed in a corner of the treasury."
+  },
+  "130": {
+    "text": "Gold plating peeled right off the surface, and the inlaid glass baubles shattered to pieces."
+  },
+  "131": {
+    "text": "That woman is right, in fact.\nEverything in here is utter junk."
+  },
+  "132": {
+    "text": "The only thing giving off any trace of mana is that chest lying over there, I suppose."
+  },
+  "133": {
+    "text": "Come to think of it, these paintings on the wall look like souvenir knockoffs too, nya."
+  },
+  "134": {
+    "text": "No way—"
+  },
+  "135": {
+    "text": "Wait, no—if that's true, the \"Spirit Killer\" might still be inside that chest!"
+  },
+  "136": {
+    "text": "Subaru threw open the treasure chest where Beatrice had sensed mana."
+  },
+  "137": {
+    "text": "Inside lay a dozen or so magic stones."
+  },
+  "138": {
+    "text": "My, these are quite valuable.\nSelling them would fetch a respectable sum."
+  },
+  "139": {
+    "text": "Fire magic stones, earth magic stones...\nThat's a Magic Time Crystal, and over there's a \"Night Banisher\" flare, nya."
+  },
+  "140": {
+    "text": "Hm? There's something underneath the magic stones?"
+  },
+  "141": {
+    "text": "Ferris's fingertips pinched up a small, whistle-like metal object."
+  },
+  "142": {
+    "text": "It appears to be some sort of Metia."
+  },
+  "143": {
+    "text": "A \"Calling Whistle\"... the very culprit that turned this whole region into a mabeast nest, in fact."
+  },
+  "144": {
+    "text": "Beatrice held her hand over the Calling Whistle, and the Metia split cleanly in two."
+  },
+  "145": {
+    "text": "Count Libark sure was a fool, wasn't he, nya."
+  },
+  "146": {
+    "text": "Letting the retainers and townsfolk who supported him die just to protect..."
+  },
+  "147": {
+    "text": "a pile of worthless junk like this."
+  },
+  "148": {
+    "text": "The pathetic end of a man who lost sight of what he truly ought to protect and went mad, I suppose."
+  },
+  "149": {
+    "text": "Overcome with despair, Subaru dropped to both knees in utter defeat."
+  },
+  "150": {
+    "text": "No way! An ally of justice never lies!"
+  },
+  "151": {
+    "text": "Judging by her strength earlier, she has some credibility, in fact."
+  },
+  "152": {
+    "text": "Yeah, good point..."
+  },
+  "154": {
+    "text": "I wouldn't mind sharing some of my rations with you."
+  },
+  "155": {
+    "text": "Ooooh! Scary big sis is so generous!"
+  },
+  "156": {
+    "text": "Well, can't be helped...\nDoubt we'll find much food from here on out, so ration it carefully."
+  },
+  "73768": {
+    "text": "—"
+  },
+  "24657": {
+    "text": "—"
+  },
+  "71074": {
+    "text": "—"
+  },
+  "15145": {
+    "text": "—"
+  },
+  "30252": {
+    "text": "—"
+  },
+  "39176": {
+    "text": "—"
+  },
+  "52213": {
+    "text": "—"
+  },
+  "26607": {
+    "text": "—"
+  },
+  "49049": {
+    "text": "Mimi..."
+  },
+  "75184": {
+    "text": "—"
+  },
+  "58917": {
+    "text": "—"
+  },
+  "12042": {
+    "text": "—"
+  },
+  "55229": {
+    "text": "Shh—"
+  },
+  "22719": {
+    "text": "—"
+  },
+  "14636": {
+    "text": "—"
+  },
+  "81168": {
+    "text": "—Shut up."
+  },
+  "78356": {
+    "text": "—"
+  },
+  "32765": {
+    "text": "—"
+  },
+  "31100": {
+    "text": "—"
+  },
+  "40074": {
+    "text": "—"
+  }
+}

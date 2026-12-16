@@ -188,7 +188,8 @@
     "speaker_en": "Subaru"
   },
   "37": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "38": {
     "text": "What's with that stupid grin? It's ticking me off!",
@@ -363,7 +364,8 @@
     "speaker_en": "Subaru"
   },
   "74": {
-    "speaker_en": "Everyone"
+    "speaker_en": "Everyone",
+    "text": "—!!"
   },
   "75": {
     "text": "I'm glad I found you. You're not getting away this time.",
@@ -448,7 +450,8 @@
     "speaker_en": "Subaru"
   },
   "90": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "—?!"
   },
   "91": {
     "text": "Well, well. That was close. Thanks for the warning.",
@@ -563,7 +566,8 @@
     "speaker_en": "Subaru"
   },
   "110": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—"
   },
   "111": {
     "text": "Things don't go your way, so you flip the table and ruin it for everyone? What are you, a kid?!",
@@ -598,7 +602,8 @@
     "speaker_en": "Puck"
   },
   "119": {
-    "speaker_en": "Elsa"
+    "speaker_en": "Elsa",
+    "text": "—!"
   },
   "120": {
     "text": "I haven't introduced myself yet, miss. My name's Puck.",

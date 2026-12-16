@@ -1,0 +1,2132 @@
+{
+  "1": {
+    "text": "—Seeking someone to help them, Subaru and his companions arrive in Bishito."
+  },
+  "2": {
+    "text": "—Bishito, Day"
+  },
+  "3": {
+    "text": "Sorry about this every time. I'll grab you something tasty later, so wait right here."
+  },
+  "4": {
+    "text": "Leaving the carriage and Patrasche at their inn for the night, Subaru and the others headed into town."
+  },
+  "5": {
+    "text": "I'm hitting a tavern to track down an informant. Not the cleanest crowd, so you two don't have to tag along."
+  },
+  "6": {
+    "text": "Even if you tell me to do whatever I want, it's not like I have anything else to do, nya."
+  },
+  "7": {
+    "text": "Keeping an eye on you so you don't pull anything stupid sounds like the best use of my time."
+  },
+  "8": {
+    "text": "—Fine.\nDo whatever you like."
+  },
+  "9": {
+    "text": "—Bishito Tavern, Day"
+  },
+  "10": {
+    "text": "Scanning the tavern, Subaru locked his eyes onto a lone demi-human sitting near the back."
+  },
+  "11": {
+    "text": "—Yo. Looking for someone."
+  },
+  "12": {
+    "text": "What? Haven't seen your face around here.\nAnd who are those behind—",
+    "speaker_en": "Demi-Human Man"
+  },
+  "13": {
+    "text": "Don't mind them.\nI'm looking for a dangerous woman dressed all in black."
+  },
+  "14": {
+    "text": "You know her, don't you?"
+  },
+  "15": {
+    "text": "Know her or not... nobody in this town goes around talking about her for fun.",
+    "speaker_en": "Demi-Human Man",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Pay for it",
+        "quote": "I'll pay you.\nTell me what you know."
+      },
+      {
+        "i": 1,
+        "subject": "Use force",
+        "quote": "Quit stalling and spill what you know!"
+      }
+    ]
+  },
+  "16": {
+    "text": "Ghk—c-can't breathe!",
+    "speaker_en": "Demi-Human Man"
+  },
+  "17": {
+    "text": "I'm in a hurry here.\nTalk fast, or else—"
+  },
+  "18": {
+    "text": "Gah, gkk, guh!",
+    "speaker_en": "Demi-Human Man"
+  },
+  "19": {
+    "text": "Resorting to violence right out of the gate seems a bit much, nya."
+  },
+  "20": {
+    "text": "Force of habit.\nWith stubborn types, this is the fastest way."
+  },
+  "21": {
+    "text": "...At that rate, even if he wanted to talk, he wouldn't be able to, I suppose."
+  },
+  "22": {
+    "text": "Oops, my bad..."
+  },
+  "23": {
+    "text": "—Cough, hack! Look, you clearly know how to handle yourself, but take my advice and walk away.",
+    "speaker_en": "Demi-Human Man"
+  },
+  "24": {
+    "text": "She's not someone a little muscle is gonna be enough for.",
+    "speaker_en": "Demi-Human Man"
+  },
+  "25": {
+    "text": "Just try somewhere else. I want no part in that mess!",
+    "speaker_en": "Demi-Human Man"
+  },
+  "26": {
+    "text": "—Tch, I knew she was bad news from the start."
+  },
+  "27": {
+    "text": "Holding his head, Subaru scanned the tavern. Every pair of eyes watching them snapped downward."
+  },
+  "28": {
+    "text": "He figured getting any intel here was going to be tough."
+  },
+  "29": {
+    "text": "No choice, then. Sounds like she's making quite a ruckus, so I'll track her down on foot."
+  },
+  "30": {
+    "text": "—Bishito Back Alley, Day"
+  },
+  "31": {
+    "text": "—Awfully quiet out here."
+  },
+  "32": {
+    "text": "Subaru had visited this town before."
+  },
+  "33": {
+    "text": "Normally, you'd see one or two shady characters loitering here, yet right now there wasn't a soul in sight."
+  },
+  "34": {
+    "text": "He said she picked a fight with the town's boss, so his boys are probably all guarding him now."
+  },
+  "36": {
+    "text": "In that case, if we wander around here we'll stick out like sore thumbs, so she'll probably come to—"
+  },
+  "37": {
+    "text": "Still talking to yourself just as much as ever, I see."
+  },
+  "38": {
+    "text": "—Thought you'd show up."
+  },
+  "39": {
+    "text": "It has been a while.\nRoughly two years since we last met, wasn't it?"
+  },
+  "40": {
+    "text": "Was it that long ago?\nNo... yeah, guess it really has been."
+  },
+  "41": {
+    "text": "Are these two with you?\nWhat charming traveling companions you've picked."
+  },
+  "42": {
+    "text": "More like associates. They're not built for the front lines, so I need someone who can fight."
+  },
+  "43": {
+    "text": "Hey, Subaru.\nDon't tell me this woman is—"
+  },
+  "44": {
+    "text": "Ferris started to speak, then clamped his mouth shut halfway through."
+  },
+  "45": {
+    "text": "—Eh, whatever.\nDo whatever you want, Subaru."
+  },
+  "46": {
+    "text": "Hmm, what a curious dynamic you two have."
+  },
+  "47": {
+    "text": "What is?"
+  },
+  "48": {
+    "text": "Yours. For travel buddies, the air is rather tense... and you seem angry with me too."
+  },
+  "49": {
+    "text": "Yep, nya. One look tells me everything.\nI hate people like you."
+  },
+  "50": {
+    "text": "Heehee, how lovely.\nLooks like you'd stab me in the back the moment I drop my guard."
+  },
+  "51": {
+    "text": "What a nasty personality, nya. You already saw right through that I can't fight, didn't you?"
+  },
+  "52": {
+    "text": "Lacking the strength to fight and lacking the will to fight are two very different things, aren't they?"
+  },
+  "53": {
+    "text": "—Oh, really?"
+  },
+  "54": {
+    "text": "Hey, you two..."
+  },
+  "55": {
+    "text": "Don't worry. That child and I could never even have a proper fight, and I'm sure he knows that well enough."
+  },
+  "56": {
+    "text": "Like I just said, I won't say a word, so do as you please, Subaru."
+  },
+  "57": {
+    "text": "You brought it on yourself, in fact."
+  },
+  "58": {
+    "text": "Just keep quiet for a minute, will you?"
+  },
+  "59": {
+    "text": "Subaru turned back to face Elsa and laid out his business once more."
+  },
+  "61": {
+    "text": "I've got a job for you.\nI need your strength."
+  },
+  "62": {
+    "text": "And who is the target? Going to all this trouble to gather allies means it's quite the foe."
+  },
+  "63": {
+    "text": "On that front, you won't be disappointed."
+  },
+  "64": {
+    "text": "Sin Archbishop of the Witch's Cult, representing Sloth—\nPetelgeuse Romanee-Conti."
+  },
+  "65": {
+    "text": "—I see."
+  },
+  "66": {
+    "text": "So you've finally caught his scent."
+  },
+  "67": {
+    "text": "Crossing paths over the past twenty years, Elsa knew Petelgeuse was the target of Subaru's vengeance."
+  },
+  "68": {
+    "text": "Yeah. He's bound to make a move soon.\nWhen he does, I'll need your blade."
+  },
+  "69": {
+    "text": "Please, I'm begging you.\nI fought him two weeks ago and didn't stand a chance on my own."
+  },
+  "70": {
+    "text": "As long as I can kill him, I don't care what price I have to pay."
+  },
+  "71": {
+    "text": "Help me kill that man...!"
+  },
+  "72": {
+    "text": "Elsa stared intently at Subaru as he bowed his head and pleaded."
+  },
+  "73": {
+    "text": "...Not bad."
+  },
+  "74": {
+    "text": "Huh?"
+  },
+  "75": {
+    "text": "That suffocating stench of hatred...\nEven before, it practically radiated off you just standing nearby..."
+  },
+  "76": {
+    "text": "Yet after tasting the humiliation of defeat, the scent has grown even richer."
+  },
+  "77": {
+    "text": "If I cut open your belly right now, it feels like I'd find the most wonderful warmth inside..."
+  },
+  "78": {
+    "text": "—Ugh."
+  },
+  "79": {
+    "text": "Very well. I'll accept your request.\nIt shouldn't pose much of a problem, after all."
+  },
+  "80": {
+    "text": "Problem?"
+  },
+  "81": {
+    "text": "A matter on my end. Nothing that concerns any of you, so pay it no mind."
+  },
+  "83": {
+    "text": "—Appreciate it.\nIf possible, I want to head out right away."
+  },
+  "84": {
+    "text": "That's a difficult ask.\nI still have a job to wrap up in this town first."
+  },
+  "85": {
+    "text": "No way around it?"
+  },
+  "86": {
+    "text": "I can't break a prior contract.\nIf I hurry, I should be ready to leave by tomorrow."
+  },
+  "87": {
+    "text": "Got it. If it's just that long—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Wait",
+        "quote": "We'll wait around here then."
+      },
+      {
+        "i": 1,
+        "subject": "Help out",
+        "quote": "I'll give you a hand too."
+      }
+    ]
+  },
+  "88": {
+    "text": "Understood. I'll meet up with you the moment I'm done."
+  },
+  "89": {
+    "text": "Yeah... Watch yourself."
+  },
+  "90": {
+    "text": "My, are you worrying about me?"
+  },
+  "91": {
+    "text": "Not about you—about your poor prey."
+  },
+  "92": {
+    "text": "—Deciding to wait for Elsa to finish her job, Subaru and the others stop by a tavern for a modest dinner..."
+  },
+  "93": {
+    "text": "—Bishito Tavern, Night"
+  },
+  "94": {
+    "text": "Even after achieving their goal of recruiting Elsa, the air hanging between the three remained heavy."
+  },
+  "95": {
+    "text": "They choked down a tasteless meal as if fulfilling an obligation. The moment it was done, Ferris stood up."
+  },
+  "96": {
+    "text": "Being around you makes me sick, Subaru, so I'm heading back to the inn first, nya."
+  },
+  "97": {
+    "text": "You didn't have to go out of your way to say that."
+  },
+  "98": {
+    "text": "You don't get it at all.\nI said it on purpose."
+  },
+  "99": {
+    "text": "You're hardly sane yourself, though those cat ears look even more unhinged in the head, I suppose."
+  },
+  "100": {
+    "text": "Don't need you to tell me that.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Leave him be",
+        "quote": "Well, nothing to do but leave him alone."
+      },
+      {
+        "i": 1,
+        "subject": "Chase after him",
+        "quote": "Man, give me a break."
+      }
+    ]
+  },
+  "102": {
+    "text": "You wait right here."
+  },
+  "103": {
+    "text": "Your wishes are none of Betty's concern, in fact."
+  },
+  "104": {
+    "text": "When I booked the room, I got put down as your guardian. Just stay put."
+  },
+  "105": {
+    "text": "—Uneasy about Ferris wandering off alone, Subaru decides to go after him..."
+  },
+  "106": {
+    "text": "—Bishito, Night"
+  },
+  "107": {
+    "text": "Hehehe... Hey there, pretty boy.\nGot quite the cute face on ya.",
+    "speaker_en": "Thug"
+  },
+  "108": {
+    "text": "Care to hear about a real cushy little job we got?",
+    "speaker_en": "Thug's Companion"
+  },
+  "109": {
+    "text": "Two rough-looking men stepped into Ferris's path as he walked toward the inn."
+  },
+  "110": {
+    "text": "Whoa, don't try brushing past us.\nWe got our own circumstances here.",
+    "speaker_en": "Thug"
+  },
+  "111": {
+    "text": "Dammit, if that woman in black hadn't stirred up all this trouble, we wouldn't be scrambling to skip town...",
+    "speaker_en": "Thug"
+  },
+  "112": {
+    "text": "Boss, ain't this one actually a chick?",
+    "speaker_en": "Thug's Companion"
+  },
+  "113": {
+    "text": "Girls dress up like guys all the time when traveling solo—too dangerous otherwise.",
+    "speaker_en": "Thug"
+  },
+  "114": {
+    "text": "Either way, plenty of buyers'll want a piece. We can check the goods later.",
+    "speaker_en": "Thug"
+  },
+  "115": {
+    "text": "Come on over here—!",
+    "speaker_en": "Thug's Companion"
+  },
+  "116": {
+    "text": "Just then, a shadow darted out from behind Ferris and blocked the thug's arm."
+  },
+  "117": {
+    "text": "W-Who the hell are you?!",
+    "speaker_en": "Thug's Companion",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Answer",
+        "quote": "I'm with him."
+      },
+      {
+        "i": 1,
+        "subject": "Warn them",
+        "quote": "I'd steer clear of this one. Inside ain't nearly as cute as the outside."
+      }
+    ]
+  },
+  "118": {
+    "text": "Ow!! Why am I getting kicked from behind when I literally came to bail you out?!"
+  },
+  "119": {
+    "text": "Tch!\nSorry, pal, our asses are on the line here too!",
+    "speaker_en": "Thug"
+  },
+  "120": {
+    "text": "Think one extra helper's gonna make us let go of our cash cow?!",
+    "speaker_en": "Thug's Companion"
+  },
+  "121": {
+    "text": "Drawing a knife and holding it in front of him, the thug charged straight at Subaru."
+  },
+  "122": {
+    "text": "Outta the way!",
+    "speaker_en": "Thug's Companion"
+  },
+  "123": {
+    "text": "—Tch!\nI really didn't wanna cause a scene."
+  },
+  "124": {
+    "text": "Subaru deftly sidestepped and swept his leg up into the man's ankle as he blew past."
+  },
+  "125": {
+    "text": "Gwaaah?!",
+    "speaker_en": "Thug's Companion"
+  },
+  "126": {
+    "text": "Subaru scanned for the older partner, only to find he was already out of sight."
+  },
+  "127": {
+    "text": "Don't tell me he grabbed Ferris as a hostage—?"
+  },
+  "128": {
+    "text": "Right as the thought crossed his mind, a thick arm hooked around Subaru from behind in a full nelson."
+  },
+  "129": {
+    "text": "Bastard, behind me...!"
+  },
+  "130": {
+    "text": "You little piece of shit!",
+    "speaker_en": "Thug's Companion"
+  },
+  "131": {
+    "text": "The younger thug who had tumbled earlier scrambled up and leveled his knife at the immobilized Subaru."
+  },
+  "132": {
+    "text": "Subaru glanced at Ferris, who stood looking utterly detached, as if he might walk off any second."
+  },
+  "133": {
+    "text": "I was an idiot for expecting even a shred of help!"
+  },
+  "134": {
+    "text": "What're you blabbering about?!",
+    "speaker_en": "Thug's Companion"
+  },
+  "135": {
+    "text": "Subaru jerked his head aside, dodging the thrusting blade by a hair's breadth."
+  },
+  "136": {
+    "text": "A crimson streak split his cheek, spattering droplets of blood onto the street."
+  },
+  "137": {
+    "text": "Tch!",
+    "speaker_en": "Thug's Companion"
+  },
+  "138": {
+    "text": "Moron! I'm right behind him! Go for the gut, the gut!",
+    "speaker_en": "Thug"
+  },
+  "139": {
+    "text": "Graaaah!",
+    "speaker_en": "Thug's Companion"
+  },
+  "140": {
+    "text": "Don't underestimate me, you lowlife!"
+  },
+  "141": {
+    "text": "Pinned in the hold, Subaru timed his move as the lackey lunged in and drove a sharp kick upward."
+  },
+  "142": {
+    "text": "Gah!",
+    "speaker_en": "Thug's Companion"
+  },
+  "143": {
+    "text": "Subaru's toe smashed straight into the thug's jaw along with his knife arm, knocking him out cold on the spot."
+  },
+  "144": {
+    "text": "You're up next!"
+  },
+  "145": {
+    "text": "Subaru slammed a headbutt back into the thug holding him, then staggered him forward and threw him down."
+  },
+  "146": {
+    "text": "Gah—",
+    "speaker_en": "Thug"
+  },
+  "147": {
+    "text": "Lights out."
+  },
+  "148": {
+    "text": "He dropped an elbow straight into the downed man's solar plexus, knocking him unconscious."
+  },
+  "149": {
+    "text": "—Going for the belly was a mistake.\nGot plenty of practice simulating how to handle guys like that..."
+  },
+  "150": {
+    "text": "Not that it'd mean squat against her, though..."
+  },
+  "151": {
+    "text": "What?"
+  },
+  "152": {
+    "text": "Nothing? Just thinking you might've gotten a little too carried away, nya."
+  },
+  "153": {
+    "text": "Just as Ferris pointed out, onlookers drawn by the commotion were already staring their way."
+  },
+  "155": {
+    "text": "Crap. Getting knights called on us would be a pain—let's book it."
+  },
+  "156": {
+    "text": "Why do I have to run too?!"
+  },
+  "157": {
+    "text": "If we walk straight back to the inn, everyone'll find out who we are and where we're staying!"
+  },
+  "158": {
+    "text": "Move it!"
+  },
+  "159": {
+    "text": "Ugh... Getting dragged into this mess just because you showed up is a total disaster."
+  },
+  "160": {
+    "text": "If I hadn't stepped in, you'd have been in for a whole lot of trouble."
+  },
+  "161": {
+    "text": "Against small fry like that, I could've handled things way more quietly on my own."
+  },
+  "162": {
+    "text": "—Good grief."
+  },
+  "163": {
+    "text": "—Bishito Back Street, Night"
+  },
+  "164": {
+    "text": "...Think we're clear once we're this far."
+  },
+  "165": {
+    "text": "We've wandered pretty deep into a maze here. Do you even know where we are?"
+  },
+  "166": {
+    "text": "Relax. I've been to Bishito plenty of times—I know the layout."
+  },
+  "167": {
+    "text": "Reaching up to wipe his sweat, Subaru felt something warm and slick trailing down his jaw."
+  },
+  "168": {
+    "text": "It was blood flowing from the cut he'd taken on his cheek during the scuffle."
+  },
+  "169": {
+    "text": "Sliced deeper than I thought, huh..."
+  },
+  "170": {
+    "text": "Sigh, hopeless as ever, nya."
+  },
+  "171": {
+    "text": "Ferris's healing magic sealed the gash on Subaru's cheek in the blink of an eye."
+  },
+  "172": {
+    "text": "There. Now we're completely even for earlier."
+  },
+  "173": {
+    "text": "I'd hate for you to think a stunt like that makes up for what you've put me through, nya."
+  },
+  "174": {
+    "text": "Wasn't trying to."
+  },
+  "175": {
+    "text": "Still, your skills really are something else, same as ever."
+  },
+  "176": {
+    "text": "Flattery won't get you anything."
+  },
+  "177": {
+    "text": "Can't you take a compliment for once? I'm genuinely impressed."
+  },
+  "178": {
+    "text": "I know other healers too, and it's just a fact that none of them hold a candle to you."
+  },
+  "179": {
+    "text": "That's why I chose you."
+  },
+  "180": {
+    "text": "Then maybe I'd have been better off without this power—"
+  },
+  "181": {
+    "text": "—except I can't bring myself to think that, nya."
+  },
+  "182": {
+    "text": "All it can fix are physical wounds. An incomplete power that can't even restore lost memories..."
+  },
+  "183": {
+    "text": "Yet somewhere inside, I'm still proud of this gift."
+  },
+  "184": {
+    "text": "I know healing people matters far more than hurting them."
+  },
+  "185": {
+    "text": "Right about now you're thinking, \"Then shouldn't you be a little nicer to me?\" aren't you?"
+  },
+  "186": {
+    "text": "—Even if I thought it, I wouldn't say it."
+  },
+  "187": {
+    "text": "Saying that is practically the same as admitting it, isn't it?"
+  },
+  "188": {
+    "text": "What else am I supposed to say when you ask me straight up?"
+  },
+  "189": {
+    "text": "—Just remembered something."
+  },
+  "190": {
+    "text": "Hm?"
+  },
+  "191": {
+    "text": "Ten years ago—when I ran into you again."
+  },
+  "192": {
+    "text": "Right—when you crawled up with three holes in your gut from fighting Witch Cultists, nya."
+  },
+  "193": {
+    "text": "—Yeah, that time."
+  },
+  "194": {
+    "text": "Until you told me, I didn't even know who you were—"
+  },
+  "195": {
+    "text": "—You've gotten old, Subaru, dear."
+  },
+  "196": {
+    "text": "You're the one who hasn't aged a day! Is that part of your healing magic too or what?"
+  },
+  "197": {
+    "text": "Ferris didn't answer."
+  },
+  "198": {
+    "text": "Yet using magic to hold his form from twenty years ago—even amnesiac—was likely a form of defiance."
+  },
+  "199": {
+    "text": "I think I was actually glad. Finding out you were running a clinic."
+  },
+  "200": {
+    "text": "—Why?"
+  },
+  "201": {
+    "text": "Who knows..."
+  },
+  "202": {
+    "text": "You patched me up ten years back too, and then—"
+  },
+  "203": {
+    "text": "—Because it reminded you of back then?"
+  },
+  "204": {
+    "text": "Subaru shut down the thought flashing through his mind."
+  },
+  "205": {
+    "text": "A demon of vengeance living solely for the past had severed ties with the man he used to be."
+  },
+  "206": {
+    "text": "He had no right to feel nostalgic about twenty years ago."
+  },
+  "207": {
+    "text": "I was living peacefully as a healer at my clinic."
+  },
+  "208": {
+    "text": "So why did you have to drag me out of it like this?"
+  },
+  "209": {
+    "text": "I know I'm doing something awful to you."
+  },
+  "210": {
+    "text": "That's it? Don't you have anything else to say?"
+  },
+  "211": {
+    "text": "—Not yet."
+  },
+  "212": {
+    "text": "Not until I kill the bastard who stole everything from me...!"
+  },
+  "213": {
+    "text": "Must be nice for you, Subaru, dear."
+  },
+  "214": {
+    "text": "Just playing the lone tragic hero all by yourself."
+  },
+  "215": {
+    "text": "—What did you say?"
+  },
+  "216": {
+    "text": "Guilt weighed on him that could never be washed away. Even so, he couldn't let those words slide."
+  },
+  "217": {
+    "text": "Stole everything from you? Not everything, surely."
+  },
+  "218": {
+    "text": "Maybe you did lose things dear to you, yet from here it looks like you threw plenty away by your own hand too."
+  },
+  "219": {
+    "text": "—?!"
+  },
+  "220": {
+    "text": "Ferris, stop."
+  },
+  "221": {
+    "text": "Why should I stop? You walk around looking like you're carrying all the world's misery alone."
+  },
+  "222": {
+    "text": "Because as long as you do, that hallucination of Rem you keep in your head will keep patting your back, nya!",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "React emotionally",
+        "quote": "—!"
+      },
+      {
+        "i": 1,
+        "subject": "Stay composed",
+        "quote": "—Guh."
+      }
+    ]
+  },
+  "223": {
+    "text": "Subaru clenched his right hand into a fist, forcing it down before it could lunge for Ferris's collar."
+  },
+  "224": {
+    "text": "Taking slow, repeated breaths, he quelled the surge of emotion threatening to boil over."
+  },
+  "225": {
+    "text": "If I could make her vanish, I would!"
+  },
+  "226": {
+    "text": "She won't go away, damn it!"
+  },
+  "227": {
+    "text": "Every single time, she shows up right in front of me, telling me \"Live,\" \"Live\"..."
+  },
+  "228": {
+    "text": "She won't ever forgive me!"
+  },
+  "229": {
+    "text": "First you raise your voice, and now the sob story? That right there is exactly what I'm talking about."
+  },
+  "230": {
+    "text": "—I envy you, Subaru.\nI'd love to see someone again, even if it were just a hallucination."
+  },
+  "231": {
+    "text": "See...? Wait, is \"see\" even right? What was it that's supposed to be inside me?"
+  },
+  "232": {
+    "text": "To me, it just sounds like you're whining from a place of luxury."
+  },
+  "233": {
+    "text": "Every time you stumbled into my clinic half-dead, thrashing in nightmares as you slept, I thought..."
+  },
+  "234": {
+    "text": "At least having nightmares left to dream means you got something back..."
+  },
+  "235": {
+    "text": "I hated that about you so much I couldn't stand it."
+  },
+  "236": {
+    "text": "And to top it all off, the person I despise most in the world claims he knows the very thing I forgot."
+  },
+  "237": {
+    "text": "If there's a hell in this world, I think we're standing right in the middle of it."
+  },
+  "238": {
+    "text": "—Wrong."
+  },
+  "239": {
+    "text": "Heehee."
+  },
+  "240": {
+    "text": "Heeheehee, heeheehee.\nHeeheehee, heeheehee."
+  },
+  "241": {
+    "text": "L-Live..."
+  },
+  "242": {
+    "text": "I... l-love... you..."
+  },
+  "243": {
+    "text": "Hell isn't anything as tame as this."
+  },
+  "244": {
+    "text": "Even after hearing all that, you still come back with something like that. You really never change, Subaru, nya."
+  },
+  "245": {
+    "text": "And that wasn't a compliment."
+  },
+  "246": {
+    "text": "—Same goes for both of us."
+  },
+  "247": {
+    "text": "Both struggling in helplessness, they might once have been able to recognize what they shared."
+  },
+  "248": {
+    "text": "Yet Subaru clung to a twenty-year nightmare, and Ferris still lacked twenty years of dear memories."
+  },
+  "249": {
+    "text": "The gulf between them would never be bridged."
+  },
+  "250": {
+    "text": "The next morning, Subaru's group ate breakfast at a diner beside the inn while waiting for Elsa to arrive."
+  },
+  "251": {
+    "text": "Hey, did you hear?",
+    "speaker_en": "Man"
+  },
+  "252": {
+    "text": "Yeah—",
+    "speaker_en": "Another Man"
+  },
+  "253": {
+    "text": "Sounds like every last one of 'em ended up dead...",
+    "speaker_en": "Another Man"
+  },
+  "254": {
+    "text": "Who the hell put 'em up to a hit like that?",
+    "speaker_en": "Man"
+  },
+  "255": {
+    "text": "Beats me, word is a single woman dressed in black stormed the mansion alone—",
+    "speaker_en": "Another Man"
+  },
+  "256": {
+    "text": "C-Come on, that's gotta be a tall tale—",
+    "speaker_en": "Man"
+  },
+  "257": {
+    "text": "—Eek?!",
+    "speaker_en": "Man"
+  },
+  "258": {
+    "text": "—T-The woman in black?!",
+    "speaker_en": "Another Man"
+  },
+  "259": {
+    "text": "W-We're leaving the tab on the table!",
+    "speaker_en": "Man"
+  },
+  "260": {
+    "text": "H-Hey, wait for me!!",
+    "speaker_en": "Another Man"
+  },
+  "261": {
+    "text": "Uhh... Sounds like you had quite a rampage."
+  },
+  "262": {
+    "text": "Hardly. For all the trouble it took, it wasn't very satisfying—left me with a bit of indigestion, honestly."
+  },
+  "263": {
+    "text": "I'm counting on your request to quench this thirst of mine."
+  },
+  "264": {
+    "text": "Haha... I'll work you to the bone so you get your money's worth."
+  },
+  "265": {
+    "text": "—Heehee."
+  },
+  "267": {
+    "text": "Leaving the diner, the group boarded the dragon carriage parked out front of the inn."
+  },
+  "268": {
+    "text": "Subaru climbed onto the bench and snapped the reins; Patrasche gave a short cry and trotted off."
+  },
+  "269": {
+    "text": "Above them, the sky stretched out an almost unnatural, cloudless blue."
+  },
+  "272": {
+    "text": "Subaru's right hand was gripping the front of Ferris's collar."
+  },
+  "273": {
+    "text": "What do you... what the hell could you possibly know?!"
+  },
+  "274": {
+    "text": "She won't leave me alone! Not ever!"
+  },
+  "275": {
+    "text": "She keeps appearing in front of me, telling me \"Live\" over and over!"
+  },
+  "276": {
+    "text": "—Let go."
+  },
+  "277": {
+    "text": "Without flinching an inch at Subaru's shouting, Ferris shoved himself free."
+  },
+  "278": {
+    "text": "Straightening his rumpled collar, he fixed Subaru with a look of pure contempt."
+  },
+  "280": {
+    "text": "Tch!\nGot a leash on him, huh?!",
+    "speaker_en": "Thug"
+  },
+  "281": {
+    "text": "Watch your mouth, pal, or he really will kill you."
+  },
+  "283": {
+    "text": "Chasing after him would only backfire anyway."
+  },
+  "284": {
+    "text": "Roughly half an hour after Ferris stormed out, Subaru and Beatrice left the tavern as well."
+  },
+  "285": {
+    "text": "I still want to dig up any Witch's Cult leads in this town. Wanna head to the inn first?"
+  },
+  "286": {
+    "text": "If Betty feels like doing so, she will decide for herself, in fact."
+  },
+  "287": {
+    "text": "Half-baked concern is utterly unnecessary, I suppose."
+  },
+  "288": {
+    "text": "—Got it."
+  },
+  "290": {
+    "text": "His search for Witch's Cult intel turned up empty, so the two checked into the inn to rest for tomorrow—yet..."
+  },
+  "291": {
+    "text": "—Good grief, talk about jumping to conclusions."
+  },
+  "292": {
+    "text": "He had meant to book separate rooms, yet the innkeeper mistook them for father and daughter."
+  },
+  "293": {
+    "text": "When he asked for another room, he was told the inn was already booked solid."
+  },
+  "294": {
+    "text": "—Fine, then.\nI'll go find another inn to crash at."
+  },
+  "295": {
+    "text": "I do not mind either way, in fact."
+  },
+  "296": {
+    "text": "Having you act as though you're doing me some grand favor would only be more irritating, I suppose."
+  },
+  "297": {
+    "text": "Wasn't gonna make that face anyway."
+  },
+  "298": {
+    "text": "So you're really okay sharing the room like this?"
+  },
+  "299": {
+    "text": "That is what Betty has been saying, in fact."
+  },
+  "300": {
+    "text": "Isn't it you who'd find it awkward having someone hear your pathetic muttering in your sleep, I suppose?"
+  },
+  "301": {
+    "text": "Unable to come up with a retort, Subaru had no choice but to shut up."
+  },
+  "302": {
+    "text": "Night wore on, and they turned in—Subaru on the sofa, Beatrice in the bed."
+  },
+  "303": {
+    "text": "—Sharing a room with Beatrice, Subaru dreams of a memory from twenty years ago."
+  },
+  "304": {
+    "text": "—Roswaal Manor, Hallway — Day"
+  },
+  "305": {
+    "text": "Hmm-hmm-hmmm~\nAll right, window-polishing complete!"
+  },
+  "306": {
+    "text": "Next up is helping prep dinner—"
+  },
+  "307": {
+    "text": "—Subaru!"
+  },
+  "308": {
+    "text": "Oh, Rem?\nWhat's up?"
+  },
+  "309": {
+    "text": "Please look at this!"
+  },
+  "310": {
+    "text": "Hm? Looks like a pretty beat-up old book.\nSomething special about it?"
+  },
+  "311": {
+    "text": "Subaru took the book Rem held out and flipped idly through its pages."
+  },
+  "312": {
+    "text": "Hmm—can't read a word of this. These aren't I-glyphs or Ha-glyphs, are they?"
+  },
+  "313": {
+    "text": "Yes. Rem can't read what it says either, though..."
+  },
+  "314": {
+    "text": "Please take a look right here."
+  },
+  "315": {
+    "text": "Peering at the page Rem pointed to, he saw an illustration of something that looked just like potato salad."
+  },
+  "316": {
+    "text": "Wait, is this—"
+  },
+  "317": {
+    "text": "Yes! It looks just like the \"potato salad\" Rem made for you the other day!"
+  },
+  "318": {
+    "text": "Days earlier, Rem had reverse-engineered potato salad to delight mayonnaise-loving Subaru."
+  },
+  "319": {
+    "text": "Man, that was good... Wait, you figured out that recipe just from the taste of mayo, didn't you?"
+  },
+  "320": {
+    "text": "Yes, all for you, Subaru!"
+  },
+  "321": {
+    "text": "Patting Rem's head—as she beamed a \"praise me\" aura—Subaru turned more pages of the old tome."
+  },
+  "322": {
+    "text": "Sure looks like a recipe book..."
+  },
+  "323": {
+    "text": "Inside were sketches of several dishes Subaru recognized all too well."
+  },
+  "324": {
+    "text": "This is definitely oden, and the dish on this page is tofu...!"
+  },
+  "325": {
+    "text": "Food from my hometown... Looking at this, someone else from my world must've been summoned here before..."
+  },
+  "326": {
+    "text": "Was Rem helpful?!"
+  },
+  "327": {
+    "text": "Uh... yeah, huge help, Rem! With this, I can even let Emilia-tan taste dishes from my hometown!"
+  },
+  "328": {
+    "text": "Yes!"
+  },
+  "329": {
+    "text": "Only, since it's such an old text, Rem has no idea what the writing says..."
+  },
+  "330": {
+    "text": "Lady Beatrice would surely be able to decipher it, don't you think?"
+  },
+  "331": {
+    "text": "—Aha. So that's why you came straight to me."
+  },
+  "332": {
+    "text": "Truthfully, Rem wanted to surprise you with it..."
+  },
+  "333": {
+    "text": "Just knowing you thought of that is more than enough for me."
+  },
+  "334": {
+    "text": "So, first order of business—where's Beako hiding today..."
+  },
+  "335": {
+    "text": "Subaru glanced around, picked out a door on a hunch, and threw it open."
+  },
+  "336": {
+    "text": "Found ya!"
+  },
+  "337": {
+    "text": "—Wha?!"
+  },
+  "338": {
+    "text": "Aha, there she is. Been looking for you, Beako."
+  },
+  "339": {
+    "text": "Amazing as always, Subaru!"
+  },
+  "340": {
+    "text": "Barging into someone's room uninvited yet again... Truly an infuriating nuisance, in fact."
+  },
+  "341": {
+    "text": "If you weren't such a shut-in, I wouldn't have to resort to brute force."
+  },
+  "342": {
+    "text": "Betty has no ears for such nonsense, I suppose."
+  },
+  "343": {
+    "text": "It's true, though!\nRight, Rem?!"
+  },
+  "344": {
+    "text": "Yes! Marching shamelessly into someone else's territory is your specialty, Subaru!"
+  },
+  "345": {
+    "text": "Since when am I a foot-in-the-door expert?! Stick up for me a little!"
+  },
+  "346": {
+    "text": "—Sigh.\nSo what exactly do you want, in fact?"
+  },
+  "347": {
+    "text": "Oh, right—"
+  },
+  "348": {
+    "text": "Subaru explained about the recipe book Rem had brought and asked her to translate it."
+  },
+  "349": {
+    "text": "—And that's the gist of it. Please, Beako! Pretty please!"
+  },
+  "350": {
+    "text": "I must politely decline, I suppose."
+  },
+  "351": {
+    "text": "Betty has had quite enough of playing along with your cooking schemes just to please yourself, in fact.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Act casual",
+        "quote": "Whaaat?!\nDon't be so cold, Beako!"
+      },
+      {
+        "i": 1,
+        "subject": "Grovel",
+        "quote": "Please find it in your heart to help!\nLady Beatrice!"
+      }
+    ]
+  },
+  "352": {
+    "text": "Please lend your humble servant a hand, milady!"
+  },
+  "353": {
+    "text": "If you truly knew your place, you wouldn't dare make such a shameless request, I suppose."
+  },
+  "354": {
+    "text": "Lady Beatrice, Rem begs you as well."
+  },
+  "355": {
+    "text": "It is none of Betty's concern, in fact. If that is all, get out at once, I suppose!"
+  },
+  "356": {
+    "text": "Ah, hold on a sec! Don't be so cold. Why don't we cook something together while we're at it?"
+  },
+  "357": {
+    "text": "Take some advice from an ex-shut-in."
+  },
+  "358": {
+    "text": "Shutting yourself in one room staring at the same scenery isn't good for your body or your heart."
+  },
+  "359": {
+    "text": "So—\nso..."
+  },
+  "360": {
+    "text": "—Mind your own business, in fact."
+  },
+  "361": {
+    "text": "You have no right to lecture Betty on how she lives, I suppose!"
+  },
+  "362": {
+    "text": "—Gwaaah!"
+  },
+  "363": {
+    "text": "A shockwave from Beatrice's palm blasted Subaru backward, slamming him into the hallway wall."
+  },
+  "364": {
+    "text": "Ow-ow-ow-ow..."
+  },
+  "365": {
+    "text": "Subaru!\nAre you alright?!"
+  },
+  "366": {
+    "text": "Man, Beako sure was in a foul mood today."
+  },
+  "367": {
+    "text": "Rem is so sorry—this only happened because Rem asked a favor of you..."
+  },
+  "368": {
+    "text": "Nah, it's not your fault, Rem.\nI'm probably the one who said something careless."
+  },
+  "369": {
+    "text": "Either way, guess I'll have to figure out how to cheer her up..."
+  },
+  "370": {
+    "text": "...A dream?"
+  },
+  "371": {
+    "text": "Why am I dreaming about that now of all times..."
+  },
+  "372": {
+    "text": "Sitting up, Subaru looked over at the bed. Beatrice slept with an innocent face fitting her youthful appearance."
+  },
+  "373": {
+    "text": "—...Mmh."
+  },
+  "374": {
+    "text": "Beatrice..."
+  },
+  "375": {
+    "text": "She stayed all alone in that manor for twenty years, didn't she..."
+  },
+  "376": {
+    "text": "Do not measure Betty by your petty human yardstick, in fact."
+  },
+  "377": {
+    "text": "Those years were nothing more than another stretch of idle days passing by for Betty, I suppose."
+  },
+  "378": {
+    "text": "I'm sure Lady Beatrice was only putting on a brave front..."
+  },
+  "379": {
+    "text": "Rem..."
+  },
+  "380": {
+    "text": "Isn't that just a convenient excuse I want to believe?"
+  },
+  "381": {
+    "text": "Yet Subaru wanted to believe those years had meant something irreplaceable to Beatrice too."
+  },
+  "382": {
+    "text": "No matter how selfish a wish that might be."
+  },
+  "383": {
+    "text": "Wait—"
+  },
+  "384": {
+    "text": "If that's true, then is Beatrice..."
+  },
+  "385": {
+    "text": "expecting something from me?"
+  },
+  "386": {
+    "text": "The instant that possibility struck him, his chest felt ready to tear open and scream."
+  },
+  "387": {
+    "text": "The Subaru living solely for vengeance had nothing left to answer anyone's expectations."
+  },
+  "388": {
+    "text": "I tried to use Beatrice for my own selfish wish."
+  },
+  "389": {
+    "text": "And what's wrong with that?"
+  },
+  "390": {
+    "text": "Hadn't he discarded any shred of decent humanity long ago?"
+  },
+  "391": {
+    "text": "Yet the memories unearthed simply by being near Beatrice—"
+  },
+  "392": {
+    "text": "kept trying to awaken the heart of the Natsuki Subaru he used to be."
+  },
+  "393": {
+    "text": "Rem... what am I supposed to do?"
+  },
+  "394": {
+    "text": "The phantom Rem gave no answer, wrapping Subaru in arms devoid of warmth."
+  },
+  "395": {
+    "text": "The next morning, Subaru's group ate breakfast at a diner beside the inn while waiting for Elsa to arrive."
+  },
+  "396": {
+    "text": "Hey, did you hear?",
+    "speaker_en": "Man"
+  },
+  "397": {
+    "text": "Yeah—",
+    "speaker_en": "Another Man"
+  },
+  "398": {
+    "text": "Sounds like every last one of 'em ended up dead...",
+    "speaker_en": "Another Man"
+  },
+  "399": {
+    "text": "Who the hell put 'em up to a hit like that?",
+    "speaker_en": "Man"
+  },
+  "400": {
+    "text": "Beats me, word is a single woman dressed in black stormed the mansion alone—",
+    "speaker_en": "Another Man"
+  },
+  "401": {
+    "text": "C-Come on, that's gotta be a tall tale—",
+    "speaker_en": "Man"
+  },
+  "402": {
+    "text": "—Eek?!",
+    "speaker_en": "Man"
+  },
+  "403": {
+    "text": "—T-The woman in black?!",
+    "speaker_en": "Another Man"
+  },
+  "404": {
+    "text": "W-We're leaving the tab on the table!",
+    "speaker_en": "Man"
+  },
+  "405": {
+    "text": "H-Hey, wait for me!!",
+    "speaker_en": "Another Man"
+  },
+  "406": {
+    "text": "Uhh... Sounds like you had quite a rampage."
+  },
+  "407": {
+    "text": "Hardly. For all the trouble it took, it wasn't very satisfying—left me with a bit of indigestion, honestly."
+  },
+  "408": {
+    "text": "I'm counting on your request to quench this thirst of mine."
+  },
+  "409": {
+    "text": "Haha... I'll work you to the bone so you get your money's worth."
+  },
+  "410": {
+    "text": "—Heehee."
+  },
+  "411": {
+    "text": "Leaving the diner, the group boarded the dragon carriage parked out front of the inn."
+  },
+  "412": {
+    "text": "Subaru climbed onto the bench and snapped the reins; Patrasche gave a short cry and trotted off."
+  },
+  "413": {
+    "text": "Above them, the sky stretched out an almost unnatural, cloudless blue."
+  },
+  "415": {
+    "text": "You love mayo too, right? With tofu, we can fry aburaage and make mayo pouches—an oden classic!"
+  },
+  "416": {
+    "text": "I don't quite follow, yet that sounds downright horrifying just to hear about, I suppose!"
+  },
+  "418": {
+    "text": "It's my job. No need."
+  },
+  "419": {
+    "text": "Not that I think you'll struggle or anything. Just figures the sooner we wrap it up, the better for me too."
+  },
+  "420": {
+    "text": "What about those two?"
+  },
+  "421": {
+    "text": "Elsa gestured toward Beatrice and Ferris, standing silently behind Subaru."
+  },
+  "422": {
+    "text": "I'll have them wait back at the inn.\nShouldn't be any issue."
+  },
+  "423": {
+    "text": "Do as you please."
+  },
+  "424": {
+    "text": "However, if you steal my prey, you'll pay dearly for it."
+  },
+  "425": {
+    "text": "Not gonna pull anything that suicidal, trust me."
+  },
+  "426": {
+    "text": "—Deciding to assist Elsa's job, Subaru follows her lead to the hideout where Bishito's crime boss lurks."
+  },
+  "427": {
+    "text": "—Bishito, Night"
+  },
+  "428": {
+    "text": "—Right over there."
+  },
+  "429": {
+    "text": "On the outskirts of Bishito, Elsa pointed toward a mansion ringed by tall walls."
+  },
+  "430": {
+    "text": "Thugs loitered outside the gate, making it far too menacing for any ordinary citizen to pass."
+  },
+  "431": {
+    "text": "Bishito's top boss... Morger, wasn't it?"
+  },
+  "432": {
+    "text": "Heard he's an ex-mercenary with ties to nobles, so even the capital's knights can't touch him easily."
+  },
+  "433": {
+    "text": "My, aren't you well-informed?"
+  },
+  "434": {
+    "text": "Hunting down Witch's Cult intel means keeping tabs on underworld players too, or you'll get tripped up fast."
+  },
+  "435": {
+    "text": "Still, someone like you doesn't care a lick about nobles, so I don't get why you're taking so long."
+  },
+  "436": {
+    "text": "Judging from how tense the town is, this has been dragging on a while, hasn't it?"
+  },
+  "437": {
+    "text": "Have you heard the name Boris, the \"Aurora of the West\"?"
+  },
+  "438": {
+    "text": "—?\nFairly well-known sellsword, wasn't he?"
+  },
+  "439": {
+    "text": "Yes.\nTurns out he and Morger are old war buddies.",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Be shocked",
+        "quote": "Wait—you mean it took this long because you were waiting for him to show up?!"
+      },
+      {
+        "i": 1,
+        "subject": "Understand",
+        "quote": "I get it. So waiting for him to arrive is why it took so long..."
+      }
+    ]
+  },
+  "440": {
+    "text": "Bullseye.\nIt really was quite agonizing waiting around."
+  },
+  "441": {
+    "text": "I rattled Morger just enough, holding back from cutting his belly until today so he wouldn't suspect me."
+  },
+  "442": {
+    "text": "Around these parts, \"Bowel Hunter\" carried far more infamy than \"Aurora of the West.\""
+  },
+  "443": {
+    "text": "If a belly-slitting woman in black wanted blood, most sellswords would flee even for a war buddy."
+  },
+  "444": {
+    "text": "—Or even before that, Morger himself would've skipped town in the dead of night."
+  },
+  "445": {
+    "text": "As if I'd ever let him do that?"
+  },
+  "446": {
+    "text": "—Figures."
+  },
+  "447": {
+    "text": "Most prey either got assassinated before ever realizing Elsa was after them,"
+  },
+  "448": {
+    "text": "or bolted on learning the \"Bowel Hunter\" had marked them, only to be caught mid-escape and slain."
+  },
+  "449": {
+    "text": "If you want your livestock to taste its best, you have to fatten it up properly first."
+  },
+  "450": {
+    "text": "How should I put it—you really never change. So, how are we breaking into the mansion—"
+  },
+  "451": {
+    "text": "Straight through the front door, right?"
+  },
+  "452": {
+    "text": "—Morger's Mansion, Night"
+  },
+  "453": {
+    "text": "—?!\nYou b—!",
+    "speaker_en": "Lookout"
+  },
+  "454": {
+    "text": "—Gah.",
+    "speaker_en": "Lookout"
+  },
+  "455": {
+    "text": "Flash after flash of Elsa's blade snuffed out the lives of the guards stationed around Morger's mansion."
+  },
+  "456": {
+    "text": "Damn it, over here!",
+    "speaker_en": "Bodyguard"
+  },
+  "457": {
+    "text": "It's just one woman! Surround her and—",
+    "speaker_en": "Another Bodyguard"
+  },
+  "458": {
+    "text": "—Surround me and what?"
+  },
+  "459": {
+    "text": "—Gyaaah!",
+    "speaker_en": "Bodyguard"
+  },
+  "460": {
+    "text": "—Gwaaah!",
+    "speaker_en": "Another Bodyguard"
+  },
+  "461": {
+    "text": "None of the guards could remotely keep up with Elsa's monstrous speed."
+  },
+  "462": {
+    "text": "Everyone in her knife's reach had his belly split open, collapsing amid spilling blood and viscera."
+  },
+  "463": {
+    "text": "Gaaah, it hurts... it buuurns... The blood, it won't stop...!",
+    "speaker_en": "Bodyguard"
+  },
+  "464": {
+    "text": "Rough break, pal..."
+  },
+  "465": {
+    "text": "—Want me to give you a hand?"
+  },
+  "466": {
+    "text": "—P-Please...",
+    "speaker_en": "Bodyguard"
+  },
+  "467": {
+    "text": "Answering the dying man's plea, Subaru swung his sword down."
+  },
+  "468": {
+    "text": "The severed head rolled across the floor, wearing an expression far from peaceful."
+  },
+  "469": {
+    "text": "Hm? What? Mad I stepped in without asking?"
+  },
+  "470": {
+    "text": "Where I'm from, there's a custom called kaishaku—beheading a warrior who cuts his own belly—"
+  },
+  "471": {
+    "text": "No, behind you."
+  },
+  "472": {
+    "text": "—Haaah!!",
+    "speaker_en": "Hooded Man"
+  },
+  "473": {
+    "text": "Subaru's blade locked against the sword of an attacker lunging from behind."
+  },
+  "474": {
+    "text": "—Son of a—!"
+  },
+  "475": {
+    "text": "Subaru's kick swept the assailant's legs out from under him."
+  },
+  "476": {
+    "text": "—?!",
+    "speaker_en": "Hooded Man"
+  },
+  "477": {
+    "text": "—Hyaaah!"
+  },
+  "478": {
+    "text": "Putting all his weight behind the swing, he cleaved the stumbling man's head in two."
+  },
+  "479": {
+    "text": "Hah, hah... Thanks for the callout."
+  },
+  "480": {
+    "text": "Chest heaving, Subaru thanked Elsa for the warning."
+  },
+  "481": {
+    "text": "You're very welcome.\nSetting that aside—"
+  },
+  "482": {
+    "text": "A custom of slicing open one's own belly to take one's life... Now that's new to me. Quite intriguing."
+  },
+  "483": {
+    "text": "—Ancient history.\nA custom dead and gone ages ago."
+  },
+  "484": {
+    "text": "Dying in agony while feeling the warmth of your own bowels... Heehee, how lovely."
+  },
+  "485": {
+    "text": "That's why the second is there—to spare 'em the agony!"
+  },
+  "486": {
+    "text": "There they are! Over here!",
+    "speaker_en": "Man's Voice"
+  },
+  "487": {
+    "text": "Looks like the next group has arrived.\nTry not to drag me down, if you please."
+  },
+  "488": {
+    "text": "—Yeah, I know."
+  },
+  "489": {
+    "text": "—Morger's Room, Night"
+  },
+  "490": {
+    "text": "Gahaaah?!",
+    "speaker_en": "Mercenary"
+  },
+  "491": {
+    "text": "Same mercenary band as the \"Aurora of the West,\" I take it. Where are Morger and the rest?"
+  },
+  "492": {
+    "text": "Guh... L-Like I'd ever tell you... even if you kill me...",
+    "speaker_en": "Mercenary"
+  },
+  "493": {
+    "text": "—?\nMy, who said anything about killing you?"
+  },
+  "494": {
+    "text": "Gaaah! My gut... my gut... it burns!!",
+    "speaker_en": "Mercenary"
+  },
+  "495": {
+    "text": "—Just put him out of his misery already."
+  },
+  "496": {
+    "text": "If he suffers enough, he might just spill the beans, don't you think?"
+  },
+  "497": {
+    "text": "—Well, you heard the lady?"
+  },
+  "498": {
+    "text": "—?!",
+    "speaker_en": "Mercenary"
+  },
+  "499": {
+    "text": "...Son of a gun bit down. Must've had poison stashed in his mouth. Hell of a lot of loyalty."
+  },
+  "500": {
+    "text": "This might take a little more legwork than expected."
+  },
+  "501": {
+    "text": "Searching for their target Morger, Subaru and Elsa swept every room in the mansion yet came up empty."
+  },
+  "502": {
+    "text": "Think he could've slipped out ages ago?"
+  },
+  "503": {
+    "text": "Impossible. If a town's crime boss fled from a single woman, his reputation would be ruined."
+  },
+  "504": {
+    "text": "That's the whole reason you held back from your usual fun, right..."
+  },
+  "505": {
+    "text": "Then that means—\nthat means!"
+  },
+  "506": {
+    "text": "On a hunch, Subaru walked over to the bookshelf in the room."
+  },
+  "507": {
+    "text": "With no solid proof, he trusted his gut and wedged his fingers into the gap between the shelves."
+  },
+  "508": {
+    "text": "The bookshelf shifted aside, revealing a heavy iron door hidden behind it."
+  },
+  "509": {
+    "text": "For the first time today, I'm genuinely glad you tagged along."
+  },
+  "510": {
+    "text": "Guess my luck at sniffing out hidden doors hasn't dulled one bit..."
+  },
+  "511": {
+    "text": "Opening the iron door, Elsa slipped inside with Subaru right behind her."
+  },
+  "512": {
+    "text": "W-Who the hell are you people—",
+    "speaker_en": "Well-Dressed Man"
+  },
+  "513": {
+    "text": "I believe you already know why you've been cowering in a hole like this."
+  },
+  "515": {
+    "text": "—?!\nB-Boris!!",
+    "speaker_en": "Well-Dressed Man"
+  },
+  "516": {
+    "text": "—Heehee."
+  },
+  "517": {
+    "text": "A man lunged out from behind the man presumed to be Morger, swinging a blade at Elsa."
+  },
+  "518": {
+    "text": "Elsa reacted in an instant, and a flurry of clashing steel echoed through the hidden chamber."
+  },
+  "519": {
+    "text": "N-Now's my chance—",
+    "speaker_en": "Well-Dressed Man"
+  },
+  "520": {
+    "text": "Nothing personal, pal, but I'm on the clock with her."
+  },
+  "521": {
+    "text": "Damn you!",
+    "speaker_en": "Well-Dressed Man"
+  },
+  "522": {
+    "text": "Snatching a decorative sword off the wall, the man charged at Subaru who blocked his escape."
+  },
+  "523": {
+    "text": "Subaru thrust his left arm out straight into the incoming blade to parry it."
+  },
+  "524": {
+    "text": "—A prosthetic arm?!",
+    "speaker_en": "Well-Dressed Man"
+  },
+  "525": {
+    "text": "Seizing the opening as the man flinched, Subaru raised the sword gripped in his right hand."
+  },
+  "526": {
+    "text": "Just as Subaru felt victory within his grasp, a knife flashed straight across his line of sight."
+  },
+  "527": {
+    "text": "I believe I told you not to steal my prey."
+  },
+  "528": {
+    "text": "As Subaru hastily leaped back, Elsa spoke while keeping the bodyguard at bay."
+  },
+  "529": {
+    "text": "Hey, he was trying to bolt, so I reacted—"
+  },
+  "530": {
+    "text": "—You bitch!",
+    "speaker_en": "Boris"
+  },
+  "531": {
+    "text": "I've had enough of you now."
+  },
+  "532": {
+    "text": "One flash of Elsa's blade tore across the sellsword's abdomen."
+  },
+  "533": {
+    "text": "Gya, aaaah!",
+    "speaker_en": "Boris"
+  },
+  "534": {
+    "text": "Blooming in a spray of crimson, the \"Aurora of the West\" crumpled to the floor."
+  },
+  "535": {
+    "text": "After all that waiting, the \"Aurora of the West\" turns out to be this disappointing..."
+  },
+  "536": {
+    "text": "At the very least, I do hope you'll put on a slightly better show..."
+  },
+  "537": {
+    "text": "N-No, please...! S-Spare me...",
+    "speaker_en": "Well-Dressed Man"
+  },
+  "538": {
+    "text": "I can't do that. It's my job, after all."
+  },
+  "539": {
+    "text": "—Rough break, pal."
+  },
+  "540": {
+    "text": "Elsa's wicked blade flashed, and her job was done."
+  },
+  "541": {
+    "text": "—Bishito Back Alley, Night"
+  },
+  "542": {
+    "text": "—Now you can focus entirely on my job, right?"
+  },
+  "543": {
+    "text": "I still have to send proof of Morger's death to my client and tie up a few loose ends, though."
+  },
+  "544": {
+    "text": "I'll be able to join you by tomorrow morning."
+  },
+  "545": {
+    "text": "Right on schedule, then.\nCan't exactly hit the road at night anyway, so no complaints here."
+  },
+  "546": {
+    "text": "He had no idea where Elsa kept her hideout, yet Subaru couldn't walk back into the inn looking like this either."
+  },
+  "547": {
+    "text": "Drenched head to toe in arterial spray, the thick stench of blood clung to every inch of him."
+  },
+  "548": {
+    "text": "I'll count finding that hidden room as a favor owed to you."
+  },
+  "549": {
+    "text": "Never thought I'd see the day I had a favor over your head. Feels kinda surreal."
+  },
+  "550": {
+    "text": "Well, anyway.\nYou know which inn we're at. See you in the morning."
+  },
+  "552": {
+    "text": "Elsa's figure melted into the darkness and vanished."
+  },
+  "553": {
+    "text": "The next morning, Subaru's group ate breakfast at a diner beside the inn while waiting for Elsa to arrive."
+  },
+  "554": {
+    "text": "Hey, did you hear?",
+    "speaker_en": "Man"
+  },
+  "555": {
+    "text": "Yeah—",
+    "speaker_en": "Another Man"
+  },
+  "556": {
+    "text": "Sounds like every last one of 'em ended up dead...",
+    "speaker_en": "Another Man"
+  },
+  "557": {
+    "text": "Who the hell put 'em up to a hit like that?",
+    "speaker_en": "Man"
+  },
+  "558": {
+    "text": "Beats me, word is a pair stormed the mansion—a woman in black and a one-armed guy with a prosthetic—",
+    "speaker_en": "Another Man"
+  },
+  "559": {
+    "text": "Just two people?! C-Come on, that's gotta be a tall tale—",
+    "speaker_en": "Man"
+  },
+  "560": {
+    "text": "—Hm, there she is."
+  },
+  "561": {
+    "text": "—Sorry to keep you waiting."
+  },
+  "562": {
+    "text": "—Eek?!",
+    "speaker_en": "Man"
+  },
+  "563": {
+    "text": "—T-The woman in black?!",
+    "speaker_en": "Another Man"
+  },
+  "564": {
+    "text": "Wait, look at that guy's left hand...!",
+    "speaker_en": "Man"
+  },
+  "565": {
+    "text": "W-We're leaving the tab on the table!",
+    "speaker_en": "Man"
+  },
+  "566": {
+    "text": "H-Hey, wait for me!!",
+    "speaker_en": "Another Man"
+  },
+  "567": {
+    "text": "No loose ends left on your side?"
+  },
+  "568": {
+    "text": "None at all, thanks to you."
+  },
+  "569": {
+    "text": "—All right.\nLet's move out."
+  },
+  "570": {
+    "text": "Leaving the diner, the group boarded the dragon carriage parked out front of the inn."
+  },
+  "571": {
+    "text": "Subaru climbed onto the bench and snapped the reins; Patrasche gave a short cry and trotted off."
+  },
+  "572": {
+    "text": "Above them, the sky stretched out an almost unnatural, cloudless blue."
+  },
+  "574": {
+    "text": "Yes—"
+  },
+  "578": {
+    "text": "I actually had quite a hard time, you know."
+  },
+  "581": {
+    "text": "It ain't about the money.",
+    "speaker_en": "Demi-Human Man"
+  },
+  "582": {
+    "text": "She's a crazy woman who picked a fight with the town's boss. Not for a guy dragging kids along.",
+    "speaker_en": "Demi-Human Man"
+  },
+  "583": {
+    "text": "I told you, don't worry about them—"
+  },
+  "41189": {
+    "text": "—"
+  },
+  "66760": {
+    "text": "—"
+  },
+  "85900": {
+    "text": "—"
+  },
+  "51672": {
+    "text": "—"
+  },
+  "39276": {
+    "text": "—"
+  },
+  "36101": {
+    "text": "—"
+  },
+  "30135": {
+    "text": "—"
+  },
+  "59350": {
+    "text": "—"
+  },
+  "67218": {
+    "text": "—"
+  },
+  "16347": {
+    "text": "—"
+  },
+  "70717": {
+    "text": "—"
+  },
+  "30896": {
+    "text": "—"
+  },
+  "47855": {
+    "text": "—"
+  },
+  "15234": {
+    "text": "—"
+  },
+  "74431": {
+    "text": "—"
+  },
+  "88622": {
+    "text": "—"
+  },
+  "71917": {
+    "text": "—",
+    "speaker_en": "Demi-Human Man"
+  },
+  "87073": {
+    "text": "—"
+  },
+  "32873": {
+    "text": "—"
+  },
+  "38786": {
+    "text": "—"
+  },
+  "18227": {
+    "text": "—"
+  },
+  "28009": {
+    "text": "—"
+  },
+  "29108": {
+    "text": "—",
+    "speaker_en": "Another Gate Guard"
+  },
+  "39988": {
+    "text": "—"
+  },
+  "68562": {
+    "text": "—"
+  },
+  "89346": {
+    "text": "—"
+  },
+  "48269": {
+    "text": "—"
+  },
+  "80250": {
+    "text": "—"
+  },
+  "19573": {
+    "text": "—"
+  },
+  "77324": {
+    "text": "—"
+  },
+  "35744": {
+    "text": "—"
+  },
+  "42922": {
+    "text": "—"
+  },
+  "68309": {
+    "text": "—"
+  },
+  "50007": {
+    "text": "—"
+  },
+  "89435": {
+    "text": "—"
+  },
+  "74641": {
+    "text": "—"
+  },
+  "34109": {
+    "text": "—"
+  },
+  "67495": {
+    "text": "—?!",
+    "speaker_en": "Demi-Human Man"
+  },
+  "84041": {
+    "text": "—"
+  },
+  "53150": {
+    "text": "—"
+  },
+  "29209": {
+    "text": "—"
+  },
+  "34933": {
+    "text": "—"
+  },
+  "46269": {
+    "text": "—"
+  },
+  "57148": {
+    "text": "—"
+  },
+  "48794": {
+    "text": "—"
+  },
+  "24612": {
+    "text": "—?"
+  },
+  "49954": {
+    "text": "—"
+  },
+  "26723": {
+    "text": "—"
+  },
+  "66089": {
+    "text": "—?!"
+  },
+  "51960": {
+    "text": "—!"
+  },
+  "83860": {
+    "text": "—",
+    "speaker_en": "Boris"
+  },
+  "84185": {
+    "text": "—"
+  },
+  "60136": {
+    "text": "—!"
+  },
+  "83950": {
+    "text": "—"
+  },
+  "22472": {
+    "text": "—"
+  },
+  "64711": {
+    "text": "—?!"
+  },
+  "31926": {
+    "text": "—"
+  },
+  "40303": {
+    "text": "—"
+  },
+  "60381": {
+    "text": "—"
+  },
+  "68313": {
+    "text": "—"
+  },
+  "34455": {
+    "text": "—"
+  },
+  "84839": {
+    "text": "—"
+  },
+  "58523": {
+    "text": "—"
+  },
+  "89944": {
+    "text": "—"
+  },
+  "21495": {
+    "text": "—"
+  },
+  "60153": {
+    "text": "—"
+  },
+  "73513": {
+    "text": "—Heh!",
+    "speaker_en": "Thug"
+  },
+  "41281": {
+    "text": "—!"
+  },
+  "51053": {
+    "text": "—Damn it!"
+  },
+  "40533": {
+    "text": "Wh—",
+    "speaker_en": "Thug"
+  },
+  "52256": {
+    "text": "—"
+  },
+  "30445": {
+    "text": "—Hm?"
+  },
+  "56954": {
+    "text": "—"
+  },
+  "65131": {
+    "text": "—"
+  },
+  "80264": {
+    "text": "—"
+  },
+  "12118": {
+    "text": "—"
+  },
+  "32946": {
+    "text": "—"
+  },
+  "29173": {
+    "text": "—"
+  },
+  "56803": {
+    "text": "—"
+  },
+  "17653": {
+    "text": "—"
+  },
+  "25388": {
+    "text": "—"
+  },
+  "87239": {
+    "text": "—"
+  },
+  "42740": {
+    "text": "—"
+  },
+  "87552": {
+    "text": "—"
+  },
+  "57426": {
+    "text": "—"
+  },
+  "87460": {
+    "text": "—"
+  },
+  "67629": {
+    "text": "—"
+  },
+  "41723": {
+    "text": "—"
+  },
+  "36295": {
+    "text": "—"
+  },
+  "45921": {
+    "text": "—!"
+  }
+}

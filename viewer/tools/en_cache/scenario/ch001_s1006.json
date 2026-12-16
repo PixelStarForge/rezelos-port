@@ -312,17 +312,20 @@
     "text": "—Inside the Dragon Carriage, Day"
   },
   "74": {
-    "speaker_en": "Traveler"
+    "speaker_en": "Traveler",
+    "text": "—"
   },
   "75": {
-    "speaker_en": "Demi-Human Traveler"
+    "speaker_en": "Demi-Human Traveler",
+    "text": "—"
   },
   "76": {
     "text": "<i>We made it onto a dragon carriage... If this were a vacation, I'd be pretty excited about my first ride, but...</i>",
     "speaker_en": "Subaru"
   },
   "77": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—"
   },
   "78": {
     "text": "<i>Hard to get excited when the two of us are on the run. Anyway, as long as we—</i>",
@@ -429,7 +432,8 @@
     "speaker_en": "Felt"
   },
   "104": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—"
   },
   "105": {
     "text": "...Oh, just a demi-human. Making us waste our time.",
@@ -522,7 +526,8 @@
     "speaker_en": "Subaru"
   },
   "126": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—"
   },
   "127": {
     "text": "Felt?",
@@ -814,7 +819,8 @@
     "speaker_en": "Subaru"
   },
   "197": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—"
   },
   "198": {
     "text": "...\"Wild gleam\"? Couldn't you come up with anything nicer to say to a young lady?",
@@ -869,7 +875,8 @@
     "speaker_en": "Subaru"
   },
   "208": {
-    "speaker_en": "Red-Haired Knight"
+    "speaker_en": "Red-Haired Knight",
+    "text": "—"
   },
   "209": {
     "text": "—!? Crap! Over here, pal!",
@@ -895,7 +902,8 @@
     "speaker_en": "Felt"
   },
   "215": {
-    "speaker_en": "Red-Haired Knight"
+    "speaker_en": "Red-Haired Knight",
+    "text": "—"
   },
   "216": {
     "text": "That uniform...! Could knights really have followed us all the way out here...?",
@@ -954,6 +962,7 @@
     "speaker_en": "Subaru"
   },
   "75517": {
-    "speaker_en": "Red-Haired Knight"
+    "speaker_en": "Red-Haired Knight",
+    "text": "—"
   }
 }

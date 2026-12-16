@@ -30,7 +30,8 @@
     "speaker_en": "Reinhard"
   },
   "6": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—!"
   },
   "7": {
     "text": "Felt... You...",
@@ -117,7 +118,8 @@
     "speaker_en": "Reinhard"
   },
   "22": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "—"
   },
   "23": {
     "text": "You got it. She's a monster, though, so don't let your guard down.",
@@ -217,7 +219,8 @@
     "speaker_en": "Elsa"
   },
   "46": {
-    "speaker_en": "Elsa"
+    "speaker_en": "Elsa",
+    "text": "—!"
   },
   "47": {
     "text": "...If you've lost your weapon, I suggest surrendering.",
@@ -228,7 +231,8 @@
     "speaker_en": "Subaru"
   },
   "49": {
-    "speaker_en": "Reinhard"
+    "speaker_en": "Reinhard",
+    "text": "—!"
   },
   "50": {
     "text": "How did you know?",
@@ -299,7 +303,8 @@
     ]
   },
   "61": {
-    "speaker_en": "Reinhard"
+    "speaker_en": "Reinhard",
+    "text": "—"
   },
   "62": {
     "text": "—What will you show me?",
@@ -332,10 +337,12 @@
     "speaker_en": "Reinhard"
   },
   "70": {
-    "speaker_en": "Reinhard"
+    "speaker_en": "Reinhard",
+    "text": "—"
   },
   "71": {
-    "speaker_en": "Reinhard"
+    "speaker_en": "Reinhard",
+    "text": "—"
   },
   "72": {
     "text": "—!!",
@@ -410,7 +417,8 @@
     "speaker_en": "Reinhard"
   },
   "84": {
-    "speaker_en": "Elsa"
+    "speaker_en": "Elsa",
+    "text": "—"
   },
   "86": {
     "text": "—!!",
@@ -467,7 +475,8 @@
     "speaker_en": "Subaru"
   },
   "100": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "—?"
   },
   "101": {
     "text": "My name is Natsuki Subaru!",
@@ -510,7 +519,8 @@
     "speaker_en": "Subaru"
   },
   "111": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "—"
   },
   "112": {
     "text": "Hehe.",
@@ -615,7 +625,8 @@
     "speaker_en": "Emilia"
   },
   "139": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—"
   },
   "140": {
     "text": "So… that old man is your family?",
@@ -646,7 +657,8 @@
     "speaker_en": "Emilia"
   },
   "147": {
-    "speaker_en": "Reinhard"
+    "speaker_en": "Reinhard",
+    "text": "—"
   },
   "148": {
     "text": "...It can't be...",
@@ -709,7 +721,8 @@
     "speaker_en": "Felt"
   },
   "163": {
-    "speaker_en": "Reinhard"
+    "speaker_en": "Reinhard",
+    "text": "—"
   },
   "164": {
     "text": "Another rather unknightly thing to do...",

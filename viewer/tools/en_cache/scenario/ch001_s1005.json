@@ -210,7 +210,8 @@
     "speaker_en": "Subaru"
   },
   "51": {
-    "speaker_en": "Old Man Rom"
+    "speaker_en": "Old Man Rom",
+    "text": "—"
   },
   "52": {
     "text": "—? Old Man Rom? Something the matter?",
@@ -672,7 +673,8 @@
     "speaker_en": "Felt"
   },
   "159": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "160": {
     "text": "Hey, mister. Aren't you coming back to the loot house?",

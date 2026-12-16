@@ -228,7 +228,8 @@
     "speaker_en": "Old Man Rom"
   },
   "56": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "..."
   },
   "57": {
     "text": "...What's with the face? Does leaving those lads behind bother you that much?",
@@ -337,7 +338,8 @@
     "speaker_en": "Elsa"
   },
   "84": {
-    "speaker_en": "Julius"
+    "speaker_en": "Julius",
+    "text": "—"
   },
   "85": {
     "text": "...Perhaps. Most of the people here have more than enough trouble of their own. And yet—",
@@ -577,7 +579,8 @@
     "speaker_en": "Subaru"
   },
   "139": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "...?"
   },
   "140": {
     "text": "So, why is Julius here?",
@@ -719,7 +722,8 @@
     "speaker_en": "Subaru"
   },
   "169": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "—"
   },
   "170": {
     "text": "Hehe.",

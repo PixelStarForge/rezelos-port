@@ -34,7 +34,7 @@ jobs:
 
       - name: Validate en_cache JSONs and Python syntax
         run: |
-          python3 -m py_compile viewer/tools/apply_en_ci.py viewer/tools/qa_translation.py viewer/tools/pack_chapters.py viewer/tools/prepare_android_assets.py viewer/tools/translate_gemini.py
+          python3 -m py_compile viewer/tools/apply_en_ci.py viewer/tools/qa_translation.py viewer/tools/pack_chapters.py viewer/tools/prepare_android_assets.py viewer/tools/translate_gemini.py viewer/tools/extract_gallery.py viewer/tools/fetch_unreleased_cards.py
           python3 - <<'EOF'
           import glob, json
           files = sorted(glob.glob('viewer/tools/en_cache/**/*.json', recursive=True))

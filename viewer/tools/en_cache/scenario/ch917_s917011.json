@@ -1,0 +1,194 @@
+{
+  "1": {
+    "text": "Damn it, we're gonna lose at this rate—!",
+    "speaker_en": "Fake Subaru"
+  },
+  "2": {
+    "text": "Time for our last resort!",
+    "speaker_en": "Second Fake Subaru"
+  },
+  "3": {
+    "text": "The Subarus jostle and shove one another, scrambling their original positions."
+  },
+  "4": {
+    "text": "I'm—!"
+  },
+  "5": {
+    "text": "No, I'm—!",
+    "speaker_en": "Fake Subaru"
+  },
+  "6": {
+    "text": "—Natsuki Subaru!",
+    "speaker_en": "Second Fake Subaru"
+  },
+  "7": {
+    "text": "Don't hijack my punchline!!"
+  },
+  "8": {
+    "text": "Now we can no longer tell them apart."
+  },
+  "10": {
+    "text": "What should we do? Even I can't tell which is which anymore!"
+  },
+  "12": {
+    "text": "Guh... This is bad! To prove I'm the real deal—",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "Show a trick",
+        "quote": "No way they can copy my secret party trick!"
+      },
+      {
+        "i": 1,
+        "subject": "Sing a song",
+        "quote": "No way they know the songs from my world!"
+      }
+    ]
+  },
+  "13": {
+    "text": "Whoooaaa—! Come out, give me something!"
+  },
+  "14": {
+    "text": "A dazzling light shines from Subaru's palms, and beanbags appear in his hands."
+  },
+  "16": {
+    "text": "If you're really me, let's see you pull off THIS juggling!"
+  },
+  "17": {
+    "text": "Wh-what the—?! What is that?! Crap, they're gonna spot us!",
+    "speaker_en": "Fake Subaru"
+  },
+  "18": {
+    "text": "Calm down, me! As long as we're Natsuki Subaru, we can definitely pull off those weird moves too!",
+    "speaker_en": "Second Fake Subaru"
+  },
+  "19": {
+    "text": "Yeah, you're right, me! Use my custom-made mud balls!",
+    "speaker_en": "Fake Subaru"
+  },
+  "20": {
+    "text": "Hup, hup, hup—!",
+    "speaker_en": "Second Fake Subaru"
+  },
+  "21": {
+    "text": "Whoa, these guys are pretty good...! Then try THIS on for size!"
+  },
+  "22": {
+    "text": "Wh-what?!",
+    "speaker_en": "Fake Subaru"
+  },
+  "23": {
+    "text": "Juggling while sprinting at full speed?!",
+    "speaker_en": "Second Fake Subaru"
+  },
+  "26": {
+    "text": "Hup, hup, hup! Running in circles while juggling—man, even I look creepy doing this!"
+  },
+  "27": {
+    "text": "Uh-oh, we gotta run too!",
+    "speaker_en": "Fake Subaru"
+  },
+  "28": {
+    "text": "Ack—",
+    "speaker_en": "Fake Subaru"
+  },
+  "29": {
+    "text": "Wait, Miss Rem, we're—",
+    "speaker_en": "Second Fake Subaru"
+  },
+  "30": {
+    "text": "—Don't mock him."
+  },
+  "31": {
+    "text": "Don't you dare impersonate Subaru with such a shoddy act!"
+  },
+  "32": {
+    "text": "Gwaaaah!",
+    "speaker_en": "Fake Subaru"
+  },
+  "33": {
+    "text": "Subaru is way—"
+  },
+  "34": {
+    "text": "—cooler than that!!"
+  },
+  "35": {
+    "text": "—Gah!",
+    "speaker_en": "Second Fake Subaru"
+  },
+  "36": {
+    "text": "My clones went flying like bowling pins..."
+  },
+  "37": {
+    "text": "Still, nice job spotting the real me, Rem!"
+  },
+  "39": {
+    "text": "Yes! Those impostors were simply dreadful."
+  },
+  "41": {
+    "text": "Refined eyes, tall, slender build—they didn't even try to look like you!"
+  },
+  "42": {
+    "text": "Wait, isn't that just saying they're hotter than me?!"
+  },
+  "53817": {
+    "text": "Whoa, hey, what're you guys doing?!"
+  },
+  "73213": {
+    "text": "—"
+  },
+  "100016": {
+    "text": "Natsuki Subaru—now taking the stage!"
+  },
+  "162648": {
+    "text": "La-la-la~ (high pitch)"
+  },
+  "100017": {
+    "text": "We won't lose to you either!",
+    "speaker_en": "Fake Subaru"
+  },
+  "100018": {
+    "text": "La-la-la~ (low pitch)",
+    "speaker_en": "Fake Subaru"
+  },
+  "100019": {
+    "text": "La-la-la~ (low pitch)",
+    "speaker_en": "Fake Subaru"
+  },
+  "100020": {
+    "text": "Bzz-tss-bzz-tss~ (beatboxing)",
+    "speaker_en": "Second Fake Subaru"
+  },
+  "123279": {
+    "text": "La-la-la~",
+    "speaker_en": "Subarus"
+  },
+  "100021": {
+    "text": "—Thank you very much!",
+    "speaker_en": "Subarus"
+  },
+  "100022": {
+    "text": "Subaru, what a lovely singing voice!"
+  },
+  "100023": {
+    "text": "That was a reeeally great song, Subaru!"
+  },
+  "100024": {
+    "text": "Man, that felt awesome to sing!",
+    "speaker_en": "Fake Subaru"
+  },
+  "100025": {
+    "text": "Yeah. I'm satisfied, so I'm heading home.",
+    "speaker_en": "Second Fake Subaru"
+  },
+  "100026": {
+    "text": "Our boss is just up ahead, so watch out!",
+    "speaker_en": "Fake Subaru"
+  },
+  "100028": {
+    "text": "Fake Subarus, don't you ever come back here again!"
+  },
+  "100029": {
+    "text": "They left looking weirdly refreshed... Seriously, what was their deal?"
+  }
+}

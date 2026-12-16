@@ -100,7 +100,8 @@
     "speaker_en": "Subaru"
   },
   "24": {
-    "speaker_en": "Red-Haired Knight"
+    "speaker_en": "Red-Haired Knight",
+    "text": "—"
   },
   "25": {
     "text": "Why the hell is he here?!",
@@ -114,7 +115,8 @@
     "text": "—Northern Town, Day"
   },
   "28": {
-    "speaker_en": "Red-Haired Knight"
+    "speaker_en": "Red-Haired Knight",
+    "text": "—"
   },
   "29": {
     "text": "N-No matter where we go, he catches up... Is that guy a monster?!",
@@ -302,7 +304,8 @@
     "speaker_en": "Red-Haired Knight"
   },
   "70": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—?!"
   },
   "71": {
     "text": "Crap!",
@@ -473,7 +476,8 @@
     "speaker_en": "Elsa"
   },
   "107": {
-    "speaker_en": "Reinhard"
+    "speaker_en": "Reinhard",
+    "text": "—"
   },
   "108": {
     "text": "Whoa! They're actually at it!",
@@ -561,7 +565,8 @@
     "speaker_en": "Felt"
   },
   "130": {
-    "speaker_en": "Another Squad of Guards"
+    "speaker_en": "Another Squad of Guards",
+    "text": "—"
   },
   "131": {
     "text": "N-No way, behind us too...! We're surrounded...!",
@@ -755,7 +760,8 @@
     "speaker_en": "Felt"
   },
   "179": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—?"
   },
   "180": {
     "text": "Take care, all right? ...Scouting ahead with you wasn't half bad.",
@@ -770,7 +776,8 @@
     "speaker_en": "Subaru"
   },
   "183": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—"
   },
   "184": {
     "text": "Are you quite finished?",
@@ -793,24 +800,28 @@
     "speaker_en": "Subaru"
   },
   "189": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—"
   },
   "190": {
     "text": "Wait, please, just wait!",
     "speaker_en": "Subaru"
   },
   "191": {
-    "speaker_en": "Guard"
+    "speaker_en": "Guard",
+    "text": "—"
   },
   "192": {
-    "speaker_en": "Another Guard"
+    "speaker_en": "Another Guard",
+    "text": "—"
   },
   "193": {
     "text": "Damn it, let go of me...!!",
     "speaker_en": "Subaru"
   },
   "194": {
-    "speaker_en": "Felt"
+    "speaker_en": "Felt",
+    "text": "—"
   },
   "195": {
     "text": "Felt...! Felt—!!",
@@ -867,10 +878,12 @@
     "speaker_en": "Subaru"
   },
   "209": {
-    "speaker_en": "Old Man Rom"
+    "speaker_en": "Old Man Rom",
+    "text": "—"
   },
   "210": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "211": {
     "text": "...Sorry.",
@@ -897,7 +910,8 @@
     "speaker_en": "Old Man Rom"
   },
   "217": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "218": {
     "text": "Were you aware there's no king in this country at the moment?",
@@ -932,7 +946,8 @@
     "speaker_en": "Old Man Rom"
   },
   "226": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "227": {
     "text": "There's a story behind where Felt comes from. That's why I took her in...",
@@ -971,7 +986,8 @@
     "speaker_en": "Subaru"
   },
   "236": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—?!"
   },
   "237": {
     "text": "Wait a minute. Then the real owner of this thing is, just like Felt...!",
@@ -996,7 +1012,8 @@
     "text": "—Outside Roswaal Manor, Day"
   },
   "243": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "—"
   },
   "244": {
     "text": "Ah! Hey, you! Wait a second!",
@@ -1075,10 +1092,12 @@
     "speaker_en": "Silver-Haired Girl"
   },
   "263": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "—?"
   },
   "264": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "265": {
     "text": "Take me to the Royal Selection.",
@@ -1117,9 +1136,11 @@
     "speaker_en": "Felt"
   },
   "84974": {
-    "speaker_en": "Red-Haired Knight"
+    "speaker_en": "Red-Haired Knight",
+    "text": "—"
   },
   "43535": {
-    "speaker_en": "Guard Squad"
+    "speaker_en": "Guard Squad",
+    "text": "—"
   }
 }

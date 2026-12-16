@@ -1,0 +1,65 @@
+{
+  "1": {
+    "text": "What attraction will Subaru suggest to change the mood between Crusch and Clara...?"
+  },
+  "2": {
+    "text": "Let's see... What other attraction would be perfect for those two right now...",
+    "branches": [
+      {
+        "i": 0,
+        "subject": "The Maze!",
+        "quote": "How about the maze? Wander around until you find the one true path—gotta deepen their bond, right?"
+      },
+      {
+        "i": 1,
+        "subject": "The Mirror House!",
+        "quote": "How about the Mirror House? With that dreamy vibe, those two are guaranteed to get super close!"
+      }
+    ]
+  },
+  "3": {
+    "text": "Coming from Barusu, who's lost in life at every turn, that carries unmatched conviction."
+  },
+  "4": {
+    "text": "Aw, it's not THAT much... Okay, maybe it is!"
+  },
+  "100003": {
+    "text": "Mirror House?"
+  },
+  "100004": {
+    "text": "Yeah. Think of it as a kind of maze where all the walls are mirrors."
+  },
+  "100005": {
+    "text": "Once we go inside, I bet even Emilia-tan'll be blown away!"
+  },
+  "100006": {
+    "text": "Oh, mirrors..."
+  },
+  "100007": {
+    "text": "Sorry, I think I'll pass on the Mirror House..."
+  },
+  "100008": {
+    "text": "Huh? Why...?"
+  },
+  "100009": {
+    "text": "—Sorry, Subaru, but just humor Lia here without prying, okay?"
+  },
+  "100010": {
+    "text": "Oh... Sure, of course, I don't mind at all... Sorry about that..."
+  },
+  "100011": {
+    "text": "No, don't worry. You didn't do anything wrong, Subaru."
+  },
+  "100012": {
+    "text": "I'll stay with Lady Emilia. Rem, I'm leaving Lady Clara and the others in your hands."
+  },
+  "100013": {
+    "text": "Yes, Sister! Leave it to Rem! Subaru, Lady Beatrice, let's do our best to cheer Lady Clara on!"
+  },
+  "100014": {
+    "text": "Emilia-tan..."
+  },
+  "100015": {
+    "text": "...What a worrying lineup we're stuck with, I suppose."
+  }
+}

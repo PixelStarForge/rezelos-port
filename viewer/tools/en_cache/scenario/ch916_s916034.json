@@ -1,0 +1,322 @@
+{
+  "1": {
+    "text": "—Subaru makes a child smile, though his search yields nothing. Regrouping with Emilia..."
+  },
+  "2": {
+    "text": "—Thieves' Hideout — Evening"
+  },
+  "3": {
+    "text": "Sorry, Emilia-tan, making you come all that way to pick me up."
+  },
+  "4": {
+    "text": "No, it's totally fine! Thanks to you, we got to see something really great."
+  },
+  "5": {
+    "text": "Wait, what's 'something great'? Did you find the crystal?!"
+  },
+  "6": {
+    "text": "We didn't find the crystal, but... that really was wonderful, wasn't it, Rem?"
+  },
+  "7": {
+    "text": "Yes! It was as good as finding the crystal—no, even better!"
+  },
+  "8": {
+    "text": "Okay, aren't you overselling it just a bit?! What on earth did you see?!"
+  },
+  "9": {
+    "text": "Heehee, it's a secret."
+  },
+  "10": {
+    "text": "Now I'm dying to know!"
+  },
+  "11": {
+    "text": "Welcome back, Lady Emilia."
+  },
+  "12": {
+    "text": "Oh, Ram, you got back first."
+  },
+  "13": {
+    "text": "Yes. Barusu wandered off halfway through, so I did look for him, yet found no trace—"
+  },
+  "14": {
+    "text": "How carefree of you, strolling around as you please before sauntering back with Lady Emilia."
+  },
+  "15": {
+    "text": "Hey, YOU were the one who vanished on me! I looked everywhere for you too!"
+  },
+  "16": {
+    "text": "So? Did all that aimless wandering of yours yield any progress?"
+  },
+  "17": {
+    "text": "Not really... A little girl gave me a rock, though."
+  },
+  "18": {
+    "text": "I see. So you were just playing around."
+  },
+  "19": {
+    "text": "Well, I AM a Gadabout! Besides, finding a random item that turns out to be super useful is classic RPG logic!"
+  },
+  "20": {
+    "text": "Like that rock secretly turning out to be the Pafupa Crystal?"
+  },
+  "21": {
+    "text": "Haha, yeah, wouldn't that make things easy..."
+  },
+  "22": {
+    "text": "Heard a racket out here. So you guys made it back."
+  },
+  "23": {
+    "text": "Oh, Felt! Perfect timing."
+  },
+  "24": {
+    "text": "What, did you find the crystal?"
+  },
+  "25": {
+    "text": "Not quite, but do you recognize this rock?"
+  },
+  "26": {
+    "text": "Huh? What's that? Looks like an ordinary pebble to—"
+  },
+  "27": {
+    "text": "—! Hey, bro, lemme see that for a sec."
+  },
+  "28": {
+    "text": "What's up? Why'd you start polishing it all of a sudden?"
+  },
+  "29": {
+    "text": "Couldn't tell under all the dirt, but this is a magic stone!"
+  },
+  "30": {
+    "text": "A magic stone?"
+  },
+  "31": {
+    "text": "A stone packed with mana. They shine real pretty, so nobles love collectin' 'em as luxury goods."
+  },
+  "32": {
+    "text": "Aw, so it's not a Pafupa Crystal? Thought we might've gotten lucky..."
+  },
+  "33": {
+    "text": "Hey, Subaru—you got that from a girl in town, right?"
+  },
+  "34": {
+    "text": "Yeah, that's right."
+  },
+  "35": {
+    "text": "—Then how did she end up with such a valuable stone?"
+  },
+  "36": {
+    "text": "Uh, she said she picked it up somewhere right outside town—"
+  },
+  "37": {
+    "text": "—! Wait a second!"
+  },
+  "38": {
+    "text": "Could that be where Count Buron hid his treasure?!"
+  },
+  "39": {
+    "text": "Yeah! She said it was in an off-limits area!"
+  },
+  "40": {
+    "text": "Hey, bro, where exactly is that spot?!"
+  },
+  "41": {
+    "text": "She mentioned a big boulder near town."
+  },
+  "42": {
+    "text": "The Northern Boulder! So THAT'S where the bastard stashed it!"
+  },
+  "43": {
+    "text": "Heh, now the town won't have to worry about food—"
+  },
+  "44": {
+    "text": "Whoa, what the—?!"
+  },
+  "45": {
+    "text": "The ground is shaking...?"
+  },
+  "46": {
+    "text": "...! Get down—!"
+  },
+  "47": {
+    "text": "Suddenly, a blinding flash swallows everything. Solid flagstones shatter into dust."
+  },
+  "48": {
+    "text": "A violent tremor rocks the manor as a blast tears through the halls. After a heartbeat of silence, screams erupt."
+  },
+  "49": {
+    "text": "—An explosion!",
+    "speaker_en": "Thief"
+  },
+  "50": {
+    "text": "Enemy attack?!",
+    "speaker_en": "Another Thief"
+  },
+  "51": {
+    "text": "...Ugh, damn it, what just—"
+  },
+  "52": {
+    "text": "—Subaru, are you okay?!"
+  },
+  "53": {
+    "text": "Yeah... I'm fine. Is everyone else all right?!"
+  },
+  "54": {
+    "text": "I'm okay too. What on earth happened?!"
+  },
+  "55": {
+    "text": "It appears an explosion went off directly beneath us."
+  },
+  "56": {
+    "text": "...My ears are still ringing. The room's buried in rubble... Hey, Felt, you okay—"
+  },
+  "57": {
+    "text": "...Felt?"
+  },
+  "58": {
+    "text": "—! Felt is gone!"
+  },
+  "59": {
+    "text": "Don't tell me she's trapped under the rubble...!"
+  },
+  "60": {
+    "text": "Ram! Can you clear it?!"
+  },
+  "61": {
+    "text": "Understood. —El Fura!"
+  },
+  "62": {
+    "text": "—She isn't here."
+  },
+  "63": {
+    "text": "Glad she's not buried under there, at least... So where did she go?!"
+  },
+  "64": {
+    "text": "Lady Felt, it's bad! Explosions are going off across town, and Count Buron vanished from his cell!",
+    "speaker_en": "Thief"
+  },
+  "65": {
+    "text": "What?!"
+  },
+  "66": {
+    "text": "Then was this explosion Count Buron's doing too?!"
+  },
+  "67": {
+    "text": "Most likely. It's far too convenient to be a coincidence."
+  },
+  "68": {
+    "text": "That bastard... So THAT'S what he meant back in the dungeon!"
+  },
+  "69": {
+    "text": "Wait... huh? Where's Lady Felt?!",
+    "speaker_en": "Thief"
+  },
+  "70": {
+    "text": "She disappeared right when the explosion happened..."
+  },
+  "71": {
+    "text": "No way... Not now of all times... Something even worse than the blasts is happening!",
+    "speaker_en": "Thief"
+  },
+  "72": {
+    "text": "There's MORE?!"
+  },
+  "73": {
+    "text": "The Demon King's Army just showed up out of nowhere, and the whole city is surrounded!",
+    "speaker_en": "Thief"
+  },
+  "74": {
+    "text": "Wh-whaaaat?!"
+  },
+  "75": {
+    "text": "—Desert — Evening"
+  },
+  "76": {
+    "text": "Outside the walls, the siege is total. Ferocious mabeasts swarm from the Demon King's Castle."
+  },
+  "77": {
+    "text": "Look at those numbers... It's a sea of mabeasts as far as the eye can see!"
+  },
+  "78": {
+    "text": "The thieves are trying to hold them back, but at this rate—"
+  },
+  "79": {
+    "text": "Damn it, where the hell is Reinhard?!"
+  },
+  "80": {
+    "text": "He was out patrolling the city, so maybe he got caught up in the blasts...",
+    "speaker_en": "Thief"
+  },
+  "81": {
+    "text": "They're pressing right up to the gate. It's only a matter of time before they breach."
+  },
+  "82": {
+    "text": "—We'll go!"
+  },
+  "83": {
+    "text": "Miss Emilia?! We can't ask you folks to risk your necks like that!",
+    "speaker_en": "Thief"
+  },
+  "84": {
+    "text": "If the Demon King's Army is running wild, stopping them is a Hero's job. You look after the city inside!"
+  },
+  "85": {
+    "text": "...Got it! We're counting on you all!",
+    "speaker_en": "Thief"
+  },
+  "86": {
+    "text": "Let's go, everyone!"
+  },
+  "87": {
+    "text": "Yeah!"
+  },
+  "88": {
+    "text": "Yes!",
+    "speaker_en": "Ram and Rem"
+  },
+  "89": {
+    "text": "—Damn it, no good! We can't hold 'em!",
+    "speaker_en": "Thief"
+  },
+  "90": {
+    "text": "Don't talk crazy! If they break through here, we're finished!",
+    "speaker_en": "Another Thief"
+  },
+  "91": {
+    "text": "—Haaaaah!"
+  },
+  "92": {
+    "text": "Hah!"
+  },
+  "93": {
+    "text": "You're the Hero's party?!",
+    "speaker_en": "Thief"
+  },
+  "94": {
+    "text": "Leave this spot to us! We won't let a single one through this gate!"
+  },
+  "95": {
+    "text": "...Sorry. Give us a hand!",
+    "speaker_en": "Thief"
+  },
+  "96": {
+    "text": "Here we go, everyone!"
+  },
+  "97": {
+    "text": "A pack of Ulgarms\nappears!!"
+  },
+  "38573": {
+    "text": "—!"
+  },
+  "21167": {
+    "text": "—",
+    "speaker_en": "Mabeast"
+  },
+  "61039": {
+    "text": "—!",
+    "speaker_en": "Mabeast"
+  },
+  "86119": {
+    "text": "—",
+    "speaker_en": "Mabeast"
+  }
+}

@@ -6,7 +6,7 @@ Usage:
 """
 import argparse, glob, json, os, re
 
-from translate_gemini import CACHE, GLOSSARY_PATH, PUBLIC, SECTION_END_SPEAKERS, ensure_orig, write_json, JP_RE
+from translate_gemini import CACHE, GLOSSARY_PATH, PUBLIC, ROOT, SECTION_END_SPEAKERS, ensure_orig, write_json, JP_RE
 
 
 def patch_prefabs():
@@ -100,6 +100,23 @@ def apply_ui_and_meta():
 
     # 4. gallery.json + card_voices.json
     gal = json.load(open(ensure_orig('data/gallery.json'), encoding='utf-8'))
+    unrel_p = os.path.join(ROOT, 'archive', 'external', 'card_gallery_unreleased', 'manifest.json')
+    if os.path.isfile(unrel_p):
+        by_id = {ch['id']: ch for ch in gal.get('characters', [])}
+        seen_cards = {c['id'] for ch in by_id.values() for c in ch.get('cards', [])}
+        added_unrel = False
+        for m in json.load(open(unrel_p, encoding='utf-8')):
+            cid = m['id']
+            if cid in seen_cards:
+                continue
+            variants = [v for v in ('a', 'b') if os.path.isfile(os.path.join(PUBLIC, 'gallery', 'card', f'{cid}{v}.jpg'))]
+            if not variants:
+                continue
+            ch = by_id.setdefault(m['char_id'], {'id': m['char_id'], 'name': m['char_name'], 'cards': []})
+            ch['cards'].append({'id': cid, 'name': m['name'], 'rarity': None, 'variants': variants, 'unreleased': True})
+            added_unrel = True
+        if added_unrel:
+            gal['characters'] = sorted((g for g in by_id.values() if g.get('cards')), key=lambda g: g['id'])
     gc_p = os.path.join(CACHE, 'meta_gallery.json')
     if os.path.exists(gc_p):
         tr = json.load(open(gc_p, encoding='utf-8'))
@@ -182,9 +199,11 @@ def apply_scenarios(idx, spk_map, ch_filter):
                     rb = by_i.get(bi, {})
                     qs = b_cache.get(f'{sid}:b{bi}:subject') or rb.get('subject')
                     qt = b_cache.get(f'{sid}:b{bi}:quote') or rb.get('quote')
-                    if isinstance(qs, str) and br.get('msg_quote_subject') and JP_RE.search(br['msg_quote_subject']):
+                    orig_sub = br.get('msg_quote_subject', '')
+                    orig_qt = br.get('msg_quote', '')
+                    if isinstance(qs, str) and orig_sub and (JP_RE.search(orig_sub) or re.search(r'[―。、！？\u3000]', orig_sub)):
                         br['msg_quote_subject'] = qs
-                    if isinstance(qt, str) and br.get('msg_quote') and JP_RE.search(br['msg_quote']):
+                    if isinstance(qt, str) and orig_qt and (JP_RE.search(orig_qt) or re.search(r'[―。、！？\u3000]', orig_qt)):
                         br['msg_quote'] = qt
             write_json(pub_p, lines, indent=2)
             count += 1

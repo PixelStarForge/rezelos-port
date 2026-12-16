@@ -53,7 +53,7 @@
     ]
   },
   "19": {
-    "text": "—Get down, Subaru-san!"
+    "text": "—Get down, Subaru!"
   },
   "20": {
     "text": "Eh, ah, whoa—!?",
@@ -191,7 +191,8 @@
     "speaker_en": "Shion"
   },
   "60": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "62": {
     "text": "...Huh. No reaction. Do you have nerves of steel or something?",
@@ -320,5 +321,26 @@
   "94": {
     "text": "...Yes!",
     "speaker_en": "Shion"
+  },
+  "3": {
+    "text": "—"
+  },
+  "4": {
+    "text": "—\n—"
+  },
+  "9": {
+    "text": "—"
+  },
+  "15": {
+    "text": "—!"
+  },
+  "18": {
+    "text": "—!!"
+  },
+  "21": {
+    "text": "—!"
+  },
+  "24": {
+    "text": "—!"
   }
 }

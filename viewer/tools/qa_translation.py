@@ -22,9 +22,15 @@ PUBLIC = os.path.join(ROOT, 'viewer', 'public')
 ORIG = os.path.join(HERE, 'ja_orig')
 
 JP_RE = re.compile(r'[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]')
+CJK_PUNCT_RE = re.compile(r'[―。、！？\u3000「」『』【】（）]')
+HONORIFIC_RE = re.compile(r'\b[A-Z][a-z]+-(?:san|kun|chan|sama|senpai|sensei|dono|nee|nii)\b')
+ASCII_DBL_HYPHEN_RE = re.compile(r'(?:^|[^-])--(?:[^-]|$)')
 BAD_SPELLING = re.compile(r'\b(Betelgeuse|Lugnica|Rugu|Patrash|Crusch Karstein|Subaru Natski)\b', re.I)
 ARTIFACT_RE = re.compile(r'\{\s*"text"\s*:|\(color=|^\s*<\w+>\s*:')
 SPK_PFX_RE = re.compile(r'^(Subaru|Silver-Haired Girl|Felt|Old Man Rom|Reinhard|Elsa|Julius|Emilia|Ferris|Crusch|Wilhelm|Mimi|Ram|Rem|Otto|Pack|Puck|Camberley|Gaston|Rachins|Ton|Chin|Kan|Green-Haired Girl|Appa Stand Owner|A woman in black|Huge Old Man|Guard)\s*[:：]\s*', re.I)
+SELF_REF_SPEAKERS = {'???', 'Rem', 'Ram', 'Beatrice', 'Puck', 'Ferris', 'Mimi', 'Hetaro', 'Tivey', 'Man', 'Woman', 'Girl', 'Boy', 'Petelgeuse'}
+NARR_VERBS_RE = r'(?:looks|looked|stares|stared|walks|walked|runs|ran|steps|stepped|turns|turned|smiles|smiled|frowns|frowned|nods|nodded|was|were|had|pulls|pulled|grips|gripped|tries|tried|stops|stopped|drops|dropped|gazes|gazed|glances|glanced|sits|sat|stands|stood|kneels|knelt|shouts|shouted|cries|cried|gasps|gasped|whispers|whispered|mutters|muttered|reaches|reached|swings|swung|leaps|leapt|blocks|blocked|dodges|dodged|hears|heard|sees|saw|feels|felt|thinks|thought|remembers|remembered|realizes|realized)'
+SCENE_HDR_JP_RE = re.compile(r'^―{2,3}[^！？「」\n]+・(?:朝|昼|夕|夕方|夕刻|夜|深夜|早朝|翌日|数日後|？|\?)$')
 
 
 def load_font_widths():
@@ -128,13 +134,42 @@ def main():
             m = BAD_SPELLING.search(txt)
             if m:
                 issues.append(f'{fn}#{sid}: non-canon spelling {m.group(0)!r}')
+            if CJK_PUNCT_RE.search(txt):
+                issues.append(f'{fn}#{sid}: leftover CJK/fullwidth punctuation in {txt[:40]!r}')
+            if HONORIFIC_RE.search(txt):
+                issues.append(f'{fn}#{sid}: leftover honorific in {txt[:40]!r}')
+            if ASCII_DBL_HYPHEN_RE.search(txt):
+                issues.append(f'{fn}#{sid}: ASCII "--" dash in {txt[:40]!r}')
+            if orig:
+                ojt = (ox.get('msg_text') or '').strip()
+                cet = txt.strip()
+                ospk = (ox.get('msg_character') or '').strip()
+                if idx > 0 and len(cet) >= 18 and not re.match(r'^[—….\-!?]+$', cet):
+                    pojt = (orig[idx - 1].get('msg_text') or '').strip()
+                    pcet = (cur[idx - 1].get('msg_text') or '').strip()
+                    if cet == pcet and ojt != pojt:
+                        b1 = {ojt[k:k+2] for k in range(max(0, len(ojt) - 1))}
+                        b2 = {pojt[k:k+2] for k in range(max(0, len(pojt) - 1))}
+                        sim = len(b1 & b2) / max(1, len(b1 | b2))
+                        if sim < 0.45:
+                            issues.append(f'{fn}#{sid}: duplicate EN line on distinct JP: {cet[:40]!r}')
+                if ojt and len(ojt) <= 5 and not re.search(r'[\u4E00-\u9FFF]', ojt) and len(cet) >= 32:
+                    issues.append(f'{fn}#{sid}: short JP vs long EN ({ojt!r} -> {cet[:40]!r})')
+                if len(ojt) >= 30 and len(cet) <= 8 and not re.match(r'^[—….\-!?]+$', cet):
+                    issues.append(f'{fn}#{sid}: long JP vs tiny EN ({ojt[:30]!r} -> {cet!r})')
+                if SCENE_HDR_JP_RE.match(ojt) and (not cet.startswith('—') or ('?' in cet and not ojt.endswith(('？', '?'))) or '!' in cet):
+                    issues.append(f'{fn}#{sid}: scene header mismatch ({ojt!r} -> {cet[:40]!r})')
+                if spk and spk not in SELF_REF_SPEAKERS and ospk and ospk not in ojt:
+                    ftok = spk.split()[0]
+                    if len(ftok) >= 3 and re.search(rf"\b{re.escape(ftok)}\b(?:'s)?\s+{NARR_VERBS_RE}\b", cet):
+                        issues.append(f'{fn}#{sid}: 3rd-person narration on spoken line ({spk}): {cet[:45]!r}')
             if count_wrapped_lines(txt, fsize, chars) > 3:
                 wraps += 1
             for bi, b in enumerate(x.get('branch_list', [])):
                 for fld in ('msg_quote_subject', 'msg_quote'):
                     v = b.get(fld, '')
-                    if JP_RE.search(v):
-                        issues.append(f'{fn}#{sid} b{bi}.{fld}: leftover JP: {v[:40]!r}')
+                    if JP_RE.search(v) or CJK_PUNCT_RE.search(v):
+                        issues.append(f'{fn}#{sid} b{bi}.{fld}: leftover JP/CJK punct: {v[:40]!r}')
         vfn = fn.replace('.json', '.videos.json')
         vp = os.path.join(PUBLIC, 'data', 'scenario', vfn)
         if os.path.exists(vp):

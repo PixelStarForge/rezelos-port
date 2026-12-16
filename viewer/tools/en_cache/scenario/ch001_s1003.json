@@ -69,7 +69,8 @@
     "speaker_en": "Subaru"
   },
   "14": {
-    "speaker_en": "Satella (?)"
+    "speaker_en": "Satella (?)",
+    "text": "...?"
   },
   "15": {
     "text": "Ah! No way...!",
@@ -154,7 +155,8 @@
     "speaker_en": "Subaru"
   },
   "30": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "31": {
     "text": "Oh crap. I did it...",
@@ -252,7 +254,8 @@
     "speaker_en": "Appa Stand Owner"
   },
   "52": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "53": {
     "text": "...Hey, old man. How many times have you seen my face now?",

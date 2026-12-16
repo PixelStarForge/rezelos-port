@@ -1,0 +1,575 @@
+{
+  "1": {
+    "text": "—On the way to Rem, Subaru investigates the letter he found in the storehouse..."
+  },
+  "2": {
+    "text": "—Lobos Heights Forest — Night"
+  },
+  "3": {
+    "text": "On the way to the cave where Rem is hiding."
+  },
+  "4": {
+    "text": "Once well clear of the fort and sure no one else is around, Subaru opens the letter he found in the storehouse."
+  },
+  "5": {
+    "text": "Subaru, what are you looking at?"
+  },
+  "6": {
+    "text": "Oh, just a letter I quietly pocketed back in that storehouse..."
+  },
+  "7": {
+    "text": "He squints at the writing on the weathered paper by moonlight, though as expected, he can't read a word of it."
+  },
+  "8": {
+    "text": "You just took someone's letter? Won't whoever it's meant for be in trouble...?"
+  },
+  "9": {
+    "text": "Well, tucked away like that, I kinda doubt it even had a real recipient..."
+  },
+  "10": {
+    "text": "—Subaru, may I take a look at that letter as well?"
+  },
+  "11": {
+    "text": "Sure—honestly, I have no clue what it says anyway, so I was hoping you'd read it for me, Wilhelm."
+  },
+  "12": {
+    "text": "Taking the letter Subaru holds out, Wilhelm scans the lines."
+  },
+  "13": {
+    "text": "In the moonlight, Wilhelm's expression visibly darkens."
+  },
+  "14": {
+    "text": "This is—"
+  },
+  "15": {
+    "text": "Did you find something?"
+  },
+  "16": {
+    "text": "This... passes Royal Army intelligence to the Demi-Human Alliance."
+  },
+  "17": {
+    "text": "To think there was a spy like this within the Royal Army at Lobos Heights...!"
+  },
+  "18": {
+    "text": "Huh? W-Wait a second. What do you mean, a spy—"
+  },
+  "19": {
+    "text": "You said you found this letter in the Summit Fort's storehouse, correct?"
+  },
+  "20": {
+    "text": "Y-Yes—wait, don't tell me..."
+  },
+  "21": {
+    "text": "A storehouse traded back and forth by both armies... Passing messages there would have been easy."
+  },
+  "22": {
+    "text": "The logic makes sense. It's shockingly simple."
+  },
+  "23": {
+    "text": "Yet it's almost too simple, leaving him oddly deflated. Could espionage really work so effortlessly on a battlefield?"
+  },
+  "24": {
+    "text": "Um... So someone in the Royal Army was passing their allies' secrets to the enemy?"
+  },
+  "25": {
+    "text": "Yes. That is what this letter indicates."
+  },
+  "26": {
+    "text": "It notes ambush possibilities and traps the Royal Army leaves behind whenever the fort changes hands."
+  },
+  "27": {
+    "text": "We were just in that fort they took from the Royal Army. Were there any traps set?"
+  },
+  "28": {
+    "text": "Tarco attacked by surprise earlier, remember? The Royal Army probably didn't have time to set any traps."
+  },
+  "29": {
+    "text": "Oh, yeah, good point."
+  },
+  "30": {
+    "text": "...Hmm."
+  },
+  "31": {
+    "text": "Wilhelm, did you notice something else?"
+  },
+  "32": {
+    "text": "This line here, written in a different hand—\"3-8 Knights.\" What could it mean...?"
+  },
+  "33": {
+    "text": "Some kind of code or passphrase, maybe?"
+  },
+  "34": {
+    "text": "Most likely... Also, now that I look closer, the contents themselves are rather odd."
+  },
+  "35": {
+    "text": "This information wouldn't be enough to destroy the Royal Army..."
+  },
+  "36": {
+    "text": "March routes, assault dates... or the numbers and positions of the fort's garrison would make sense, yet..."
+  },
+  "37": {
+    "text": "So for actual espionage, the intel is pretty weak—"
+  },
+  "38": {
+    "text": "Espionage?"
+  },
+  "39": {
+    "text": "Uh, spying on the enemy, basically?"
+  },
+  "40": {
+    "text": "Whatever the case, to think the \"Phantasm Tome\" reproduces even something like this... It is terrifying."
+  },
+  "41": {
+    "text": "If Tarco and Meleo created this world, can it even make things they don't know about?"
+  },
+  "42": {
+    "text": "Odds are pretty high those two actually know about this."
+  },
+  "43": {
+    "text": "—That is somewhat difficult to accept."
+  },
+  "44": {
+    "text": "—Ah, sorry."
+  },
+  "45": {
+    "text": "Wilhelm had mentioned fighting on the same battlefield as Tarco once."
+  },
+  "46": {
+    "text": "Hearing a comrade spoken of like that would naturally leave a bitter taste."
+  },
+  "47": {
+    "text": "Anyway, let's worry about the letter later."
+  },
+  "48": {
+    "text": "Pushing through the moonlit forest, Subaru and the others draw near the cave where Rem is hiding."
+  },
+  "49": {
+    "text": "Subaru, is Rem really in a place like this?"
+  },
+  "50": {
+    "text": "Just watch. Give it a few more seconds—"
+  },
+  "51": {
+    "text": "—Subaru!"
+  },
+  "52": {
+    "text": "Rem's voice rings out from beyond the darkness."
+  },
+  "53": {
+    "text": "—Rem?!"
+  },
+  "54": {
+    "text": "Subaru, Subaru, Subaru! It's really you! Not a dream! Not an illusion! Subaru, Subaru!"
+  },
+  "55": {
+    "text": "Ogh—!"
+  },
+  "56": {
+    "text": "Rem bolts out from deep in the trees, tackling Subaru flat onto the ground."
+  },
+  "57": {
+    "text": "Haha... I figured if I got close enough, you'd recognize my scent—"
+  },
+  "58": {
+    "text": "Subaru, Subaru! You really came for me! You never break a promise!!"
+  },
+  "59": {
+    "text": "Oh, you even got this smelly all for Rem's sake!"
+  },
+  "60": {
+    "text": "Watch your phrasing?!"
+  },
+  "61": {
+    "text": "Sitting astride him, Rem strokes his face and nuzzles his chest, soaking him in after two days apart."
+  },
+  "62": {
+    "text": "Rem really was here..."
+  },
+  "63": {
+    "text": "Impressive as always, Subaru. What sort of magic did you use—"
+  },
+  "64": {
+    "text": "Before you two admire me, help me out here—"
+  },
+  "65": {
+    "text": "Subaru—!!"
+  },
+  "66": {
+    "text": "—With Wilhelm's insight on the letter, Subaru reunites with Rem, closing in on the truth of Lobos Heights..."
+  },
+  "67": {
+    "text": "—Cave Near Lobos Heights Summit — Night"
+  },
+  "68": {
+    "text": "—Calmed down now?"
+  },
+  "69": {
+    "text": "Yes! Rem believed you would come for her!"
+  },
+  "70": {
+    "text": "Our conversation is subtly—no, glaringly—out of sync!"
+  },
+  "71": {
+    "text": "Leave it be. Seeing you put Rem at ease, Subaru."
+  },
+  "72": {
+    "text": "—Yes!"
+  },
+  "73": {
+    "text": "Well, I am later than I planned, so I'm just glad she's okay..."
+  },
+  "74": {
+    "text": "First, we ought to share everything we know about our situation."
+  },
+  "75": {
+    "text": "—So, you good to listen, Rem?"
+  },
+  "76": {
+    "text": "—Yes! As long as I'm with you, Rem is invincible!"
+  },
+  "77": {
+    "text": "Not really the moment for a beaming smile and a nod, though..."
+  },
+  "78": {
+    "text": "Regardless, Subaru's group and Rem bring each other up to speed on everything."
+  },
+  "79": {
+    "text": "One of those two is definitely the \"Protagonist,\" and I'm betting on Tarco."
+  },
+  "80": {
+    "text": "Madara, the Re-enactor roaming the battlefield. The mysterious man appearing at the fort each morning."
+  },
+  "81": {
+    "text": "Much remains unclear, yet it all seems to converge on those two."
+  },
+  "82": {
+    "text": "Tarco..."
+  },
+  "83": {
+    "text": "Hearing Subaru's theory, Wilhelm folds his arms and lets out a low groan."
+  },
+  "84": {
+    "text": "Clearly, Wilhelm still trusts Tarco."
+  },
+  "85": {
+    "text": "Which is precisely why Subaru has to press him on it."
+  },
+  "86": {
+    "text": "—Wilhelm. What happened at the Sixth Battle of Lobos Heights?"
+  },
+  "87": {
+    "text": "Earlier, when you asked Meleo which battle this was and he said the Sixth..."
+  },
+  "88": {
+    "text": "You looked dead serious."
+  },
+  "89": {
+    "text": "Come to think of it, when you first told us about Lobos Heights this afternoon, you said the Sixth was the fiercest..."
+  },
+  "90": {
+    "text": "This is a bit awkward to say, but when I went to grab this antidote earlier, Tarco told me something."
+  },
+  "91": {
+    "text": "He called Wilhelm the \"Sword Demon\" a traitor."
+  },
+  "92": {
+    "text": "Is that so."
+  },
+  "93": {
+    "text": "A traitor...?"
+  },
+  "94": {
+    "text": "Honestly, I don't buy it. I figure Tarco's got the wrong idea."
+  },
+  "95": {
+    "text": "Still, the hatred he's carrying around is anything but normal."
+  },
+  "96": {
+    "text": "I thought maybe there's a clue in there for ending this war—"
+  },
+  "97": {
+    "text": "Subaru has no choice but to cut himself off."
+  },
+  "98": {
+    "text": "With a heavy expression, Wilhelm lets out a deep sigh."
+  },
+  "99": {
+    "text": "His eyes tell Subaru that Tarco's accusation is no lie."
+  },
+  "100": {
+    "text": "Wil...helm...?"
+  },
+  "101": {
+    "text": "It is true that in my youth, I committed an unforgivable blunder."
+  },
+  "102": {
+    "text": "Even if Tarco condemns me as a traitor, I have no defense to offer."
+  },
+  "103": {
+    "text": "—What happened?"
+  },
+  "104": {
+    "text": "I was supposed to fight in the Sixth Battle of Lobos Heights."
+  },
+  "105": {
+    "text": "However, at that time, I had deserted the army without leave for entirely selfish reasons."
+  },
+  "106": {
+    "text": "Just like in the \"Sword Demon Love Song\"..."
+  },
+  "107": {
+    "text": "Learning the \"Sword Saint\"'s true identity, the \"Sword Demon\" broke military law and vanished..."
+  },
+  "108": {
+    "text": "All to train until he grew stronger than her, so he could take the sword out of the \"Sword Saint\"'s hands."
+  },
+  "109": {
+    "text": "The ballad dresses it up in pretty words, making it sound noble..."
+  },
+  "110": {
+    "text": "Yet what I did was nothing short of desertion."
+  },
+  "111": {
+    "text": "I abandoned my duty to protect the people and my comrades, and chose a single woman."
+  },
+  "112": {
+    "text": "Wilhelm—"
+  },
+  "113": {
+    "text": "I never knew of my orders to deploy to Lobos Heights, nor that Tarco was fighting on that battlefield."
+  },
+  "114": {
+    "text": "I could no longer think of anything beyond Theresia and the sword...!"
+  },
+  "115": {
+    "text": "I learned of it only after marrying Theresia, once bards began singing the \"Sword Demon Love Song\" in taverns."
+  },
+  "117": {
+    "text": "Learning Lobos Heights' hero, the \"Dog Demon,\" had vanished, I combed every record of that battle."
+  },
+  "118": {
+    "text": "So that's why you knew the terrain of Lobos Heights so well, Wilhelm."
+  },
+  "119": {
+    "text": "It was all too late. No matter what schemes I tried to undo that battle, the war was already over."
+  },
+  "120": {
+    "text": "My younger self ought to have known what that choice would cost—"
+  },
+  "121": {
+    "text": "And yet..."
+  },
+  "122": {
+    "text": "To think Tarco despaired of his life after the war and trapped himself in a nightmare like this...!"
+  },
+  "123": {
+    "text": "Wilhelm's anguished voice echoes inside the cave."
+  },
+  "124": {
+    "text": "—Wilhelm. Regretting the past won't change anything."
+  },
+  "125": {
+    "text": "We have to focus on what we can do right now..."
+  },
+  "126": {
+    "text": "—Subaru. You may despise me for saying this."
+  },
+  "127": {
+    "text": "W-Why would you say that—"
+  },
+  "128": {
+    "text": "I have no regrets. Even now, at this late hour."
+  },
+  "129": {
+    "text": "If I were sent back forty years with all my memories intact and forced to choose again..."
+  },
+  "130": {
+    "text": "I know I would still make the exact same choice."
+  },
+  "131": {
+    "text": "Over comrades, over lives caught in war's flames, I would still choose to lift Theresia's fate."
+  },
+  "132": {
+    "text": "Therefore, Tarco's anger is justified."
+  },
+  "133": {
+    "text": "I betrayed the Royal Army... and my comrades, all for Theresia."
+  },
+  "134": {
+    "text": "—Wilhelm. Thank you for telling us."
+  },
+  "135": {
+    "text": "—Subaru."
+  },
+  "136": {
+    "text": "I get your situation now. And I'm not gonna judge you for it."
+  },
+  "138": {
+    "text": "That's your cross to bear, Wilhelm—not something I have any right to butt into."
+  },
+  "139": {
+    "text": "All I can say is, even now, you're an incredible swordsman I respect the hell out of."
+  },
+  "140": {
+    "text": "I mean, most people couldn't bare a weakness like that to a kid young enough to be their grandson."
+  },
+  "141": {
+    "text": "If it were me, I'd definitely put on a tough front and bluff my way through."
+  },
+  "142": {
+    "text": "Oh, I can really see that."
+  },
+  "143": {
+    "text": "Yes. Still, even after complaining, Subaru always gets back up on his feet!"
+  },
+  "144": {
+    "text": "Hey, this conversation is getting all tangled up!"
+  },
+  "145": {
+    "text": "Anyway! What you told us is huge, Wilhelm."
+  },
+  "146": {
+    "text": "You were called the \"Sword Demon,\" and Tarco was called the \"Dog Demon.\""
+  },
+  "147": {
+    "text": "Tarco took the full brunt of your desertion..."
+  },
+  "148": {
+    "text": "Yet while bards sing songs about you,"
+  },
+  "149": {
+    "text": "Tarco ended up with a bleak postwar life just for having demi-human blood..."
+  },
+  "150": {
+    "text": "That's more than enough reason for him to fixate on you."
+  },
+  "151": {
+    "text": "How are we supposed to end Tarco's war, then...?"
+  },
+  "152": {
+    "text": "Do you think he wants to settle things directly with Lord Wilhelm?"
+  },
+  "153": {
+    "text": "No doubt about it... though I really don't like the idea."
+  },
+  "154": {
+    "text": "He has already seen Wilhelm and Tarco clash. If those two fight for real, neither will walk away unscathed."
+  },
+  "155": {
+    "text": "It's such a difficult problem."
+  },
+  "156": {
+    "text": "If only there were a clear villain, like that \"spy\" from the letter earlier..."
+  },
+  "157": {
+    "text": "In war, you can't just label spies pure evil either... Still, I feel like this letter might come in handy somehow..."
+  },
+  "158": {
+    "text": "Subaru pulls out the letter tucked inside his coat. Just then—"
+  },
+  "159": {
+    "text": "—Subaru!"
+  },
+  "160": {
+    "text": "Huh?"
+  },
+  "161": {
+    "text": "—Hah!"
+  },
+  "162": {
+    "text": "—Guh!"
+  },
+  "163": {
+    "text": "Rem looses a burst of magic, and a voice cries out from empty air."
+  },
+  "164": {
+    "text": "A metallic clink draws Subaru's eyes to something glinting on the rocky cave floor. A knife."
+  },
+  "165": {
+    "text": "Subaru frantically scans the area, but aside from Emilia and the others, no one is there."
+  },
+  "166": {
+    "text": "A knife came out of thin air?"
+  },
+  "167": {
+    "text": "No. Someone invisible was standing right there, aiming that knife at Subaru's back."
+  },
+  "168": {
+    "text": "Footsteps—"
+  },
+  "169": {
+    "text": "Wilhelm suddenly bolts out of the cave."
+  },
+  "170": {
+    "text": "Subaru and the others scramble after him into the open."
+  },
+  "171": {
+    "text": "He is trying to flee, but the grass is thick here. He cannot move carelessly."
+  },
+  "172": {
+    "text": "Emilia-tan, fog!"
+  },
+  "173": {
+    "text": "Fog?"
+  },
+  "174": {
+    "text": "Chill the whole area! Make the moisture in the air turn to fog, and we'll see our invisible man!"
+  },
+  "175": {
+    "text": "—I don't quite follow, but just chill the area, right?"
+  },
+  "176": {
+    "text": "—Yah!"
+  },
+  "177": {
+    "text": "The instant Emilia casts her magic, a dense fog blankets the forest."
+  },
+  "178": {
+    "text": "—! There!"
+  },
+  "179": {
+    "text": "Spotting a swirl where the fog parts, Wilhelm seizes the hidden figure."
+  },
+  "180": {
+    "text": "Gah, guh!"
+  },
+  "181": {
+    "text": "You're—?!"
+  },
+  "182": {
+    "text": "Seeing the figure pinned to the ground by Wilhelm, Subaru's eyes go wide."
+  },
+  "183": {
+    "text": "Tch—"
+  },
+  "184": {
+    "text": "Meleo...!"
+  },
+  "51264": {
+    "text": "——"
+  },
+  "47730": {
+    "text": "——"
+  },
+  "21331": {
+    "text": "——"
+  },
+  "87479": {
+    "text": "——"
+  },
+  "78322": {
+    "text": "——"
+  },
+  "72552": {
+    "text": "——"
+  },
+  "86836": {
+    "text": "—!"
+  },
+  "41478": {
+    "text": "——"
+  },
+  "37612": {
+    "text": "—!"
+  }
+}

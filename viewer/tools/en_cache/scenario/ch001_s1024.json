@@ -34,7 +34,8 @@
     "speaker_en": "Subaru"
   },
   "7": {
-    "speaker_en": "Elsa"
+    "speaker_en": "Elsa",
+    "text": "—"
   },
   "8": {
     "text": "Well, the negotiation is over. Let's close up shop for the day.",
@@ -590,7 +591,8 @@
     "speaker_en": "Appa Stand Owner"
   },
   "146": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "147": {
     "text": "Hey, bro? Are you okay?",
@@ -609,7 +611,8 @@
     "speaker_en": "Appa Stand Owner"
   },
   "151": {
-    "speaker_en": "Subaru"
+    "speaker_en": "Subaru",
+    "text": "—"
   },
   "152": {
     "text": "(What the heck is going on...)",
@@ -628,7 +631,8 @@
     "speaker_en": "Subaru"
   },
   "157": {
-    "speaker_en": "Silver-Haired Girl"
+    "speaker_en": "Silver-Haired Girl",
+    "text": "—"
   },
   "158": {
     "text": "Don't... ignore me. Walking off and not listening to you, that was my fault.",
