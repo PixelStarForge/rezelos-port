@@ -353,7 +353,9 @@ jobs:
             cp "$BIN_PATH" "desktop_out/${OUT_NAME}"
           fi
       - name: Upload desktop asset to Release
+        shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ inputs.tag || github.ref_name }}
-        run: gh release upload "$TAG" desktop_out/* --repo "${{ github.repository }}" --clobber
+          OUT_NAME: ${{ matrix.artifact }}
+        run: gh release upload "$TAG" "desktop_out/${OUT_NAME}" --repo "${{ github.repository }}" --clobber
