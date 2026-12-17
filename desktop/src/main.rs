@@ -9,7 +9,7 @@ use std::path::{Component, Path, PathBuf};
 use std::process::Command;
 use std::sync::atomic::{AtomicU64, Ordering};
 use std::sync::{Arc, Mutex};
-use std::time::{Duration, SystemTime, UNIX_EPOCH};
+use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 use tiny_http::{Header, Method, Request, Response, StatusCode};
 
 static DIST_DIR: Dir<'_> = include_dir!("$CARGO_MANIFEST_DIR/../viewer/dist");
@@ -78,6 +78,10 @@ struct TaskProgress {
     state: String,
     pct: u8,
     message: String,
+    bytes_done: u64,
+    bytes_total: u64,
+    speed_bps: u64,
+    eta_secs: Option<u64>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -89,6 +93,8 @@ struct DownloadReq {
     sha256: String,
     #[serde(default)]
     version: String,
+    #[serde(default)]
+    bytes: u64,
 }
 
 struct AppState {
@@ -662,7 +668,48 @@ fn resolve_disk_asset(state: &AppState, rel: &Path) -> Option<PathBuf> {
     None
 }
 
-fn set_task(state: &AppState, id: u64, task_state: &str, pct: u8, message: impl Into<String>) {
+fn format_eta(secs: u64) -> String {
+    if secs < 60 {
+        format!("{secs}s")
+    } else if secs < 3600 {
+        format!("{}m {:02}s", secs / 60, secs % 60)
+    } else {
+        format!("{}h {:02}m", secs / 3600, (secs % 3600) / 60)
+    }
+}
+
+fn format_dl_msg(done: u64, total: u64, speed_bps: u64, eta: Option<u64>) -> String {
+    let mb = |b: u64| b as f64 / 1_048_576.0;
+    let size = if total > 0 {
+        format!("{:.1} / {:.1} MB", mb(done), mb(total))
+    } else {
+        format!("{:.1} MB", mb(done))
+    };
+    if speed_bps == 0 {
+        return size;
+    }
+    let speed = if speed_bps >= 1_048_576 {
+        format!("{:.1} MB/s", mb(speed_bps))
+    } else {
+        format!("{} KB/s", (speed_bps / 1024).max(1))
+    };
+    match eta {
+        Some(e) => format!("{size} · {speed} · ~{} left", format_eta(e)),
+        None => format!("{size} · {speed}"),
+    }
+}
+
+fn set_task_metrics(
+    state: &AppState,
+    id: u64,
+    task_state: &str,
+    pct: u8,
+    message: impl Into<String>,
+    bytes_done: u64,
+    bytes_total: u64,
+    speed_bps: u64,
+    eta_secs: Option<u64>,
+) {
     let mut map = state.tasks.lock().unwrap();
     if map.len() > MAX_TASK_HISTORY {
         let mut ids: Vec<u64> = map
@@ -682,8 +729,16 @@ fn set_task(state: &AppState, id: u64, task_state: &str, pct: u8, message: impl 
             state: task_state.to_string(),
             pct,
             message: message.into(),
+            bytes_done,
+            bytes_total,
+            speed_bps,
+            eta_secs,
         },
     );
+}
+
+fn set_task(state: &AppState, id: u64, task_state: &str, pct: u8, message: impl Into<String>) {
+    set_task_metrics(state, id, task_state, pct, message, 0, 0, 0, None);
 }
 
 fn start_task(state: &AppState) -> u64 {
@@ -775,8 +830,10 @@ fn install_pack_zip(
     expected_id: Option<&str>,
     expected_sha: Option<&str>,
     version: Option<&str>,
+    pct_start: u8,
+    pct_end: u8,
 ) -> Result<String, String> {
-    set_task(state, task_id, "running", 15, "Verifying archive...");
+    set_task(state, task_id, "running", pct_start, "Verifying SHA-256...");
     let actual_sha = sha256_file(zip_path).map_err(|e| format!("SHA-256 read error: {e}"))?;
     if let Some(exp) = expected_sha {
         if !exp.is_empty() && !actual_sha.eq_ignore_ascii_case(exp) {
@@ -808,6 +865,9 @@ fn install_pack_zip(
     }
 
     let total = archive.len().max(1);
+    let extract_start = Instant::now();
+    let mut last_tick = Instant::now();
+    let span = pct_end.saturating_sub(pct_start.saturating_add(2)).max(1) as usize;
     for i in 0..archive.len() {
         let mut entry = archive
             .by_index(i)
@@ -846,15 +906,25 @@ fn install_pack_zip(
         fs::rename(&tmp_target, &target).map_err(|e| format!("Rename failed: {e}"))?;
 
         drop(entry);
-        if i % 25 == 0 || i + 1 == total {
-            let pct = 20 + (((i + 1) * 75) / total) as u8;
-            set_task(
-                state,
-                task_id,
-                "running",
-                pct.min(95),
-                format!("Extracting ({}/{})", i + 1, total),
-            );
+        if i + 1 == total || last_tick.elapsed() >= Duration::from_millis(160) {
+            last_tick = Instant::now();
+            let pct = pct_start
+                .saturating_add(2)
+                .saturating_add((((i + 1) * span) / total) as u8)
+                .min(pct_end);
+            let elapsed = extract_start.elapsed().as_secs_f64();
+            let eta = if elapsed >= 0.4 && i >= 20 {
+                let rate = (i + 1) as f64 / elapsed;
+                let rem = total.saturating_sub(i + 1) as f64;
+                if rate > 0.0 { Some((rem / rate).ceil() as u64) } else { None }
+            } else {
+                None
+            };
+            let msg = match eta {
+                Some(s) if s > 0 => format!("Extracting {}/{} · ~{} left", i + 1, total, format_eta(s)),
+                _ => format!("Extracting {}/{}", i + 1, total),
+            };
+            set_task_metrics(state, task_id, "running", pct, msg, 0, 0, 0, eta);
         }
     }
 
@@ -979,7 +1049,8 @@ fn handle_download(mut req: Request, state: Arc<AppState>) {
                 let total = resp
                     .header("Content-Length")
                     .and_then(|v| v.parse::<u64>().ok())
-                    .unwrap_or(0);
+                    .unwrap_or(0)
+                    .max(parsed.bytes);
                 let mut reader = resp.into_reader();
                 let mut out = match File::create(&tmp_zip) {
                     Ok(f) => f,
@@ -990,7 +1061,8 @@ fn handle_download(mut req: Request, state: Arc<AppState>) {
                 };
                 let mut buf = [0u8; 65536];
                 let mut done: u64 = 0;
-                let mut last_pct: u8 = 0;
+                let started = Instant::now();
+                let mut last_tick = Instant::now();
                 loop {
                     match reader.read(&mut buf) {
                         Ok(0) => break,
@@ -1001,18 +1073,38 @@ fn handle_download(mut req: Request, state: Arc<AppState>) {
                                 return;
                             }
                             done += n as u64;
-                            if total > 0 {
-                                let pct = ((done * 60) / total).min(60) as u8;
-                                if pct > last_pct {
-                                    last_pct = pct;
-                                    set_task(
-                                        &state,
-                                        task_id,
-                                        "running",
-                                        pct,
-                                        format!("Downloading ({} MB)", done / (1024 * 1024)),
-                                    );
-                                }
+                            if last_tick.elapsed() >= Duration::from_millis(160)
+                                || (total > 0 && done >= total)
+                            {
+                                last_tick = Instant::now();
+                                let elapsed = started.elapsed().as_secs_f64();
+                                let speed_bps = if elapsed >= 0.25 {
+                                    (done as f64 / elapsed) as u64
+                                } else {
+                                    0
+                                };
+                                let eta = if total > done && speed_bps > 0 && elapsed >= 0.6 {
+                                    Some(((total - done) / speed_bps).max(1))
+                                } else {
+                                    None
+                                };
+                                let pct = if total > 0 {
+                                    ((done * 70) / total).min(70).max(1) as u8
+                                } else {
+                                    10
+                                };
+                                let msg = format_dl_msg(done, total, speed_bps, eta);
+                                set_task_metrics(
+                                    &state,
+                                    task_id,
+                                    "running",
+                                    pct,
+                                    msg,
+                                    done,
+                                    total,
+                                    speed_bps,
+                                    eta,
+                                );
                             }
                         }
                         Err(e) => {
@@ -1037,7 +1129,16 @@ fn handle_download(mut req: Request, state: Arc<AppState>) {
                 } else {
                     Some(parsed.version.as_str())
                 };
-                install_pack_zip(&state, task_id, &tmp_zip, expected_id, expected_sha, version)
+                install_pack_zip(
+                    &state,
+                    task_id,
+                    &tmp_zip,
+                    expected_id,
+                    expected_sha,
+                    version,
+                    72,
+                    99,
+                )
             }
             Err(e) => Err(format!("Download failed: {e}")),
         };
@@ -1069,7 +1170,7 @@ fn handle_import(mut req: Request, state: Arc<AppState>) {
     respond_json(req, 200, &serde_json::json!({ "taskId": task_id }));
 
     std::thread::spawn(move || {
-        let res = install_pack_zip(&state, task_id, &tmp_zip, None, None, None);
+        let res = install_pack_zip(&state, task_id, &tmp_zip, None, None, None, 5, 99);
         let _ = fs::remove_file(&tmp_zip);
         match res {
             Ok(id) => set_task(&state, task_id, "done", 100, id),
@@ -1373,5 +1474,8 @@ mod tests {
         assert!(pack_matches_expected("5", "ch5"));
         assert!(pack_matches_expected("ch5", "ch5"));
         assert!(!pack_matches_expected("5", "base"));
+        assert_eq!(format_eta(45), "45s");
+        assert_eq!(format_eta(85), "1m 25s");
+        assert!(format_dl_msg(5_242_880, 10_485_760, 2_097_152, Some(3)).contains("~3s left"));
     }
 }

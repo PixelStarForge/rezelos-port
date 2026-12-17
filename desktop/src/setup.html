@@ -92,6 +92,17 @@
     }
     button.primary:hover:not(:disabled) { background: var(--accent-hover); }
     button:disabled { opacity: 0.55; cursor: not-allowed; }
+    .prog-head {
+      display: none;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      font-size: 0.84rem;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 6px;
+      color: var(--muted);
+    }
+    .prog-head strong { color: var(--text); }
     progress {
       width: 100%;
       height: 10px;
@@ -121,7 +132,7 @@
 <body>
   <article class="card">
     <h1>Re:ZERO Lost in Memories — English Edition</h1>
-    <p>First-time desktop setup. Download the base UI + Prologue (~85 MB) or import local Option B pack <code>.zip</code> files to begin.</p>
+    <p>First-time desktop setup. Download the base UI + Prologue (~135 MB) or import local Option B pack <code>.zip</code> files to begin.</p>
 
     <div class="meta">
       <div><strong>Data directory:</strong> <span id="dataDir">Loading...</span></div>
@@ -137,6 +148,10 @@
       <button id="btnLaunch" style="display:none">Launch Game</button>
     </div>
 
+    <div id="progHead" class="prog-head">
+      <strong id="progStep">Starting...</strong>
+      <span id="progMeta">0%</span>
+    </div>
     <progress id="prog" max="100" value="0"></progress>
     <div id="log" class="log">Ready.</div>
 
@@ -150,8 +165,19 @@
     const btnQuick = document.getElementById('btnQuick');
     const btnImport = document.getElementById('btnImport');
     const btnLaunch = document.getElementById('btnLaunch');
+    const progHead = document.getElementById('progHead');
+    const progStep = document.getElementById('progStep');
+    const progMeta = document.getElementById('progMeta');
     const prog = document.getElementById('prog');
     const logEl = document.getElementById('log');
+
+    function formatEta(secs) {
+      if (!secs || secs <= 0) return '';
+      if (secs < 60) return `~${Math.ceil(secs)}s left`;
+      const m = Math.floor(secs / 60);
+      const s = Math.round(secs % 60);
+      return `~${m}m ${String(s).padStart(2, '0')}s left`;
+    }
 
     function appendLog(msg, cls) {
       const line = document.createElement('div');
@@ -177,14 +203,41 @@
     function setBusy(busy) {
       btnQuick.disabled = busy;
       btnImport.disabled = busy;
+      progHead.style.display = busy ? 'flex' : 'none';
       prog.style.display = busy ? 'block' : 'none';
+      if (!busy) {
+        progStep.textContent = '';
+        progMeta.textContent = '';
+      }
     }
 
-    async function waitTask(taskId, label) {
+    async function waitTask(taskId, label, batch = null) {
       while (true) {
         const res = await fetch(`/api/native/task?id=${encodeURIComponent(taskId)}`, { cache: 'no-store' });
         const task = await res.json();
-        prog.value = task.pct || 0;
+        const pct = Math.max(0, Math.min(100, Number(task.pct) || 0));
+
+        if (batch) {
+          const itemWeight = batch.currentBytes || 1;
+          const doneWeight = batch.doneBytes + itemWeight * (pct / 100);
+          const totalPct = Math.round((doneWeight / batch.totalBytes) * 100);
+          prog.value = totalPct;
+          progStep.textContent = `[${batch.index}/${batch.count}] ${label} (${pct}%)`;
+          let totalEta = '';
+          if (task.speedBps > 0 && batch.doneBytes + (task.bytesDone || 0) < batch.totalBytes) {
+            const remBytes = Math.max(0, batch.totalBytes - (batch.doneBytes + (task.bytesDone || itemWeight * (pct / 100))));
+            totalEta = formatEta(remBytes / task.speedBps);
+          }
+          const detail = task.message || `${pct}%`;
+          progMeta.textContent = totalEta && !detail.includes('left')
+            ? `${detail} · Total: ${totalEta}`
+            : (totalEta ? `${detail} · Batch ${totalPct}% (${totalEta})` : `${detail} · Batch ${totalPct}%`);
+        } else {
+          prog.value = pct;
+          progStep.textContent = `${label} (${pct}%)`;
+          progMeta.textContent = task.message || `${pct}%`;
+        }
+
         if (task.state === 'done') {
           appendLog(`${label}: installed (${task.message || 'ok'})`, 'ok');
           return;
@@ -225,11 +278,17 @@
 
         if (!queue.length) throw new Error('Manifest has no base/ch0 entries.');
 
-        for (const item of queue) {
+        const totalBytes = queue.reduce((sum, it) => sum + (Number(it.entry.bytes) || 1048576), 0);
+        let doneBytes = 0;
+
+        for (let idx = 0; idx < queue.length; idx++) {
+          const item = queue[idx];
+          const itemBytes = Number(item.entry.bytes) || 1048576;
           const url = resolveUrl(item.entry);
           const mb = item.entry.bytes ? ` (${(item.entry.bytes / 1048576).toFixed(1)} MB)` : '';
           appendLog(`Downloading ${item.label}${mb}...`);
-          prog.value = 0;
+          progStep.textContent = `[${idx + 1}/${queue.length}] ${item.label}`;
+          progMeta.textContent = 'Connecting...';
           const dRes = await fetch('/api/native/download', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
@@ -238,11 +297,19 @@
               url,
               sha256: item.entry.sha256 || '',
               version: item.entry.version || manifest.version || '',
+              bytes: Number(item.entry.bytes) || 0,
             }),
           });
           if (!dRes.ok) throw new Error(await dRes.text() || `HTTP ${dRes.status}`);
           const { taskId } = await dRes.json();
-          await waitTask(taskId, item.label);
+          await waitTask(taskId, item.label, {
+            index: idx + 1,
+            count: queue.length,
+            doneBytes,
+            currentBytes: itemBytes,
+            totalBytes,
+          });
+          doneBytes += itemBytes;
         }
 
         const st = await refreshStatus();
