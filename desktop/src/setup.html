@@ -129,7 +129,7 @@
     </div>
 
     <label for="manifestUrl">Pack Manifest URL</label>
-    <input id="manifestUrl" type="url" value="https://github.com/PixelStarForge/rezelos-port/releases/download/packs-v1/manifest.json">
+    <input id="manifestUrl" type="url" value="https://github.com/PixelStarForge/rezelos-port/releases/latest/download/manifest.json">
 
     <div class="actions">
       <button id="btnQuick" class="primary">Download Base + Prologue</button>
@@ -206,26 +206,38 @@
         if (!mRes.ok) throw new Error(await mRes.text() || `HTTP ${mRes.status}`);
         const manifest = await mRes.json();
 
+        const resolveUrl = entry => {
+          const rel = entry?.url || entry?.file;
+          return rel ? new URL(rel, manifestUrl).href : '';
+        };
+
         const queue = [];
-        if (manifest.base?.url) queue.push({ id: 'base', ...manifest.base, label: 'Base UI & Fonts' });
-        if (manifest.shared?.url) queue.push({ id: 'shared', ...manifest.shared, label: 'Shared Backgrounds & Audio' });
-        const ch0 = (manifest.chapters || []).find(c => c.id === 'ch0' || c.chapter === 0);
-        if (ch0?.url) queue.push({ id: 'ch0', ...ch0, label: 'Chapter 0 (Prologue)' });
-        if (manifest.patch?.url) queue.push({ id: 'patch', ...manifest.patch, label: 'Text Patch' });
+        if (resolveUrl(manifest.base)) {
+          queue.push({ id: 'base', entry: manifest.base, label: 'Base UI & Fonts' });
+        }
+        const ch0 = (manifest.chapters || []).find(c => Number(c.id) === 0 || c.id === 'ch0');
+        if (resolveUrl(ch0)) {
+          queue.push({ id: '0', entry: ch0, label: 'Chapter 0 (Prologue)' });
+        }
+        if (resolveUrl(manifest.patch)) {
+          queue.push({ id: 'patch', entry: manifest.patch, label: 'Text Patch' });
+        }
 
         if (!queue.length) throw new Error('Manifest has no base/ch0 entries.');
 
         for (const item of queue) {
-          appendLog(`Downloading ${item.label}...`);
+          const url = resolveUrl(item.entry);
+          const mb = item.entry.bytes ? ` (${(item.entry.bytes / 1048576).toFixed(1)} MB)` : '';
+          appendLog(`Downloading ${item.label}${mb}...`);
           prog.value = 0;
           const dRes = await fetch('/api/native/download', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
               id: item.id,
-              url: item.url,
-              sha256: item.sha256 || '',
-              version: item.version || manifest.version || '',
+              url,
+              sha256: item.entry.sha256 || '',
+              version: item.entry.version || manifest.version || '',
             }),
           });
           if (!dRes.ok) throw new Error(await dRes.text() || `HTTP ${dRes.status}`);

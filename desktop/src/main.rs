@@ -213,12 +213,11 @@ fn find_local_public() -> Option<PathBuf> {
 }
 
 fn has_base_ui(state: &AppState) -> bool {
-    if state.local_public.is_some() {
-        return true;
-    }
-    state.dirs.packs_dir.join("ui/text.json").is_file()
-        || state.dirs.packs_dir.join("public/ui/text.json").is_file()
-        || state.dirs.packs_dir.join("dist/ui/text.json").is_file()
+    state.local_public.is_some() || state.dirs.packs_dir.join("ui/text.json").is_file()
+}
+
+fn pack_matches_expected(exp_id: &str, detected_id: &str) -> bool {
+    exp_id == detected_id || detected_id == format!("ch{exp_id}")
 }
 
 fn read_status_store(dirs: &AppDirs) -> StatusStore {
@@ -801,7 +800,7 @@ fn install_pack_zip(
 
     let detected_id = identify_pack(&names)?;
     if let Some(exp_id) = expected_id {
-        if !exp_id.is_empty() && exp_id != detected_id {
+        if !exp_id.is_empty() && !pack_matches_expected(exp_id, &detected_id) {
             return Err(format!(
                 "Pack type mismatch: expected '{exp_id}', archive is '{detected_id}'"
             ));
@@ -825,7 +824,7 @@ fn install_pack_zip(
             if let Some(stripped) = rel_str.strip_prefix("dist/") {
                 state.dirs.packs_dir.join("dist").join(stripped)
             } else if let Some(stripped) = rel_str.strip_prefix("public/") {
-                state.dirs.packs_dir.join("dist").join(stripped)
+                state.dirs.packs_dir.join("public").join(stripped)
             } else {
                 state.dirs.packs_dir.join("dist").join(&rel)
             }
@@ -875,12 +874,11 @@ fn install_pack_zip(
                     store.installed.push(ch_num);
                     store.installed.sort_unstable();
                 }
-                store.chapter_hashes.insert(detected_id.clone(), actual_sha);
+                let key = ch_num.to_string();
+                store.chapter_hashes.insert(key.clone(), actual_sha);
                 if let Some(v) = version {
                     if !v.is_empty() {
-                        store
-                            .chapter_content_hashes
-                            .insert(detected_id.clone(), v.to_string());
+                        store.chapter_content_hashes.insert(key, v.to_string());
                     }
                 }
             }
@@ -1372,5 +1370,8 @@ mod tests {
             Ok("shared".into())
         );
         assert!(identify_pack(&["dist/index.js".into(), "bgm/001.ogg".into()]).is_err());
+        assert!(pack_matches_expected("5", "ch5"));
+        assert!(pack_matches_expected("ch5", "ch5"));
+        assert!(!pack_matches_expected("5", "base"));
     }
 }
