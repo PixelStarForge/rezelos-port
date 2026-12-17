@@ -3,10 +3,11 @@
 use include_dir::{include_dir, Dir};
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
-use std::collections::{BTreeMap, BTreeSet, HashMap};
+use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
 use std::env;
 use std::fs::{self, File};
-use std::io::{self, BufReader, Read, Seek, SeekFrom, Write};
+use std::io::{self, BufReader, BufWriter, Read, Seek, SeekFrom, Write};
+use std::net::{SocketAddr, TcpStream, ToSocketAddrs};
 use std::path::{Component, Path, PathBuf};
 use std::process::Command;
 use std::sync::atomic::{AtomicBool, AtomicU64, Ordering};
@@ -105,11 +106,97 @@ struct DownloadReq {
 struct AppState {
     dirs: AppDirs,
     local_public: Option<PathBuf>,
+    http_agent: ureq::Agent,
     userdata_lock: Mutex<()>,
     status_lock: Mutex<()>,
     tasks: Mutex<HashMap<u64, TaskProgress>>,
     next_task_id: AtomicU64,
     extra_windows: AtomicBool,
+}
+
+struct FastResolver {
+    cache: Mutex<HashMap<String, (Vec<SocketAddr>, Instant)>>,
+}
+
+impl FastResolver {
+    fn new() -> Self {
+        Self {
+            cache: Mutex::new(HashMap::new()),
+        }
+    }
+}
+
+fn order_v4_first(addrs: impl IntoIterator<Item = SocketAddr>) -> Vec<SocketAddr> {
+    let mut v4 = Vec::new();
+    let mut v6 = Vec::new();
+    for a in addrs {
+        if a.is_ipv4() {
+            v4.push(a);
+        } else {
+            v6.push(a);
+        }
+    }
+    v4.extend(v6);
+    v4
+}
+
+impl ureq::Resolver for FastResolver {
+    fn resolve(&self, netloc: &str) -> io::Result<Vec<SocketAddr>> {
+        {
+            let guard = self.cache.lock().unwrap();
+            if let Some((addrs, ts)) = guard.get(netloc) {
+                if ts.elapsed() < Duration::from_secs(120) && !addrs.is_empty() {
+                    return Ok(addrs.clone());
+                }
+            }
+        }
+        let ordered = order_v4_first(netloc.to_socket_addrs()?);
+        if ordered.len() <= 1 {
+            return Ok(ordered);
+        }
+        // Race candidate IPs concurrently; once the first IP connects, collect fast peers within 350ms
+        // without blocking on unreachable CDN edges timing out.
+        let candidates: Vec<SocketAddr> = ordered.iter().copied().take(8).collect();
+        let (tx, rx) = std::sync::mpsc::channel();
+        for addr in &candidates {
+            let addr = *addr;
+            let tx = tx.clone();
+            std::thread::spawn(move || {
+                let t0 = Instant::now();
+                if let Ok(stream) = TcpStream::connect_timeout(&addr, Duration::from_secs(2)) {
+                    let _ = stream.shutdown(std::net::Shutdown::Both);
+                    let _ = tx.send((t0.elapsed(), addr));
+                }
+            });
+        }
+        drop(tx);
+        let mut results: Vec<(Duration, SocketAddr)> = Vec::new();
+        if let Ok(first) = rx.recv_timeout(Duration::from_millis(2000)) {
+            results.push(first);
+            let window = Instant::now();
+            while results.len() < candidates.len() {
+                let rem = Duration::from_millis(350).saturating_sub(window.elapsed());
+                if rem.is_zero() {
+                    break;
+                }
+                match rx.recv_timeout(rem) {
+                    Ok(item) => results.push(item),
+                    Err(_) => break,
+                }
+            }
+        }
+        let final_list = if results.is_empty() {
+            ordered
+        } else {
+            results.sort_by_key(|(rtt, _)| *rtt);
+            results.into_iter().map(|(_, addr)| addr).collect()
+        };
+        self.cache
+            .lock()
+            .unwrap()
+            .insert(netloc.to_string(), (final_list.clone(), Instant::now()));
+        Ok(final_list)
+    }
 }
 
 fn bundled_version() -> &'static str {
@@ -812,23 +899,6 @@ fn start_task(state: &AppState) -> u64 {
     id
 }
 
-struct HashingWriter<'a, W: Write> {
-    inner: &'a mut W,
-    hasher: Sha256,
-}
-
-impl<W: Write> Write for HashingWriter<'_, W> {
-    fn write(&mut self, buf: &[u8]) -> io::Result<usize> {
-        let n = self.inner.write(buf)?;
-        self.hasher.update(&buf[..n]);
-        Ok(n)
-    }
-
-    fn flush(&mut self) -> io::Result<()> {
-        self.inner.flush()
-    }
-}
-
 fn format_hex_digest(bytes: &[u8]) -> String {
     bytes.iter().map(|b| format!("{b:02x}")).collect()
 }
@@ -920,20 +990,31 @@ fn install_pack_zip(
     zip_path: &Path,
     expected_id: Option<&str>,
     expected_sha: Option<&str>,
+    precomputed_sha: Option<&str>,
     version: Option<&str>,
     pct_start: u8,
     pct_end: u8,
 ) -> Result<String, String> {
-    set_task(state, task_id, "running", pct_start, "Verifying SHA-256...");
-    let actual_sha = sha256_file(zip_path).map_err(|e| format!("SHA-256 read error: {e}"))?;
-    if let Some(exp) = expected_sha {
-        if !exp.is_empty() && !actual_sha.eq_ignore_ascii_case(exp) {
-            return Err(format!("SHA-256 mismatch (got {actual_sha}, expected {exp})"));
+    let actual_sha = if let Some(pre) = precomputed_sha {
+        if let Some(exp) = expected_sha {
+            if !exp.is_empty() && !pre.eq_ignore_ascii_case(exp) {
+                return Err(format!("SHA-256 mismatch (got {pre}, expected {exp})"));
+            }
         }
-    }
+        pre.to_string()
+    } else {
+        set_task(state, task_id, "running", pct_start, "Verifying SHA-256...");
+        let sha = sha256_file(zip_path).map_err(|e| format!("SHA-256 read error: {e}"))?;
+        if let Some(exp) = expected_sha {
+            if !exp.is_empty() && !sha.eq_ignore_ascii_case(exp) {
+                return Err(format!("SHA-256 mismatch (got {sha}, expected {exp})"));
+            }
+        }
+        sha
+    };
 
     let file = File::open(zip_path).map_err(|e| format!("Open zip failed: {e}"))?;
-    let mut archive = zip::ZipArchive::new(BufReader::new(file))
+    let mut archive = zip::ZipArchive::new(BufReader::with_capacity(131072, file))
         .map_err(|e| format!("Invalid zip archive: {e}"))?;
 
     let mut names = Vec::with_capacity(archive.len());
@@ -959,6 +1040,8 @@ fn install_pack_zip(
     let extract_start = Instant::now();
     let mut last_tick = Instant::now();
     let mut entry_hashes: BTreeMap<String, String> = BTreeMap::new();
+    let mut seen_dirs: HashSet<PathBuf> = HashSet::new();
+    let mut copy_buf = vec![0u8; 65536];
     let span = pct_end.saturating_sub(pct_start.saturating_add(2)).max(1) as usize;
     for i in 0..archive.len() {
         let mut entry = archive
@@ -985,22 +1068,38 @@ fn install_pack_zip(
         };
 
         if let Some(parent) = target.parent() {
-            fs::create_dir_all(parent).map_err(|e| format!("Mkdir failed: {e}"))?;
+            if !seen_dirs.contains(parent) {
+                fs::create_dir_all(parent).map_err(|e| format!("Mkdir failed: {e}"))?;
+                seen_dirs.insert(parent.to_path_buf());
+            }
         }
-        let tmp_target = target.with_file_name(format!(
-            ".{}.{task_id}.part",
-            target.file_name().and_then(|n| n.to_str()).unwrap_or("entry")
-        ));
-        let entry_sha = {
-            let mut out = File::create(&tmp_target).map_err(|e| format!("Create failed: {e}"))?;
-            let mut hw = HashingWriter {
-                inner: &mut out,
-                hasher: Sha256::new(),
-            };
-            io::copy(&mut entry, &mut hw).map_err(|e| format!("Extract failed: {e}"))?;
-            format_hex_digest(&hw.hasher.finalize())
+        let overwrite = target.exists();
+        let write_path = if overwrite {
+            target.with_file_name(format!(
+                ".{}.{task_id}.part",
+                target.file_name().and_then(|n| n.to_str()).unwrap_or("entry")
+            ))
+        } else {
+            target.clone()
         };
-        fs::rename(&tmp_target, &target).map_err(|e| format!("Rename failed: {e}"))?;
+        let entry_sha = {
+            let raw_out = File::create(&write_path).map_err(|e| format!("Create failed: {e}"))?;
+            let mut bw = BufWriter::with_capacity(65536, raw_out);
+            let mut hasher = Sha256::new();
+            loop {
+                let n = entry.read(&mut copy_buf).map_err(|e| format!("Extract failed: {e}"))?;
+                if n == 0 {
+                    break;
+                }
+                bw.write_all(&copy_buf[..n]).map_err(|e| format!("Extract write failed: {e}"))?;
+                hasher.update(&copy_buf[..n]);
+            }
+            bw.flush().map_err(|e| format!("Extract flush failed: {e}"))?;
+            format_hex_digest(&hasher.finalize())
+        };
+        if overwrite {
+            fs::rename(&write_path, &target).map_err(|e| format!("Rename failed: {e}"))?;
+        }
         entry_hashes.insert(rel.to_string_lossy().replace('\\', "/"), entry_sha);
 
         drop(entry);
@@ -1079,7 +1178,7 @@ fn validate_https_url(url: &str) -> Result<(), &'static str> {
     Ok(())
 }
 
-fn handle_proxy(req: Request, url_param: Option<String>) {
+fn handle_proxy(req: Request, url_param: Option<String>, agent: &ureq::Agent) {
     let url = match url_param {
         Some(u) if !u.is_empty() => u,
         _ => {
@@ -1091,11 +1190,12 @@ fn handle_proxy(req: Request, url_param: Option<String>) {
         respond_text(req, 400, "text/plain", msg.as_bytes().to_vec(), true);
         return;
     }
-    let agent = ureq::AgentBuilder::new()
-        .timeout(Duration::from_secs(10))
-        .user_agent("ReZeroLiM-Desktop/1.0")
-        .build();
-    match agent.get(&url).call() {
+    let call = agent
+        .get(&url)
+        .timeout(Duration::from_secs(15))
+        .call()
+        .or_else(|_| agent.get(&url).timeout(Duration::from_secs(15)).call());
+    match call {
         Ok(resp) => {
             let mut body = Vec::new();
             if resp.into_reader().take(8 * 1024 * 1024).read_to_end(&mut body).is_err() {
@@ -1112,6 +1212,239 @@ fn handle_proxy(req: Request, url_param: Option<String>) {
             true,
         ),
     }
+}
+
+fn parse_total_from_content_range(hdr: &str) -> Option<u64> {
+    let (_, total_s) = hdr.trim().rsplit_once('/')?;
+    total_s.parse::<u64>().ok().filter(|&n| n > 0)
+}
+
+fn download_range_chunked(
+    state: &AppState,
+    task_id: u64,
+    cdn_url: &str,
+    total: u64,
+    dest: &Path,
+) -> Result<(), String> {
+    const CHUNK_SIZE: u64 = 4 * 1024 * 1024;
+    const WORKERS: usize = 4;
+
+    let file = File::create(dest).map_err(|e| format!("Temp file failed: {e}"))?;
+    file.set_len(total).map_err(|e| format!("Pre-allocate failed: {e}"))?;
+    drop(file);
+
+    let mut ranges = Vec::new();
+    let mut off = 0u64;
+    while off < total {
+        let end = (off + CHUNK_SIZE - 1).min(total - 1);
+        ranges.push((off, end));
+        off = end + 1;
+    }
+
+    let next_idx = std::sync::atomic::AtomicUsize::new(0);
+    let done_bytes = AtomicU64::new(0);
+    let err_slot: Mutex<Option<String>> = Mutex::new(None);
+    let started = Instant::now();
+    let last_tick = Mutex::new(Instant::now());
+
+    std::thread::scope(|s| {
+        for _ in 0..WORKERS.min(ranges.len()) {
+            s.spawn(|| {
+                let mut out = match fs::OpenOptions::new().write(true).open(dest) {
+                    Ok(f) => f,
+                    Err(e) => {
+                        let mut g = err_slot.lock().unwrap();
+                        if g.is_none() {
+                            *g = Some(format!("Open failed: {e}"));
+                        }
+                        return;
+                    }
+                };
+                let mut buf = vec![0u8; 65536];
+                loop {
+                    if err_slot.lock().unwrap().is_some() {
+                        break;
+                    }
+                    let idx = next_idx.fetch_add(1, Ordering::Relaxed);
+                    if idx >= ranges.len() {
+                        break;
+                    }
+                    let (start, end) = ranges[idx];
+                    let expected_len = end - start + 1;
+                    let mut ok_chunk = false;
+                    for attempt in 0..2 {
+                        let call = state
+                            .http_agent
+                            .get(cdn_url)
+                            .set("Range", &format!("bytes={start}-{end}"))
+                            .call();
+                        let resp = match call {
+                            Ok(r) if r.status() == 206 => r,
+                            Ok(r) => {
+                                if attempt == 1 {
+                                    let mut g = err_slot.lock().unwrap();
+                                    if g.is_none() {
+                                        *g = Some(format!("Range HTTP {}", r.status()));
+                                    }
+                                }
+                                continue;
+                            }
+                            Err(e) => {
+                                if attempt == 1 {
+                                    let mut g = err_slot.lock().unwrap();
+                                    if g.is_none() {
+                                        *g = Some(format!("Range error: {e}"));
+                                    }
+                                }
+                                continue;
+                            }
+                        };
+                        if out.seek(SeekFrom::Start(start)).is_err() {
+                            let mut g = err_slot.lock().unwrap();
+                            if g.is_none() {
+                                *g = Some("Seek failed".to_string());
+                            }
+                            return;
+                        }
+                        let mut reader = resp.into_reader();
+                        let mut chunk_got = 0u64;
+                        let mut failed = false;
+                        loop {
+                            match reader.read(&mut buf) {
+                                Ok(0) => break,
+                                Ok(n) => {
+                                    if let Err(e) = out.write_all(&buf[..n]) {
+                                        let mut g = err_slot.lock().unwrap();
+                                        if g.is_none() {
+                                            *g = Some(format!("Write failed: {e}"));
+                                        }
+                                        return;
+                                    }
+                                    chunk_got += n as u64;
+                                    let total_done = done_bytes.fetch_add(n as u64, Ordering::Relaxed) + n as u64;
+                                    if let Ok(mut lt) = last_tick.try_lock() {
+                                        if lt.elapsed() >= Duration::from_millis(160) || total_done >= total {
+                                            *lt = Instant::now();
+                                            let elapsed = started.elapsed().as_secs_f64();
+                                            let speed_bps = if elapsed >= 0.25 {
+                                                (total_done as f64 / elapsed) as u64
+                                            } else {
+                                                0
+                                            };
+                                            let eta = if total > total_done && speed_bps > 0 && elapsed >= 0.6 {
+                                                Some(((total - total_done) / speed_bps).max(1))
+                                            } else {
+                                                None
+                                            };
+                                            let pct = ((total_done * 70) / total).min(70).max(1) as u8;
+                                            let msg = format_dl_msg(total_done, total, speed_bps, eta);
+                                            set_task_metrics(state, task_id, "running", pct, msg, total_done, total, speed_bps, eta);
+                                        }
+                                    }
+                                }
+                                Err(e) => {
+                                    if attempt == 1 {
+                                        let mut g = err_slot.lock().unwrap();
+                                        if g.is_none() {
+                                            *g = Some(format!("Read error: {e}"));
+                                        }
+                                    }
+                                    failed = true;
+                                    break;
+                                }
+                            }
+                        }
+                        if !failed && chunk_got == expected_len {
+                            ok_chunk = true;
+                            break;
+                        }
+                    }
+                    if !ok_chunk && err_slot.lock().unwrap().is_none() {
+                        *err_slot.lock().unwrap() = Some("Incomplete Range chunk".to_string());
+                        break;
+                    }
+                }
+            });
+        }
+    });
+
+    if let Some(err) = err_slot.into_inner().unwrap() {
+        return Err(err);
+    }
+    Ok(())
+}
+
+fn download_single_stream(
+    state: &AppState,
+    task_id: u64,
+    url: &str,
+    hint_bytes: u64,
+    dest: &Path,
+) -> Result<String, String> {
+    let resp = state
+        .http_agent
+        .get(url)
+        .call()
+        .map_err(|e| format!("Download failed: {e}"))?;
+    let total = resp
+        .header("Content-Length")
+        .and_then(|v| v.parse::<u64>().ok())
+        .unwrap_or(0)
+        .max(hint_bytes);
+    let mut reader = resp.into_reader();
+    let out = File::create(dest).map_err(|e| format!("Temp file failed: {e}"))?;
+    let mut bw = BufWriter::with_capacity(65536, out);
+    let mut hasher = Sha256::new();
+    let mut buf = vec![0u8; 65536];
+    let mut done: u64 = 0;
+    let started = Instant::now();
+    let mut last_tick = Instant::now();
+    loop {
+        match reader.read(&mut buf) {
+            Ok(0) => break,
+            Ok(n) => {
+                bw.write_all(&buf[..n])
+                    .map_err(|e| format!("Write failed: {e}"))?;
+                hasher.update(&buf[..n]);
+                done += n as u64;
+                if last_tick.elapsed() >= Duration::from_millis(160)
+                    || (total > 0 && done >= total)
+                {
+                    last_tick = Instant::now();
+                    let elapsed = started.elapsed().as_secs_f64();
+                    let speed_bps = if elapsed >= 0.25 {
+                        (done as f64 / elapsed) as u64
+                    } else {
+                        0
+                    };
+                    let eta = if total > done && speed_bps > 0 && elapsed >= 0.6 {
+                        Some(((total - done) / speed_bps).max(1))
+                    } else {
+                        None
+                    };
+                    let pct = if total > 0 {
+                        ((done * 70) / total).min(70).max(1) as u8
+                    } else {
+                        10
+                    };
+                    let msg = format_dl_msg(done, total, speed_bps, eta);
+                    set_task_metrics(
+                        state, task_id, "running", pct, msg, done, total, speed_bps, eta,
+                    );
+                }
+            }
+            Err(e) => return Err(format!("Download error: {e}")),
+        }
+    }
+    bw.flush().map_err(|e| format!("Flush failed: {e}"))?;
+    if total > 0 && done < total {
+        return Err(format!(
+            "Incomplete download ({:.1} / {:.1} MB)",
+            done as f64 / 1_048_576.0,
+            total as f64 / 1_048_576.0
+        ));
+    }
+    Ok(format_hex_digest(&hasher.finalize()))
 }
 
 fn handle_download(mut req: Request, state: Arc<AppState>) {
@@ -1136,121 +1469,73 @@ fn handle_download(mut req: Request, state: Arc<AppState>) {
     respond_json(req, 200, &serde_json::json!({ "taskId": task_id }));
 
     std::thread::spawn(move || {
+        const MULTI_RANGE_THRESHOLD: u64 = 16 * 1024 * 1024;
         let tmp_zip = state.dirs.tmp_dir.join(format!("dl-{task_id}.zip"));
         set_task(&state, task_id, "running", 2, format!("Connecting ({})", parsed.id));
-        let agent = ureq::AgentBuilder::new()
-            .timeout_connect(Duration::from_secs(20))
-            .timeout_read(Duration::from_secs(120))
-            .user_agent("ReZeroLiM-Desktop/1.0")
-            .build();
-        let res = match agent.get(&parsed.url).call() {
-            Ok(resp) => {
-                let total = resp
-                    .header("Content-Length")
-                    .and_then(|v| v.parse::<u64>().ok())
-                    .unwrap_or(0)
-                    .max(parsed.bytes);
-                let mut reader = resp.into_reader();
-                let mut out = match File::create(&tmp_zip) {
-                    Ok(f) => f,
-                    Err(e) => {
-                        set_task(&state, task_id, "error", 0, format!("Temp file failed: {e}"));
-                        return;
-                    }
-                };
-                let mut buf = [0u8; 65536];
-                let mut done: u64 = 0;
-                let started = Instant::now();
-                let mut last_tick = Instant::now();
-                loop {
-                    match reader.read(&mut buf) {
-                        Ok(0) => break,
-                        Ok(n) => {
-                            if let Err(e) = out.write_all(&buf[..n]) {
-                                let _ = fs::remove_file(&tmp_zip);
-                                set_task(&state, task_id, "error", 0, format!("Write failed: {e}"));
-                                return;
+
+        let mut precomputed_sha: Option<String> = None;
+        let mut dl_res: Result<(), String>;
+
+        let mut range_target: Option<(String, u64)> = None;
+        if parsed.bytes == 0 || parsed.bytes > MULTI_RANGE_THRESHOLD {
+            if let Ok(probe) = state
+                .http_agent
+                .get(&parsed.url)
+                .set("Range", "bytes=0-0")
+                .call()
+            {
+                if probe.status() == 206 {
+                    if let Some(cr) = probe.header("Content-Range") {
+                        if let Some(total) = parse_total_from_content_range(cr) {
+                            if total > MULTI_RANGE_THRESHOLD {
+                                range_target = Some((probe.get_url().to_string(), total));
                             }
-                            done += n as u64;
-                            if last_tick.elapsed() >= Duration::from_millis(160)
-                                || (total > 0 && done >= total)
-                            {
-                                last_tick = Instant::now();
-                                let elapsed = started.elapsed().as_secs_f64();
-                                let speed_bps = if elapsed >= 0.25 {
-                                    (done as f64 / elapsed) as u64
-                                } else {
-                                    0
-                                };
-                                let eta = if total > done && speed_bps > 0 && elapsed >= 0.6 {
-                                    Some(((total - done) / speed_bps).max(1))
-                                } else {
-                                    None
-                                };
-                                let pct = if total > 0 {
-                                    ((done * 70) / total).min(70).max(1) as u8
-                                } else {
-                                    10
-                                };
-                                let msg = format_dl_msg(done, total, speed_bps, eta);
-                                set_task_metrics(
-                                    &state,
-                                    task_id,
-                                    "running",
-                                    pct,
-                                    msg,
-                                    done,
-                                    total,
-                                    speed_bps,
-                                    eta,
-                                );
-                            }
-                        }
-                        Err(e) => {
-                            let _ = fs::remove_file(&tmp_zip);
-                            set_task(&state, task_id, "error", 0, format!("Download error: {e}"));
-                            return;
                         }
                     }
                 }
-                if total > 0 && done < total {
-                    let _ = fs::remove_file(&tmp_zip);
-                    set_task(
-                        &state,
-                        task_id,
-                        "error",
-                        0,
-                        format!("Incomplete download ({:.1} / {:.1} MB)", done as f64 / 1_048_576.0, total as f64 / 1_048_576.0),
-                    );
-                    return;
+            }
+        }
+
+        if let Some((cdn_url, total)) = range_target {
+            dl_res = download_range_chunked(&state, task_id, &cdn_url, total, &tmp_zip);
+            if dl_res.is_err() {
+                let _ = fs::remove_file(&tmp_zip);
+                match download_single_stream(&state, task_id, &parsed.url, parsed.bytes, &tmp_zip) {
+                    Ok(sha) => {
+                        precomputed_sha = Some(sha);
+                        dl_res = Ok(());
+                    }
+                    Err(e) => dl_res = Err(e),
                 }
-                let expected_id = if parsed.id.is_empty() {
-                    None
-                } else {
-                    Some(parsed.id.as_str())
-                };
-                let expected_sha = if parsed.sha256.is_empty() {
-                    None
-                } else {
-                    Some(parsed.sha256.as_str())
-                };
-                let version = if parsed.version.is_empty() {
-                    None
-                } else {
-                    Some(parsed.version.as_str())
-                };
+            }
+        } else {
+            match download_single_stream(&state, task_id, &parsed.url, parsed.bytes, &tmp_zip) {
+                Ok(sha) => {
+                    precomputed_sha = Some(sha);
+                    dl_res = Ok(());
+                }
+                Err(e) => dl_res = Err(e),
+            }
+        }
+
+        let res = match dl_res {
+            Ok(()) => {
+                let expected_id = (!parsed.id.is_empty()).then_some(parsed.id.as_str());
+                let expected_sha = (!parsed.sha256.is_empty()).then_some(parsed.sha256.as_str());
+                let version = (!parsed.version.is_empty()).then_some(parsed.version.as_str());
                 install_pack_zip(
                     &state,
                     task_id,
                     &tmp_zip,
                     expected_id,
                     expected_sha,
+                    precomputed_sha.as_deref(),
                     version,
                     72,
                     99,
                 )
             }
-            Err(e) => Err(format!("Download failed: {e}")),
+            Err(e) => Err(e),
         };
         let _ = fs::remove_file(&tmp_zip);
         match res {
@@ -1280,7 +1565,7 @@ fn handle_import(mut req: Request, state: Arc<AppState>) {
     respond_json(req, 200, &serde_json::json!({ "taskId": task_id }));
 
     std::thread::spawn(move || {
-        let res = install_pack_zip(&state, task_id, &tmp_zip, None, None, None, 5, 99);
+        let res = install_pack_zip(&state, task_id, &tmp_zip, None, None, None, None, 5, 99);
         let _ = fs::remove_file(&tmp_zip);
         match res {
             Ok(id) => set_task(&state, task_id, "done", 100, id),
@@ -1362,7 +1647,7 @@ fn handle_request(mut req: Request, state: Arc<AppState>) {
     }
 
     if method == Method::Get && path_only == "/api/native/proxy" {
-        handle_proxy(req, parse_query_param(&full_url, "url"));
+        handle_proxy(req, parse_query_param(&full_url, "url"), &state.http_agent);
         return;
     }
     if method == Method::Post && path_only == "/api/native/download" {
@@ -1647,9 +1932,17 @@ fn main() {
         println!("Assets:     {} (Option B packs)", dirs.packs_dir.display());
     }
 
+    let http_agent = ureq::AgentBuilder::new()
+        .resolver(FastResolver::new())
+        .timeout_connect(Duration::from_secs(3))
+        .timeout_read(Duration::from_secs(60))
+        .user_agent("ReZeroLiM-Desktop/1.0")
+        .build();
+
     let state = Arc::new(AppState {
         dirs,
         local_public,
+        http_agent,
         userdata_lock: Mutex::new(()),
         status_lock: Mutex::new(()),
         tasks: Mutex::new(HashMap::new()),
@@ -1751,5 +2044,7 @@ mod tests {
         assert_eq!(format_eta(45), "45s");
         assert_eq!(format_eta(85), "1m 25s");
         assert!(format_dl_msg(5_242_880, 10_485_760, 2_097_152, Some(3)).contains("~3s left"));
+        assert_eq!(parse_total_from_content_range("bytes 0-0/23822485"), Some(23822485));
+        assert_eq!(parse_total_from_content_range("bytes */0"), None);
     }
 }

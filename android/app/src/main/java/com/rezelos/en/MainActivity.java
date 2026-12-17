@@ -506,17 +506,20 @@ public class MainActivity extends AppCompatActivity {
             if (requestedId != null && !requestedId.equals(id)) throw new IOException("Unexpected pack contents");
             MessageDigest content = MessageDigest.getInstance("SHA-256");
             MessageDigest fileHash = MessageDigest.getInstance("SHA-256");
-            byte[] buf = new byte[65536];
+            byte[] buf = new byte[131072];
             CRC32 crc = new CRC32();
+            Set<File> seenDirs = new HashSet<>();
             long lastEmit = 0;
             int files = 0;
             for (Map.Entry<String, ZipEntry> record : entries.entrySet()) {
                 String path = record.getKey();
                 ZipEntry entry = record.getValue();
                 File staged = new File(incoming, path);
-                staged.getParentFile().mkdirs();
+                File parentDir = staged.getParentFile();
+                if (parentDir != null && seenDirs.add(parentDir)) parentDir.mkdirs();
                 crc.reset();
-                try (InputStream src = zip.getInputStream(entry); FileOutputStream dst = new FileOutputStream(staged)) {
+                try (InputStream src = zip.getInputStream(entry);
+                     java.io.BufferedOutputStream dst = new java.io.BufferedOutputStream(new FileOutputStream(staged), 131072)) {
                     int n;
                     while ((n = src.read(buf)) != -1) {
                         dst.write(buf, 0, n);
@@ -854,7 +857,7 @@ public class MainActivity extends AppCompatActivity {
             String cur = urlStr;
             for (int hop = 0; hop < 6; hop++) {
                 HttpURLConnection conn = (HttpURLConnection) new URL(cur).openConnection();
-                conn.setConnectTimeout(15000);
+                conn.setConnectTimeout(4000);
                 conn.setReadTimeout(60000);
                 conn.setInstanceFollowRedirects(false);
                 conn.setRequestProperty("User-Agent", "RezelosEN-Android/" + getAppVersionName());
@@ -900,9 +903,10 @@ public class MainActivity extends AppCompatActivity {
                         }
                     }
                     MessageDigest md = MessageDigest.getInstance("SHA-256");
-                    byte[] buf = new byte[65536];
+                    byte[] buf = new byte[131072];
                     long got = 0;
-                    try (InputStream in = conn.getInputStream(); FileOutputStream fos = new FileOutputStream(dest)) {
+                    try (InputStream in = conn.getInputStream();
+                         java.io.BufferedOutputStream fos = new java.io.BufferedOutputStream(new FileOutputStream(dest), 131072)) {
                         int n;
                         long lastEmit = 0;
                         while ((n = in.read(buf)) > 0) {

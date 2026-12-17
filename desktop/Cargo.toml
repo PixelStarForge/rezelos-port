@@ -1,6 +1,6 @@
 [package]
 name = "rezelos-desktop"
-version = "1.0.15"
+version = "1.0.16"
 edition = "2021"
 description = "Native desktop launcher, local HTTP Range asset server, and Option B Pack Manager for Re:Zero LiM English Edition"
 
