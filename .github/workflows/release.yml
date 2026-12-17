@@ -306,7 +306,7 @@ jobs:
           path: desktop_out/${{ matrix.artifact }}
 
   attach-desktop:
-    needs: [build, build-desktop]
+    needs: [release, build-desktop]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
@@ -317,10 +317,5 @@ jobs:
       - name: Upload Desktop Binaries to Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          if [ -n "${{ github.ref_name }}" ] && [[ "${{ github.ref_name }}" == v* ]]; then
-            TAG="${{ github.ref_name }}"
-          else
-            TAG="${{ github.event.inputs.tag }}"
-          fi
-          gh release upload "$TAG" desktop_assets/* --repo "${{ github.repository }}" --clobber
+          TAG: ${{ inputs.tag || github.ref_name }}
+        run: gh release upload "$TAG" desktop_assets/* --repo "${{ github.repository }}" --clobber

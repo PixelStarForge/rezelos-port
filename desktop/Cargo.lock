@@ -410,7 +410,7 @@ dependencies = [
 
 [[package]]
 name = "rezelos-desktop"
-version = "1.0.13"
+version = "1.0.14"
 dependencies = [
  "include_dir",
  "serde",
