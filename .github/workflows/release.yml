@@ -314,6 +314,7 @@ jobs:
           Name=ReZero LiM English
           Exec=rezelos-en
           Icon=rezelos-en
+          StartupWMClass=rezelos-en
           Categories=Game;
           Terminal=false
           EOF

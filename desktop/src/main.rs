@@ -15,6 +15,7 @@ use tiny_http::{Header, Method, Request, Response, StatusCode};
 static DIST_DIR: Dir<'_> = include_dir!("$CARGO_MANIFEST_DIR/../viewer/dist");
 static BRIDGE_JS: &str = include_str!("bridge.js");
 static SETUP_HTML: &str = include_str!("setup.html");
+static APP_ICON_PNG: &[u8] = include_bytes!("../../android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png");
 
 const APP_VERSION_CODE: u32 = 10011;
 const MAX_USERDATA_BYTES: usize = 32 * 1024 * 1024;
@@ -615,7 +616,7 @@ fn serve_embedded_bytes(req: Request, bytes: &[u8], mime: &str, is_head: bool) {
 
 fn inject_bridge(html_bytes: &[u8]) -> Vec<u8> {
     let html = String::from_utf8_lossy(html_bytes);
-    let tag = "<script src=\"/__desktop_bridge.js\"></script>";
+    let tag = "<link rel=\"icon\" type=\"image/png\" href=\"/__app_icon.png\">\n  <script src=\"/__desktop_bridge.js\"></script>";
     let patched = if html.contains("<head>") {
         html.replacen("<head>", &format!("<head>\n  {tag}"), 1)
     } else if html.contains("</head>") {
@@ -1196,6 +1197,13 @@ fn handle_request(mut req: Request, state: Arc<AppState>) {
         return;
     }
 
+    if (method == Method::Get || is_head)
+        && (path_only == "/__app_icon.png" || path_only == "/favicon.ico")
+    {
+        serve_embedded_bytes(req, APP_ICON_PNG, "image/png", is_head);
+        return;
+    }
+
     if method == Method::Get && path_only == "/api/native/status" {
         respond_json(req, 200, &refresh_status(&state));
         return;
@@ -1316,8 +1324,34 @@ fn handle_request(mut req: Request, state: Arc<AppState>) {
     respond_text(req, 404, "text/plain", b"Not found".to_vec(), false);
 }
 
-fn spawn_browser_app(url: &str) {
+#[cfg(all(unix, not(target_os = "macos")))]
+fn ensure_linux_desktop_icon() {
+    let base = env::var_os("XDG_DATA_HOME")
+        .filter(|v| !v.is_empty())
+        .map(PathBuf::from)
+        .unwrap_or_else(|| {
+            env::var_os("HOME")
+                .map(PathBuf::from)
+                .unwrap_or_else(|| PathBuf::from("."))
+                .join(".local")
+                .join("share")
+        });
+    let icon_path = base.join("icons/hicolor/256x256/apps/rezelos-en.png");
+    if !icon_path.exists() {
+        let _ = write_atomic_bytes(&icon_path, APP_ICON_PNG);
+    }
+    let desktop_path = base.join("applications/rezelos-en.desktop");
+    let desktop_entry = format!(
+        "[Desktop Entry]\nType=Application\nName=Re:ZERO LiM English\nIcon={}\nStartupWMClass=rezelos-en\nNoDisplay=true\n",
+        icon_path.display()
+    );
+    let _ = write_atomic_bytes(&desktop_path, desktop_entry.as_bytes());
+}
+
+fn spawn_browser_app(url: &str, data_dir: &Path) {
     let app_flag = format!("--app={url}");
+    let profile_dir = data_dir.join("browser-profile");
+    let profile_flag = format!("--user-data-dir={}", profile_dir.display());
 
     #[cfg(target_os = "windows")]
     {
@@ -1328,7 +1362,12 @@ fn spawn_browser_app(url: &str) {
             r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
         ];
         for bin in candidates {
-            if Path::new(bin).is_file() && Command::new(bin).arg(&app_flag).spawn().is_ok() {
+            if Path::new(bin).is_file()
+                && Command::new(bin)
+                    .args([&app_flag, &profile_flag])
+                    .spawn()
+                    .is_ok()
+            {
                 return;
             }
         }
@@ -1340,7 +1379,7 @@ fn spawn_browser_app(url: &str) {
         let apps = ["Google Chrome", "Microsoft Edge", "Brave Browser", "Chromium"];
         for app in apps {
             if Command::new("open")
-                .args(["-na", app, "--args", &app_flag])
+                .args(["-na", app, "--args", &app_flag, &profile_flag])
                 .spawn()
                 .map(|mut c| c.wait().map(|s| s.success()).unwrap_or(false))
                 .unwrap_or(false)
@@ -1353,6 +1392,8 @@ fn spawn_browser_app(url: &str) {
 
     #[cfg(all(unix, not(target_os = "macos")))]
     {
+        ensure_linux_desktop_icon();
+        let class_flag = "--class=rezelos-en";
         let bins = [
             "google-chrome",
             "chromium",
@@ -1361,7 +1402,11 @@ fn spawn_browser_app(url: &str) {
             "brave-browser",
         ];
         for bin in bins {
-            if Command::new(bin).arg(&app_flag).spawn().is_ok() {
+            if Command::new(bin)
+                .args([&app_flag, class_flag, &profile_flag])
+                .spawn()
+                .is_ok()
+            {
                 return;
             }
         }
@@ -1414,11 +1459,12 @@ fn main() {
         next_task_id: AtomicU64::new(1),
     });
 
+    let launch_data_dir = state.dirs.data_dir.clone();
     if !args.headless {
         let launch_url = url.clone();
         std::thread::spawn(move || {
             std::thread::sleep(Duration::from_millis(120));
-            spawn_browser_app(&launch_url);
+            spawn_browser_app(&launch_url, &launch_data_dir);
         });
     }
 
