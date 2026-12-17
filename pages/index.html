@@ -291,8 +291,8 @@
     function matchAsset(assets, key) {
       const has = (a, fn) => fn((a.name || '').toLowerCase());
       if (key === 'windows') return assets.find(a => has(a, n => n.includes('windows') && n.endsWith('.exe'))) || assets.find(a => has(a, n => n.endsWith('.exe')));
-      if (key === 'macos') return assets.find(a => has(a, n => n.includes('macos')));
-      if (key === 'linux') return assets.find(a => has(a, n => n.includes('linux')));
+      if (key === 'macos') return assets.find(a => has(a, n => n.endsWith('.dmg'))) || assets.find(a => has(a, n => n.includes('macos')));
+      if (key === 'linux') return assets.find(a => has(a, n => n.endsWith('.appimage'))) || assets.find(a => has(a, n => n.includes('linux')));
       if (key === 'android') return assets.find(a => has(a, n => n.endsWith('.apk')));
       if (key === 'patch') return assets.find(a => has(a, n => n.includes('patch') && n.endsWith('.zip')));
       return null;
@@ -313,17 +313,17 @@
       },
       {
         id: 'macos',
-        name: 'macOS (Apple Silicon)',
-        btn: 'Download for macOS',
-        tip: 'Extract archive. If Gatekeeper blocks: ',
-        cmd: 'xattr -dr com.apple.quarantine ./ReZero-LiM-EN-macos-arm64',
+        name: 'macOS (.dmg)',
+        btn: 'Download .dmg',
+        tip: 'Open DMG and drag app to Applications. If Gatekeeper blocks: ',
+        cmd: 'xattr -dr com.apple.quarantine "/Applications/ReZero LiM EN.app"',
       },
       {
         id: 'linux',
-        name: 'Linux (x64)',
-        btn: 'Download for Linux',
+        name: 'Linux (AppImage)',
+        btn: 'Download AppImage',
         tip: 'Run ',
-        cmd: 'chmod +x ReZero-LiM-EN-linux-x64 && ./ReZero-LiM-EN-linux-x64',
+        cmd: 'chmod +x ReZero-LiM-EN-linux-x64.AppImage && ./ReZero-LiM-EN-linux-x64.AppImage',
       },
       {
         id: 'patch',

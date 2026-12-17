@@ -14,7 +14,7 @@ Download APK builds, native Windows/macOS/Linux binaries, PC English patches, an
 
 - **Full English Localization (`viewer/tools/en_cache/`)** — Translated scenario scripts across all chapters (765 scenario files, 71,455 lines including restored `ch008_s8012` IF Reinhard route *Sword Saint's Anthem*), 49 characters' Home Screen Live2D voice lines (`home_voices.json`, 5,283 lines), chapter/section titles (`meta_index.json`), progression/mission text, 212 gallery cards (including 20 unreleased official cards), UI strings, and speaker names backed by [`viewer/tools/glossary_rezero.json`](viewer/tools/glossary_rezero.json) and bitmap-font line wrapping/alignment QA (`qa_translation.py`).
 - **Android APK (`android/`) with Option B Pack Manager** — Native Android wrapper (`com.rezelos.en`, Android 7.0+ / `minSdk 24`) hosting the viewer via a local HTTP Range asset server so voice/BGM/video streaming works offline. Includes an in-app **Pack Manager** for downloading `base.zip`, `shared.zip`, per-chapter `chXXX.zip` packs, `extras_home.zip`, and `gallery.zip` on demand, **Download All** concurrent queue (up to 3 packs in parallel), offline `.zip` import, SHA-256 verification, and lightweight `patch_en.zip` / APK release updates.
-- **Native Desktop Binaries (`desktop/`)** — Single standalone executable for **Windows (x64)**, **macOS (Apple Silicon)**, and **Linux (x64)** (`rezelos-en` / `ReZero-LiM-EN-*`) bundling `viewer/dist/`, a multi-threaded local HTTP Range server, atomic `save_state.json` persistence, automatic `viewer/public/` detection, and the Option B Pack Manager + first-run setup bootstrapper.
+- **Native Desktop Binaries (`desktop/`)** — Single standalone executable/package for **Windows (`.exe`)**, **macOS (`.dmg`)**, and **Linux (`.AppImage`)** (`rezelos-en` / `ReZero-LiM-EN-*`) bundling `viewer/dist/`, a multi-threaded local HTTP Range server, atomic `save_state.json` persistence, automatic `viewer/public/` detection, and the Option B Pack Manager + first-run setup bootstrapper.
 - **PC English Patch, Pages & CI Pipeline (`.github/workflows/`)** — GitHub Actions validates `en_cache/`, builds `viewer/dist/`, compiles desktop binaries, produces `ReZero-LiM-EN-PC-Patch-<tag>.zip` + Option B packs + signed release APKs, publishes [`pages/index.html`](pages/index.html) to GitHub Pages, and enforces keeping large `viewer/public/` media and keystores out of Git.
 
 ---
@@ -29,8 +29,8 @@ Download APK builds, native Windows/macOS/Linux binaries, PC English patches, an
 ### Desktop App (Windows / macOS / Linux Native Binaries)
 1. Download the binary for your OS from the [Download Page](https://pixelstarforge.github.io/rezelos-port/) or [Releases](https://github.com/PixelStarForge/rezelos-port/releases):
    - Windows: `ReZero-LiM-EN-windows-x64.exe`
-   - macOS: `ReZero-LiM-EN-macos-arm64.tar.gz` (extract, then run `xattr -dr com.apple.quarantine ./ReZero-LiM-EN-macos-arm64`)
-   - Linux: `ReZero-LiM-EN-linux-x64` (`chmod +x ./ReZero-LiM-EN-linux-x64`)
+   - macOS: `ReZero-LiM-EN-macos-arm64.dmg` (drag `.app` to Applications; if Gatekeeper blocks: `xattr -dr com.apple.quarantine "/Applications/ReZero LiM EN.app"`)
+   - Linux: `ReZero-LiM-EN-linux-x64.AppImage` (`chmod +x ./ReZero-LiM-EN-linux-x64.AppImage`)
 2. Run the executable:
    - **Zero-config Option B mode:** On first launch, click **Download Base + Prologue** (or **Import Local .zip Pack(s)**), then download additional chapters from **Settings → Story**.
    - **Offline full-dump mode:** Place an extracted `public/` directory next to the executable (or launch inside the repo beside `viewer/public/`) and it runs completely offline while backing up saves to `save_state.json`.
@@ -139,7 +139,7 @@ python3 viewer/tools/prepare_android_assets.py
 cd android && gradle assembleDebug
 ```
 
-*Release workflows (`.github/workflows/release.yml`) automatically package `ReZero-LiM-EN-windows-x64.exe`, `ReZero-LiM-EN-macos-arm64.tar.gz`, `ReZero-LiM-EN-linux-x64`, `ReZero-LiM-EN-PC-Patch-<tag>.zip`, `patch_en.zip`, Option B chapter packs, and the Android APK when `android/version_code.txt` changes.*
+*Release workflows (`.github/workflows/release.yml`) automatically package `ReZero-LiM-EN-windows-x64.exe`, `ReZero-LiM-EN-macos-arm64.dmg`, `ReZero-LiM-EN-linux-x64.AppImage`, `ReZero-LiM-EN-PC-Patch-<tag>.zip`, `patch_en.zip`, Option B chapter packs, and the Android APK when `android/version_code.txt` changes.*
 
 ---
 

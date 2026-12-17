@@ -183,6 +183,12 @@ fn is_valid_public_dir(dir: &Path) -> bool {
 
 fn find_local_public() -> Option<PathBuf> {
     let mut candidates = Vec::new();
+    if let Some(appimage) = env::var_os("APPIMAGE") {
+        if let Some(dir) = Path::new(&appimage).parent() {
+            candidates.push(dir.join("public"));
+            candidates.push(dir.join("viewer/public"));
+        }
+    }
     if let Ok(exe) = env::current_exe() {
         if let Some(dir) = exe.parent() {
             candidates.push(dir.join("public"));
@@ -191,6 +197,10 @@ fn find_local_public() -> Option<PathBuf> {
                 candidates.push(p1.join("viewer/public"));
                 if let Some(p2) = p1.parent() {
                     candidates.push(p2.join("viewer/public"));
+                    if let Some(p3) = p2.parent() {
+                        candidates.push(p3.join("public"));
+                        candidates.push(p3.join("viewer/public"));
+                    }
                 }
             }
         }
