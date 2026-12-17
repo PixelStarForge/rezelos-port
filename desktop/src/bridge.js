@@ -17,6 +17,7 @@
   } catch (_) {}
   let userDataCache = syncGet('/api/native/userdata', '{}') || '{}';
   let writeChain = Promise.resolve();
+  let statusChain = Promise.resolve();
 
   function refreshStatusSync() {
     try {
@@ -25,13 +26,16 @@
     } catch (_) {}
   }
 
-  async function refreshStatus() {
-    try {
-      const res = await fetch('/api/native/status', { cache: 'no-store' });
-      if (res.ok) statusObj = await res.json();
-    } catch (_) {
-      refreshStatusSync();
-    }
+  function refreshStatus() {
+    statusChain = statusChain
+      .then(async () => {
+        const res = await fetch('/api/native/status', { cache: 'no-store' });
+        if (res.ok) statusObj = await res.json();
+      })
+      .catch(() => {
+        refreshStatusSync();
+      });
+    return statusChain;
   }
 
   function invokeCb(cbName, kind, pct, msg) {

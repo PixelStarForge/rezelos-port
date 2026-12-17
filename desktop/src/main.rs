@@ -173,6 +173,7 @@ fn resolve_data_dir(override_dir: Option<PathBuf>) -> io::Result<AppDirs> {
     let tmp_dir = data_dir.join("tmp");
     fs::create_dir_all(&packs_dir)?;
     fs::create_dir_all(&userdata_dir)?;
+    let _ = fs::remove_dir_all(&tmp_dir);
     fs::create_dir_all(&tmp_dir)?;
 
     Ok(AppDirs {
@@ -223,8 +224,23 @@ fn has_base_ui(state: &AppState) -> bool {
     state.local_public.is_some() || state.dirs.packs_dir.join("ui/text.json").is_file()
 }
 
+fn parse_chapter_id(s: &str) -> Option<i32> {
+    let digits = s.strip_prefix("ch").unwrap_or(s);
+    if !digits.is_empty() && digits.bytes().all(|b| b.is_ascii_digit()) {
+        digits.parse::<i32>().ok()
+    } else {
+        None
+    }
+}
+
 fn pack_matches_expected(exp_id: &str, detected_id: &str) -> bool {
-    exp_id == detected_id || detected_id == format!("ch{exp_id}")
+    if exp_id == detected_id {
+        return true;
+    }
+    if let (Some(a), Some(b)) = (parse_chapter_id(exp_id), parse_chapter_id(detected_id)) {
+        return a == b;
+    }
+    false
 }
 
 fn read_status_store(dirs: &AppDirs) -> StatusStore {
@@ -298,12 +314,6 @@ fn refresh_status(state: &AppState) -> StatusResponse {
         || state.dirs.packs_dir.join("gallery/memory").is_dir()
     {
         extras.insert("gallery".to_string());
-    }
-    if state.dirs.packs_dir.join("bgm").is_dir()
-        || state.dirs.packs_dir.join("se").is_dir()
-        || state.dirs.packs_dir.join("bg").is_dir()
-    {
-        extras.insert("shared".to_string());
     }
 
     store.installed = chapters.into_iter().collect();
@@ -897,7 +907,7 @@ fn install_pack_zip(
             fs::create_dir_all(parent).map_err(|e| format!("Mkdir failed: {e}"))?;
         }
         let tmp_target = target.with_file_name(format!(
-            ".{}.part",
+            ".{}.{task_id}.part",
             target.file_name().and_then(|n| n.to_str()).unwrap_or("entry")
         ));
         {
@@ -1114,6 +1124,17 @@ fn handle_download(mut req: Request, state: Arc<AppState>) {
                             return;
                         }
                     }
+                }
+                if total > 0 && done < total {
+                    let _ = fs::remove_file(&tmp_zip);
+                    set_task(
+                        &state,
+                        task_id,
+                        "error",
+                        0,
+                        format!("Incomplete download ({:.1} / {:.1} MB)", done as f64 / 1_048_576.0, total as f64 / 1_048_576.0),
+                    );
+                    return;
                 }
                 let expected_id = if parsed.id.is_empty() {
                     None
@@ -1518,7 +1539,10 @@ mod tests {
         );
         assert!(identify_pack(&["dist/index.js".into(), "bgm/001.ogg".into()]).is_err());
         assert!(pack_matches_expected("5", "ch5"));
-        assert!(pack_matches_expected("ch5", "ch5"));
+        assert!(pack_matches_expected("ch005", "ch5"));
+        assert!(pack_matches_expected("ch000", "ch0"));
+        assert!(pack_matches_expected("ch920", "ch920"));
+        assert!(!pack_matches_expected("ch001", "ch10"));
         assert!(!pack_matches_expected("5", "base"));
         assert_eq!(format_eta(45), "45s");
         assert_eq!(format_eta(85), "1m 25s");
