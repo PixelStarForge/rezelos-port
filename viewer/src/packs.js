@@ -7,7 +7,7 @@ import { STORE_URL_KEY, readStorage, writeStorage, flushActiveSave } from './she
 
 const DEFAULT_BASE_URL = 'https://github.com/PixelStarForge/rezelos-port/releases/latest/download/';
 
-export const isNativePacks = () => typeof window !== 'undefined' && !!window.RezelosNative;
+export const isNativePacks = () => typeof window !== 'undefined' && !!window.RezelosNative && !window.RezelosNative.isLocalPublic;
 
 export function getPackBaseUrl() {
   try {
@@ -77,7 +77,7 @@ export function needsPatchUpdate(status, manifest) {
 }
 
 export function needsAppUpdate(status, manifest) {
-  if (!status || !manifest?.apk?.versionCode) return false;
+  if (!status || status.platform === 'desktop' || !manifest?.apk?.versionCode) return false;
   return Number(manifest.apk.versionCode) > Number(status.appVersionCode || 0);
 }
 

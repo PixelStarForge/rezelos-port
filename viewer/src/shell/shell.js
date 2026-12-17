@@ -3057,7 +3057,9 @@ export class Shell {
     const render = note => {
       const st = getPackStatus() || {};
       const version = (name, code) => name ? `v${name.replace(/^v/, '')} (${code})` : '—';
-      app.set(`App Version  ${version(st.appVersionName, st.appVersionCode)}  →  ${version(manifest?.apk?.versionName, manifest?.apk?.versionCode)}`);
+      app.set(st.platform === 'desktop'
+        ? `Desktop App  v${(st.appVersionName || '—').replace(/^v/, '')}`
+        : `App Version  ${version(st.appVersionName, st.appVersionCode)}  →  ${version(manifest?.apk?.versionName, manifest?.apk?.versionCode)}`);
       patch.set(`Text Patch  ${st.patchVersion || 'bundled'}  →  ${manifest?.patch?.version || manifest?.version || '—'}`);
       const { app: apk, patch: text } = this._pendingUpdates || {};
       message.set(note || (apk || text ? 'Update available' : 'Up to date'));

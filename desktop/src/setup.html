@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Re:ZERO Lost in Memories — Desktop Setup</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: light-dark(#f4f6fb, #0c101b);
+      --card: light-dark(#ffffff, #141a2b);
+      --border: light-dark(#d8dfec, #252f4a);
+      --text: light-dark(#121826, #edf1fa);
+      --muted: light-dark(#52607a, #94a3c2);
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --ok: #10b981;
+      --err: #ef4444;
+      --surface-2: light-dark(#eef2f9, #1b2339);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      line-height: 1.5;
+    }
+    .card {
+      width: 100%;
+      max-width: 640px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+    h1 { margin: 0 0 6px; font-size: 1.45rem; }
+    p { margin: 0 0 16px; color: var(--muted); }
+    .meta {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.86rem;
+      margin-bottom: 18px;
+      word-break: break-all;
+    }
+    .meta strong { color: var(--text); }
+    label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    input[type="url"] {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    button {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    button.primary:hover:not(:disabled) { background: var(--accent-hover); }
+    button:disabled { opacity: 0.55; cursor: not-allowed; }
+    progress {
+      width: 100%;
+      height: 10px;
+      border-radius: 99px;
+      overflow: hidden;
+      margin-bottom: 10px;
+      display: none;
+    }
+    .log {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.8rem;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      max-height: 170px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+      color: var(--muted);
+    }
+    .log .ok { color: var(--ok); }
+    .log .err { color: var(--err); }
+    .hint { font-size: 0.82rem; margin-top: 14px; margin-bottom: 0; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+</head>
+<body>
+  <article class="card">
+    <h1>Re:ZERO Lost in Memories — English Edition</h1>
+    <p>First-time desktop setup. Download the base UI + Prologue (~85 MB) or import local Option B pack <code>.zip</code> files to begin.</p>
+
+    <div class="meta">
+      <div><strong>Data directory:</strong> <span id="dataDir">Loading...</span></div>
+      <div><strong>Installed:</strong> <span id="installedState">Checking...</span></div>
+    </div>
+
+    <label for="manifestUrl">Pack Manifest URL</label>
+    <input id="manifestUrl" type="url" value="https://github.com/PixelStarForge/rezelos-port/releases/download/packs-v1/manifest.json">
+
+    <div class="actions">
+      <button id="btnQuick" class="primary">Download Base + Prologue</button>
+      <button id="btnImport">Import Local .zip Pack(s)</button>
+      <button id="btnLaunch" style="display:none">Launch Game</button>
+    </div>
+
+    <progress id="prog" max="100" value="0"></progress>
+    <div id="log" class="log">Ready.</div>
+
+    <p class="hint">Already have an extracted full <code>public/</code> dump? Place it next to this executable and restart.</p>
+  </article>
+
+  <script>
+    const dataDirEl = document.getElementById('dataDir');
+    const installedEl = document.getElementById('installedState');
+    const manifestInput = document.getElementById('manifestUrl');
+    const btnQuick = document.getElementById('btnQuick');
+    const btnImport = document.getElementById('btnImport');
+    const btnLaunch = document.getElementById('btnLaunch');
+    const prog = document.getElementById('prog');
+    const logEl = document.getElementById('log');
+
+    function appendLog(msg, cls) {
+      const line = document.createElement('div');
+      if (cls) line.className = cls;
+      line.textContent = msg;
+      logEl.appendChild(line);
+      logEl.scrollTop = logEl.scrollHeight;
+    }
+
+    async function refreshStatus() {
+      const res = await fetch('/api/native/status', { cache: 'no-store' });
+      const st = await res.json();
+      dataDirEl.textContent = st.dataDir || 'AppData';
+      const extras = (st.extraInstalled || []).join(', ') || 'none';
+      const chs = (st.installed || []).length;
+      installedEl.textContent = `Extras: ${extras} | Chapters: ${chs}`;
+      if (st.hasBaseUi) {
+        btnLaunch.style.display = '';
+      }
+      return st;
+    }
+
+    function setBusy(busy) {
+      btnQuick.disabled = busy;
+      btnImport.disabled = busy;
+      prog.style.display = busy ? 'block' : 'none';
+    }
+
+    async function waitTask(taskId, label) {
+      while (true) {
+        const res = await fetch(`/api/native/task?id=${encodeURIComponent(taskId)}`, { cache: 'no-store' });
+        const task = await res.json();
+        prog.value = task.pct || 0;
+        if (task.state === 'done') {
+          appendLog(`${label}: installed (${task.message || 'ok'})`, 'ok');
+          return;
+        }
+        if (task.state === 'error') {
+          throw new Error(task.message || `${label} failed`);
+        }
+        await new Promise(r => setTimeout(r, 150));
+      }
+    }
+
+    btnQuick.addEventListener('click', async () => {
+      setBusy(true);
+      logEl.textContent = '';
+      try {
+        const manifestUrl = manifestInput.value.trim();
+        appendLog('Fetching pack manifest...');
+        const mRes = await fetch(`/api/native/proxy?url=${encodeURIComponent(manifestUrl)}`, { cache: 'no-store' });
+        if (!mRes.ok) throw new Error(await mRes.text() || `HTTP ${mRes.status}`);
+        const manifest = await mRes.json();
+
+        const queue = [];
+        if (manifest.base?.url) queue.push({ id: 'base', ...manifest.base, label: 'Base UI & Fonts' });
+        if (manifest.shared?.url) queue.push({ id: 'shared', ...manifest.shared, label: 'Shared Backgrounds & Audio' });
+        const ch0 = (manifest.chapters || []).find(c => c.id === 'ch0' || c.chapter === 0);
+        if (ch0?.url) queue.push({ id: 'ch0', ...ch0, label: 'Chapter 0 (Prologue)' });
+        if (manifest.patch?.url) queue.push({ id: 'patch', ...manifest.patch, label: 'Text Patch' });
+
+        if (!queue.length) throw new Error('Manifest has no base/ch0 entries.');
+
+        for (const item of queue) {
+          appendLog(`Downloading ${item.label}...`);
+          prog.value = 0;
+          const dRes = await fetch('/api/native/download', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              id: item.id,
+              url: item.url,
+              sha256: item.sha256 || '',
+              version: item.version || manifest.version || '',
+            }),
+          });
+          if (!dRes.ok) throw new Error(await dRes.text() || `HTTP ${dRes.status}`);
+          const { taskId } = await dRes.json();
+          await waitTask(taskId, item.label);
+        }
+
+        const st = await refreshStatus();
+        if (st.hasBaseUi) {
+          appendLog('Setup complete! Launching game...', 'ok');
+          setTimeout(() => { window.location.href = '/index.html?viewer=1'; }, 600);
+        }
+      } catch (err) {
+        appendLog(`Error: ${err.message}`, 'err');
+      } finally {
+        setBusy(false);
+      }
+    });
+
+    btnImport.addEventListener('click', () => {
+      const input = document.createElement('input');
+      input.type = 'file';
+      input.accept = '.zip,application/zip';
+      input.multiple = true;
+      input.addEventListener('change', async () => {
+        const files = Array.from(input.files || []);
+        if (!files.length) return;
+        setBusy(true);
+        logEl.textContent = '';
+        try {
+          for (const file of files) {
+            appendLog(`Importing ${file.name}...`);
+            prog.value = 0;
+            const res = await fetch('/api/native/import', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/zip' },
+              body: file,
+            });
+            if (!res.ok) throw new Error(await res.text() || `HTTP ${res.status}`);
+            const { taskId } = await res.json();
+            await waitTask(taskId, file.name);
+          }
+          const st = await refreshStatus();
+          if (st.hasBaseUi) {
+            appendLog('Base installed! Launching game...', 'ok');
+            setTimeout(() => { window.location.href = '/index.html?viewer=1'; }, 600);
+          }
+        } catch (err) {
+          appendLog(`Error: ${err.message}`, 'err');
+        } finally {
+          setBusy(false);
+        }
+      });
+      input.click();
+    });
+
+    btnLaunch.addEventListener('click', () => {
+      window.location.href = '/index.html?viewer=1';
+    });
+
+    refreshStatus().catch(() => {});
+  </script>
+</body>
+</html>

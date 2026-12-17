@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Re:ZERO Lost in Memories — English Edition</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #faf9f7;
+      --surface: #ffffff;
+      --border: rgba(20, 20, 24, 0.1);
+      --text: #16161a;
+      --muted: #62626c;
+      --accent: #5e4bb8;
+      --accent-ink: #ffffff;
+      --accent-soft: rgba(94, 75, 184, 0.08);
+      --hover: rgba(20, 20, 24, 0.04);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111216;
+        --surface: #181a20;
+        --border: rgba(255, 255, 255, 0.09);
+        --text: #eeeef2;
+        --muted: #9496a3;
+        --accent: #8b7ae8;
+        --accent-ink: #0f1014;
+        --accent-soft: rgba(139, 122, 232, 0.14);
+        --hover: rgba(255, 255, 255, 0.04);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 620px;
+      margin: 0 auto;
+      padding: 56px 20px 48px;
+    }
+
+    header {
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0 0 4px;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .meta a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .spotlight {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 28px;
+    }
+
+    .detected {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+
+    .detected strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .dl-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 500;
+      font-size: 14px;
+      text-decoration: none;
+      transition: opacity 120ms ease;
+    }
+
+    .btn:hover { opacity: 0.9; }
+
+    .file-info {
+      font-size: 13px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .tip {
+      margin: 12px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      background: var(--hover);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .list {
+      border-top: 1px solid var(--border);
+    }
+
+    .item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 4px;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    .item-left {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .os-name {
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .tag-here {
+      font-size: 11.5px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 1px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .item-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-shrink: 0;
+    }
+
+    .size {
+      font-size: 12.5px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 13.5px;
+    }
+
+    .link:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      margin-top: 32px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    @media (max-width: 480px) {
+      main { padding-top: 32px; }
+      .item { padding: 12px 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Re:ZERO Lost in Memories</h1>
+      <p class="meta">
+        English Edition &middot;
+        <a id="releaseLink" href="https://github.com/PixelStarForge/rezelos-port/releases/latest" target="_blank" rel="noopener">Latest release</a>
+        <span id="releaseMeta"></span>
+      </p>
+    </header>
+
+    <section class="spotlight" aria-label="Recommended download">
+      <p class="detected" id="detectedLabel">Detecting device…</p>
+      <div class="dl-row">
+        <a class="btn" id="primaryBtn" href="https://github.com/PixelStarForge/rezelos-port/releases/latest">Download</a>
+        <span class="file-info" id="primaryMeta"></span>
+      </div>
+      <p class="tip" id="primaryTip"></p>
+    </section>
+
+    <section aria-label="All downloads">
+      <h2>All downloads</h2>
+      <div class="list" id="downloadList"></div>
+    </section>
+
+    <footer>
+      <a href="https://github.com/PixelStarForge/rezelos-port" target="_blank" rel="noopener">Source on GitHub</a>
+      <a href="https://github.com/PixelStarForge/rezelos-port/releases" target="_blank" rel="noopener">All releases</a>
+      <a href="https://github.com/PixelStarForge/rezelos-port/releases/tag/packs-v1" target="_blank" rel="noopener">Chapter packs</a>
+    </footer>
+  </main>
+
+  <script>
+    const REPO = 'PixelStarForge/rezelos-port';
+    const RELEASES_URL = `https://github.com/${REPO}/releases/latest`;
+
+    function detectDevice() {
+      const ua = navigator.userAgent || '';
+      const plat = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
+      const p = `${plat} ${ua}`.toLowerCase();
+
+      if (/android/.test(p)) return { id: 'android', label: 'Android' };
+      if (/iphone|ipad|ipod/.test(p) || (/mac/.test(p) && navigator.maxTouchPoints > 1)) {
+        return { id: 'ios', label: /ipad/.test(p) || navigator.maxTouchPoints > 1 ? 'iPadOS' : 'iOS' };
+      }
+      if (/win/.test(p)) return { id: 'windows', label: 'Windows' };
+      if (/mac/.test(p)) return { id: 'macos', label: 'macOS' };
+      if (/cros/.test(p)) return { id: 'linux', label: 'ChromeOS (Linux)' };
+      if (/linux|x11/.test(p)) return { id: 'linux', label: 'Linux' };
+      return { id: 'unknown', label: 'your device' };
+    }
+
+    function formatSize(bytes) {
+      if (!bytes || bytes <= 0) return '';
+      if (bytes >= 1024 ** 3) return `${(bytes / 1024 ** 3).toFixed(2)} GB`;
+      if (bytes >= 1024 ** 2) return `${(bytes / 1024 ** 2).toFixed(1)} MB`;
+      return `${Math.max(1, Math.round(bytes / 1024))} KB`;
+    }
+
+    function matchAsset(assets, key) {
+      const has = (a, fn) => fn((a.name || '').toLowerCase());
+      if (key === 'windows') return assets.find(a => has(a, n => n.includes('windows') && n.endsWith('.exe'))) || assets.find(a => has(a, n => n.endsWith('.exe')));
+      if (key === 'macos') return assets.find(a => has(a, n => n.includes('macos')));
+      if (key === 'linux') return assets.find(a => has(a, n => n.includes('linux')));
+      if (key === 'android') return assets.find(a => has(a, n => n.endsWith('.apk')));
+      if (key === 'patch') return assets.find(a => has(a, n => n.includes('patch') && n.endsWith('.zip')));
+      return null;
+    }
+
+    const PLATFORMS = [
+      {
+        id: 'android',
+        name: 'Android APK',
+        btn: 'Download APK',
+        tip: 'Android 7.0+. Chapters download inside the app.',
+      },
+      {
+        id: 'windows',
+        name: 'Windows',
+        btn: 'Download for Windows',
+        tip: 'Double-click to launch; downloads Base + Prologue on first run.',
+      },
+      {
+        id: 'macos',
+        name: 'macOS (Apple Silicon)',
+        btn: 'Download for macOS',
+        tip: 'Extract archive. If Gatekeeper blocks: ',
+        cmd: 'xattr -dr com.apple.quarantine ./ReZero-LiM-EN-macos-arm64',
+      },
+      {
+        id: 'linux',
+        name: 'Linux (x64)',
+        btn: 'Download for Linux',
+        tip: 'Run ',
+        cmd: 'chmod +x ReZero-LiM-EN-linux-x64 && ./ReZero-LiM-EN-linux-x64',
+      },
+      {
+        id: 'patch',
+        name: 'PC Web Patch',
+        btn: 'Download Patch (.zip)',
+        tip: 'For manually hosted viewer/public setups.',
+      },
+    ];
+
+    function render(device, release) {
+      const assets = Array.isArray(release?.assets) ? release.assets : [];
+      const fallbackUrl = release?.html_url || RELEASES_URL;
+
+      const releaseLink = document.getElementById('releaseLink');
+      const releaseMeta = document.getElementById('releaseMeta');
+      if (release) {
+        releaseLink.textContent = release.tag_name || 'Latest release';
+        releaseLink.href = fallbackUrl;
+        if (release.published_at) {
+          releaseMeta.textContent = ` · ${new Date(release.published_at).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })}`;
+        }
+      }
+
+      const detectedEl = document.getElementById('detectedLabel');
+      const primaryBtn = document.getElementById('primaryBtn');
+      const primaryMeta = document.getElementById('primaryMeta');
+      const primaryTip = document.getElementById('primaryTip');
+
+      const rec = PLATFORMS.find(p => p.id === device.id) || null;
+      const recAsset = rec ? matchAsset(assets, rec.id) : null;
+
+      const setDetected = (prefix, label) => {
+        const strong = document.createElement('strong');
+        strong.textContent = label;
+        detectedEl.replaceChildren(document.createTextNode(prefix), strong);
+      };
+
+      const setTip = (text, cmd) => {
+        primaryTip.replaceChildren(document.createTextNode(text));
+        if (cmd) {
+          const code = document.createElement('code');
+          code.textContent = cmd;
+          primaryTip.appendChild(code);
+        }
+      };
+
+      if (device.id === 'ios') {
+        setDetected('Detected ', device.label);
+        primaryBtn.textContent = 'View Releases';
+        primaryBtn.href = fallbackUrl;
+        primaryMeta.textContent = '';
+        setTip('Native builds are available for Android, Windows, macOS, and Linux.');
+      } else if (rec) {
+        setDetected('Recommended for ', device.label);
+        primaryBtn.textContent = rec.btn;
+        primaryBtn.href = recAsset ? recAsset.browser_download_url : fallbackUrl;
+        primaryMeta.textContent = recAsset
+          ? [recAsset.name, formatSize(recAsset.size)].filter(Boolean).join(' · ')
+          : '';
+        setTip(rec.tip, rec.cmd);
+      } else {
+        detectedEl.textContent = 'Choose your platform below';
+        primaryBtn.textContent = 'Open Latest Release';
+        primaryBtn.href = fallbackUrl;
+        primaryMeta.textContent = '';
+        setTip('');
+      }
+
+      const listEl = document.getElementById('downloadList');
+      listEl.innerHTML = '';
+
+      for (const p of PLATFORMS) {
+        const asset = matchAsset(assets, p.id);
+        const row = document.createElement('div');
+        row.className = 'item';
+
+        const left = document.createElement('div');
+        left.className = 'item-left';
+
+        const name = document.createElement('span');
+        name.className = 'os-name';
+        name.textContent = p.name;
+        left.appendChild(name);
+
+        if (p.id === device.id) {
+          const badge = document.createElement('span');
+          badge.className = 'tag-here';
+          badge.textContent = 'This device';
+          left.appendChild(badge);
+        }
+
+        const right = document.createElement('div');
+        right.className = 'item-right';
+
+        const size = document.createElement('span');
+        size.className = 'size';
+        size.textContent = asset ? formatSize(asset.size) : '';
+        right.appendChild(size);
+
+        const a = document.createElement('a');
+        a.className = 'link';
+        a.href = asset ? asset.browser_download_url : fallbackUrl;
+        a.textContent = asset ? 'Download' : 'Release page';
+        right.appendChild(a);
+
+        row.appendChild(left);
+        row.appendChild(right);
+        listEl.appendChild(row);
+      }
+    }
+
+    const device = detectDevice();
+    render(device, null);
+
+    fetch(`https://api.github.com/repos/${REPO}/releases/latest`, {
+      headers: { Accept: 'application/vnd.github+json' },
+    })
+      .then(r => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then(rel => render(device, rel))
+      .catch(() => {});
+  </script>
+</body>
+</html>

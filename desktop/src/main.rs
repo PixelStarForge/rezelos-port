@@ -1,0 +1,1366 @@
+use include_dir::{include_dir, Dir};
+use serde::{Deserialize, Serialize};
+use sha2::{Digest, Sha256};
+use std::collections::{BTreeMap, BTreeSet, HashMap};
+use std::env;
+use std::fs::{self, File};
+use std::io::{self, BufReader, Read, Seek, SeekFrom, Write};
+use std::path::{Component, Path, PathBuf};
+use std::process::Command;
+use std::sync::atomic::{AtomicU64, Ordering};
+use std::sync::{Arc, Mutex};
+use std::time::{Duration, SystemTime, UNIX_EPOCH};
+use tiny_http::{Header, Method, Request, Response, StatusCode};
+
+static DIST_DIR: Dir<'_> = include_dir!("$CARGO_MANIFEST_DIR/../viewer/dist");
+static BRIDGE_JS: &str = include_str!("bridge.js");
+static SETUP_HTML: &str = include_str!("setup.html");
+
+const APP_VERSION_CODE: u32 = 10011;
+const MAX_USERDATA_BYTES: usize = 32 * 1024 * 1024;
+const MAX_TASK_HISTORY: usize = 64;
+
+#[derive(Clone)]
+struct AppDirs {
+    data_dir: PathBuf,
+    packs_dir: PathBuf,
+    userdata_file: PathBuf,
+    status_file: PathBuf,
+    tmp_dir: PathBuf,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, Default)]
+#[serde(rename_all = "camelCase")]
+struct StatusStore {
+    #[serde(default)]
+    installed: Vec<i32>,
+    #[serde(default)]
+    extra_installed: Vec<String>,
+    #[serde(default)]
+    chapter_hashes: BTreeMap<String, String>,
+    #[serde(default)]
+    chapter_content_hashes: BTreeMap<String, String>,
+    #[serde(default)]
+    extra_hashes: BTreeMap<String, String>,
+    #[serde(default)]
+    extra_content_hashes: BTreeMap<String, String>,
+    #[serde(default)]
+    patch_version: String,
+    #[serde(default)]
+    patch_sha: String,
+}
+
+#[derive(Debug, Clone, Serialize)]
+#[serde(rename_all = "camelCase")]
+struct StatusResponse {
+    platform: &'static str,
+    is_local_public: bool,
+    has_base_ui: bool,
+    data_dir: String,
+    installed: Vec<i32>,
+    extra_installed: Vec<String>,
+    chapter_hashes: BTreeMap<String, String>,
+    chapter_content_hashes: BTreeMap<String, String>,
+    extra_hashes: BTreeMap<String, String>,
+    extra_content_hashes: BTreeMap<String, String>,
+    patch_version: String,
+    patch_sha: String,
+    bundled_version: &'static str,
+    bundled_patch_sha: &'static str,
+    app_version_code: u32,
+    app_version_name: &'static str,
+}
+
+#[derive(Debug, Clone, Serialize)]
+#[serde(rename_all = "camelCase")]
+struct TaskProgress {
+    id: u64,
+    state: String,
+    pct: u8,
+    message: String,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+struct DownloadReq {
+    id: String,
+    url: String,
+    #[serde(default)]
+    sha256: String,
+    #[serde(default)]
+    version: String,
+}
+
+struct AppState {
+    dirs: AppDirs,
+    local_public: Option<PathBuf>,
+    userdata_lock: Mutex<()>,
+    status_lock: Mutex<()>,
+    tasks: Mutex<HashMap<u64, TaskProgress>>,
+    next_task_id: AtomicU64,
+}
+
+struct CliArgs {
+    port: Option<u16>,
+    headless: bool,
+    data_dir: Option<PathBuf>,
+}
+
+fn parse_args() -> CliArgs {
+    let mut args = env::args().skip(1);
+    let mut port = None;
+    let mut headless = false;
+    let mut data_dir = None;
+
+    while let Some(arg) = args.next() {
+        match arg.as_str() {
+            "--headless" | "--no-open" => headless = true,
+            "--port" => {
+                if let Some(v) = args.next() {
+                    port = v.parse::<u16>().ok();
+                }
+            }
+            "--data-dir" => {
+                if let Some(v) = args.next() {
+                    data_dir = Some(PathBuf::from(v));
+                }
+            }
+            _ => {}
+        }
+    }
+    CliArgs { port, headless, data_dir }
+}
+
+fn resolve_data_dir(override_dir: Option<PathBuf>) -> io::Result<AppDirs> {
+    let data_dir = if let Some(d) = override_dir {
+        d
+    } else if cfg!(target_os = "windows") {
+        env::var_os("APPDATA")
+            .or_else(|| env::var_os("LOCALAPPDATA"))
+            .map(PathBuf::from)
+            .unwrap_or_else(|| PathBuf::from("."))
+            .join("ReZeroLiM-EN")
+    } else if cfg!(target_os = "macos") {
+        env::var_os("HOME")
+            .map(PathBuf::from)
+            .unwrap_or_else(|| PathBuf::from("."))
+            .join("Library")
+            .join("Application Support")
+            .join("ReZeroLiM-EN")
+    } else {
+        env::var_os("XDG_DATA_HOME")
+            .filter(|v| !v.is_empty())
+            .map(PathBuf::from)
+            .unwrap_or_else(|| {
+                env::var_os("HOME")
+                    .map(PathBuf::from)
+                    .unwrap_or_else(|| PathBuf::from("."))
+                    .join(".local")
+                    .join("share")
+            })
+            .join("rezelos-en")
+    };
+
+    let packs_dir = data_dir.join("packs");
+    let userdata_dir = data_dir.join("userdata");
+    let tmp_dir = data_dir.join("tmp");
+    fs::create_dir_all(&packs_dir)?;
+    fs::create_dir_all(&userdata_dir)?;
+    fs::create_dir_all(&tmp_dir)?;
+
+    Ok(AppDirs {
+        userdata_file: userdata_dir.join("save_state.json"),
+        status_file: packs_dir.join(".status.json"),
+        packs_dir,
+        tmp_dir,
+        data_dir,
+    })
+}
+
+fn is_valid_public_dir(dir: &Path) -> bool {
+    dir.join("ui/text.json").is_file() && dir.join("data/scenario").is_dir()
+}
+
+fn find_local_public() -> Option<PathBuf> {
+    let mut candidates = Vec::new();
+    if let Ok(exe) = env::current_exe() {
+        if let Some(dir) = exe.parent() {
+            candidates.push(dir.join("public"));
+            candidates.push(dir.join("viewer/public"));
+            if let Some(p1) = dir.parent() {
+                candidates.push(p1.join("viewer/public"));
+                if let Some(p2) = p1.parent() {
+                    candidates.push(p2.join("viewer/public"));
+                }
+            }
+        }
+    }
+    if let Ok(cwd) = env::current_dir() {
+        candidates.push(cwd.join("viewer/public"));
+        candidates.push(cwd.join("public"));
+    }
+    candidates.into_iter().find(|p| is_valid_public_dir(p))
+}
+
+fn has_base_ui(state: &AppState) -> bool {
+    if state.local_public.is_some() {
+        return true;
+    }
+    state.dirs.packs_dir.join("ui/text.json").is_file()
+        || state.dirs.packs_dir.join("public/ui/text.json").is_file()
+        || state.dirs.packs_dir.join("dist/ui/text.json").is_file()
+}
+
+fn read_status_store(dirs: &AppDirs) -> StatusStore {
+    fs::read(&dirs.status_file)
+        .ok()
+        .and_then(|bytes| serde_json::from_slice::<StatusStore>(&bytes).ok())
+        .unwrap_or_default()
+}
+
+fn write_atomic_bytes(dest: &Path, data: &[u8]) -> io::Result<()> {
+    if let Some(parent) = dest.parent() {
+        fs::create_dir_all(parent)?;
+    }
+    let nanos = SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .map(|d| d.as_nanos())
+        .unwrap_or(0);
+    let tmp = dest.with_file_name(format!(
+        ".{}.tmp.{}",
+        dest.file_name().and_then(|n| n.to_str()).unwrap_or("file"),
+        nanos
+    ));
+    {
+        let mut f = File::create(&tmp)?;
+        f.write_all(data)?;
+        f.sync_all()?;
+    }
+    fs::rename(&tmp, dest)?;
+    Ok(())
+}
+
+fn parse_chapter_filename(name: &str) -> Option<i32> {
+    let rest = name.strip_prefix("ch")?;
+    let idx = rest.find("_s")?;
+    let digits = &rest[..idx];
+    if digits.is_empty() || !digits.bytes().all(|b| b.is_ascii_digit()) {
+        return None;
+    }
+    digits.parse::<i32>().ok()
+}
+
+fn refresh_status(state: &AppState) -> StatusResponse {
+    let _guard = state.status_lock.lock().unwrap();
+    let mut store = read_status_store(&state.dirs);
+
+    let mut chapters: BTreeSet<i32> = store.installed.iter().copied().collect();
+    let mut extras: BTreeSet<String> = store.extra_installed.iter().cloned().collect();
+
+    let scenario_dir = state.dirs.packs_dir.join("data/scenario");
+    if let Ok(entries) = fs::read_dir(&scenario_dir) {
+        for entry in entries.flatten() {
+            if let Some(name) = entry.file_name().to_str() {
+                if name.ends_with(".json") {
+                    if let Some(ch) = parse_chapter_filename(name) {
+                        chapters.insert(ch);
+                    }
+                }
+            }
+        }
+    }
+
+    if state.dirs.packs_dir.join("ui/text.json").is_file() {
+        extras.insert("base".to_string());
+    }
+    if state.dirs.packs_dir.join("voice/home").is_dir()
+        || state.dirs.packs_dir.join("gallery/thumb").is_dir()
+    {
+        extras.insert("extras_home".to_string());
+    }
+    if state.dirs.packs_dir.join("gallery/card").is_dir()
+        || state.dirs.packs_dir.join("gallery/memory").is_dir()
+    {
+        extras.insert("gallery".to_string());
+    }
+    if state.dirs.packs_dir.join("bgm").is_dir()
+        || state.dirs.packs_dir.join("se").is_dir()
+        || state.dirs.packs_dir.join("bg").is_dir()
+    {
+        extras.insert("shared".to_string());
+    }
+
+    store.installed = chapters.into_iter().collect();
+    store.extra_installed = extras.into_iter().collect();
+
+    let base_ok = has_base_ui(state);
+    StatusResponse {
+        platform: "desktop",
+        is_local_public: state.local_public.is_some(),
+        has_base_ui: base_ok,
+        data_dir: state.dirs.data_dir.to_string_lossy().into_owned(),
+        installed: store.installed,
+        extra_installed: store.extra_installed,
+        chapter_hashes: store.chapter_hashes,
+        chapter_content_hashes: store.chapter_content_hashes,
+        extra_hashes: store.extra_hashes,
+        extra_content_hashes: store.extra_content_hashes,
+        patch_version: store.patch_version,
+        patch_sha: store.patch_sha,
+        bundled_version: env!("CARGO_PKG_VERSION"),
+        bundled_patch_sha: "",
+        app_version_code: APP_VERSION_CODE,
+        app_version_name: env!("CARGO_PKG_VERSION"),
+    }
+}
+
+fn percent_decode(s: &str) -> String {
+    let bytes = s.as_bytes();
+    let mut out = Vec::with_capacity(bytes.len());
+    let mut i = 0;
+    while i < bytes.len() {
+        if bytes[i] == b'%' && i + 2 < bytes.len() {
+            let h1 = (bytes[i + 1] as char).to_digit(16);
+            let h2 = (bytes[i + 2] as char).to_digit(16);
+            if let (Some(a), Some(b)) = (h1, h2) {
+                out.push(((a << 4) | b) as u8);
+                i += 3;
+                continue;
+            }
+        } else if bytes[i] == b'+' {
+            out.push(b' ');
+            i += 1;
+            continue;
+        }
+        out.push(bytes[i]);
+        i += 1;
+    }
+    String::from_utf8_lossy(&out).into_owned()
+}
+
+fn parse_query_param(url: &str, key: &str) -> Option<String> {
+    let (_, query) = url.split_once('?')?;
+    for pair in query.split('&') {
+        if let Some((k, v)) = pair.split_once('=') {
+            if k == key {
+                return Some(percent_decode(v));
+            }
+        }
+    }
+    None
+}
+
+fn sanitize_rel_path(raw: &str) -> Option<PathBuf> {
+    let trimmed = raw.trim_start_matches('/');
+    if trimmed.is_empty() || trimmed.contains('\\') || trimmed.contains('\0') {
+        return None;
+    }
+    let decoded = percent_decode(trimmed);
+    let mut clean = PathBuf::new();
+    for comp in Path::new(&decoded).components() {
+        match comp {
+            Component::Normal(p) => clean.push(p),
+            Component::CurDir => {}
+            _ => return None,
+        }
+    }
+    if clean.as_os_str().is_empty() {
+        None
+    } else {
+        Some(clean)
+    }
+}
+
+fn guess_mime(path: &Path) -> &'static str {
+    let name = path.file_name().and_then(|n| n.to_str()).unwrap_or("");
+    let lower = name.to_ascii_lowercase();
+    if lower.ends_with(".html") || lower.ends_with(".htm") {
+        "text/html; charset=utf-8"
+    } else if lower.ends_with(".js") || lower.ends_with(".mjs") {
+        "application/javascript; charset=utf-8"
+    } else if lower.ends_with(".css") {
+        "text/css; charset=utf-8"
+    } else if lower.ends_with(".json") {
+        "application/json; charset=utf-8"
+    } else if lower.ends_with(".png") {
+        "image/png"
+    } else if lower.ends_with(".jpg") || lower.ends_with(".jpeg") {
+        "image/jpeg"
+    } else if lower.ends_with(".webp") {
+        "image/webp"
+    } else if lower.ends_with(".svg") {
+        "image/svg+xml"
+    } else if lower.ends_with(".ogg") || lower.ends_with(".oga") {
+        "audio/ogg"
+    } else if lower.ends_with(".mp3") {
+        "audio/mpeg"
+    } else if lower.ends_with(".wav") {
+        "audio/wav"
+    } else if lower.ends_with(".webm") {
+        "video/webm"
+    } else if lower.ends_with(".mp4") {
+        "video/mp4"
+    } else if lower.ends_with(".woff2") {
+        "font/woff2"
+    } else if lower.ends_with(".woff") {
+        "font/woff"
+    } else if lower.ends_with(".ttf") {
+        "font/ttf"
+    } else if lower.ends_with(".otf") {
+        "font/otf"
+    } else if lower.ends_with(".wasm") {
+        "application/wasm"
+    } else {
+        "application/octet-stream"
+    }
+}
+
+fn header(name: &str, value: &str) -> Header {
+    Header::from_bytes(name.as_bytes(), value.as_bytes()).unwrap()
+}
+
+fn respond_text(req: Request, status: u16, mime: &str, body: Vec<u8>, no_store: bool) {
+    let mut resp = Response::from_data(body).with_status_code(StatusCode(status));
+    resp.add_header(header("Content-Type", mime));
+    if no_store {
+        resp.add_header(header("Cache-Control", "no-store"));
+    }
+    let _ = req.respond(resp);
+}
+
+fn respond_json<T: Serialize>(req: Request, status: u16, val: &T) {
+    match serde_json::to_vec(val) {
+        Ok(bytes) => respond_text(req, status, "application/json; charset=utf-8", bytes, true),
+        Err(e) => respond_text(
+            req,
+            500,
+            "text/plain; charset=utf-8",
+            e.to_string().into_bytes(),
+            true,
+        ),
+    }
+}
+
+fn parse_range(range_hdr: &str, total: u64) -> Option<(u64, u64)> {
+    if total == 0 {
+        return None;
+    }
+    let spec = range_hdr.trim().strip_prefix("bytes=")?;
+    let first = spec.split(',').next()?.trim();
+    let (start_s, end_s) = first.split_once('-')?;
+    if start_s.is_empty() {
+        let suffix: u64 = end_s.parse().ok()?;
+        if suffix == 0 {
+            return None;
+        }
+        let start = total.saturating_sub(suffix);
+        return Some((start, total - 1));
+    }
+    let start: u64 = start_s.parse().ok()?;
+    if start >= total {
+        return None;
+    }
+    let end = if end_s.is_empty() {
+        total - 1
+    } else {
+        end_s.parse::<u64>().ok()?.min(total - 1)
+    };
+    if end < start {
+        None
+    } else {
+        Some((start, end))
+    }
+}
+
+fn serve_disk_file(req: Request, path: &Path, is_head: bool) {
+    let meta = match fs::metadata(path) {
+        Ok(m) if m.is_file() => m,
+        _ => {
+            respond_text(req, 404, "text/plain", b"Not found".to_vec(), false);
+            return;
+        }
+    };
+    let total = meta.len();
+    let mime = guess_mime(path);
+    let range_hdr = req
+        .headers()
+        .iter()
+        .find(|h| h.field.equiv("Range"))
+        .map(|h| h.value.as_str().to_string());
+
+    if let Some(rh) = range_hdr {
+        if let Some((start, end)) = parse_range(&rh, total) {
+            let len = end - start + 1;
+            if is_head {
+                let resp = Response::empty(StatusCode(206))
+                    .with_header(header("Content-Type", mime))
+                    .with_header(header("Accept-Ranges", "bytes"))
+                    .with_header(header("Content-Range", &format!("bytes {start}-{end}/{total}")))
+                    .with_header(header("Content-Length", &len.to_string()));
+                let _ = req.respond(resp);
+                return;
+            }
+            let mut f = match File::open(path) {
+                Ok(f) => f,
+                Err(_) => {
+                    respond_text(req, 500, "text/plain", b"Read failed".to_vec(), false);
+                    return;
+                }
+            };
+            if f.seek(SeekFrom::Start(start)).is_err() {
+                respond_text(req, 500, "text/plain", b"Seek failed".to_vec(), false);
+                return;
+            }
+            let limited = f.take(len);
+            let resp = Response::new(
+                StatusCode(206),
+                vec![
+                    header("Content-Type", mime),
+                    header("Accept-Ranges", "bytes"),
+                    header("Content-Range", &format!("bytes {start}-{end}/{total}")),
+                    header("Cache-Control", "no-cache"),
+                ],
+                limited,
+                Some(len as usize),
+                None,
+            );
+            let _ = req.respond(resp);
+            return;
+        }
+        let mut resp = Response::empty(StatusCode(416));
+        resp.add_header(header("Content-Range", &format!("bytes */{total}")));
+        let _ = req.respond(resp);
+        return;
+    }
+
+    if is_head {
+        let mut resp = Response::empty(StatusCode(200));
+        resp.add_header(header("Content-Type", mime));
+        resp.add_header(header("Accept-Ranges", "bytes"));
+        resp.add_header(header("Content-Length", &total.to_string()));
+        let _ = req.respond(resp);
+        return;
+    }
+
+    match File::open(path) {
+        Ok(f) => {
+            let mut resp = Response::from_file(f).with_status_code(StatusCode(200));
+            resp.add_header(header("Content-Type", mime));
+            resp.add_header(header("Accept-Ranges", "bytes"));
+            resp.add_header(header("Cache-Control", "no-cache"));
+            let _ = req.respond(resp);
+        }
+        Err(_) => respond_text(req, 500, "text/plain", b"Read failed".to_vec(), false),
+    }
+}
+
+fn serve_embedded_bytes(req: Request, bytes: &[u8], mime: &str, is_head: bool) {
+    let total = bytes.len() as u64;
+    let range_hdr = req
+        .headers()
+        .iter()
+        .find(|h| h.field.equiv("Range"))
+        .map(|h| h.value.as_str().to_string());
+
+    if let Some(rh) = range_hdr {
+        if let Some((start, end)) = parse_range(&rh, total) {
+            let slice = bytes[start as usize..=end as usize].to_vec();
+            if is_head {
+                let resp = Response::empty(StatusCode(206))
+                    .with_header(header("Content-Type", mime))
+                    .with_header(header("Accept-Ranges", "bytes"))
+                    .with_header(header("Content-Range", &format!("bytes {start}-{end}/{total}")))
+                    .with_header(header("Content-Length", &slice.len().to_string()));
+                let _ = req.respond(resp);
+                return;
+            }
+            let mut resp = Response::from_data(slice).with_status_code(StatusCode(206));
+            resp.add_header(header("Content-Type", mime));
+            resp.add_header(header("Accept-Ranges", "bytes"));
+            resp.add_header(header("Content-Range", &format!("bytes {start}-{end}/{total}")));
+            let _ = req.respond(resp);
+            return;
+        }
+    }
+
+    if is_head {
+        let mut resp = Response::empty(StatusCode(200));
+        resp.add_header(header("Content-Type", mime));
+        resp.add_header(header("Accept-Ranges", "bytes"));
+        resp.add_header(header("Content-Length", &total.to_string()));
+        let _ = req.respond(resp);
+        return;
+    }
+
+    let mut resp = Response::from_data(bytes.to_vec()).with_status_code(StatusCode(200));
+    resp.add_header(header("Content-Type", mime));
+    resp.add_header(header("Accept-Ranges", "bytes"));
+    let _ = req.respond(resp);
+}
+
+fn inject_bridge(html_bytes: &[u8]) -> Vec<u8> {
+    let html = String::from_utf8_lossy(html_bytes);
+    let tag = "<script src=\"/__desktop_bridge.js\"></script>";
+    let patched = if html.contains("<head>") {
+        html.replacen("<head>", &format!("<head>\n  {tag}"), 1)
+    } else if html.contains("</head>") {
+        html.replacen("</head>", &format!("  {tag}\n</head>"), 1)
+    } else {
+        format!("{tag}\n{html}")
+    };
+    patched.into_bytes()
+}
+
+fn load_index_html(state: &AppState) -> Option<Vec<u8>> {
+    let disk_candidates = [
+        state.dirs.packs_dir.join("dist/index.html"),
+        state.dirs.packs_dir.join("public/index.html"),
+        state.dirs.packs_dir.join("index.html"),
+    ];
+    for p in disk_candidates {
+        if p.is_file() {
+            if let Ok(bytes) = fs::read(p) {
+                return Some(inject_bridge(&bytes));
+            }
+        }
+    }
+    DIST_DIR
+        .get_file("index.html")
+        .map(|f| inject_bridge(f.contents()))
+}
+
+fn resolve_disk_asset(state: &AppState, rel: &Path) -> Option<PathBuf> {
+    let mut roots = vec![
+        state.dirs.packs_dir.join("dist"),
+        state.dirs.packs_dir.join("public"),
+        state.dirs.packs_dir.clone(),
+    ];
+    if let Some(lp) = &state.local_public {
+        roots.push(lp.clone());
+    }
+    for root in roots {
+        let candidate = root.join(rel);
+        if candidate.is_file() {
+            if let (Ok(canon_root), Ok(canon_file)) =
+                (fs::canonicalize(&root), fs::canonicalize(&candidate))
+            {
+                if canon_file.starts_with(&canon_root) {
+                    return Some(canon_file);
+                }
+            }
+        }
+    }
+    None
+}
+
+fn set_task(state: &AppState, id: u64, task_state: &str, pct: u8, message: impl Into<String>) {
+    let mut map = state.tasks.lock().unwrap();
+    if map.len() > MAX_TASK_HISTORY {
+        let mut ids: Vec<u64> = map
+            .iter()
+            .filter(|(_, v)| v.state == "done" || v.state == "error")
+            .map(|(k, _)| *k)
+            .collect();
+        ids.sort_unstable();
+        for old_id in ids.into_iter().take(map.len() / 2) {
+            map.remove(&old_id);
+        }
+    }
+    map.insert(
+        id,
+        TaskProgress {
+            id,
+            state: task_state.to_string(),
+            pct,
+            message: message.into(),
+        },
+    );
+}
+
+fn start_task(state: &AppState) -> u64 {
+    let id = state.next_task_id.fetch_add(1, Ordering::Relaxed);
+    set_task(state, id, "running", 0, "Starting...");
+    id
+}
+
+fn sha256_file(path: &Path) -> io::Result<String> {
+    let mut f = BufReader::new(File::open(path)?);
+    let mut hasher = Sha256::new();
+    let mut buf = [0u8; 65536];
+    loop {
+        let n = f.read(&mut buf)?;
+        if n == 0 {
+            break;
+        }
+        hasher.update(&buf[..n]);
+    }
+    let digest = hasher.finalize();
+    Ok(digest.iter().map(|b| format!("{b:02x}")).collect())
+}
+
+fn identify_pack(entry_names: &[String]) -> Result<String, String> {
+    let mut has_patch_dir = false;
+    let mut has_media = false;
+    let mut chapter_id: Option<String> = None;
+    let mut has_base = false;
+    let mut has_home = false;
+    let mut has_gallery = false;
+
+    for raw in entry_names {
+        let name = raw.trim_start_matches('/');
+        if name.starts_with("dist/") || name.starts_with("public/") {
+            has_patch_dir = true;
+            continue;
+        }
+        if name.starts_with("data/scenario/") && name.ends_with(".json") {
+            let fname = Path::new(name)
+                .file_name()
+                .and_then(|n| n.to_str())
+                .unwrap_or("");
+            if let Some(ch) = parse_chapter_filename(fname) {
+                chapter_id = Some(format!("ch{ch}"));
+                has_media = true;
+            }
+        } else if name == "live2d/index.json"
+            || name.starts_with("ui/")
+            || name.starts_with("fonts/")
+        {
+            has_base = true;
+            has_media = true;
+        } else if name.starts_with("voice/home/") || name.starts_with("gallery/thumb/") {
+            has_home = true;
+            has_media = true;
+        } else if name.starts_with("gallery/card/") || name.starts_with("gallery/memory/") {
+            has_gallery = true;
+            has_media = true;
+        } else if !name.is_empty() && !name.ends_with('/') {
+            has_media = true;
+        }
+    }
+
+    if has_patch_dir && has_media {
+        return Err("Archive mixes patch and media directories".to_string());
+    }
+    if has_patch_dir {
+        return Ok("patch".to_string());
+    }
+    if let Some(ch) = chapter_id {
+        return Ok(ch);
+    }
+    if has_base {
+        return Ok("base".to_string());
+    }
+    if has_home {
+        return Ok("extras_home".to_string());
+    }
+    if has_gallery {
+        return Ok("gallery".to_string());
+    }
+    Ok("shared".to_string())
+}
+
+fn install_pack_zip(
+    state: &AppState,
+    task_id: u64,
+    zip_path: &Path,
+    expected_id: Option<&str>,
+    expected_sha: Option<&str>,
+    version: Option<&str>,
+) -> Result<String, String> {
+    set_task(state, task_id, "running", 15, "Verifying archive...");
+    let actual_sha = sha256_file(zip_path).map_err(|e| format!("SHA-256 read error: {e}"))?;
+    if let Some(exp) = expected_sha {
+        if !exp.is_empty() && !actual_sha.eq_ignore_ascii_case(exp) {
+            return Err(format!("SHA-256 mismatch (got {actual_sha}, expected {exp})"));
+        }
+    }
+
+    let file = File::open(zip_path).map_err(|e| format!("Open zip failed: {e}"))?;
+    let mut archive = zip::ZipArchive::new(BufReader::new(file))
+        .map_err(|e| format!("Invalid zip archive: {e}"))?;
+
+    let mut names = Vec::with_capacity(archive.len());
+    for i in 0..archive.len() {
+        let entry = archive
+            .by_index(i)
+            .map_err(|e| format!("Read zip entry failed: {e}"))?;
+        if !entry.is_dir() {
+            names.push(entry.name().to_string());
+        }
+    }
+
+    let detected_id = identify_pack(&names)?;
+    if let Some(exp_id) = expected_id {
+        if !exp_id.is_empty() && exp_id != detected_id {
+            return Err(format!(
+                "Pack type mismatch: expected '{exp_id}', archive is '{detected_id}'"
+            ));
+        }
+    }
+
+    let total = archive.len().max(1);
+    for i in 0..archive.len() {
+        let mut entry = archive
+            .by_index(i)
+            .map_err(|e| format!("Read zip entry failed: {e}"))?;
+        if entry.is_dir() {
+            continue;
+        }
+        let raw_name = entry.name().to_string();
+        let rel = sanitize_rel_path(&raw_name)
+            .ok_or_else(|| format!("Unsafe zip path rejected: {raw_name}"))?;
+
+        let target = if detected_id == "patch" {
+            let rel_str = rel.to_string_lossy();
+            if let Some(stripped) = rel_str.strip_prefix("dist/") {
+                state.dirs.packs_dir.join("dist").join(stripped)
+            } else if let Some(stripped) = rel_str.strip_prefix("public/") {
+                state.dirs.packs_dir.join("dist").join(stripped)
+            } else {
+                state.dirs.packs_dir.join("dist").join(&rel)
+            }
+        } else {
+            state.dirs.packs_dir.join(&rel)
+        };
+
+        if let Some(parent) = target.parent() {
+            fs::create_dir_all(parent).map_err(|e| format!("Mkdir failed: {e}"))?;
+        }
+        let tmp_target = target.with_file_name(format!(
+            ".{}.part",
+            target.file_name().and_then(|n| n.to_str()).unwrap_or("entry")
+        ));
+        {
+            let mut out = File::create(&tmp_target).map_err(|e| format!("Create failed: {e}"))?;
+            io::copy(&mut entry, &mut out).map_err(|e| format!("Extract failed: {e}"))?;
+        }
+        fs::rename(&tmp_target, &target).map_err(|e| format!("Rename failed: {e}"))?;
+
+        drop(entry);
+        if i % 25 == 0 || i + 1 == total {
+            let pct = 20 + (((i + 1) * 75) / total) as u8;
+            set_task(
+                state,
+                task_id,
+                "running",
+                pct.min(95),
+                format!("Extracting ({}/{})", i + 1, total),
+            );
+        }
+    }
+
+    {
+        let _guard = state.status_lock.lock().unwrap();
+        let mut store = read_status_store(&state.dirs);
+        if detected_id == "patch" {
+            store.patch_sha = actual_sha;
+            if let Some(v) = version {
+                if !v.is_empty() {
+                    store.patch_version = v.to_string();
+                }
+            }
+        } else if let Some(num_str) = detected_id.strip_prefix("ch") {
+            if let Ok(ch_num) = num_str.parse::<i32>() {
+                if !store.installed.contains(&ch_num) {
+                    store.installed.push(ch_num);
+                    store.installed.sort_unstable();
+                }
+                store.chapter_hashes.insert(detected_id.clone(), actual_sha);
+                if let Some(v) = version {
+                    if !v.is_empty() {
+                        store
+                            .chapter_content_hashes
+                            .insert(detected_id.clone(), v.to_string());
+                    }
+                }
+            }
+        } else {
+            if !store.extra_installed.contains(&detected_id) {
+                store.extra_installed.push(detected_id.clone());
+            }
+            store.extra_hashes.insert(detected_id.clone(), actual_sha);
+            if let Some(v) = version {
+                if !v.is_empty() {
+                    store
+                        .extra_content_hashes
+                        .insert(detected_id.clone(), v.to_string());
+                }
+            }
+        }
+        let encoded = serde_json::to_vec_pretty(&store).map_err(|e| e.to_string())?;
+        write_atomic_bytes(&state.dirs.status_file, &encoded).map_err(|e| e.to_string())?;
+    }
+
+    let _ = fs::remove_file(zip_path);
+    Ok(detected_id)
+}
+
+fn validate_https_url(url: &str) -> Result<(), &'static str> {
+    if !url.starts_with("https://") {
+        return Err("Only HTTPS URLs are permitted");
+    }
+    Ok(())
+}
+
+fn handle_proxy(req: Request, url_param: Option<String>) {
+    let url = match url_param {
+        Some(u) if !u.is_empty() => u,
+        _ => {
+            respond_text(req, 400, "text/plain", b"Missing url".to_vec(), true);
+            return;
+        }
+    };
+    if let Err(msg) = validate_https_url(&url) {
+        respond_text(req, 400, "text/plain", msg.as_bytes().to_vec(), true);
+        return;
+    }
+    let agent = ureq::AgentBuilder::new()
+        .timeout(Duration::from_secs(30))
+        .user_agent("ReZeroLiM-Desktop/1.0")
+        .build();
+    match agent.get(&url).call() {
+        Ok(resp) => {
+            let mut body = Vec::new();
+            if resp.into_reader().take(8 * 1024 * 1024).read_to_end(&mut body).is_err() {
+                respond_text(req, 502, "text/plain", b"Read failed".to_vec(), true);
+                return;
+            }
+            respond_text(req, 200, "text/plain; charset=utf-8", body, true);
+        }
+        Err(e) => respond_text(
+            req,
+            502,
+            "text/plain",
+            format!("Upstream error: {e}").into_bytes(),
+            true,
+        ),
+    }
+}
+
+fn handle_download(mut req: Request, state: Arc<AppState>) {
+    let mut body = String::new();
+    if req.as_reader().take(64 * 1024).read_to_string(&mut body).is_err() {
+        respond_text(req, 400, "text/plain", b"Invalid body".to_vec(), true);
+        return;
+    }
+    let parsed: DownloadReq = match serde_json::from_str(&body) {
+        Ok(v) => v,
+        Err(e) => {
+            respond_text(req, 400, "text/plain", e.to_string().into_bytes(), true);
+            return;
+        }
+    };
+    if let Err(msg) = validate_https_url(&parsed.url) {
+        respond_text(req, 400, "text/plain", msg.as_bytes().to_vec(), true);
+        return;
+    }
+
+    let task_id = start_task(&state);
+    respond_json(req, 200, &serde_json::json!({ "taskId": task_id }));
+
+    std::thread::spawn(move || {
+        let tmp_zip = state.dirs.tmp_dir.join(format!("dl-{task_id}.zip"));
+        set_task(&state, task_id, "running", 2, format!("Connecting ({})", parsed.id));
+        let agent = ureq::AgentBuilder::new()
+            .timeout_connect(Duration::from_secs(20))
+            .timeout_read(Duration::from_secs(120))
+            .user_agent("ReZeroLiM-Desktop/1.0")
+            .build();
+        let res = match agent.get(&parsed.url).call() {
+            Ok(resp) => {
+                let total = resp
+                    .header("Content-Length")
+                    .and_then(|v| v.parse::<u64>().ok())
+                    .unwrap_or(0);
+                let mut reader = resp.into_reader();
+                let mut out = match File::create(&tmp_zip) {
+                    Ok(f) => f,
+                    Err(e) => {
+                        set_task(&state, task_id, "error", 0, format!("Temp file failed: {e}"));
+                        return;
+                    }
+                };
+                let mut buf = [0u8; 65536];
+                let mut done: u64 = 0;
+                let mut last_pct: u8 = 0;
+                loop {
+                    match reader.read(&mut buf) {
+                        Ok(0) => break,
+                        Ok(n) => {
+                            if let Err(e) = out.write_all(&buf[..n]) {
+                                let _ = fs::remove_file(&tmp_zip);
+                                set_task(&state, task_id, "error", 0, format!("Write failed: {e}"));
+                                return;
+                            }
+                            done += n as u64;
+                            if total > 0 {
+                                let pct = ((done * 60) / total).min(60) as u8;
+                                if pct > last_pct {
+                                    last_pct = pct;
+                                    set_task(
+                                        &state,
+                                        task_id,
+                                        "running",
+                                        pct,
+                                        format!("Downloading ({} MB)", done / (1024 * 1024)),
+                                    );
+                                }
+                            }
+                        }
+                        Err(e) => {
+                            let _ = fs::remove_file(&tmp_zip);
+                            set_task(&state, task_id, "error", 0, format!("Download error: {e}"));
+                            return;
+                        }
+                    }
+                }
+                let expected_id = if parsed.id.is_empty() {
+                    None
+                } else {
+                    Some(parsed.id.as_str())
+                };
+                let expected_sha = if parsed.sha256.is_empty() {
+                    None
+                } else {
+                    Some(parsed.sha256.as_str())
+                };
+                let version = if parsed.version.is_empty() {
+                    None
+                } else {
+                    Some(parsed.version.as_str())
+                };
+                install_pack_zip(&state, task_id, &tmp_zip, expected_id, expected_sha, version)
+            }
+            Err(e) => Err(format!("Download failed: {e}")),
+        };
+        let _ = fs::remove_file(&tmp_zip);
+        match res {
+            Ok(id) => set_task(&state, task_id, "done", 100, id),
+            Err(err) => set_task(&state, task_id, "error", 0, err),
+        }
+    });
+}
+
+fn handle_import(mut req: Request, state: Arc<AppState>) {
+    let task_id = start_task(&state);
+    let tmp_zip = state.dirs.tmp_dir.join(format!("import-{task_id}.zip"));
+    {
+        let mut out = match File::create(&tmp_zip) {
+            Ok(f) => f,
+            Err(e) => {
+                respond_text(req, 500, "text/plain", e.to_string().into_bytes(), true);
+                return;
+            }
+        };
+        if let Err(e) = io::copy(req.as_reader(), &mut out) {
+            let _ = fs::remove_file(&tmp_zip);
+            respond_text(req, 400, "text/plain", e.to_string().into_bytes(), true);
+            return;
+        }
+    }
+    respond_json(req, 200, &serde_json::json!({ "taskId": task_id }));
+
+    std::thread::spawn(move || {
+        let res = install_pack_zip(&state, task_id, &tmp_zip, None, None, None);
+        let _ = fs::remove_file(&tmp_zip);
+        match res {
+            Ok(id) => set_task(&state, task_id, "done", 100, id),
+            Err(err) => set_task(&state, task_id, "error", 0, err),
+        }
+    });
+}
+
+fn handle_request(mut req: Request, state: Arc<AppState>) {
+    let method = req.method().clone();
+    let full_url = req.url().to_string();
+    let path_only = full_url.split('?').next().unwrap_or("/");
+    let is_head = method == Method::Head;
+
+    if method == Method::Get && path_only == "/__desktop_bridge.js" {
+        respond_text(
+            req,
+            200,
+            "application/javascript; charset=utf-8",
+            BRIDGE_JS.as_bytes().to_vec(),
+            true,
+        );
+        return;
+    }
+
+    if method == Method::Get && path_only == "/api/native/status" {
+        respond_json(req, 200, &refresh_status(&state));
+        return;
+    }
+
+    if path_only == "/api/native/userdata" {
+        if method == Method::Get {
+            let _guard = state.userdata_lock.lock().unwrap();
+            let data = fs::read(&state.dirs.userdata_file)
+                .ok()
+                .filter(|b| !b.is_empty())
+                .unwrap_or_else(|| b"{}".to_vec());
+            respond_text(req, 200, "application/json; charset=utf-8", data, true);
+            return;
+        }
+        if method == Method::Post {
+            let mut body = Vec::new();
+            if req
+                .as_reader()
+                .take(MAX_USERDATA_BYTES as u64)
+                .read_to_end(&mut body)
+                .is_err()
+            {
+                respond_text(req, 400, "text/plain", b"Read failed".to_vec(), true);
+                return;
+            }
+            if serde_json::from_slice::<serde_json::Value>(&body).is_err() {
+                respond_text(req, 400, "text/plain", b"Invalid JSON".to_vec(), true);
+                return;
+            }
+            let _guard = state.userdata_lock.lock().unwrap();
+            match write_atomic_bytes(&state.dirs.userdata_file, &body) {
+                Ok(_) => respond_json(req, 200, &serde_json::json!({ "ok": true })),
+                Err(e) => respond_text(req, 500, "text/plain", e.to_string().into_bytes(), true),
+            }
+            return;
+        }
+    }
+
+    if method == Method::Get && path_only == "/api/native/proxy" {
+        handle_proxy(req, parse_query_param(&full_url, "url"));
+        return;
+    }
+    if method == Method::Post && path_only == "/api/native/download" {
+        handle_download(req, state);
+        return;
+    }
+    if method == Method::Post && path_only == "/api/native/import" {
+        handle_import(req, state);
+        return;
+    }
+    if method == Method::Get && path_only == "/api/native/task" {
+        let tid = parse_query_param(&full_url, "id")
+            .and_then(|v| v.parse::<u64>().ok())
+            .unwrap_or(0);
+        let task = state.tasks.lock().unwrap().get(&tid).cloned();
+        match task {
+            Some(t) => respond_json(req, 200, &t),
+            None => respond_text(req, 404, "text/plain", b"Unknown task".to_vec(), true),
+        }
+        return;
+    }
+
+    if method != Method::Get && !is_head {
+        respond_text(req, 405, "text/plain", b"Method Not Allowed".to_vec(), false);
+        return;
+    }
+
+    if path_only == "/setup" || path_only == "/setup.html" {
+        respond_text(
+            req,
+            200,
+            "text/html; charset=utf-8",
+            SETUP_HTML.as_bytes().to_vec(),
+            true,
+        );
+        return;
+    }
+
+    if path_only == "/" || path_only == "/index.html" {
+        let force_viewer = parse_query_param(&full_url, "viewer").as_deref() == Some("1");
+        if !force_viewer && !has_base_ui(&state) {
+            respond_text(
+                req,
+                200,
+                "text/html; charset=utf-8",
+                SETUP_HTML.as_bytes().to_vec(),
+                true,
+            );
+            return;
+        }
+        match load_index_html(&state) {
+            Some(bytes) => respond_text(req, 200, "text/html; charset=utf-8", bytes, true),
+            None => respond_text(req, 404, "text/plain", b"index.html missing".to_vec(), true),
+        }
+        return;
+    }
+
+    let rel = match sanitize_rel_path(path_only) {
+        Some(p) => p,
+        None => {
+            respond_text(req, 403, "text/plain", b"Forbidden".to_vec(), false);
+            return;
+        }
+    };
+
+    if let Some(disk_path) = resolve_disk_asset(&state, &rel) {
+        serve_disk_file(req, &disk_path, is_head);
+        return;
+    }
+
+    if let Some(embedded) = DIST_DIR.get_file(&rel) {
+        let mime = guess_mime(&rel);
+        serve_embedded_bytes(req, embedded.contents(), mime, is_head);
+        return;
+    }
+
+    respond_text(req, 404, "text/plain", b"Not found".to_vec(), false);
+}
+
+fn spawn_browser_app(url: &str) {
+    let app_flag = format!("--app={url}");
+
+    #[cfg(target_os = "windows")]
+    {
+        let candidates = [
+            r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+            r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
+            r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+            r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
+        ];
+        for bin in candidates {
+            if Path::new(bin).is_file() && Command::new(bin).arg(&app_flag).spawn().is_ok() {
+                return;
+            }
+        }
+        let _ = Command::new("cmd").args(["/c", "start", "", url]).spawn();
+    }
+
+    #[cfg(target_os = "macos")]
+    {
+        let apps = ["Google Chrome", "Microsoft Edge", "Brave Browser", "Chromium"];
+        for app in apps {
+            if Command::new("open")
+                .args(["-na", app, "--args", &app_flag])
+                .spawn()
+                .map(|mut c| c.wait().map(|s| s.success()).unwrap_or(false))
+                .unwrap_or(false)
+            {
+                return;
+            }
+        }
+        let _ = Command::new("open").arg(url).spawn();
+    }
+
+    #[cfg(all(unix, not(target_os = "macos")))]
+    {
+        let bins = [
+            "google-chrome",
+            "chromium",
+            "chromium-browser",
+            "microsoft-edge",
+            "brave-browser",
+        ];
+        for bin in bins {
+            if Command::new(bin).arg(&app_flag).spawn().is_ok() {
+                return;
+            }
+        }
+        let _ = Command::new("xdg-open").arg(url).spawn();
+    }
+}
+
+fn main() {
+    let args = parse_args();
+    let dirs = match resolve_data_dir(args.data_dir) {
+        Ok(d) => d,
+        Err(e) => {
+            eprintln!("Failed to initialize app data directory: {e}");
+            std::process::exit(1);
+        }
+    };
+    let local_public = find_local_public();
+
+    let server = match args.port {
+        Some(p) => tiny_http::Server::http(("127.0.0.1", p)),
+        None => tiny_http::Server::http(("127.0.0.1", 5180))
+            .or_else(|_| tiny_http::Server::http(("127.0.0.1", 0))),
+    }
+    .unwrap_or_else(|e| {
+        eprintln!("Failed to start HTTP server: {e}");
+        std::process::exit(1);
+    });
+
+    let addr = server
+        .server_addr()
+        .to_ip()
+        .expect("bound TCP socket address");
+    let url = format!("http://127.0.0.1:{}/", addr.port());
+
+    println!("Re:ZERO Lost in Memories — English Edition (Desktop)");
+    println!("Serving at: {url}");
+    println!("Data dir:   {}", dirs.data_dir.display());
+    if let Some(lp) = &local_public {
+        println!("Assets:     {} (local dump)", lp.display());
+    } else {
+        println!("Assets:     {} (Option B packs)", dirs.packs_dir.display());
+    }
+
+    let state = Arc::new(AppState {
+        dirs,
+        local_public,
+        userdata_lock: Mutex::new(()),
+        status_lock: Mutex::new(()),
+        tasks: Mutex::new(HashMap::new()),
+        next_task_id: AtomicU64::new(1),
+    });
+
+    if !args.headless {
+        let launch_url = url.clone();
+        std::thread::spawn(move || {
+            std::thread::sleep(Duration::from_millis(120));
+            spawn_browser_app(&launch_url);
+        });
+    }
+
+    for request in server.incoming_requests() {
+        let st = Arc::clone(&state);
+        std::thread::spawn(move || handle_request(request, st));
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_parse_range() {
+        assert_eq!(parse_range("bytes=0-9", 100), Some((0, 9)));
+        assert_eq!(parse_range("bytes=50-", 100), Some((50, 99)));
+        assert_eq!(parse_range("bytes=-10", 100), Some((90, 99)));
+        assert_eq!(parse_range("bytes=100-110", 100), None);
+        assert_eq!(parse_range("bytes=10-5", 100), None);
+    }
+
+    #[test]
+    fn test_sanitize_rel_path() {
+        assert_eq!(
+            sanitize_rel_path("/data/scenario/ch001_s1.json"),
+            Some(PathBuf::from("data/scenario/ch001_s1.json"))
+        );
+        assert_eq!(sanitize_rel_path("/../etc/passwd"), None);
+        assert_eq!(sanitize_rel_path("/data/%2e%2e/secret"), None);
+        assert_eq!(sanitize_rel_path("/a\\b"), None);
+    }
+
+    #[test]
+    fn test_identify_pack() {
+        assert_eq!(
+            identify_pack(&["dist/assets/index.js".into()]),
+            Ok("patch".into())
+        );
+        assert_eq!(
+            identify_pack(&["data/scenario/ch005_s5101.json".into()]),
+            Ok("ch5".into())
+        );
+        assert_eq!(
+            identify_pack(&["ui/text.json".into()]),
+            Ok("base".into())
+        );
+        assert_eq!(
+            identify_pack(&["bgm/001.ogg".into()]),
+            Ok("shared".into())
+        );
+        assert!(identify_pack(&["dist/index.js".into(), "bgm/001.ogg".into()]).is_err());
+    }
+}

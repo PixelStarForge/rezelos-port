@@ -21,6 +21,10 @@ Native English localization (official Yen Press/anime naming, Gemini Free Tier A
 - [x] Task 9: Translate all 180 home-screen models / 5,283 lines (2,656 unique `(family, line)` items) in `home_voices.json` -> `viewer/tools/en_cache/home_voices.json` + integrate into `apply_en_ci.py` & `qa_translation.py` + fix `julius_kimono01` initial `'J'` in `characters.js`
 - [x] Task 10: Fix locked branch-point infinite microtask freeze (`adv_locked_locked` 0s loop), harden `animate()`/`holdChoice()`/`cardPress()`/`cardUnpress()`/`showMovie()` hang & touch edge cases, and add concurrent (3-worker) "Download All" support for chapters & extra packs (`MainActivity.java`, `packs.js`, `shell.js`)
 - [x] Task 11: Audit & repair 7 ID-shifted/corrupted scenario sections (`ch006_s6064`, `ch008_s8022`, `ch008_s8023`, `ch008_s8056`, `ch911_s911194`, `ch913_s913002`, `ch914_s914028`) + 183 legacy `ch000`–`ch005` punctuation/glossary fixes, upgrade `qa_translation.py` alignment/style checks, integrate upstream `5810098` (20 unreleased gallery cards + UI localization + `meta_gallery.json`) and restored `ch008_s8012@2010` Reinhard IF route (71 lines + 6 branches), fix `release.yml` `<5` file filter (`ch919`/`ch920`), and update `README.md` + `base-assets` release
+- [x] Task 12: Create minimal Rust native desktop binary (`desktop/` — HTTP Range asset server, Option B Pack Manager + bootstrapper, atomic `save_state.json`, browser `--app` launcher for Linux/macOS/Windows)
+- [x] Task 13: Add `/__desktop_bridge.js` + minor desktop compatibility guards in `packs.js` / `shell.js` (hide Android APK updater on desktop, preserve `storage.test.mjs`)
+- [x] Task 14: Create live-release GitHub Pages site (`pages/index.html`) + `.github/workflows/pages.yml`
+- [x] Task 15: Add cross-platform desktop build jobs to `.github/workflows/ci.yml` & `.github/workflows/release.yml`, update docs/README, and verify Linux binary + Vite build + tests
 
 ## Blockers / Needed From User
 - None for Prologue & Chapter 1 (`ch000`, `ch001`) Android/PC release (`v1.0.3-ch1`)

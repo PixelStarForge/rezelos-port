@@ -246,7 +246,81 @@ jobs:
           generate_release_notes: true
           body: |
             ### Downloads
+            - **Download Page:** [PixelStarForge.github.io/rezelos-port](https://pixelstarforge.github.io/rezelos-port/)
+            - **Desktop Binaries (Windows / macOS / Linux):** Standalone native executables (`ReZero-LiM-EN-windows-x64.exe`, `ReZero-LiM-EN-macos-arm64.tar.gz`, `ReZero-LiM-EN-linux-x64`). Auto-detect local `public/` or download Option B packs on first launch.
             - **Android APK** includes the app shell and Prologue. Open **Settings → Story → App & Patch Updates** to check for an APK or English text patch.
             - **Chapter & Extra Packs** in **Settings → Story** downloads story chapters (`chXXX.zip`), shared story/character assets (`shared.zip`, fetched automatically on first chapter/skins download), skins and home assets (`extras_home.zip`), and gallery cards and memories (`gallery.zip`). You can also use **Import .zip** to install these archives from your device.
             - **PC English Patch (`ReZero-LiM-EN-PC-Patch-${{ steps.meta.outputs.tag }}.zip`)**: Drop over the base `rezelos` viewer folder and run `play.bat` / `node viewer/serve.mjs`.
           files: release_out/*
+
+  build-desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            name: linux
+            artifact: ReZero-LiM-EN-linux-x64
+            bin: desktop/target/release/rezelos-en
+            tar: false
+          - os: windows-latest
+            name: windows
+            artifact: ReZero-LiM-EN-windows-x64.exe
+            bin: desktop/target/release/rezelos-en.exe
+            tar: false
+          - os: macos-latest
+            name: macos
+            artifact: ReZero-LiM-EN-macos-arm64.tar.gz
+            bin: desktop/target/release/rezelos-en
+            tar: true
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: viewer/package-lock.json
+      - run: cd viewer && npm ci && npm run build
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: desktop
+      - run: cargo test --manifest-path desktop/Cargo.toml
+      - run: cargo build --release --manifest-path desktop/Cargo.toml
+      - name: Stage desktop binary
+        shell: bash
+        run: |
+          mkdir -p desktop_out
+          if [ "${{ matrix.tar }}" = "true" ]; then
+            cp "${{ matrix.bin }}" desktop_out/ReZero-LiM-EN-macos-arm64
+            chmod +x desktop_out/ReZero-LiM-EN-macos-arm64
+            tar -czf "desktop_out/${{ matrix.artifact }}" -C desktop_out ReZero-LiM-EN-macos-arm64
+            rm -f desktop_out/ReZero-LiM-EN-macos-arm64
+          else
+            cp "${{ matrix.bin }}" "desktop_out/${{ matrix.artifact }}"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-${{ matrix.name }}
+          path: desktop_out/${{ matrix.artifact }}
+
+  attach-desktop:
+    needs: [build, build-desktop]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: desktop-*
+          merge-multiple: true
+          path: desktop_assets
+      - name: Upload Desktop Binaries to Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "${{ github.ref_name }}" ] && [[ "${{ github.ref_name }}" == v* ]]; then
+            TAG="${{ github.ref_name }}"
+          else
+            TAG="${{ github.event.inputs.tag }}"
+          fi
+          gh release upload "$TAG" desktop_assets/* --repo "${{ github.repository }}" --clobber

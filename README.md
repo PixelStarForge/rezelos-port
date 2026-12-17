@@ -2,7 +2,7 @@
 
 An English-localized fork of [Kumiko7/rezelos-port](https://github.com/Kumiko7/rezelos-port) — the offline preservation archive and PixiJS + Live2D Cubism 4 re-implementation of **Re:Zero − Starting Life in Another World: Lost in Memories (リゼロス)** across all 20 released story/event chapters (plus Chapter 9 synopses).
 
-Download APK builds, PC English patches, and downloadable chapter packs from the [Releases](https://github.com/PixelStarForge/rezelos-port/releases) page.
+Download APK builds, native Windows/macOS/Linux binaries, PC English patches, and downloadable chapter packs from the [Download Page](https://pixelstarforge.github.io/rezelos-port/) or [Releases](https://github.com/PixelStarForge/rezelos-port/releases).
 
 <p align="center">
   <img src="docs/screenshot.jpg" alt="Re:Zero Lost in Memories offline ADV viewer" width="420">
@@ -14,7 +14,8 @@ Download APK builds, PC English patches, and downloadable chapter packs from the
 
 - **Full English Localization (`viewer/tools/en_cache/`)** — Translated scenario scripts across all chapters (765 scenario files, 71,455 lines including restored `ch008_s8012` IF Reinhard route *Sword Saint's Anthem*), 49 characters' Home Screen Live2D voice lines (`home_voices.json`, 5,283 lines), chapter/section titles (`meta_index.json`), progression/mission text, 212 gallery cards (including 20 unreleased official cards), UI strings, and speaker names backed by [`viewer/tools/glossary_rezero.json`](viewer/tools/glossary_rezero.json) and bitmap-font line wrapping/alignment QA (`qa_translation.py`).
 - **Android APK (`android/`) with Option B Pack Manager** — Native Android wrapper (`com.rezelos.en`, Android 7.0+ / `minSdk 24`) hosting the viewer via a local HTTP Range asset server so voice/BGM/video streaming works offline. Includes an in-app **Pack Manager** for downloading `base.zip`, `shared.zip`, per-chapter `chXXX.zip` packs, `extras_home.zip`, and `gallery.zip` on demand, **Download All** concurrent queue (up to 3 packs in parallel), offline `.zip` import, SHA-256 verification, and lightweight `patch_en.zip` / APK release updates.
-- **PC English Patch & CI Pipeline (`.github/workflows/`)** — GitHub Actions validates `en_cache/`, builds `viewer/dist/`, produces `ReZero-LiM-EN-PC-Patch-<tag>.zip` + Option B packs + signed release APKs, and enforces keeping large `viewer/public/` media and keystores out of Git.
+- **Native Desktop Binaries (`desktop/`)** — Single standalone executable for **Windows (x64)**, **macOS (Apple Silicon)**, and **Linux (x64)** (`rezelos-en` / `ReZero-LiM-EN-*`) bundling `viewer/dist/`, a multi-threaded local HTTP Range server, atomic `save_state.json` persistence, automatic `viewer/public/` detection, and the Option B Pack Manager + first-run setup bootstrapper.
+- **PC English Patch, Pages & CI Pipeline (`.github/workflows/`)** — GitHub Actions validates `en_cache/`, builds `viewer/dist/`, compiles desktop binaries, produces `ReZero-LiM-EN-PC-Patch-<tag>.zip` + Option B packs + signed release APKs, publishes [`pages/index.html`](pages/index.html) to GitHub Pages, and enforces keeping large `viewer/public/` media and keystores out of Git.
 
 ---
 
@@ -25,7 +26,17 @@ Download APK builds, PC English patches, and downloadable chapter packs from the
 2. Open the app and open **Pack Manager** to download **Core Base (`base.zip`)**, **Shared Assets (`shared.zip`)**, and any chapters (`chXXX.zip`) — or tap **Download All** to fetch remaining packs concurrently.
 3. Prefer offline setup? Download the release `.zip` packs manually and load them from storage using **Import .zip** in the Pack Manager.
 
-### Windows 10 / 11 (Portable PC Viewer)
+### Desktop App (Windows / macOS / Linux Native Binaries)
+1. Download the binary for your OS from the [Download Page](https://pixelstarforge.github.io/rezelos-port/) or [Releases](https://github.com/PixelStarForge/rezelos-port/releases):
+   - Windows: `ReZero-LiM-EN-windows-x64.exe`
+   - macOS: `ReZero-LiM-EN-macos-arm64.tar.gz` (extract, then run `xattr -dr com.apple.quarantine ./ReZero-LiM-EN-macos-arm64`)
+   - Linux: `ReZero-LiM-EN-linux-x64` (`chmod +x ./ReZero-LiM-EN-linux-x64`)
+2. Run the executable:
+   - **Zero-config Option B mode:** On first launch, click **Download Base + Prologue** (or **Import Local .zip Pack(s)**), then download additional chapters from **Settings → Story**.
+   - **Offline full-dump mode:** Place an extracted `public/` directory next to the executable (or launch inside the repo beside `viewer/public/`) and it runs completely offline while backing up saves to `save_state.json`.
+   - CLI flags: `--port <N>`, `--headless`, `--data-dir <path>`.
+
+### Windows 10 / 11 (Portable PC Viewer — Legacy Script Mode)
 Because large media assets (~3.6 GB total) are stored outside Git, start from a base `viewer/` media archive (from upstream or release `base-assets`), extract the latest `ReZero-LiM-EN-PC-Patch-<tag>.zip` over the repo root (or `viewer/`), and launch:
 1. Double-click **`viewer\play.bat`** (or **`run.bat`** from the repository root).
 2. A local server starts automatically on `http://127.0.0.1:5180/` (via built-in PowerShell/.NET with HTTP Range streaming) and opens **Google Chrome** (recommended) or your default browser.
@@ -83,6 +94,8 @@ Then open `http://127.0.0.1:5180/` in Chrome or Chromium (`serve.mjs` uses only 
   - `viewer/tools/en_cache/` — Version-controlled English translation cache (`scenario/`, `home_voices.json`, `meta_index.json`, `meta_progression.json`, `meta_gallery.json`, `meta_card_voices.json`, `characters_js.json`, `speakers_en.json`, `ui_text.json`).
   - `viewer/tools/ja_orig/` — Original Japanese reference data used to apply and verify translations cleanly.
   - `viewer/public/` *(excluded from Git)* — Runtime game media & compiled JSON (~3.6 GB when populated: `data/`, `voice/`, `bgm/`, `se/`, `live2d/`, `bg/`, `bgfx/`, `pic/`, `cutin/`, `movie/`, `ui/`, `fonts/`, `gallery/`, `lib/`).
+- **`desktop/`** — Minimal Rust native launcher (`rezelos-en`) embedding `viewer/dist/`, HTTP Range media server, Option B Pack Manager & first-run bootstrapper, atomic `save_state.json`, and `--app=` browser window launcher.
+- **`pages/`** — Static GitHub Pages release portal ([`pages/index.html`](pages/index.html)) querying the latest GitHub Release assets for all platforms.
 - **`android/`** — Native Android wrapper (`MainActivity.java`, Gradle 8.7 project, `version_code.txt`) providing local HTTP Range streaming and the Option B Pack Manager.
 - **`archive/` & `analysis/`** — Upstream scenario reconstruction archive (`archive/scenario/`, `archive/rebuild/annotated/`, `archive/detect/`) and deterministic build scripts (`analysis/scripts/`, `analysis/overrides/`).
 - **`docs/`** — Reverse-engineered client specification ([`docs/client-spec.md`](docs/client-spec.md)), technical findings ([`docs/findings.md`](docs/findings.md)), and investigation notes (`docs/notes/`).
@@ -94,6 +107,7 @@ Then open `http://127.0.0.1:5180/` in Chrome or Chromium (`serve.mjs` uses only 
 
 Requirements (for development, translation QA, or packaging — not needed to play):
 - **Node.js 20+**
+- **Rust toolchain (`cargo` / `rustc`)** *(for native `desktop/` builds)*
 - **Python 3.10+**
 - **Java 17 & Gradle 8.7 + Android SDK 34** *(for Android APK builds)*
 
@@ -114,14 +128,18 @@ python3 viewer/tools/qa_translation.py --all
 python3 viewer/tools/pack_chapters.py
 ```
 
-### Android Debug / Release Build
+### Desktop Binary & Android Build
 ```bash
+# Build embedded Rust desktop binary -> desktop/target/release/rezelos-en
+cd viewer && npm run build && cd ..
+cargo build --release --manifest-path desktop/Cargo.toml
+
 # Stage viewer/dist/ + minimal shell assets into android/app/src/main/assets/public/
 python3 viewer/tools/prepare_android_assets.py
 cd android && gradle assembleDebug
 ```
 
-*Release workflows (`.github/workflows/release.yml`) automatically package `ReZero-LiM-EN-PC-Patch-<tag>.zip`, `patch_en.zip`, Option B chapter packs, and the Android APK when `android/version_code.txt` changes.*
+*Release workflows (`.github/workflows/release.yml`) automatically package `ReZero-LiM-EN-windows-x64.exe`, `ReZero-LiM-EN-macos-arm64.tar.gz`, `ReZero-LiM-EN-linux-x64`, `ReZero-LiM-EN-PC-Patch-<tag>.zip`, `patch_en.zip`, Option B chapter packs, and the Android APK when `android/version_code.txt` changes.*
 
 ---
 
