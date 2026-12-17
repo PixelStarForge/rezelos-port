@@ -274,7 +274,7 @@ jobs:
             pkg: exe
             artifact: ReZero-LiM-EN-windows-x64.exe
             bin: desktop/target/release/rezelos-en.exe
-          - os: macos-latest
+          - os: macos-15-intel
             pkg: dmg
             artifact: ReZero-LiM-EN-macos-universal.dmg
             bin: desktop/target/release/rezelos-en-universal
