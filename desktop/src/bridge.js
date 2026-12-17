@@ -43,21 +43,24 @@
     if (typeof fn === 'function') fn(kind, pct, msg);
   }
 
-  async function pollTask(taskId, cbName) {
+  async function pollTask(taskId, cbName, onStep = null) {
     while (true) {
       const res = await fetch(`/api/native/task?id=${encodeURIComponent(taskId)}`, { cache: 'no-store' });
       if (!res.ok) throw new Error(`Task status HTTP ${res.status}`);
       const task = await res.json();
       if (task.state === 'done') {
         await refreshStatus();
+        if (onStep) return task.message || '';
         invokeCb(cbName, 'done', 100, task.message || '');
         return;
       }
       if (task.state === 'error') {
+        if (onStep) throw new Error(task.message || 'Task failed');
         invokeCb(cbName, 'error', task.pct || 0, task.message || 'Task failed');
         return;
       }
-      invokeCb(cbName, 'progress', task.pct || 0, task.message || '');
+      if (onStep) onStep(task.pct || 0, task.message || '');
+      else invokeCb(cbName, 'progress', task.pct || 0, task.message || '');
       await new Promise(r => setTimeout(r, 150));
     }
   }
@@ -135,6 +138,7 @@
       const input = document.createElement('input');
       input.type = 'file';
       input.accept = '.zip,application/zip';
+      input.multiple = true;
       input.style.display = 'none';
       document.body.appendChild(input);
       const cleanup = () => input.remove();
@@ -145,22 +149,33 @@
       });
 
       input.addEventListener('change', async () => {
-        const file = input.files && input.files[0];
+        const files = Array.from(input.files || []);
         cleanup();
-        if (!file) {
+        if (!files.length) {
           invokeCb(cbName, 'error', 0, 'No file selected');
           return;
         }
         try {
-          invokeCb(cbName, 'progress', 2, `Importing ${file.name}...`);
-          const res = await fetch('/api/native/import', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/zip' },
-            body: file,
-          });
-          if (!res.ok) throw new Error(await res.text() || `HTTP ${res.status}`);
-          const { taskId } = await res.json();
-          await pollTask(taskId, cbName);
+          let lastId = 'ok';
+          for (let idx = 0; idx < files.length; idx++) {
+            const file = files[idx];
+            const prefix = files.length > 1 ? `[${idx + 1}/${files.length}] ` : '';
+            const basePct = (idx / files.length) * 100;
+            const span = 100 / files.length;
+            invokeCb(cbName, 'progress', Math.max(1, Math.round(basePct)), `${prefix}Importing ${file.name}...`);
+            const res = await fetch('/api/native/import', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/zip' },
+              body: file,
+            });
+            if (!res.ok) throw new Error(await res.text() || `HTTP ${res.status}`);
+            const { taskId } = await res.json();
+            lastId = await pollTask(taskId, cbName, (pct, msg) => {
+              const overall = Math.min(99, Math.round(basePct + (pct / 100) * span));
+              invokeCb(cbName, 'progress', overall, `${prefix}${msg || file.name}`);
+            });
+          }
+          invokeCb(cbName, 'done', 100, lastId);
         } catch (err) {
           invokeCb(cbName, 'error', 0, String(err && err.message ? err.message : err));
         }

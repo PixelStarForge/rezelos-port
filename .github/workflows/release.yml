@@ -253,7 +253,7 @@ jobs:
           body: |
             ### Downloads
             - **Download Page:** [PixelStarForge.github.io/rezelos-port](https://pixelstarforge.github.io/rezelos-port/)
-            - **Desktop Apps (Windows / macOS / Linux):** `ReZero-LiM-EN-windows-x64.exe`, `ReZero-LiM-EN-macos-arm64.dmg`, `ReZero-LiM-EN-linux-x64.AppImage`. Auto-detect local `public/` or download Option B packs on first launch.
+            - **Desktop Apps (Windows / macOS / Linux):** `ReZero-LiM-EN-windows-x64.exe`, `ReZero-LiM-EN-macos-universal.dmg`, `ReZero-LiM-EN-linux-x64.AppImage`. Auto-detect local `public/` or download Option B packs on first launch.
             - **Android APK** includes the app shell and Prologue. Open **Settings → Story → App & Patch Updates** to check for an APK or English text patch.
             - **Chapter & Extra Packs** in **Settings → Story** downloads story chapters (`chXXX.zip`), shared story/character assets (`shared.zip`, fetched automatically on first chapter/skins download), skins and home assets (`extras_home.zip`), and gallery cards and memories (`gallery.zip`). You can also use **Import .zip** to install these archives from your device.
             - **PC English Patch (`ReZero-LiM-EN-PC-Patch-${{ steps.meta.outputs.tag }}.zip`)**: Drop over the base `rezelos` viewer folder and run `play.bat` / `node viewer/serve.mjs`.
@@ -274,10 +274,10 @@ jobs:
             pkg: exe
             artifact: ReZero-LiM-EN-windows-x64.exe
             bin: desktop/target/release/rezelos-en.exe
-          - os: macos-latest
+          - os: macos-14
             pkg: dmg
-            artifact: ReZero-LiM-EN-macos-arm64.dmg
-            bin: desktop/target/release/rezelos-en
+            artifact: ReZero-LiM-EN-macos-universal.dmg
+            bin: desktop/target/release/rezelos-en-universal
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -292,7 +292,23 @@ jobs:
         with:
           workspaces: desktop
       - run: cargo test --manifest-path desktop/Cargo.toml
-      - run: cargo build --release --manifest-path desktop/Cargo.toml
+      - name: Build desktop release binary
+        shell: bash
+        env:
+          PKG_TYPE: ${{ matrix.pkg }}
+          REZELOS_VERSION: ${{ inputs.tag || github.ref_name }}
+        run: |
+          if [ "$PKG_TYPE" = "dmg" ]; then
+            rustup target add aarch64-apple-darwin x86_64-apple-darwin
+            cargo build --release --target aarch64-apple-darwin --manifest-path desktop/Cargo.toml
+            cargo build --release --target x86_64-apple-darwin --manifest-path desktop/Cargo.toml
+            mkdir -p desktop/target/release
+            lipo -create -output desktop/target/release/rezelos-en-universal \
+              desktop/target/aarch64-apple-darwin/release/rezelos-en \
+              desktop/target/x86_64-apple-darwin/release/rezelos-en
+          else
+            cargo build --release --manifest-path desktop/Cargo.toml
+          fi
       - name: Package desktop binary (.exe / .AppImage / .dmg)
         shell: bash
         env:
@@ -331,10 +347,20 @@ jobs:
             chmod +x "desktop_out/${OUT_NAME}"
           elif [ "$PKG_TYPE" = "dmg" ]; then
             APP_DIR="dmg_stage/ReZero LiM EN.app"
-            mkdir -p "$APP_DIR/Contents/MacOS" "$APP_DIR/Contents/Resources"
+            mkdir -p "$APP_DIR/Contents/MacOS" "$APP_DIR/Contents/Resources" icon.iconset
             cp "$BIN_PATH" "$APP_DIR/Contents/MacOS/rezelos-en"
             chmod +x "$APP_DIR/Contents/MacOS/rezelos-en"
-            cp android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png "$APP_DIR/Contents/Resources/AppIcon.png"
+            SRC_PNG="android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+            sips -z 16 16     "$SRC_PNG" --out icon.iconset/icon_16x16.png >/dev/null
+            sips -z 32 32     "$SRC_PNG" --out icon.iconset/icon_16x16@2x.png >/dev/null
+            sips -z 32 32     "$SRC_PNG" --out icon.iconset/icon_32x32.png >/dev/null
+            sips -z 64 64     "$SRC_PNG" --out icon.iconset/icon_32x32@2x.png >/dev/null
+            sips -z 128 128   "$SRC_PNG" --out icon.iconset/icon_128x128.png >/dev/null
+            sips -z 256 256   "$SRC_PNG" --out icon.iconset/icon_128x128@2x.png >/dev/null
+            sips -z 256 256   "$SRC_PNG" --out icon.iconset/icon_256x256.png >/dev/null
+            sips -z 512 512   "$SRC_PNG" --out icon.iconset/icon_256x256@2x.png >/dev/null
+            iconutil -c icns icon.iconset -o "$APP_DIR/Contents/Resources/AppIcon.icns"
+            rm -rf icon.iconset
             cat > "$APP_DIR/Contents/Info.plist" <<EOF
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -343,6 +369,7 @@ jobs:
             <key>CFBundleDisplayName</key><string>ReZero LiM EN</string>
             <key>CFBundleIdentifier</key><string>com.rezelos.en.desktop</string>
             <key>CFBundleExecutable</key><string>rezelos-en</string>
+            <key>CFBundleIconFile</key><string>AppIcon</string>
             <key>CFBundlePackageType</key><string>APPL</string>
             <key>CFBundleVersion</key><string>${TAG#v}</string>
             <key>LSUIElement</key><false/>

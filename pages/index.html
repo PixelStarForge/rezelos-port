@@ -203,6 +203,32 @@
       text-underline-offset: 3px;
     }
 
+    details.notes {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    details.notes summary {
+      cursor: pointer;
+      user-select: none;
+    }
+
+    details.notes pre {
+      margin: 10px 0 0;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      max-height: 240px;
+      overflow-y: auto;
+    }
+
     footer {
       margin-top: 32px;
       font-size: 13px;
@@ -247,6 +273,10 @@
         <span class="file-info" id="primaryMeta"></span>
       </div>
       <p class="tip" id="primaryTip"></p>
+      <details class="notes" id="notesWrap" hidden>
+        <summary>Release notes</summary>
+        <pre id="releaseNotes"></pre>
+      </details>
     </section>
 
     <section aria-label="All downloads">
@@ -339,11 +369,17 @@
 
       const releaseLink = document.getElementById('releaseLink');
       const releaseMeta = document.getElementById('releaseMeta');
+      const notesWrap = document.getElementById('notesWrap');
+      const releaseNotes = document.getElementById('releaseNotes');
       if (release) {
         releaseLink.textContent = release.tag_name || 'Latest release';
         releaseLink.href = fallbackUrl;
         if (release.published_at) {
           releaseMeta.textContent = ` · ${new Date(release.published_at).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })}`;
+        }
+        if (release.body && release.body.trim()) {
+          releaseNotes.textContent = release.body.trim();
+          notesWrap.hidden = false;
         }
       }
 
@@ -438,12 +474,34 @@
     const device = detectDevice();
     render(device, null);
 
-    fetch(`https://api.github.com/repos/${REPO}/releases/latest`, {
-      headers: { Accept: 'application/vnd.github+json' },
-    })
-      .then(r => (r.ok ? r.json() : Promise.reject(r.status)))
-      .then(rel => render(device, rel))
-      .catch(() => {});
+    const CACHE_KEY = 'rezelos.latestRelease';
+    let cached = null;
+    try {
+      const raw = sessionStorage.getItem(CACHE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && Date.now() - parsed.ts < 300000 && parsed.data) {
+          cached = parsed.data;
+          render(device, cached);
+        }
+      }
+    } catch (_) {}
+
+    if (!cached) {
+      fetch(`https://api.github.com/repos/${REPO}/releases/latest`, {
+        headers: { Accept: 'application/vnd.github+json' },
+      })
+        .then(r => (r.ok ? r.json() : Promise.reject(r.status)))
+        .then(rel => {
+          try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), data: rel })); } catch (_) {}
+          render(device, rel);
+        })
+        .catch(status => {
+          if (status === 403 || status === 429) {
+            document.getElementById('releaseMeta').textContent = ' · API rate limit reached; use links below';
+          }
+        });
+    }
   </script>
 </body>
 </html>

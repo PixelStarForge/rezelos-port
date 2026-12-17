@@ -127,6 +127,8 @@
     .log .ok { color: var(--ok); }
     .log .err { color: var(--err); }
     .hint { font-size: 0.82rem; margin-top: 14px; margin-bottom: 0; }
+    .dir-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .mini-btn { padding: 3px 9px; font-size: 0.76rem; border-radius: 6px; font-weight: 500; }
     code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
   </style>
 </head>
@@ -136,7 +138,11 @@
     <p>First-time desktop setup. Download the base UI + Prologue (~135 MB) or import local Option B pack <code>.zip</code> files to begin.</p>
 
     <div class="meta">
-      <div><strong>Data directory:</strong> <span id="dataDir">Loading...</span></div>
+      <div class="dir-row">
+        <strong>Data directory:</strong> <span id="dataDir">Loading...</span>
+        <button id="btnOpenDir" type="button" class="mini-btn">Open Folder</button>
+        <button id="btnCopyDir" type="button" class="mini-btn">Copy</button>
+      </div>
       <div><strong>Installed:</strong> <span id="installedState">Checking...</span></div>
     </div>
 
@@ -156,6 +162,7 @@
     <progress id="prog" max="100" value="0"></progress>
     <div id="log" class="log">Ready.</div>
 
+    <p id="safariWarn" class="hint" style="display:none;color:var(--err);">Safari does not support <code>.ogg</code> audio playback. Open this URL in Chrome, Edge, or Brave for voice and BGM.</p>
     <p class="hint">Already have an extracted full <code>public/</code> dump? Place it next to this executable and restart.</p>
   </article>
 
@@ -366,7 +373,27 @@
       window.location.href = '/index.html?viewer=1';
     });
 
+    document.getElementById('btnOpenDir').addEventListener('click', () => {
+      fetch('/api/native/open-data-dir', { method: 'POST' }).catch(() => {});
+    });
+
+    const btnCopyDir = document.getElementById('btnCopyDir');
+    btnCopyDir.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(dataDirEl.textContent || '');
+        btnCopyDir.textContent = 'Copied';
+        setTimeout(() => { btnCopyDir.textContent = 'Copy'; }, 1200);
+      } catch (_) {}
+    });
+
     refreshStatus().catch(() => {});
+
+    try {
+      const a = document.createElement('audio');
+      if (!a.canPlayType || !a.canPlayType('audio/ogg; codecs="vorbis"')) {
+        document.getElementById('safariWarn').style.display = 'block';
+      }
+    } catch (_) {}
   </script>
 </body>
 </html>

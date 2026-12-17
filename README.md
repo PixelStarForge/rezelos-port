@@ -29,7 +29,7 @@ Download APK builds, native Windows/macOS/Linux binaries, PC English patches, an
 ### Desktop App (Windows / macOS / Linux Native Binaries)
 1. Download the binary for your OS from the [Download Page](https://pixelstarforge.github.io/rezelos-port/) or [Releases](https://github.com/PixelStarForge/rezelos-port/releases):
    - Windows: `ReZero-LiM-EN-windows-x64.exe`
-   - macOS: `ReZero-LiM-EN-macos-arm64.dmg` (drag `.app` to Applications; if Gatekeeper blocks: `xattr -dr com.apple.quarantine "/Applications/ReZero LiM EN.app"`)
+   - macOS: `ReZero-LiM-EN-macos-universal.dmg` (drag `.app` to Applications; if Gatekeeper blocks: `xattr -dr com.apple.quarantine "/Applications/ReZero LiM EN.app"`)
    - Linux: `ReZero-LiM-EN-linux-x64.AppImage` (`chmod +x ./ReZero-LiM-EN-linux-x64.AppImage`)
 2. Run the executable:
    - **Zero-config Option B mode:** On first launch, click **Download Base + Prologue** (or **Import Local .zip Pack(s)**), then download additional chapters from **Settings → Story**.
@@ -139,7 +139,7 @@ python3 viewer/tools/prepare_android_assets.py
 cd android && gradle assembleDebug
 ```
 
-*Release workflows (`.github/workflows/release.yml`) automatically package `ReZero-LiM-EN-windows-x64.exe`, `ReZero-LiM-EN-macos-arm64.dmg`, `ReZero-LiM-EN-linux-x64.AppImage`, `ReZero-LiM-EN-PC-Patch-<tag>.zip`, `patch_en.zip`, Option B chapter packs, and the Android APK when `android/version_code.txt` changes.*
+*Release workflows (`.github/workflows/release.yml`) automatically package `ReZero-LiM-EN-windows-x64.exe`, `ReZero-LiM-EN-macos-universal.dmg`, `ReZero-LiM-EN-linux-x64.AppImage`, `ReZero-LiM-EN-PC-Patch-<tag>.zip`, `patch_en.zip`, Option B chapter packs, and the Android APK when `android/version_code.txt` changes.*
 
 ---
 

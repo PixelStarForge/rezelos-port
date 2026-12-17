@@ -1,3 +1,5 @@
+#![cfg_attr(all(windows, not(debug_assertions)), windows_subsystem = "windows")]
+
 use include_dir::{include_dir, Dir};
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
@@ -7,7 +9,7 @@ use std::fs::{self, File};
 use std::io::{self, BufReader, Read, Seek, SeekFrom, Write};
 use std::path::{Component, Path, PathBuf};
 use std::process::Command;
-use std::sync::atomic::{AtomicU64, Ordering};
+use std::sync::atomic::{AtomicBool, AtomicU64, Ordering};
 use std::sync::{Arc, Mutex};
 use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 use tiny_http::{Header, Method, Request, Response, StatusCode};
@@ -49,6 +51,8 @@ struct StatusStore {
     patch_version: String,
     #[serde(default)]
     patch_sha: String,
+    #[serde(default)]
+    bundled_version: String,
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -105,6 +109,11 @@ struct AppState {
     status_lock: Mutex<()>,
     tasks: Mutex<HashMap<u64, TaskProgress>>,
     next_task_id: AtomicU64,
+    extra_windows: AtomicBool,
+}
+
+fn bundled_version() -> &'static str {
+    option_env!("REZELOS_VERSION").unwrap_or(env!("CARGO_PKG_VERSION"))
 }
 
 struct CliArgs {
@@ -243,11 +252,52 @@ fn pack_matches_expected(exp_id: &str, detected_id: &str) -> bool {
     false
 }
 
+fn is_sha256_hex(s: &str) -> bool {
+    s.len() == 64 && s.bytes().all(|b| b.is_ascii_hexdigit())
+}
+
+fn parse_semver(v: &str) -> Option<(u32, u32, u32)> {
+    let clean = v.trim().strip_prefix('v').unwrap_or(v.trim());
+    let mut parts = clean.split('.').take(3);
+    let a = parts.next()?.parse::<u32>().ok()?;
+    let b = parts.next()?.parse::<u32>().ok()?;
+    let c = parts.next()?.parse::<u32>().ok()?;
+    Some((a, b, c))
+}
+
 fn read_status_store(dirs: &AppDirs) -> StatusStore {
-    fs::read(&dirs.status_file)
+    let mut store = fs::read(&dirs.status_file)
         .ok()
         .and_then(|bytes| serde_json::from_slice::<StatusStore>(&bytes).ok())
-        .unwrap_or_default()
+        .unwrap_or_default();
+    store.chapter_content_hashes.retain(|_, v| is_sha256_hex(v));
+    store.extra_content_hashes.retain(|_, v| is_sha256_hex(v));
+    store
+}
+
+fn sync_desktop_upgrade_if_needed(dirs: &AppDirs) {
+    let cur_ver = bundled_version();
+    let mut store = read_status_store(dirs);
+    if store.bundled_version == cur_ver {
+        return;
+    }
+    let cur_t = parse_semver(cur_ver);
+    let patch_t = parse_semver(&store.patch_version);
+    let patch_is_older = match (cur_t, patch_t) {
+        (Some(c), Some(p)) => c > p,
+        (Some(_), None) => !store.bundled_version.is_empty(),
+        _ => false,
+    };
+    if patch_is_older {
+        let _ = fs::remove_dir_all(dirs.packs_dir.join("dist"));
+        let _ = fs::remove_dir_all(dirs.packs_dir.join("public"));
+        store.patch_sha.clear();
+        store.patch_version.clear();
+    }
+    store.bundled_version = cur_ver.to_string();
+    if let Ok(encoded) = serde_json::to_vec_pretty(&store) {
+        let _ = write_atomic_bytes(&dirs.status_file, &encoded);
+    }
 }
 
 fn write_atomic_bytes(dest: &Path, data: &[u8]) -> io::Result<()> {
@@ -333,10 +383,10 @@ fn refresh_status(state: &AppState) -> StatusResponse {
         extra_content_hashes: store.extra_content_hashes,
         patch_version: store.patch_version,
         patch_sha: store.patch_sha,
-        bundled_version: env!("CARGO_PKG_VERSION"),
+        bundled_version: bundled_version(),
         bundled_patch_sha: "",
         app_version_code: APP_VERSION_CODE,
-        app_version_name: env!("CARGO_PKG_VERSION"),
+        app_version_name: bundled_version(),
     }
 }
 
@@ -434,6 +484,10 @@ fn guess_mime(path: &Path) -> &'static str {
         "font/ttf"
     } else if lower.ends_with(".otf") {
         "font/otf"
+    } else if lower.ends_with(".fnt") || lower.ends_with(".xml") {
+        "text/xml; charset=utf-8"
+    } else if lower.ends_with(".ico") {
+        "image/x-icon"
     } else if lower.ends_with(".wasm") {
         "application/wasm"
     } else {
@@ -758,6 +812,27 @@ fn start_task(state: &AppState) -> u64 {
     id
 }
 
+struct HashingWriter<'a, W: Write> {
+    inner: &'a mut W,
+    hasher: Sha256,
+}
+
+impl<W: Write> Write for HashingWriter<'_, W> {
+    fn write(&mut self, buf: &[u8]) -> io::Result<usize> {
+        let n = self.inner.write(buf)?;
+        self.hasher.update(&buf[..n]);
+        Ok(n)
+    }
+
+    fn flush(&mut self) -> io::Result<()> {
+        self.inner.flush()
+    }
+}
+
+fn format_hex_digest(bytes: &[u8]) -> String {
+    bytes.iter().map(|b| format!("{b:02x}")).collect()
+}
+
 fn sha256_file(path: &Path) -> io::Result<String> {
     let mut f = BufReader::new(File::open(path)?);
     let mut hasher = Sha256::new();
@@ -769,8 +844,7 @@ fn sha256_file(path: &Path) -> io::Result<String> {
         }
         hasher.update(&buf[..n]);
     }
-    let digest = hasher.finalize();
-    Ok(digest.iter().map(|b| format!("{b:02x}")).collect())
+    Ok(format_hex_digest(&hasher.finalize()))
 }
 
 fn identify_pack(entry_names: &[String]) -> Result<String, String> {
@@ -793,7 +867,13 @@ fn identify_pack(entry_names: &[String]) -> Result<String, String> {
                 .and_then(|n| n.to_str())
                 .unwrap_or("");
             if let Some(ch) = parse_chapter_filename(fname) {
-                chapter_id = Some(format!("ch{ch}"));
+                let id = format!("ch{ch}");
+                if let Some(prev) = &chapter_id {
+                    if *prev != id {
+                        return Err("Mixed chapter packs".to_string());
+                    }
+                }
+                chapter_id = Some(id);
                 has_media = true;
             }
         } else if name == "live2d/index.json"
@@ -878,6 +958,7 @@ fn install_pack_zip(
     let total = archive.len().max(1);
     let extract_start = Instant::now();
     let mut last_tick = Instant::now();
+    let mut entry_hashes: BTreeMap<String, String> = BTreeMap::new();
     let span = pct_end.saturating_sub(pct_start.saturating_add(2)).max(1) as usize;
     for i in 0..archive.len() {
         let mut entry = archive
@@ -910,11 +991,17 @@ fn install_pack_zip(
             ".{}.{task_id}.part",
             target.file_name().and_then(|n| n.to_str()).unwrap_or("entry")
         ));
-        {
+        let entry_sha = {
             let mut out = File::create(&tmp_target).map_err(|e| format!("Create failed: {e}"))?;
-            io::copy(&mut entry, &mut out).map_err(|e| format!("Extract failed: {e}"))?;
-        }
+            let mut hw = HashingWriter {
+                inner: &mut out,
+                hasher: Sha256::new(),
+            };
+            io::copy(&mut entry, &mut hw).map_err(|e| format!("Extract failed: {e}"))?;
+            format_hex_digest(&hw.hasher.finalize())
+        };
         fs::rename(&tmp_target, &target).map_err(|e| format!("Rename failed: {e}"))?;
+        entry_hashes.insert(rel.to_string_lossy().replace('\\', "/"), entry_sha);
 
         drop(entry);
         if i + 1 == total || last_tick.elapsed() >= Duration::from_millis(160) {
@@ -939,6 +1026,15 @@ fn install_pack_zip(
         }
     }
 
+    let mut content_hasher = Sha256::new();
+    for (p, h) in &entry_hashes {
+        content_hasher.update(p.as_bytes());
+        content_hasher.update(b"\0");
+        content_hasher.update(h.as_bytes());
+        content_hasher.update(b"\n");
+    }
+    let content_sha = format_hex_digest(&content_hasher.finalize());
+
     {
         let _guard = state.status_lock.lock().unwrap();
         let mut store = read_status_store(&state.dirs);
@@ -957,24 +1053,16 @@ fn install_pack_zip(
                 }
                 let key = ch_num.to_string();
                 store.chapter_hashes.insert(key.clone(), actual_sha);
-                if let Some(v) = version {
-                    if !v.is_empty() {
-                        store.chapter_content_hashes.insert(key, v.to_string());
-                    }
-                }
+                store.chapter_content_hashes.insert(key, content_sha);
             }
         } else {
             if !store.extra_installed.contains(&detected_id) {
                 store.extra_installed.push(detected_id.clone());
             }
             store.extra_hashes.insert(detected_id.clone(), actual_sha);
-            if let Some(v) = version {
-                if !v.is_empty() {
-                    store
-                        .extra_content_hashes
-                        .insert(detected_id.clone(), v.to_string());
-                }
-            }
+            store
+                .extra_content_hashes
+                .insert(detected_id.clone(), content_sha);
         }
         let encoded = serde_json::to_vec_pretty(&store).map_err(|e| e.to_string())?;
         write_atomic_bytes(&state.dirs.status_file, &encoded).map_err(|e| e.to_string())?;
@@ -1004,7 +1092,7 @@ fn handle_proxy(req: Request, url_param: Option<String>) {
         return;
     }
     let agent = ureq::AgentBuilder::new()
-        .timeout(Duration::from_secs(30))
+        .timeout(Duration::from_secs(10))
         .user_agent("ReZeroLiM-Desktop/1.0")
         .build();
     match agent.get(&url).call() {
@@ -1226,7 +1314,16 @@ fn handle_request(mut req: Request, state: Arc<AppState>) {
     }
 
     if method == Method::Get && path_only == "/api/native/status" {
+        if parse_query_param(&full_url, "reuse").as_deref() == Some("1") {
+            state.extra_windows.store(true, Ordering::Relaxed);
+        }
         respond_json(req, 200, &refresh_status(&state));
+        return;
+    }
+
+    if method == Method::Post && path_only == "/api/native/open-data-dir" {
+        open_folder(&state.dirs.data_dir);
+        respond_json(req, 200, &serde_json::json!({ "ok": true }));
         return;
     }
 
@@ -1369,46 +1466,88 @@ fn ensure_linux_desktop_icon() {
     let _ = write_atomic_bytes(&desktop_path, desktop_entry.as_bytes());
 }
 
-fn spawn_browser_app(url: &str, data_dir: &Path) {
+#[cfg(all(unix, not(target_os = "macos")))]
+fn is_snap_browser(bin: &str) -> bool {
+    if let Some(paths) = env::var_os("PATH") {
+        for dir in env::split_paths(&paths) {
+            let full = dir.join(bin);
+            if full.is_file() {
+                if full.to_string_lossy().contains("/snap/") {
+                    return true;
+                }
+                if let Ok(canon) = fs::canonicalize(&full) {
+                    if canon.to_string_lossy().contains("/snap/") {
+                        return true;
+                    }
+                }
+                return false;
+            }
+        }
+    }
+    false
+}
+
+#[cfg(target_os = "macos")]
+fn macos_app_exists(app: &str) -> bool {
+    if Path::new(&format!("/Applications/{app}.app")).exists() {
+        return true;
+    }
+    if let Some(home) = env::var_os("HOME") {
+        if PathBuf::from(home).join(format!("Applications/{app}.app")).exists() {
+            return true;
+        }
+    }
+    false
+}
+
+fn spawn_browser_app(url: &str, data_dir: &Path) -> Option<std::process::Child> {
     let app_flag = format!("--app={url}");
     let profile_dir = data_dir.join("browser-profile");
     let profile_flag = format!("--user-data-dir={}", profile_dir.display());
 
     #[cfg(target_os = "windows")]
     {
-        let candidates = [
-            r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
-            r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
-            r"C:\Program Files\Google\Chrome\Application\chrome.exe",
-            r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
+        let local_chrome = env::var_os("LOCALAPPDATA")
+            .map(|p| PathBuf::from(p).join(r"Google\Chrome\Application\chrome.exe"));
+        let mut candidates: Vec<PathBuf> = vec![
+            PathBuf::from(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),
+            PathBuf::from(r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"),
+            PathBuf::from(r"C:\Program Files\Google\Chrome\Application\chrome.exe"),
+            PathBuf::from(r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe"),
+            PathBuf::from(r"C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe"),
         ];
+        if let Some(lc) = local_chrome {
+            candidates.push(lc);
+        }
         for bin in candidates {
-            if Path::new(bin).is_file()
-                && Command::new(bin)
+            if bin.is_file() {
+                if let Ok(child) = Command::new(&bin)
                     .args([&app_flag, &profile_flag])
                     .spawn()
-                    .is_ok()
-            {
-                return;
+                {
+                    return Some(child);
+                }
             }
         }
         let _ = Command::new("cmd").args(["/c", "start", "", url]).spawn();
+        None
     }
 
     #[cfg(target_os = "macos")]
     {
         let apps = ["Google Chrome", "Microsoft Edge", "Brave Browser", "Chromium"];
         for app in apps {
-            if Command::new("open")
-                .args(["-na", app, "--args", &app_flag, &profile_flag])
-                .spawn()
-                .map(|mut c| c.wait().map(|s| s.success()).unwrap_or(false))
-                .unwrap_or(false)
-            {
-                return;
+            if macos_app_exists(app) {
+                if let Ok(child) = Command::new("open")
+                    .args(["-na", app, "-W", "--args", &app_flag, &profile_flag])
+                    .spawn()
+                {
+                    return Some(child);
+                }
             }
         }
         let _ = Command::new("open").arg(url).spawn();
+        None
     }
 
     #[cfg(all(unix, not(target_os = "macos")))]
@@ -1423,16 +1562,49 @@ fn spawn_browser_app(url: &str, data_dir: &Path) {
             "brave-browser",
         ];
         for bin in bins {
-            if Command::new(bin)
-                .args([&app_flag, class_flag, &profile_flag])
-                .spawn()
-                .is_ok()
-            {
-                return;
+            let mut cmd = Command::new(bin);
+            cmd.arg(&app_flag).arg(class_flag);
+            if !is_snap_browser(bin) {
+                cmd.arg(&profile_flag);
+            }
+            if let Ok(child) = cmd.spawn() {
+                return Some(child);
             }
         }
         let _ = Command::new("xdg-open").arg(url).spawn();
+        None
     }
+}
+
+fn open_folder(path: &Path) {
+    #[cfg(target_os = "windows")]
+    let _ = Command::new("explorer").arg(path).spawn();
+    #[cfg(target_os = "macos")]
+    let _ = Command::new("open").arg(path).spawn();
+    #[cfg(all(unix, not(target_os = "macos")))]
+    let _ = Command::new("xdg-open").arg(path).spawn();
+}
+
+fn try_reuse_running_server(port: u16, headless: bool, data_dir: &Path) -> bool {
+    let url = format!("http://127.0.0.1:{port}/api/native/status?reuse={}", if headless { 0 } else { 1 });
+    let agent = ureq::AgentBuilder::new()
+        .timeout_connect(Duration::from_millis(250))
+        .timeout_read(Duration::from_millis(500))
+        .build();
+    let ok = agent
+        .get(&url)
+        .call()
+        .ok()
+        .and_then(|r| r.into_string().ok())
+        .is_some_and(|body| body.contains("\"platform\":\"desktop\""));
+    if !ok {
+        return false;
+    }
+    if !headless {
+        let app_url = format!("http://127.0.0.1:{port}/");
+        spawn_browser_app(&app_url, data_dir);
+    }
+    true
 }
 
 fn main() {
@@ -1444,6 +1616,10 @@ fn main() {
             std::process::exit(1);
         }
     };
+    sync_desktop_upgrade_if_needed(&dirs);
+    if try_reuse_running_server(args.port.unwrap_or(5180), args.headless, &dirs.data_dir) {
+        return;
+    }
     let local_public = find_local_public();
 
     let server = match args.port {
@@ -1478,14 +1654,42 @@ fn main() {
         status_lock: Mutex::new(()),
         tasks: Mutex::new(HashMap::new()),
         next_task_id: AtomicU64::new(1),
+        extra_windows: AtomicBool::new(false),
     });
 
-    let launch_data_dir = state.dirs.data_dir.clone();
     if !args.headless {
         let launch_url = url.clone();
+        let launch_data_dir = state.dirs.data_dir.clone();
+        let watch_state = Arc::clone(&state);
         std::thread::spawn(move || {
             std::thread::sleep(Duration::from_millis(120));
-            spawn_browser_app(&launch_url, &launch_data_dir);
+            let started = Instant::now();
+            if let Some(mut child) = spawn_browser_app(&launch_url, &launch_data_dir) {
+                if let Ok(status) = child.wait() {
+                    // Only auto-exit if this process owned the sole window (>=3s lifetime, no reused second window).
+                    if status.success()
+                        && started.elapsed() >= Duration::from_secs(3)
+                        && !watch_state.extra_windows.load(Ordering::Relaxed)
+                    {
+                        loop {
+                            let busy = watch_state
+                                .tasks
+                                .lock()
+                                .unwrap()
+                                .values()
+                                .any(|t| t.state == "running");
+                            if !busy {
+                                break;
+                            }
+                            std::thread::sleep(Duration::from_millis(500));
+                        }
+                        std::thread::sleep(Duration::from_millis(400));
+                        let _g1 = watch_state.userdata_lock.lock().unwrap();
+                        let _g2 = watch_state.status_lock.lock().unwrap();
+                        std::process::exit(0);
+                    }
+                }
+            }
         });
     }
 

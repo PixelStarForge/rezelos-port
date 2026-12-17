@@ -10,6 +10,7 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.os.StatFs;
 import android.provider.Settings;
 import android.util.AtomicFile;
 import android.util.Log;
@@ -121,34 +122,71 @@ public class MainActivity extends AppCompatActivity {
             String cb = pendingImportCb;
             pendingImportCb = null;
             if (cb == null) return;
-            if (res.getResultCode() != Activity.RESULT_OK || res.getData() == null || res.getData().getData() == null) {
+            Intent data = res.getData();
+            List<Uri> uris = new ArrayList<>();
+            if (res.getResultCode() == Activity.RESULT_OK && data != null) {
+                if (data.getClipData() != null) {
+                    int count = data.getClipData().getItemCount();
+                    for (int i = 0; i < count; i++) {
+                        Uri u = data.getClipData().getItemAt(i).getUri();
+                        if (u != null) uris.add(u);
+                    }
+                } else if (data.getData() != null) {
+                    uris.add(data.getData());
+                }
+            }
+            if (uris.isEmpty()) {
                 emitCb(cb, "error", 0, "Cancelled");
                 return;
             }
-            Uri uri = res.getData().getData();
             packIo.execute(() -> {
-                File tmp = null;
-                try (InputStream in = getContentResolver().openInputStream(uri)) {
-                    if (in == null) throw new IOException("Cannot open file");
-                    emitCb(cb, "progress", 0, "Reading pack...");
-                    tmp = File.createTempFile("import-", ".zip", getCacheDir());
-                    MessageDigest md = MessageDigest.getInstance("SHA-256");
-                    try (DigestInputStream src = new DigestInputStream(in, md);
-                         FileOutputStream dst = new FileOutputStream(tmp)) {
-                        byte[] buf = new byte[65536];
-                        int n;
-                        while ((n = src.read(buf)) != -1) dst.write(buf, 0, n);
+                try {
+                    for (int idx = 0; idx < uris.size(); idx++) {
+                        Uri uri = uris.get(idx);
+                        String prefix = uris.size() > 1 ? "[" + (idx + 1) + "/" + uris.size() + "] " : "";
+                        File tmp = null;
+                        try (InputStream in = getContentResolver().openInputStream(uri)) {
+                            if (in == null) throw new IOException("Cannot open file");
+                            emitCb(cb, "progress", (idx * 100.0) / uris.size(), prefix + "Reading pack...");
+                            tmp = File.createTempFile("import-", ".zip", getCacheDir());
+                            MessageDigest md = MessageDigest.getInstance("SHA-256");
+                            try (DigestInputStream src = new DigestInputStream(in, md);
+                                 FileOutputStream dst = new FileOutputStream(tmp)) {
+                                byte[] buf = new byte[65536];
+                                int n;
+                                while ((n = src.read(buf)) != -1) dst.write(buf, 0, n);
+                            }
+                            synchronized (installLock) {
+                                installPack(tmp, null, hex(md.digest()), "imported", cb);
+                            }
+                        } finally {
+                            if (tmp != null) tmp.delete();
+                        }
                     }
-                    installPack(tmp, null, hex(md.digest()), "imported", cb);
                     emitCb(cb, "done", 100, "ok");
                 } catch (Exception e) {
                     emitCb(cb, "error", 0, e.getMessage());
-                } finally {
-                    if (tmp != null) tmp.delete();
                 }
             });
         }
     );
+
+    private void cleanupOrphanCache() {
+        io.execute(() -> {
+            File cache = getCacheDir();
+            File[] items = cache.listFiles();
+            if (items != null) {
+                for (File f : items) {
+                    String n = f.getName();
+                    if (n.startsWith("download-") || n.startsWith("import-") || n.startsWith("pack-")) {
+                        deleteRecursive(f);
+                    }
+                }
+            }
+            File upd = new File(cache, "apk_updates");
+            if (upd.isDirectory()) deleteRecursive(upd);
+        });
+    }
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -160,6 +198,7 @@ public class MainActivity extends AppCompatActivity {
         File userDataDir = new File(getFilesDir(), "userdata");
         userDataDir.mkdirs();
         userDataFile = new AtomicFile(new File(userDataDir, "save_state.json"));
+        cleanupOrphanCache();
         syncApkUpgradeIfNeeded();
 
         webView = new WebView(this);
@@ -319,7 +358,60 @@ public class MainActivity extends AppCompatActivity {
 
         String mime = guessMime(rel);
         if (f.isFile()) {
-            return new WebResourceResponse(mime, null, 200, "OK", null, new FileInputStream(f));
+            long total = f.length();
+            String rangeHdr = null;
+            if (reqHeaders != null) {
+                for (Map.Entry<String, String> e : reqHeaders.entrySet()) {
+                    if ("range".equalsIgnoreCase(e.getKey())) {
+                        rangeHdr = e.getValue();
+                        break;
+                    }
+                }
+            }
+            if (rangeHdr != null && total > 0) {
+                Matcher rm = RANGE_RE.matcher(rangeHdr.trim());
+                if (rm.find()) {
+                    String s1 = rm.group(1);
+                    String s2 = rm.group(2);
+                    long start = 0;
+                    long end = total - 1;
+                    boolean valid = true;
+                    if (s1 != null && !s1.isEmpty()) {
+                        start = Long.parseLong(s1);
+                        if (s2 != null && !s2.isEmpty()) end = Math.min(Long.parseLong(s2), total - 1);
+                    } else if (s2 != null && !s2.isEmpty()) {
+                        long suffix = Long.parseLong(s2);
+                        if (suffix <= 0) valid = false;
+                        else start = Math.max(0, total - suffix);
+                    } else {
+                        valid = false;
+                    }
+                    if (!valid || start >= total || end < start) {
+                        Map<String, String> errHdr = new HashMap<>();
+                        errHdr.put("Content-Range", "bytes */" + total);
+                        return new WebResourceResponse(mime, null, 416, "Range Not Satisfiable", errHdr,
+                            new java.io.ByteArrayInputStream(new byte[0]));
+                    }
+                    long len = end - start + 1;
+                    FileInputStream fis = new FileInputStream(f);
+                    try {
+                        fis.getChannel().position(start);
+                    } catch (IOException ex) {
+                        fis.close();
+                        throw ex;
+                    }
+                    Map<String, String> hdr = new HashMap<>();
+                    hdr.put("Accept-Ranges", "bytes");
+                    hdr.put("Content-Range", "bytes " + start + "-" + end + "/" + total);
+                    hdr.put("Content-Length", String.valueOf(len));
+                    return new WebResourceResponse(mime, null, 206, "Partial Content", hdr,
+                        new BoundedInputStream(fis, len));
+                }
+            }
+            Map<String, String> okHdr = new HashMap<>();
+            okHdr.put("Accept-Ranges", "bytes");
+            okHdr.put("Content-Length", String.valueOf(total));
+            return new WebResourceResponse(mime, null, 200, "OK", okHdr, new FileInputStream(f));
         }
 
         // Priority 2: APK assets/public/<rel>
@@ -763,7 +855,7 @@ public class MainActivity extends AppCompatActivity {
             for (int hop = 0; hop < 6; hop++) {
                 HttpURLConnection conn = (HttpURLConnection) new URL(cur).openConnection();
                 conn.setConnectTimeout(15000);
-                conn.setReadTimeout(30000);
+                conn.setReadTimeout(60000);
                 conn.setInstanceFollowRedirects(false);
                 conn.setRequestProperty("User-Agent", "RezelosEN-Android/" + getAppVersionName());
                 int code = conn.getResponseCode();
@@ -777,7 +869,7 @@ public class MainActivity extends AppCompatActivity {
                 }
                 if (code < 200 || code >= 300) {
                     conn.disconnect();
-                    throw new IOException("HTTP " + code);
+                    throw new HttpStatusException(code);
                 }
                 return conn;
             }
@@ -788,38 +880,65 @@ public class MainActivity extends AppCompatActivity {
             emitCb(cb, "progress", 0.0, "Connecting...");
             File parent = dest.getParentFile();
             if (parent != null) parent.mkdirs();
-            HttpURLConnection conn = openFollowingRedirects(urlStr);
-            long total = conn.getContentLengthLong();
-            MessageDigest md = MessageDigest.getInstance("SHA-256");
-            byte[] buf = new byte[65536];
-            long got = 0;
-            try (InputStream in = conn.getInputStream(); FileOutputStream fos = new FileOutputStream(dest)) {
-                int n;
-                long lastEmit = 0;
-                while ((n = in.read(buf)) > 0) {
-                    fos.write(buf, 0, n);
-                    md.update(buf, 0, n);
-                    got += n;
-                    long now = System.currentTimeMillis();
-                    if (now - lastEmit > 150) {
-                        lastEmit = now;
-                        double gotMb = got / (1024.0 * 1024.0);
-                        double pct = total > 0 ? Math.min(maxPct, (got * maxPct) / total) : maxPct * 0.5;
-                        String msg = total > 0
-                            ? String.format(java.util.Locale.US, "Downloading %.1f / %.1f MB", gotMb, total / (1024.0 * 1024.0))
-                            : String.format(java.util.Locale.US, "Downloading %.1f MB...", gotMb);
-                        emitCb(cb, "progress", pct, msg);
-                    }
+            IOException lastErr = null;
+            for (int attempt = 0; attempt < 2; attempt++) {
+                if (attempt > 0) {
+                    dest.delete();
+                    emitCb(cb, "progress", 1.0, "Retrying download...");
                 }
-            } finally {
-                conn.disconnect();
+                HttpURLConnection conn = null;
+                try {
+                    conn = openFollowingRedirects(urlStr);
+                    long total = conn.getContentLengthLong();
+                    if (total > 0 && parent != null) {
+                        long avail = new StatFs(parent.getAbsolutePath()).getAvailableBytes();
+                        long needed = total * 2L + 32L * 1024L * 1024L;
+                        if (avail > 0 && avail < needed) {
+                            throw new HttpStatusException(507, "Not enough free storage ("
+                                + (avail / (1024L * 1024L)) + " MB free, need "
+                                + (needed / (1024L * 1024L)) + " MB)");
+                        }
+                    }
+                    MessageDigest md = MessageDigest.getInstance("SHA-256");
+                    byte[] buf = new byte[65536];
+                    long got = 0;
+                    try (InputStream in = conn.getInputStream(); FileOutputStream fos = new FileOutputStream(dest)) {
+                        int n;
+                        long lastEmit = 0;
+                        while ((n = in.read(buf)) > 0) {
+                            fos.write(buf, 0, n);
+                            md.update(buf, 0, n);
+                            got += n;
+                            long now = System.currentTimeMillis();
+                            if (now - lastEmit > 150) {
+                                lastEmit = now;
+                                double gotMb = got / (1024.0 * 1024.0);
+                                double pct = total > 0 ? Math.min(maxPct, (got * maxPct) / total) : maxPct * 0.5;
+                                String msg = total > 0
+                                    ? String.format(java.util.Locale.US, "Downloading %.1f / %.1f MB", gotMb, total / (1024.0 * 1024.0))
+                                    : String.format(java.util.Locale.US, "Downloading %.1f MB...", gotMb);
+                                emitCb(cb, "progress", pct, msg);
+                            }
+                        }
+                    }
+                    if (total > 0 && got < total) {
+                        throw new IOException("Incomplete download (" + got + "/" + total + ")");
+                    }
+                    emitCb(cb, "progress", maxPct + 1.0, "Verifying checksum...");
+                    String actualSha = hex(md.digest());
+                    if (expectedSha256 != null && !expectedSha256.isEmpty() && !actualSha.equalsIgnoreCase(expectedSha256)) {
+                        throw new HttpStatusException(422, "SHA-256 mismatch");
+                    }
+                    return actualSha;
+                } catch (HttpStatusException fatal) {
+                    throw new IOException(fatal.getMessage(), fatal);
+                } catch (IOException transientErr) {
+                    lastErr = transientErr;
+                } finally {
+                    if (conn != null) conn.disconnect();
+                }
             }
-            emitCb(cb, "progress", maxPct + 1.0, "Verifying checksum...");
-            String actualSha = hex(md.digest());
-            if (expectedSha256 != null && !expectedSha256.isEmpty() && !actualSha.equalsIgnoreCase(expectedSha256)) {
-                throw new IOException("SHA-256 mismatch");
-            }
-            return actualSha;
+            throw lastErr != null ? lastErr : new IOException("Download failed");
         }
 
         @JavascriptInterface
@@ -883,10 +1002,16 @@ public class MainActivity extends AppCompatActivity {
                 Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT);
                 intent.addCategory(Intent.CATEGORY_OPENABLE);
                 intent.setType("*/*");
+                intent.putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true);
                 intent.putExtra(Intent.EXTRA_MIME_TYPES, new String[]{"application/zip", "application/octet-stream"});
                 pickZipLauncher.launch(intent);
             });
         }
+    }
+
+    private static class HttpStatusException extends IOException {
+        HttpStatusException(int code) { super("HTTP " + code); }
+        HttpStatusException(int code, String msg) { super(msg); }
     }
 
     private static class BoundedInputStream extends InputStream {
