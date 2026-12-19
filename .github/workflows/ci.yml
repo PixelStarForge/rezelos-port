@@ -79,5 +79,6 @@ jobs:
         with:
           workspaces: desktop
       - run: node viewer/tools/storage.test.mjs
+      - run: node viewer/tools/display.test.mjs
       - run: cargo test --manifest-path desktop/Cargo.toml
       - run: cargo check --manifest-path desktop/Cargo.toml

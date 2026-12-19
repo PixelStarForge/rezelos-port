@@ -34,7 +34,8 @@ full-screen フローチャート per section in place of the old scene-list dia
 - Cell (adv_scene_part_ui_01): the hexagon mask (half-extents 249 x 79), the frame, the title bottom left, Complete top
   left, the END line 210 below with END and the route, NEXT at the left tip, the wrap-up label 107 above.
 - Bottom panel: スタートへ (the entry scene), 現在地 (NEXT), 開放可能シーン (cycles through open scenes not seen),
-  次に進む (plays the scene picked). A tap picks a scene; a second tap, Enter or 次に進む plays it.
+  次に進む (plays the scene picked). A mouse click plays an unlocked scene immediately. On touch, tap a different
+  scene to select it. Tap the selected scene, press Enter or use 次に進む to play it.
 
 Inferred, not from the client:
 

@@ -56,6 +56,13 @@ jobs:
           fi
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           echo "chapters=$CHAPTERS" >> "$GITHUB_OUTPUT"
+          if [ -s "docs/releases/$TAG.md" ]; then
+            {
+              echo 'notes<<END_RELEASE_NOTES'
+              cat "docs/releases/$TAG.md"
+              echo 'END_RELEASE_NOTES'
+            } >> "$GITHUB_OUTPUT"
+          fi
           echo "Release tag=$TAG chapters=$CHAPTERS"
 
       - name: Setup Node.js, Python & 7-Zip
@@ -249,8 +256,10 @@ jobs:
         with:
           tag_name: ${{ steps.meta.outputs.tag }}
           name: "Re:Zero LiM English ${{ steps.meta.outputs.tag }}"
-          generate_release_notes: true
+          generate_release_notes: ${{ !steps.meta.outputs.notes }}
           body: |
+            ${{ steps.meta.outputs.notes }}
+
             ### Downloads
             - **Download Page:** [PixelStarForge.github.io/rezelos-port](https://pixelstarforge.github.io/rezelos-port/)
             - **Desktop Apps (Windows / macOS / Linux):** `ReZero-LiM-EN-windows-x64.exe`, `ReZero-LiM-EN-macos-universal.dmg`, `ReZero-LiM-EN-linux-x64.AppImage`. Auto-detect local `public/` or download Option B packs on first launch.

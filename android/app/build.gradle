@@ -12,7 +12,7 @@ android {
         targetSdk 34
         def vcFile = rootProject.file("version_code.txt")
         versionCode((System.getenv("ANDROID_VERSION_CODE") ?: vcFile.text.trim()).toInteger())
-        versionName(System.getenv("ANDROID_VERSION_NAME") ?: "1.0.12")
+        versionName(System.getenv("ANDROID_VERSION_NAME") ?: "1.0.17")
     }
 
     signingConfigs {

@@ -8,6 +8,7 @@
 import * as PIXI from 'pixi.js';
 import { TMPText, loadClip } from '../unityui.js';
 import { W, H, releaseMedia } from '../stage.js';
+import { displayMode } from '../display.js';
 import { SETTINGS_KEY, readStorage, writeStorage } from './storage.js';
 
 export const FW = 1080, FH = 1920;
@@ -251,7 +252,7 @@ export class ScrollList {
     });
     this.view.on('pointermove', e => {
       if (!drag) return;
-      const dy = (e.data.global.y - drag.y) / K;
+      const dy = (e.data.global.y - drag.y) / this.view.worldTransform.d;
       const now = performance.now();
       this.v = dy / Math.max(1, now - drag.t) * 16;
       drag.y = e.data.global.y; drag.t = now;
@@ -348,6 +349,7 @@ export const settings = {
   storyLocks: true, chapterLocks: false, autoUpdate: true,
 };
 try { Object.assign(settings, readStorage(SETTINGS_KEY, {})); } catch { /* private window */ }
+settings.displayMode = displayMode(settings.displayMode);
 export function saveSettings(immediate = false) {
   writeStorage(SETTINGS_KEY, settings, { immediate });
 }

@@ -4,6 +4,7 @@ import * as PIXI from 'pixi.js';
 import { after, sleep, everyTick, skipping, setSkipping } from './clock.js';
 import { instantiate, TMPText, animate, loadClip } from './unityui.js';
 import { W, H, REC, family } from './stage.js';
+import { fitFrame, onLayout } from './display.js';
 import { CommandRunner, hasCommand, parseCommand, profileOf } from './commands.js';
 import { routeLabel } from './lang.js';
 
@@ -82,9 +83,6 @@ export class Player extends EventTarget {
     // SafeFrame (SetCanvasBounds) keeps the GUI in a 1080x1920 design frame,
     // fitted inside the screen: on a 3:4 screen it is scaled 0.75 and centred.
     this.gui = await instantiate('adv_in_game_ui', 1080, 1920, 'Canvas(GUI)', true);
-    const k = Math.min(W / 1080, H / 1920);
-    this.gui.view.scale.set(k);
-    this.gui.view.position.set((W - 1080 * k) / 2, (H - 1920 * k) / 2);
     this.uiLayer.addChild(this.gui.view);
     const hideAll = n => { if (/^root_tutorial|^ADV_|particle/.test(n.name)) n.show(false); n.kids.forEach(hideAll); };
     hideAll(this.gui);
@@ -119,6 +117,14 @@ export class Player extends EventTarget {
     this.btnSpeed.view.x -= 170;
     this.refreshButtons();
     this.setupPoints();
+    const buttons = [this.btnLog, this.btnAuto, this.btnSpeed, this.btnMenu].filter(Boolean);
+    const buttonX = buttons.map(b => b.view.x);
+    onLayout(this.gui.view, l => {
+      fitFrame(this.gui.view, l);
+      this.pointRoot.view.y = -l.extraY;
+      this.menu.view.y = 1790 + l.extraY;
+      buttons.forEach((b, i) => { b.view.x = buttonX[i] + (b === this.btnMenu ? l.extraX : -l.extraX); });
+    });
     this.choose = this.gui.find('root_choose');
     this.app.stage.interactive = true;
     this.app.stage.hitArea = { contains: () => true };
@@ -165,7 +171,7 @@ export class Player extends EventTarget {
     if (this.backlog?.isOpen) return;                // the backlog takes its own input (backlog.js)
     if (this.blockInput?.()) return;                 // play mode: a shell screen or dialog is up (shell/shell.js)
     if (e.data.button === 2) return;                 // the right button is not a tap (it closes the backlog)
-    if (p.y > 1920 - 260) {
+    if (p.y > this.menu.view.y - 130) {
       const hit = n => n && Math.abs(p.x - (n.view.x + this.menu.view.x)) < 85;
       if (hit(this.btnLog) && this.openLog) return this.openLog();
       if (this.openMenu && this.btnMenu?.view.visible && hit(this.btnMenu)) return this.openMenu();
@@ -639,10 +645,13 @@ export class Player extends EventTarget {
       // the band, and places it at its value (0.5) of the slide area's width
       handle.baseX = handle.view.x + SLIDER_W / 2;
       handle.view.y -= SLIDER_H / 2;
-      const band = slider.find('img_base'), screenW = W / this.gui.view.scale.x;
+      const band = slider.find('img_base');
       if (band?.image) {
-        band.image.width = screenW;
-        band.image.x -= (screenW - SLIDER_W) / 2;
+        const x = band.image.x;
+        onLayout(band.image, l => {
+          band.image.width = l.width / l.scale;
+          band.image.x = x - (band.image.width - SLIDER_W) / 2;
+        });
       }
       // the handle's Subaru shows through a diamond (PolygonalImage2D mask)
       const m = handle.find('img_subaru_mask');
@@ -930,7 +939,7 @@ export class Player extends EventTarget {
         if (token !== this.token) { off(); return; }
         if (hold || busy || e.data.button === 2 || this.backlog?.isOpen || this.blockInput?.()) return;
         const p = at(e);
-        if (p.y > 1920 - 260) return;                 // the menu row (onTap)
+        if (p.y > this.menu.view.y - 130) return;     // the menu row (onTap)
         hold = { id: e.data.pointerId, x0: p.x, y0: p.y, released: false, cancel: false };
         busy = true;
         stopGlow = this.handleGlow(handle);
@@ -1221,15 +1230,26 @@ export class Player extends EventTarget {
     card.find('txt_sub')?.text?.set(routeLabel(section.route || '本編'));
     // the prefab's texture is the IF one; the main route uses adv_start_bg_normal_01
     const bg = card.find('img_bg');
-    if (bg?.image) bg.image.texture = bgTex || PIXI.Texture.from(bgUrl);
+    if (bg?.image) {
+      bg.image.texture = bgTex || PIXI.Texture.from(bgUrl);
+      onLayout(card.view, l => {
+        const k = Math.max(l.width / 1440, l.height / 1920) / l.scale;
+        bg.image.width = 1440 * k;
+        bg.image.height = 1920 * k;
+        bg.image.position.set((W / 2 - l.x) / l.scale + 720 * (1 - k),
+          (H / 2 - l.y) / l.scale + 960 * (1 - k));
+      });
+    }
     const black = card.find('img_black');
     if (black?.image) {
-      const fullW = Math.max(1440, W / (this.gui.view.scale.x || 1));
-      black.view.x = (1080 - fullW) / 2;
       black.image.texture = PIXI.Texture.WHITE;
       black.image.tint = 0x000000;
-      black.image.width = fullW;
-      black.image.height = 1920;
+      onLayout(card.view, l => {
+        const w = l.width / l.scale, h = l.height / l.scale;
+        black.view.position.set(540 - (l.offsetX + l.x) / l.scale, 960 - (l.offsetY + l.y) / l.scale);
+        black.image.width = w;
+        black.image.height = h;
+      });
       black.image.alpha = 1;
     }
     for (const k of ['txt_title', 'txt_sub']) { const n = card.find(k); if (n?.text) n.text.view.alpha = 0; }

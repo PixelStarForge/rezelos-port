@@ -5,6 +5,7 @@ import { Player } from './player.js';
 import { Backlog } from './backlog.js';
 import { Shell } from './shell/shell.js';
 import { settings } from './shell/ui.js';
+import { installDisplay } from './display.js';
 import { getCharacter } from './shell/characters.js';
 import { routeLabel, isMainRoute, isMainRoot } from './lang.js';
 
@@ -65,6 +66,7 @@ async function main() {
   const app = new PIXI.Application({ width: W, height: H, backgroundColor: 0x000000, preserveDrawingBuffer: true,
                                      antialias: true, autoDensity: false });
   $('#stage').appendChild(app.view);
+  const updateDisplay = !dev && installDisplay(app, settings);
   // The GPU dropping the page's WebGL context (a reset under heavy load) stops all drawing until it is restored, and the
   // Live2D models keep no copy of their textures to upload again: logged, so a freeze can be told apart from one
   app.view.addEventListener('webglcontextlost', () => console.warn('WebGL context lost'));
@@ -665,7 +667,7 @@ async function main() {
     // a section's first background (chapter and section thumbnails)
     const sectionBg = async section => (await fetchSection(section)).lines.find(x => x.bg_picture)?.bg_picture?.trim() || null;
     shell = new Shell({
-      app, stage, player, story, chapters: index, history: lineHistory, gameReady,
+      app, stage, player, story, chapters: index, history: lineHistory, gameReady, updateDisplay,
       play: (s, startId, endId, opts = {}) => play(s, startId, endId, opts),
       sectionBg, sectionFile: fetchSection,
     });

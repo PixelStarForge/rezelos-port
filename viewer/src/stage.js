@@ -6,6 +6,7 @@ import { Live2DModel } from 'pixi-live2d-display/cubism4';
 import { Animator } from './live2d_motion.js';
 import { BackgroundFx } from './bgfx.js';
 import { FxEffect, loadFx } from './fx.js';
+import { W, H, onLayout, backdrop } from './display.js';
 
 Live2DModel.registerTicker(PIXI.Ticker);
 // The Cubism Core heap starts at 16 MB and moves to a bigger buffer when a model load needs more (Stage.rebindHeap); about
@@ -17,7 +18,7 @@ const LIVE_MODELS = new Set();                        // loaded models, for Stag
 
 // The canvas scaler matches width (1080); the recordings show a 3:4 screen, so
 // the panel is 1080x1440 (814x1080 in the recordings, scale 1080/814).
-export const W = 1080, H = 1440;
+export { W, H };
 // Screen effects (background prefabs such as the black fog): world units to the screen's height, one value for all of
 // them. Fitted on the black fog against the real client (probe_state2, 2026-11-16, after the noise fix in bgfx.js): no
 // size fits both of its states (state 0 wants about 5.0, state 1 about 5.4-6); 5.4 is state 1's, which 65 of the 73
@@ -197,6 +198,11 @@ export class Stage {
     this.cast = [];               // every card on screen: { id, model, slot }
     this.castKey = '';
     this.setFraming(CLIENT_FRAME);
+    onLayout(this.root, l => {
+      this.layout = l;
+      this.cardFilter.uniforms.screenH = l.height;
+      this.fitScene();
+    });
     this.loops = {};
     fetch('/bgm/loops.json').then(r => r.json()).then(l => { this.loops = l; });
     this.timeScale = 1;
@@ -358,10 +364,16 @@ export class Stage {
     this.fx?.destroy();
     this.fx = null;
     this.bgLayer.removeChildren();
+    backdrop(tex ? `/${pic ? 'pic' : 'bg'}/${name}.png` : null);
+    this.bgSurround = null;
+    this.fitScene();
     if (!tex) return;
     if (pic) {
       // anime pictures (adv_pic_*) are framed like the anime clips: a square on black, tagged
-      this.bgLayer.addChild(new PIXI.Graphics().beginFill(0).drawRect(0, 0, W, H).endFill(), ...this.clipFrame(tex));
+      const black = new PIXI.Graphics().beginFill(0).drawRect(0, 0, W, H).endFill();
+      const frame = this.clipFrame(tex);
+      this.bgLayer.addChild(black, ...frame);
+      this.bgSurround = this.surround(this.bgLayer, frame[0], black);
       return;
     }
     // the square texture is stretched to the screen's aspect with 13% overscan,
@@ -372,6 +384,7 @@ export class Stage {
     s.height = H * BG_SCALE;
     s.position.set((W - s.width) / 2, (H - s.height) / 2);
     this.bgLayer.addChild(s);
+    if (name.startsWith('adv_still_')) this.bgSurround = this.surround(this.bgLayer, s);
     // the prefab's particle systems / shader quads, laid over the quad (1 unit = its width)
     if (fx) {
       this.fx = new BackgroundFx(fx, s.width, [s.x, s.y, s.width, s.height]);
@@ -455,7 +468,48 @@ export class Stage {
       layer.scale.set(z);
     }
     this.setQuakeOffset(...this.quakeOffset);
+    this.fitScene();
     for (const c of this.cast) this.place(c.model, c.id, c.slot, this.cast.length);
+  }
+
+  // Extend ordinary scenery together with its effects. Keep illustrated stills
+  // and square clips intact over a dim enlargement of the same artwork.
+  fitScene() {
+    const l = this.layout;
+    if (!l) return;
+    const fixed = /^adv_(still|pic)_/.test(this.bgName);
+    const zoom = fixed ? 1 : Math.max(l.width / W, l.height / H);
+    this.bgLayer.scale.set(this.frame.bg * zoom);
+    this.bgEffectLayer.scale.set(this.frame.bg * zoom);
+    const portrait = Math.min(1.28, l.height / H);
+    this.cardLayer.scale.set(this.frame.card * (l.mode === 'Immersive' && this.cast.length === 1 ? portrait : 1));
+    this.bgSurround?.();
+    this.movieSurround?.();
+  }
+
+  surround(layer, foreground, matte = null) {
+    const tex = foreground.texture;
+    const s = new PIXI.Sprite(tex);
+    s.anchor.set(0.5);
+    s.position.set(W / 2, H / 2);
+    s.tint = 0x555063;
+    layer.addChildAt(s, 0);
+    const fit = () => {
+      const { width, height, mode } = this.layout;
+      s.visible = mode !== 'Original' && tex.valid;
+      if (matte) matte.visible = !s.visible;
+      if (s.visible) s.scale.set(Math.max(width / tex.width, height / tex.height));
+      // Movies and anime pictures have recorded placement and subtitles.
+      // Stills vary in aspect, including a long vertical illustration.
+      if (!matte) {
+        if (s.visible) foreground.scale.set(Math.min(width / tex.width, height / tex.height) / layer.scale.x);
+        else { foreground.width = W * BG_SCALE; foreground.height = H * BG_SCALE; }
+        foreground.position.set((W - foreground.width) / 2, (H - foreground.height) / 2);
+      }
+    };
+    fit();
+    if (!tex.valid) tex.once('update', fit);
+    return fit;
   }
 
   // ids: one id, a list (the line's `character` entries, as the client shows them all), or null for nobody
@@ -469,6 +523,7 @@ export class Stage {
     this.castKey = key;
     const before = new Set((this.cast || []).map(c => c.model));
     this.cast = ids.map((id, slot) => ({ id, model: models[slot], slot })).filter(c => c.model);
+    this.fitScene();
     // a card that comes on starts in the controller's default state, the idle loop; one that stays keeps its motion
     for (const c of this.cast) if (!before.has(c.model)) c.model.animator?.idle();
     this.current = this.cast[0] || null;
@@ -514,6 +569,8 @@ export class Stage {
     this.setProfile(null);
     this.pendingBg = null;
     this.bgName = null;
+    this.bgSurround = null;
+    backdrop(null);
     this.fx?.destroy();
     this.fx = null;
     this.bgLayer.removeChildren();
@@ -731,6 +788,7 @@ export class Stage {
     const frame = this.clipFrame(PIXI.Texture.from(video), geometry);
     this.movieSprite = frame[0];
     this.movieLayer.addChild(black, ...frame);
+    this.movieSurround = this.surround(this.movieLayer, frame[0], black);
     video.onended = () => { this.stopMovie(); onEnd?.(); };
     video.onerror = () => { this.stopMovie(); onEnd?.(); };
     video.play().catch(() => { this.stopMovie(); onEnd?.(); });
@@ -767,6 +825,7 @@ export class Stage {
   stopMovie() {
     if (this.movie) { releaseMedia(this.movie); this.movie = null; }
     this.movieLayer.removeChildren();
+    this.movieSurround = null;
   }
 
   // ---- preloading (play mode: Player.preload, a few lines ahead) -----------------------------------------

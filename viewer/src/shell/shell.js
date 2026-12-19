@@ -16,6 +16,7 @@ import * as PIXI from 'pixi.js';
 import { CHARACTERS, DEFAULT_CHARACTER, getCharacter } from './characters.js';
 import { Progression } from './progress.js';
 import { W, H, family, talkTime, releaseMedia } from '../stage.js';
+import { MODES, onLayout, fitFrame, fillScreen, backdrop } from '../display.js';
 import { nextState } from '../live2d_motion.js';
 import { routeLabel } from '../lang.js';
 import {
@@ -39,11 +40,16 @@ const store = {
 };
 
 // a frame-space container (1080 x 1920, scaled into the stage)
-function frame() {
+function frame(adaptive = false) {
   const f = new PIXI.Container();
-  // UI clips scale the SafeArea about its centre
-  f.setClipScale = s => { f.scale.set(K * s); f.position.set((W - FW * K * s) / 2, (H - FH * K * s) / 2); };
-  f.setClipScale(1);
+  // Maps and lists have edge controls outside the 1080-wide safe frame.
+  let layout, clipScale = 1;
+  f.setClipScale = s => {
+    clipScale = s;
+    const k = adaptive ? layout.scale : Math.min(K, layout.safeW / VIS_W, layout.safeH / FH);
+    fitFrame(f, layout, k * s);
+  };
+  onLayout(f, l => { layout = l; f.setClipScale(clipScale); });
   return f;
 }
 
@@ -51,15 +57,17 @@ function frame() {
 function cover(url, { dim = 0 } = {}) {
   const c = new PIXI.Container();
   const s = PIXI.Sprite.from(url);
-  const fit = () => {
+  const fit = l => {
     if (!s.texture.valid) return;
-    const k = Math.max(W / s.texture.width, H / s.texture.height);
+    const k = Math.max(l.width / s.texture.width, l.height / s.texture.height);
     s.scale.set(k);
     s.position.set((W - s.texture.width * k) / 2, (H - s.texture.height * k) / 2);
   };
-  if (s.texture.valid) fit(); else s.texture.once('update', fit);
+  const ready = () => { if (!s.destroyed) onLayout(s, fit); };
+  if (s.texture.valid) ready(); else s.texture.once('update', ready);
   c.addChild(s);
-  if (dim) c.addChild(fill(W, H, 0x000000, dim));
+  if (dim) c.addChild(fillScreen(fill(W, H, 0x000000, dim)));
+  c.scenery = url;
   c.sprite = s;
   return c;
 }
@@ -309,21 +317,37 @@ export class Shell {
 
   // ---- screens ----
   async show(name, ...args) {
+    // Overlapping builds would both mount a view, leaving one over the story.
+    if (this.switching) return;
     const old = this.current;
     this._refreshAfterPack = null;
     this.closeDialogs();
     const build = { home: () => this.buildHome(), story: () => this.buildStory(...args), sections: () => this.buildSections(...args),
                     chart: () => this.buildChart(...args),
                     chara: () => this.buildChara(), gallery: () => this.buildGallery() }[name];
-    const next = await build();
-    if (old) {
-      old.leave?.();
-      await tween(140, k => { old.view.alpha = 1 - k; });
-      this.detachModel(old);
-      old.view.destroy({ children: true });
+    this.switching = true;
+    if (old) old.view.interactiveChildren = false;
+    let next;
+    try {
+      next = await build();
+      if (old) {
+        old.leave?.();
+        await tween(140, k => { old.view.alpha = 1 - k; });
+        this.detachModel(old);
+        old.view.destroy({ children: true });
+      }
+    } catch (error) {
+      if (old && !old.view.destroyed) old.view.interactiveChildren = true;
+      if (name !== 'chart') throw error;
+      console.error(error);
+      this.toast('Could not load this episode. Try again.');
+      return;
+    } finally {
+      this.switching = false;
     }
     this.current = next;
     this.screen = name;
+    backdrop(next.view.children[0]?.scenery);
     this.layer.addChild(next.view);
     this.wheelTarget = next.list || null;
     next.view.alpha = 0;
@@ -339,6 +363,7 @@ export class Shell {
     const old = this.current;
     this.current = null;
     this.screen = 'game';
+    backdrop(null);
     if (old) {
       old.leave?.();
       this.detachModel(old);
@@ -363,8 +388,19 @@ export class Shell {
   }
 
   async startStory(section, startId = null, opts = {}) {
+    if (this.switching) return;
+    this.switching = true;
+    try {
+      // Check the cached script before removing the current screen.
+      await Promise.all([this.gameReady, this.sectionFile(section)]);
+    } catch (error) {
+      console.error(error);
+      this.toast('Could not load this story. Try again.');
+      return;
+    } finally {
+      this.switching = false;
+    }
     this.remember(section);
-    await this.gameReady;                        // the story's GUI, log and clip list load behind the home screen
     this.hide();
     this.player.gui.view.visible = true;
     this.player.setAuto(settings.auto);
@@ -587,7 +623,7 @@ export class Shell {
     const bg = cover(`/bg/${this.homeBgName()}.png`);
     view.addChild(bg);
     watchHomeBackground(bg.sprite, () => notice.setMissing('bg', true));
-    const f = frame();
+    const f = frame(true);
     view.addChild(f);
     const screen = { view };
 
@@ -645,7 +681,7 @@ export class Shell {
 
     // the zoomed home: a tap away from the characters brings the menus back
     const exit = new PIXI.Container();
-    exit.hitArea = new PIXI.Rectangle(0, 0, FW, FH);
+    exit.hitArea = { contains: () => true };
     exit.on('pointertap', e => { if (e.data.button !== 2) setZoom(false); });
     f.addChild(exit);
 
@@ -732,7 +768,7 @@ export class Shell {
     if (isNativePacks()) {
       const badge = labelAt(opt, '!', 74, -65, { size: 52, color: '#c86d28', w: 50 });
       const notice = new PIXI.Container();
-      notice.position.set(FW / 2, 116);
+      onLayout(notice, l => notice.position.set(FW / 2, 116 - l.extraY));
       notice.addChild(imgAt('menu_home_chara_base', 0, 0, 805, 140));
       labelAt(notice, 'Update Available', -223, 0, { size: 32, w: 320, color: '#51505a' });
       const dismiss = () => { this._notifyUpdate = false; notice.visible = false; };
@@ -783,6 +819,16 @@ export class Shell {
     screen.refreshResume();
     banner.position.set(FW / 2, FH - 370 + 60);
     f.addChild(banner);
+    // Move controls into the extra space, leaving the character unobstructed.
+    onLayout(f, l => {
+      const { extraX, extraY } = l;
+      for (const b of [opt, gal, zoomBtn]) b.position.x = FW - 123 + extraX;
+      opt.y = 309 - extraY;
+      gal.y = 529 - extraY;
+      zoomBtn.y = 709 - extraY;
+      main.pivot.y = -extraY * (l.mode === 'Immersive' ? 1 : 0.65);
+      banner.y = FH - 310 + extraY;
+    });
 
     // The zoomed home (View.ZoomLive2D: the home animator's balloon_entry / balloon_out, home_ui_balloon_*, 1/3 s): the
     // menus, mission and small balloon fade out (the client also takes the common header and footer away) and the large
@@ -982,15 +1028,15 @@ export class Shell {
     // the chapter cells: a column on the right, 360 apart, the focused one centred
     const list = new PIXI.Container();
     f.addChild(list);
+    const openChapter = ch => {
+      if (!this.playable(ch)) { this.toast(t('adv_select_root_locked')); return; }
+      if (!isChapterInstalled(ch.id)) { this.promptDownloadChapter(ch, () => { if (this.screen === 'story') this.show('story', ch.id); }); return; }
+      if (!this.prog.chapterOpen(ch)) { this.openCondition(null, { chapter: ch }); return; }
+      if (this.progress.last?.chapter !== ch.id) this.remember(null, ch.id);
+      this.show('sections', ch);
+    };
     const cells = chapters.map((ch, i) => {
-      const c = this.chapterCell(ch, () => {
-        if (i !== focus) { setFocus(i); return; }
-        if (!this.playable(ch)) { this.toast(t('adv_select_root_locked')); return; }
-        if (!isChapterInstalled(ch.id)) { this.promptDownloadChapter(ch, () => { if (this.screen === 'story') this.show('story', ch.id); }); return; }
-        if (!this.prog.chapterOpen(ch)) { this.openCondition(null, { chapter: ch }); return; }
-        if (this.progress.last?.chapter !== ch.id) this.remember(null, ch.id);
-        this.show('sections', ch);
-      });
+      const c = this.chapterCell(ch, () => i === focus ? openChapter(ch) : setFocus(i));
       list.addChild(c);
       return c;
     });
@@ -1048,7 +1094,7 @@ export class Shell {
     hit.interactive = true;
     f.addChildAt(hit, f.getChildIndex(list));
     hit.on('pointerdown', e => { drag = { y0: e.data.global.y, f0: y }; });
-    hit.on('pointermove', e => { if (drag) { y = target = Math.max(-0.3, Math.min(chapters.length - 0.7, drag.f0 - (e.data.global.y - drag.y0) / K / STEP)); layout(); } });
+    hit.on('pointermove', e => { if (drag) { y = target = Math.max(-0.3, Math.min(chapters.length - 0.7, drag.f0 - (e.data.global.y - drag.y0) / f.scale.y / STEP)); layout(); } });
     const end = () => { if (drag) { drag = null; setFocus(Math.round(y)); } };
     hit.on('pointerup', end); hit.on('pointerupoutside', end);
     screen.list = { wheel: dy => setFocus(focus + Math.sign(dy)) };
@@ -1062,7 +1108,7 @@ export class Shell {
     screen.keys = e => {
       if (e.key === 'ArrowUp') setFocus(focus - 1);
       else if (e.key === 'ArrowDown') setFocus(focus + 1);
-      else if (e.key === 'Enter' || e.key === ' ') cells[focus].emit('pointerup', { stopPropagation() {}, data: { global: {} } });
+      else if (e.key === 'Enter' || e.key === ' ') openChapter(chapters[focus]);
       else return false;
       return true;
     };
@@ -1166,7 +1212,11 @@ export class Shell {
     opts.start?.(map, zoom, TOP, VIEW_H);
     clamp();
     const canvas = this.app.view;
-    const toFrame = e => { const r = canvas.getBoundingClientRect(); return { x: (e.clientX - r.left) / r.width * W / f.scale.x - f.x / f.scale.x, y: (e.clientY - r.top) / r.height * H / f.scale.y - f.y / f.scale.y }; };
+    const toFrame = e => {
+      const p = new PIXI.Point();
+      this.app.renderer.plugins.interaction.mapPositionToPoint(p, e.clientX, e.clientY);
+      return f.toLocal(p);
+    };
     const ptrs = new Map();
     let pinch = null, vel = { x: 0, y: 0 }, last = 0;
     const down = e => {
@@ -1584,12 +1634,12 @@ export class Shell {
   // the choice that leads into the scene (the server's own label text is not cached); a scene is open once seen, once one
   // before it is seen, at the root, when the section is cleared, or with the story locks off; else it is ??? as in the client.
   async buildChart(s) {
+    const { lines } = await this.sectionFile(s);
     const SX = 320, SY = 240, END_Y = 210;
     const view = new PIXI.Container();
     view.addChild(cover('/ui/bg_common_01.png'));
     const f = frame();
     view.addChild(f);
-    const { lines } = await this.sectionFile(s);
     const starts = sceneStarts(lines);
     const edges = sceneEdges(lines);
     const seen = this.seenScenes(s);
@@ -1691,7 +1741,11 @@ export class Shell {
     };
 
     for (const n of nodes) {
-      const cell = this.sceneCell(s, n, { open: open(n), seen: seen.has(n.sc.num) }, () => (picked === n ? go(n) : pick(n)));
+      const cell = this.sceneCell(s, n, { open: open(n), seen: seen.has(n.sc.num) }, e => {
+        // Mouse clicks play directly. Touch keeps the preview-then-play gesture.
+        if (e.data.pointerType === 'mouse' || picked === n || !open(n)) go(n);
+        else pick(n);
+      });
       cell.position.set(n.x, n.y);
       cells.addChild(cell);
       if (n.end) {
@@ -2327,6 +2381,7 @@ export class Shell {
       imgEl.classList.remove('in');
       imgEl.onload = () => imgEl.classList.add('in');
       imgEl.src = it.kind === 'memory' ? `/gallery/memory/${it.id}.jpg` : `/gallery/card/${it.id}${v}.jpg`;
+      if (settings.displayMode !== 'Original') el.style.setProperty('--picture', 'url(' + JSON.stringify(imgEl.src) + ')');
     };
     const step = dir => { k = (k + dir + items.length) % items.length; variant = 0; stopVoice(); click(); load(); };
     const flip = () => { if (items[k].variants.length > 1) { variant = 1 - variant; click(); load(); } };
@@ -2353,6 +2408,7 @@ export class Shell {
     const ui = $('.pv-ui');
     const fit = () => {
       const r = this.app.view.getBoundingClientRect();
+      el.classList.toggle('compact', r.width < 600);
       Object.assign(ui.style, { inset: 'auto', left: `${r.left}px`, top: `${r.top}px`, width: `${r.width}px`, height: `${r.height}px` });
     };
     fit();
@@ -2370,11 +2426,11 @@ export class Shell {
   dialog(title, { width = 907, height = 900 } = {}) {
     const d = { view: new PIXI.Container() };
     d.view.zIndex = 100 + this.dialogs.length;
-    const black = fill(W, H, 0x000000, 0.6);
+    const black = fillScreen(fill(W, H, 0x000000, 0.6));
     black.interactive = true;
     black.on('pointertap', e => e.stopPropagation());
     d.view.addChild(black);
-    const f = frame();
+    const f = frame(true);
     d.view.addChild(f);
     const box = new PIXI.Container();
     box.position.set(FW / 2, FH / 2 - height / 2);
@@ -2482,7 +2538,7 @@ export class Shell {
     section(t('menu_adv_text_speed_title'));
     body.addChild(this.slide3([t('menu_adv_text_speed_middle'), t('menu_adv_text_speed_high'), t('menu_adv_text_speed_all')],
       settings.textSpeed, v => { settings.textSpeed = v; this.player.textOption = v; saveSettings(); }, y));
-    y += 170;
+    y += 155;
     // play: auto and x5 at the start
     section('Play');
     body.addChild(this.check('Start in Auto Mode', settings.auto, v => { settings.auto = v; saveSettings(); }, y + 40));
@@ -2492,15 +2548,23 @@ export class Shell {
     body.addChild(full);
     const syncFull = () => full.set(!!document.fullscreenElement);
     document.addEventListener('fullscreenchange', syncFull);
-    y += 260;
+    y += 245;
+    labelAt(body, 'Display Mode', -245, y + 45, { size: 36, color: '#51505a', w: 280, font: 'DB' });
+    const display = this.dropdown(d, MODES, settings.displayMode, mode => mode, mode => {
+      settings.displayMode = mode;
+      this.updateDisplay();
+      saveSettings(true);
+    }, { w: 440, rows: MODES.length, rowH: 92 });
+    display.position.set(150, y + 45);
+    body.addChild(display);
+    y += 100;
     // sound
     // (the client's sound labels are not in the text table: setting_dialog_sound_* are keys of the title screen's dialog)
     section('Sound');
     for (const [key, name] of [['bgm', 'BGM'], ['se', 'SE'], ['voice', 'Voice']]) {
       body.addChild(this.slider(name, settings[key], v => { settings[key] = v; this.applyAudioSettings(); saveSettings(); }, y + 50));
-      y += 110;
+      y += 94;
     }
-    y += 10;
     // home music
     section('Home BGM');
     const pick = this.dropdown(d, this.bgmList, settings.homeBgm,
@@ -2512,7 +2576,7 @@ export class Shell {
       }, { w: 660 });
     pick.y = y + 50;
     body.addChild(pick);
-    y += 120;
+    y += 108;
     // the player's birthday (the client's profile birthday): the home character greets with its home_birthday cue that day
     labelAt(body, 'Birthday', -330, y + 40, { size: 36, color: '#51505a', w: 180, align: 'left', font: 'DB' });
     const [bm, bd] = settings.birthday ? settings.birthday.split('-').map(Number) : [0, 0];
@@ -2589,23 +2653,27 @@ export class Shell {
       catcher.position.set(-FW * 1.5, -FH * 1.5);
       catcher.interactive = true;
       pop.addChild(catcher);
-      const h = rowH * rows + 24;
+      // Keep short lists clear of the bevels. Only scrolling lists need a gutter.
+      const scrolls = items.length > rows;
+      const inset = scrolls ? 12 : 64;
+      const rowW = scrolls ? w - 40 : w - 88;
+      const h = rowH * rows + inset * 2;
       const panel = new PIXI.Container();
       panel.y = -h - 50;
       panel.addChild(imgAt('img_base_dialog_01', 0, h / 2, w + 30, h));
       panel.addChild(imgAt('img_dialog_deco_02', 0, h / 2, w + 50, h + 20));
       pop.addChild(panel);
       const list = new ScrollList({
-        x: -w / 2, y: 12, w: w - 40, h: rowH * rows, rowH, count: items.length,
+        x: scrolls ? -w / 2 : -rowW / 2, y: inset, w: rowW, h: rowH * rows, rowH, count: items.length,
         build: i => {
           const row = new PIXI.Container();
           const on = items[i] === value;
           const rf = new PIXI.Container();
-          if (on) rf.addChild(imgAt('btn_common_m_01', (w - 40) / 2, rowH / 2, w - 50, rowH - 8));
-          labelAt(rf, name(items[i]), (w - 40) / 2, rowH / 2 - 2, { size: 30, color: on ? '#ffffff' : '#51505a', w: w - 90, font: 'DB' });
+          if (on) rf.addChild(imgAt('btn_common_m_01', rowW / 2, rowH / 2, rowW - 10, rowH - 8));
+          labelAt(rf, name(items[i]), rowW / 2, rowH / 2 - 2, { size: 30, color: on ? '#ffffff' : '#51505a', w: rowW - 50, font: 'DB' });
           row.addChild(rf);
           button(row, () => { value = items[i]; cur.set(name(value)); close(); onPick(value); },
-            { hit: new PIXI.Rectangle(0, 0, w - 40, rowH), press: rf });
+            { hit: new PIXI.Rectangle(0, 0, rowW, rowH), press: rf });
           return row;
         },
       });
@@ -2747,7 +2815,9 @@ export class Shell {
       this.layer.visible = vis;
       const c = document.createElement('canvas');
       c.width = 240; c.height = 320;
-      c.getContext('2d').drawImage(src, 0, 0, c.width, c.height);
+      const k = this.app.renderer.resolution;
+      c.getContext('2d').drawImage(src, this.app.stage.x * k, this.app.stage.y * k,
+        W * k, H * k, 0, 0, c.width, c.height);
       return c.toDataURL('image/jpeg', 0.72);
     } catch { return null; }
   }

@@ -111,6 +111,19 @@ body.play { display: block; background: #000; }
 body.play #browser, body.play #toolbar, body.play #status, body.play #compare { display: none !important; }
 body.play #stage-wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: #000; }
 body.play #stage { width: min(100vw, 75vh); max-height: 100vh; aspect-ratio: 3 / 4; }
+body.play #stage-wrap {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  overflow: hidden;
+}
+body.play #stage-wrap.fill #stage { width: 100%; height: 100%; max-height: none; aspect-ratio: auto; }
+body.play #stage-wrap.extended::before {
+  content: ""; position: absolute; inset: -48px; pointer-events: none;
+  background: #191525 var(--scenery, none) center / cover;
+  filter: blur(24px) brightness(.53);
+}
 body.play #stage canvas { cursor: default; touch-action: none; user-select: none; -webkit-user-select: none; }
 
 /* the gallery's picture viewer (shell.js openPicture): the whole window; a click hides the UI around the picture */
@@ -120,6 +133,8 @@ body.play #stage canvas { cursor: default; touch-action: none; user-select: none
 #picview.out { opacity: 0; }
 #picview img { max-width: 100vw; max-height: 100vh; object-fit: contain; opacity: 0; transition: opacity .16s ease; }
 #picview img.in { opacity: 1; }
+#picview::before { content: ""; position: absolute; inset: -48px; z-index: -1;
+  background: var(--picture, none) center / cover; filter: blur(24px) brightness(.45); }
 #picview .pv-ui { position: absolute; inset: 0; pointer-events: none; transition: opacity .2s ease; }
 #picview.bare .pv-ui { opacity: 0; }
 #picview.bare .pv-ui * { pointer-events: none !important; }
@@ -142,6 +157,14 @@ body.play #stage canvas { cursor: default; touch-action: none; user-select: none
   box-shadow: 0 4px 18px #0009; scrollbar-width: thin; scrollbar-color: #8f74d9 transparent; }
 #picview.voices .pv-voices { display: flex; }
 #picview.voices .pv-next { right: 276px; }
+#picview.compact .pv-title { padding: calc(12px + env(safe-area-inset-top, 0px)) 12px 24px; font-size: 16px; }
+#picview.compact .pv-bar { gap: 6px; padding: 0 10px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
+#picview.compact .pv-bar button { min-width: 0; flex: 1; letter-spacing: normal; font-size: 14px; }
+#picview.compact .pv-count { bottom: calc(62px + env(safe-area-inset-bottom, 0px)); left: 14px; }
+#picview.compact .pv-voices { right: 8px; width: min(236px, 60%); bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+#picview.compact .pv-prev { left: 8px; }
+#picview.compact .pv-next { right: 8px; }
+#picview.compact.voices .pv-next { right: calc(min(236px, 60%) + 16px); }
 #picview .pv-vh { color: #cfc6e8; font-size: 13px; letter-spacing: .12em; padding: 6px 4px 2px; border-bottom: 1px solid #ffffff22; }
 #picview .pv-voices button { flex: none; display: flex; justify-content: space-between; align-items: center; height: 34px;
   padding: 0 14px; border-radius: 17px; font-size: 14px; text-align: left; background: #2a2338; box-shadow: none; }

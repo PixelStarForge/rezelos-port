@@ -217,7 +217,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--chapters', help='Comma-separated chapter IDs (default: all playable)')
     ap.add_argument('--out', default=DEFAULT_OUT)
-    ap.add_argument('--version', default='v1.0.12')
+    ap.add_argument('--version', default='v1.0.17')
     ap.add_argument('--apk-manifest', help='Existing manifest.json to update with APK metadata only')
     ap.add_argument('--apk', help='Built APK path to record into --apk-manifest')
     ap.add_argument('--version-code', type=int, default=2)

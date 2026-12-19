@@ -18,6 +18,7 @@
 import * as PIXI from 'pixi.js';
 import { loadPrefab, loadClip, TMPText } from './unityui.js';
 import { W, H, releaseMedia } from './stage.js';
+import { onLayout, fitFrame, fillScreen } from './display.js';
 
 const FRAME_W = 1080, FRAME_H = 1920;
 const LIST_H = FRAME_H - 244, ROW = 234, PAD = 10, POOL = 10;
@@ -47,16 +48,13 @@ export class Backlog {
       talk: { ...findComp(cell, 'txt_talk', 'TextMeshProUGUI'), m_textAlignment: 257 },
       close: findComp(ui, 'txt_title', 'TextMeshProUGUI'),
     };
-    const k = Math.min(W / FRAME_W, H / FRAME_H);
-    this.k = k;
     this.layer = new PIXI.Container();
     this.layer.visible = false;
     this.layer.interactive = true;
-    this.layer.hitArea = new PIXI.Rectangle(0, 0, W, H);
-    this.layer.addChild(new PIXI.Graphics().beginFill(0x000000, 0.851).drawRect(0, 0, W, H).endFill());
+    this.layer.hitArea = { contains: () => true };
+    this.layer.addChild(fillScreen(new PIXI.Graphics().beginFill(0x000000, 0.851).drawRect(0, 0, W, H).endFill()));
     this.frame = new PIXI.Container();
-    this.frame.scale.set(k);
-    this.frame.position.set((W - FRAME_W * k) / 2, (H - FRAME_H * k) / 2);
+    onLayout(this.frame, l => { this.k = l.scale; fitFrame(this.frame, l); });
     this.layer.addChild(this.frame);
     // the list, masked to its viewport
     this.list = new PIXI.Container();

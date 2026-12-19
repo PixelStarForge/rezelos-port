@@ -49,6 +49,8 @@ node viewer/serve.mjs
 Then open `http://127.0.0.1:5180/` in Chrome or Chromium (`serve.mjs` uses only Node's built-in `http`/`fs` modules — no `npm install` needed once `viewer/dist/` and `viewer/public/` are populated).
 
 ### Controls & Features
+- In the story flowchart, click an unlocked scene once to play it. On a touchscreen, tap a different scene to select it, then tap it again or use **Next** to play.
+- Choose **Settings → General → Display Mode**. **Auto** fills tall screens and extends the background with blurred scenery on wider screens. **Original** keeps the centered 3:4 picture with black margins. **Immersive** fills the window and moves controls toward its edges. Backgrounds may be cropped. The mode is saved independently of **Fullscreen**.
 - **Click / Space / Enter**: advance line (or finish typing) · **Backspace**: step back one line
 - **A**: Auto mode · **S**: ×5 speed · **T**: text speed · **L / scroll up**: backlog · **Esc**: in-game menu · **F**: fullscreen
 - **← / →**, **1 / 2**, or drag the choice card: select a branch choice

@@ -14,6 +14,7 @@
 import * as PIXI from 'pixi.js';
 import { everyTick, sleep, skipping } from './clock.js';
 import { W, H, REC } from './stage.js';
+import { onLayout } from './display.js';
 
 export function parseCommand(cell) {
   if (!cell) return [];
@@ -85,6 +86,10 @@ export class CommandRunner {
     this.layer = new PIXI.Container();
     this.layer.visible = false;
     this.cover = new PIXI.Graphics();
+    onLayout(this.cover, l => {
+      this.cover.position.set(-l.offsetX, -l.offsetY);
+      this.cover.scale.set(l.width / W, l.height / H);
+    });
     this.layer.addChild(this.cover);
     p.app.stage.addChildAt(this.layer, Math.max(0, p.app.stage.getChildIndex(p.uiLayer)));
     return this.layer;
