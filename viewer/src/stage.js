@@ -261,7 +261,7 @@ export class Stage {
     this.effectDef = fetch(`/bgfx/${prefab}.json`).then(r => r.json()).catch(() => null);
     const def = await this.effectDef;
     if (!def || name !== this.effectName) return;
-    this.effect = new BackgroundFx(def, H / this.effectUnits, [0, 0, W, H]);
+    this.effect = new BackgroundFx(def, H / this.effectUnits, [0, 0, W, H], state);
     const targetLayer = /^adv_ef_invisible_(big_)?dark_smoke$/.test(prefab) ? this.bgEffectLayer : this.effectLayer;
     targetLayer.addChild(this.effect.view);
   }
@@ -398,12 +398,14 @@ export class Stage {
     return PIXI.Texture.from(`/clut/${name}.png`, { mipmap: PIXI.MIPMAP_MODES.OFF, scaleMode: PIXI.SCALE_MODES.LINEAR, wrapMode: PIXI.WRAP_MODES.CLAMP });
   }
 
-  // ColorShiftSetter: CLUT_<background>, else CLUT_nop
+  // ColorShiftSetter: CLUT_<background>, else CLUT_nop (m_reverse swaps _GlobalColor and _GlobalFadeColor)
   setLighting(bg) {
     const l = this.lighting[bg?.toLowerCase()] || this.lighting.nop;
     if (!l) return;
+    const col = l.reverse ? l.fadeColor : l.color;
+    const fadeCol = l.reverse ? l.color : l.fadeColor;
     const u = {
-      lut: this.lut(l.lut || 'clut_nop'), color: linearColor(l.color), fadeColor: linearColor(l.fadeColor),
+      lut: this.lut(l.lut || 'clut_nop'), color: linearColor(col), fadeColor: linearColor(fadeCol),
       fade: l.fade, offset: l.offset, colorScale: l.colorScale, scale: l.scale,
     };
     Object.assign(this.cardFilter.uniforms, u);
